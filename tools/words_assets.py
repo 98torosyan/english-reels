@@ -12,32 +12,59 @@ DATA = json.loads((ROOT / "reels/data/words.json").read_text(encoding="utf-8"))
 
 
 def cells(im, cols=3, rows=4):
-    """Cut along the white gutters; fall back to an even grid a little inside each cell."""
+    """Cut the sheet along the white gutters, then put each object in the middle of its own square with an even
+    margin of its own background, so nothing touches an edge and no line of a neighbouring tile shows."""
     import numpy as np
-    a = np.asarray(im.convert("RGB")).astype(int); white = a.min(axis=2) > 232
+    from PIL import Image, ImageFilter
+    im = im.convert("RGB"); a = np.asarray(im).astype(int); white = a.min(axis=2) > 232
 
     def lines(v, n):
         idx = [i for i, x in enumerate(v) if x > 0.96]; groups = []
         for i in idx:
             if groups and i == groups[-1][1] + 1: groups[-1][1] = i
             else: groups.append([i, i])
-        edges = [g for g in groups if 0 < (g[0] + g[1]) / 2 / len(v) < 1]
-        inner = [g for g in edges if 0.08 < (g[0] + g[1]) / 2 / len(v) < 0.92]
+        inner = [g for g in groups if 0.08 < (g[0] + g[1]) / 2 / len(v) < 0.92]
         return inner if len(inner) == n - 1 else None
 
     W, H = im.size
     vx, vy = lines(white.mean(axis=0), cols), lines(white.mean(axis=1), rows)
-    xs = [0] + [c for g in vx for c in g] + [W] if vx else None
-    ys = [0] + [c for g in vy for c in g] + [H] if vy else None
+    xs = [0] + [c for g in vx for c in g] + [W] if vx else [round(W * k / cols) for k in range(cols + 1) for _ in (0, 1)][1:-1]
+    ys = [0] + [c for g in vy for c in g] + [H] if vy else [round(H * k / rows) for k in range(rows + 1) for _ in (0, 1)][1:-1]
     out = []
     for r in range(rows):
         for c in range(cols):
-            if xs and ys:
-                box = (xs[2 * c] + 6, ys[2 * r] + 6, xs[2 * c + 1] - 6, ys[2 * r + 1] - 6)
-            else:
-                cw, ch = W / cols, H / rows; m = 0.03
-                box = (round(c * cw + cw * m), round(r * ch + ch * m), round((c + 1) * cw - cw * m), round((r + 1) * ch - ch * m))
-            out.append(im.crop(box))
+            x0, y0, x1, y1 = xs[2 * c], ys[2 * r], xs[2 * c + 1], ys[2 * r + 1]
+            # step inside the tile until no gutter white is left on any side
+            cell = a[y0:y1, x0:x1]; h, w = cell.shape[:2]; t = l = 0; b, rr = h, w
+            while t < h // 6 and (cell[t].min(axis=1) > 236).mean() > 0.3: t += 1
+            while b > h - h // 6 and (cell[b - 1].min(axis=1) > 236).mean() > 0.3: b -= 1
+            while l < w // 6 and (cell[:, l].min(axis=1) > 236).mean() > 0.3: l += 1
+            while rr > w - w // 6 and (cell[:, rr - 1].min(axis=1) > 236).mean() > 0.3: rr -= 1
+            t, l, b, rr = t + 3, l + 3, b - 3, rr - 3
+            tile = cell[t:b, l:rr]; th, tw = tile.shape[:2]
+            ring = max(4, min(th, tw) // 30)
+            border = np.concatenate([tile[:ring].reshape(-1, 3), tile[-ring:].reshape(-1, 3), tile[:, :ring].reshape(-1, 3), tile[:, -ring:].reshape(-1, 3)])
+            bg = np.median(border, axis=0)
+            if np.abs(border - bg).sum(axis=1).mean() > 30:   # a whole scene (sea, sky, snow), not one object on cream
+                q = min(th, tw); y = (th - q) // 2; x = (tw - q) // 2
+                out.append(Image.fromarray(tile[y:y + q, x:x + q].astype("uint8"))); continue
+            mask = np.abs(tile - bg).sum(axis=2) > 48
+            rows_on = np.where(mask.sum(axis=1) > max(3, tw * 0.004))[0]; cols_on = np.where(mask.sum(axis=0) > max(3, th * 0.004))[0]
+            if len(rows_on) == 0: out.append(Image.fromarray(tile.astype("uint8"))); continue
+            oy0, oy1, ox0, ox1 = rows_on[0], rows_on[-1] + 1, cols_on[0], cols_on[-1] + 1
+            pad = round(0.03 * max(oy1 - oy0, ox1 - ox0))   # keep the soft shadow around the object
+            cy0, cy1, cx0, cx1 = max(0, oy0 - pad), min(th, oy1 + pad), max(0, ox0 - pad), min(tw, ox1 + pad)
+            piece = Image.fromarray(tile[cy0:cy1, cx0:cx1].astype("uint8"))
+            side = round(max(oy1 - oy0, ox1 - ox0) / 0.80)    # the object fills 80 % of the square
+            side = max(side, cy1 - cy0, cx1 - cx0)
+            canvas = Image.new("RGB", (side, side), tuple(int(v) for v in bg))
+            # soft edges, so the piece melts into the plain background; a side where the object itself touches stays sharp
+            m = Image.new("L", piece.size, 0); f = max(6, side // 40)
+            inner = (f if cx0 > 0 else 0, f if cy0 > 0 else 0, piece.width - (f if cx1 < tw else 0), piece.height - (f if cy1 < th else 0))
+            m.paste(255, inner); m = m.filter(ImageFilter.GaussianBlur(f / 2))
+            ox = (side - (ox1 - ox0)) // 2 - (ox0 - cx0); oy = (side - (oy1 - oy0)) // 2 - (oy0 - cy0)
+            canvas.paste(piece, (ox, oy), m)
+            out.append(canvas)
     return out
 
 
@@ -54,7 +81,7 @@ def pictures():
             x = torch.from_numpy(np.asarray(p.convert("RGB")).copy()).permute(2, 0, 1).float().div(255).unsqueeze(0)
             with torch.inference_mode():
                 y = net(x).clamp(0, 1)[0].permute(1, 2, 0).mul(255).round().byte().numpy()
-            big = Image.fromarray(y).resize((1600, round(1600 * p.height / p.width)), Image.LANCZOS)
+            big = Image.fromarray(y).resize((1600, 1600), Image.LANCZOS)
             Image.blend(big, p.convert("RGB").resize(big.size, Image.LANCZOS), 0.3).save(d / f"{k:02d}.jpg", quality=93)
         print(s["id"], "12 pictures")
 
