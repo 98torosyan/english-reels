@@ -6,7 +6,7 @@
       "id": "winter-clothes",
       "title": "Winter clothes",
       "title_hy": "Ձմեռային հագուստ",
-      "music": "snow-celesta.m4a",
+      "music": "new/snow-celesta.m4a",
       "intro": "Let's learn some new words! Winter clothes.",
       "outro": "Well done! Save this and say them again tomorrow.",
       "words": [
@@ -76,7 +76,7 @@
       "id": "breakfast",
       "title": "At breakfast",
       "title_hy": "Նախաճաշին",
-      "music": "calm-study.m4a",
+      "music": "new/warm-guitar.m4a",
       "intro": "Let's learn some new words! At breakfast.",
       "outro": "Well done! Save this and say them again tomorrow.",
       "words": [
@@ -160,7 +160,7 @@
       "id": "kitchen",
       "title": "In the kitchen",
       "title_hy": "Խոհանոցում",
-      "music": "warm-tea.m4a",
+      "music": "new/cafe-accordion.m4a",
       "intro": "Let's learn some new words! In the kitchen.",
       "outro": "Well done! Save this and say them again tomorrow.",
       "words": [
@@ -244,7 +244,7 @@
       "id": "fruit",
       "title": "Fruit",
       "title_hy": "Մրգեր",
-      "music": "sunny-marimba.m4a",
+      "music": "new/marimba-sunrise.m4a",
       "intro": "Let's learn some new words! Fruit.",
       "outro": "Well done! Save this and say them again tomorrow.",
       "words": [
@@ -328,7 +328,7 @@
       "id": "new-year",
       "title": "New Year",
       "title_hy": "Նոր տարի",
-      "music": "snow-celesta.m4a",
+      "music": "new/jingle-lights.m4a",
       "intro": "Let's learn some new words! New Year.",
       "outro": "Well done! Save this and say them again tomorrow.",
       "words": [
@@ -412,7 +412,7 @@
       "id": "school",
       "title": "At school",
       "title_hy": "Դպրոցում",
-      "music": "little-steps.m4a",
+      "music": "new/kalimba-steps.m4a",
       "intro": "Let's learn some new words! At school.",
       "outro": "Well done! Save this and say them again tomorrow.",
       "words": [
@@ -496,7 +496,7 @@
       "id": "farm-animals",
       "title": "Farm animals",
       "title_hy": "Ագարակի կենդանիներ",
-      "music": "morning-walk.m4a",
+      "music": "new/nylon-garden.m4a",
       "intro": "Let's learn some new words! Farm animals.",
       "outro": "Well done! Save this and say them again tomorrow.",
       "words": [
@@ -580,7 +580,7 @@
       "id": "vegetables",
       "title": "Vegetables",
       "title_hy": "Բանջարեղեն",
-      "music": "garden-guitar.m4a",
+      "music": "new/book-waltz.m4a",
       "intro": "Let's learn some new words! Vegetables.",
       "outro": "Well done! Save this and say them again tomorrow.",
       "words": [
@@ -664,7 +664,7 @@
       "id": "toys",
       "title": "Toys",
       "title_hy": "Խաղալիքներ",
-      "music": "little-steps.m4a",
+      "music": "new/kalimba-steps.m4a",
       "intro": "Let's learn some new words! Toys.",
       "outro": "Well done! Save this and say them again tomorrow.",
       "words": [
@@ -748,7 +748,7 @@
       "id": "transport",
       "title": "Transport",
       "title_hy": "Տրանսպորտ",
-      "music": "bright-day.m4a",
+      "music": "new/lofi-desk.m4a",
       "intro": "Let's learn some new words! Transport.",
       "outro": "Well done! Save this and say them again tomorrow.",
       "words": [
@@ -832,7 +832,7 @@
       "id": "bedroom",
       "title": "In my bedroom",
       "title_hy": "Իմ ննջասենյակում",
-      "music": "quiet-page.m4a",
+      "music": "new/harp-dream.m4a",
       "intro": "Let's learn some new words! In my bedroom.",
       "outro": "Well done! Save this and say them again tomorrow.",
       "words": [
@@ -916,7 +916,7 @@
       "id": "weather",
       "title": "Weather",
       "title_hy": "Եղանակ",
-      "music": "snow-celesta.m4a",
+      "music": "new/piano-glow.m4a",
       "intro": "Let's learn some new words! Weather.",
       "outro": "Well done! Save this and say them again tomorrow.",
       "words": [
@@ -1000,7 +1000,7 @@
       "id": "garden",
       "title": "In the garden",
       "title_hy": "Այգում",
-      "music": "garden-guitar.m4a",
+      "music": "new/nylon-garden.m4a",
       "intro": "Let's learn some new words! In the garden.",
       "outro": "Well done! Save this and say them again tomorrow.",
       "words": [
@@ -1084,7 +1084,7 @@
       "id": "pets",
       "title": "Pets",
       "title_hy": "Ընտանի կենդանիներ",
-      "music": "little-steps.m4a",
+      "music": "new/marimba-sunrise.m4a",
       "intro": "Let's learn some new words! Pets.",
       "outro": "Well done! Save this and say them again tomorrow.",
       "words": [
@@ -1168,7 +1168,7 @@
       "id": "wild-animals",
       "title": "Wild animals",
       "title_hy": "Վայրի կենդանիներ",
-      "music": "morning-walk.m4a",
+      "music": "new/warm-guitar.m4a",
       "intro": "Let's learn some new words! Wild animals.",
       "outro": "Well done! Save this and say them again tomorrow.",
       "words": [
@@ -1252,7 +1252,7 @@
       "id": "seaside",
       "title": "At the seaside",
       "title_hy": "Ծովափին",
-      "music": "sunny-marimba.m4a",
+      "music": "new/marimba-sunrise.m4a",
       "intro": "Let's learn some new words! At the seaside.",
       "outro": "Well done! Save this and say them again tomorrow.",
       "words": [
@@ -1336,7 +1336,7 @@
       "id": "music",
       "title": "Music",
       "title_hy": "Երաժշտություն",
-      "music": "bright-day.m4a",
+      "music": "new/book-waltz.m4a",
       "intro": "Let's learn some new words! Music.",
       "outro": "Well done! Save this and say them again tomorrow.",
       "words": [
@@ -1420,7 +1420,7 @@
       "id": "sports",
       "title": "Sports things",
       "title_hy": "Սպորտային պարագաներ",
-      "music": "bright-day.m4a",
+      "music": "new/lofi-desk.m4a",
       "intro": "Let's learn some new words! Sports things.",
       "outro": "Well done! Save this and say them again tomorrow.",
       "words": [
@@ -1504,7 +1504,7 @@
       "id": "bathroom",
       "title": "In the bathroom",
       "title_hy": "Լոգարանում",
-      "music": "quiet-page.m4a",
+      "music": "new/piano-glow.m4a",
       "intro": "Let's learn some new words! In the bathroom.",
       "outro": "Well done! Save this and say them again tomorrow.",
       "words": [
@@ -1588,7 +1588,7 @@
       "id": "summer-clothes",
       "title": "Summer clothes",
       "title_hy": "Ամառային հագուստ",
-      "music": "sunny-marimba.m4a",
+      "music": "new/cafe-accordion.m4a",
       "intro": "Let's learn some new words! Summer clothes.",
       "outro": "Well done! Save this and say them again tomorrow.",
       "words": [
@@ -1672,7 +1672,7 @@
       "id": "sweets",
       "title": "Sweet things",
       "title_hy": "Քաղցրավենիք",
-      "music": "warm-tea.m4a",
+      "music": "new/book-waltz.m4a",
       "intro": "Let's learn some new words! Sweet things.",
       "outro": "Well done! Save this and say them again tomorrow.",
       "words": [
