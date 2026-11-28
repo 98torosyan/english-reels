@@ -5397,6 +5397,31 @@
       }
     },
     {
+      "id": "2026-12-04-story-mila-gingerbread",
+      "date": "2026-12-04",
+      "time": "21:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "mila-gingerbread",
+      "title": "The gingerbread house story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/mila-gingerbread/1.jpg",
+          "title": "The gingerbread house",
+          "author": "DAILY READING",
+          "hook": "Mila, Leo and Mum make\na gingerbread house.",
+          "music": "music/calm-study.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-04-story-mila-gingerbread/story.mp4"
+      }
+    },
+    {
       "id": "2026-12-05-reading-snowman",
       "date": "2026-12-05",
       "time": "11:00",
@@ -5559,6 +5584,31 @@
       }
     },
     {
+      "id": "2026-12-05-story-mila-fox",
+      "date": "2026-12-05",
+      "time": "21:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "mila-fox",
+      "title": "Footprints in the snow story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/mila-fox/1.jpg",
+          "title": "Footprints in the snow",
+          "author": "DAILY READING",
+          "hook": "It is a white\nwinter morning.",
+          "music": "music/lofi-notes.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-05-story-mila-fox/story.mp4"
+      }
+    },
+    {
       "id": "2026-12-06-reading-ani-movingbox",
       "date": "2026-12-06",
       "time": "10:30",
@@ -5578,6 +5628,31 @@
       "media": {
         "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-06-reading-ani-movingbox/reading-ani-movingbox.mp4",
         "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-06-reading-ani-movingbox/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-06-story-ani-movingbox",
+      "date": "2026-12-06",
+      "time": "11:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "ani-movingbox",
+      "title": "The moving box story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/ani-movingbox/1.jpg",
+          "title": "The moving box",
+          "author": "DAILY READING",
+          "hook": "Grandpa comes in\nfrom the snow.",
+          "music": "music/calm-study.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-06-story-ani-movingbox/story.mp4"
       }
     },
     {
@@ -5603,6 +5678,31 @@
       }
     },
     {
+      "id": "2026-12-06-story-mila-fort",
+      "date": "2026-12-06",
+      "time": "21:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "mila-fort",
+      "title": "The blanket fort story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/mila-fort/1.jpg",
+          "title": "The blanket fort",
+          "author": "DAILY READING",
+          "hook": "It is snowing outside. Mila and\nLeo take blankets and pillows.",
+          "music": "music/warm-tea.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-06-story-mila-fort/story.mp4"
+      }
+    },
+    {
       "id": "2026-12-07-reading-ani-glasses",
       "date": "2026-12-07",
       "time": "10:30",
@@ -5625,6 +5725,31 @@
       }
     },
     {
+      "id": "2026-12-07-story-ani-glasses",
+      "date": "2026-12-07",
+      "time": "11:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "ani-glasses",
+      "title": "Grandpa's glasses story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/ani-glasses/1.jpg",
+          "title": "Grandpa's glasses",
+          "author": "DAILY READING",
+          "hook": "After lunch, Grandpa\nsleeps in his armchair.",
+          "music": "music/lofi-notes.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-07-story-ani-glasses/story.mp4"
+      }
+    },
+    {
       "id": "2026-12-07-reading-mila-sketchbook",
       "date": "2026-12-07",
       "time": "20:30",
@@ -5644,6 +5769,31 @@
       "media": {
         "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-07-reading-mila-sketchbook/reading-mila-sketchbook.mp4",
         "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-07-reading-mila-sketchbook/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-07-story-mila-sketchbook",
+      "date": "2026-12-07",
+      "time": "21:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "mila-sketchbook",
+      "title": "Where is my sketchbook? story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/mila-sketchbook/1.jpg",
+          "title": "Where is my sketchbook?",
+          "author": "DAILY READING",
+          "hook": "Mila opens her bag. Her\nsketchbook is not there!",
+          "music": "music/library-rain.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-07-story-mila-sketchbook/story.mp4"
       }
     },
     {
