@@ -5375,6 +5375,28 @@
       }
     },
     {
+      "id": "2026-12-04-reading-mila-gingerbread",
+      "date": "2026-12-04",
+      "time": "20:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "mila-gingerbread",
+      "title": "Daily reading 63",
+      "caption": "Կարդանք միասին · Daily reading\nThe gingerbread house · Կոճապղպեղե տնակը (A1)\n\nMila, Leo and Mum make a gingerbread house. Mila puts the walls together. Leo holds the roof. Then Mila puts white icing on the roof, like snow. Leo puts sweets on the house, but he eats some too! The house is ready. It is beautiful! But wait... a piece of the roof is missing. And Leo has icing on his nose!\n\nԹարգմանություն՝\nՄիլան, Լեոն ու մայրիկը կոճապղպեղե տնակ են պատրաստում։ Միլան միացնում է պատերը։ Լեոն պահում է տանիքը։ Հետո Միլան տանիքին սպիտակ ջնարակ է քսում՝ ձյան պես։ Լեոն կոնֆետներ է դնում տնակի վրա, բայց մի քանիսն էլ ուտում է։ Տնակը պատրաստ է։ Այն գեղեցիկ է։ Բայց սպասե՛ք... տանիքից մի կտոր պակասում է։ Իսկ Լեոյի քթին ջնարակ կա։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "mila-gingerbread",
+        "music": "calm-study.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-04-reading-mila-gingerbread/reading-mila-gingerbread.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-04-reading-mila-gingerbread/cover.jpg"
+      }
+    },
+    {
       "id": "2026-12-05-reading-snowman",
       "date": "2026-12-05",
       "time": "11:00",
@@ -5512,6 +5534,116 @@
       },
       "media": {
         "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-05-story-st-market/story.mp4"
+      }
+    },
+    {
+      "id": "2026-12-05-reading-mila-fox",
+      "date": "2026-12-05",
+      "time": "20:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "mila-fox",
+      "title": "Daily reading 64",
+      "caption": "Կարդանք միասին · Daily reading\nFootprints in the snow · Հետքեր ձյան մեջ (A1)\n\nIt is a white winter morning. Mila and Leo run into Grandpa's garden. 'Look!' says Leo. There are small footprints in the snow. Mila takes her magnifying glass. They follow the footprints to the old shed. 'Shh!' says Mila. A little red fox is sitting in the snow! Then it runs away into the trees. Mila draws the fox in her sketchbook.\n\nԹարգմանություն՝\nՍպիտակ ձմեռային առավոտ է։ Միլան ու Լեոն վազում են պապիկի այգի։ «Նայի՛ր»,— ասում է Լեոն։ Ձյան մեջ փոքրիկ ոտնահետքեր կան։ Միլան վերցնում է իր խոշորացույցը։ Նրանք հետքերով գնում են մինչև հին փայտե տնակը։ «Սո՜ւս»,— ասում է Միլան։ Ձյան մեջ մի փոքրիկ կարմիր աղվես է նստած։ Հետո այն փախչում է ծառերի մեջ։ Միլան իր ալբոմում նկարում է աղվեսին։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "mila-fox",
+        "music": "lofi-notes.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-05-reading-mila-fox/reading-mila-fox.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-05-reading-mila-fox/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-06-reading-ani-movingbox",
+      "date": "2026-12-06",
+      "time": "10:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "ani-movingbox",
+      "title": "Daily reading 61",
+      "caption": "Կարդանք միասին · Daily reading\nThe moving box · Շարժվող տուփը (A1)\n\nGrandpa comes in from the snow. He has a big box with a red ribbon. 'This is for you, Ani!' he says. Ani sits next to the box. Suddenly, the box moves! Ani jumps back. Then she sees a little black nose. Ani opens the box. A fluffy puppy looks up at her! The puppy licks Ani's cheek. 'Thank you, Grandpa!' Ani laughs.\n\nԹարգմանություն՝\nՊապիկը ձյան միջից ներս է մտնում։ Նա կարմիր ժապավենով մեծ տուփ ունի։ «Սա քեզ համար է, Անի՛»,— ասում է նա։ Անին նստում է տուփի կողքին։ Հանկարծ տուփը շարժվում է։ Անին ետ է ցատկում։ Հետո նա տեսնում է մի փոքրիկ սև քիթ։ Անին բացում է տուփը։ Մի փափլիկ շնիկ նայում է նրան։ Շնիկը լիզում է Անիի այտը։ «Շնորհակալություն, պապի՛կ»,— ծիծաղում է Անին։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "ani-movingbox",
+        "music": "calm-study.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-06-reading-ani-movingbox/reading-ani-movingbox.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-06-reading-ani-movingbox/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-06-reading-mila-fort",
+      "date": "2026-12-06",
+      "time": "20:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "mila-fort",
+      "title": "Daily reading 65",
+      "caption": "Կարդանք միասին · Daily reading\nThe blanket fort · Վերմակե ամրոցը (A1)\n\nIt is snowing outside. Mila and Leo take blankets and pillows. They build a big fort in the living room. Inside, there are lights and books. 'Our fort is perfect!' says Mila. They go to the kitchen for hot chocolate and biscuits. When they come back, they stop. Toffee is asleep in the fort, on the best pillow! Mila and Leo just laugh.\n\nԹարգմանություն՝\nԴրսում ձյուն է գալիս։ Միլան ու Լեոն վերցնում են վերմակներ ու բարձեր։ Նրանք հյուրասենյակում մեծ ամրոց են կառուցում։ Ներսում լույսեր ու գրքեր կան։ «Մեր ամրոցը կատարյալ է»,— ասում է Միլան։ Նրանք խոհանոց են գնում տաք շոկոլադի ու թխվածքաբլիթների համար։ Երբ վերադառնում են, կանգ են առնում։ Թոֆին քնած է ամրոցում՝ ամենալավ բարձի վրա։ Միլան ու Լեոն պարզապես ծիծաղում են։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "mila-fort",
+        "music": "warm-tea.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-06-reading-mila-fort/reading-mila-fort.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-06-reading-mila-fort/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-07-reading-ani-glasses",
+      "date": "2026-12-07",
+      "time": "10:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "ani-glasses",
+      "title": "Daily reading 62",
+      "caption": "Կարդանք միասին · Daily reading\nGrandpa's glasses · Պապիկի ակնոցը (A1)\n\nAfter lunch, Grandpa sleeps in his armchair. His glasses are on the table. Ani puts them on. They are very big! Now Grandma's cat looks huge. 'Oh!' says Ani. She walks with her arms out and nearly hits a plant. Grandpa wakes up. 'Where are my glasses?' he asks. Ani gives them back, and they both laugh.\n\nԹարգմանություն՝\nՃաշից հետո պապիկը քնում է իր բազկաթոռին։ Նրա ակնոցը սեղանին է։ Անին դնում է այն։ Ակնոցը շատ մեծ է։ Հիմա տատիկի կատուն հսկայական է թվում։ «Օ՜»,— ասում է Անին։ Նա քայլում է ձեռքերը առաջ պարզած և քիչ է մնում բախվի բույսին։ Պապիկն արթնանում է։ «Որտե՞ղ է իմ ակնոցը»,— հարցնում է նա։ Անին վերադարձնում է ակնոցը, և երկուսով ծիծաղում են։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "ani-glasses",
+        "music": "lofi-notes.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-07-reading-ani-glasses/reading-ani-glasses.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-07-reading-ani-glasses/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-07-reading-mila-sketchbook",
+      "date": "2026-12-07",
+      "time": "20:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "mila-sketchbook",
+      "title": "Daily reading 66",
+      "caption": "Կարդանք միասին · Daily reading\nWhere is my sketchbook? · Որտե՞ղ է իմ ալբոմը (A1)\n\nMila opens her bag. Her sketchbook is not there! She looks under the bed. Leo looks behind the curtains. Dad helps too. They look everywhere. 'Is this it?' asks Leo. It is his toy dinosaur! 'No, Leo!' says Mila. Then she goes into the bathroom and smiles. Toffee is asleep in the basket, on her sketchbook! Mila hugs her sketchbook, and Toffee yawns.\n\nԹարգմանություն՝\nՄիլան բացում է պայուսակը։ Նրա ալբոմն այնտեղ չէ։ Նա նայում է մահճակալի տակ։ Լեոն նայում է վարագույրների հետևում։ Հայրիկն էլ է օգնում։ Նրանք ամենուր են փնտրում։ «Սա՞ է»,— հարցնում է Լեոն։ Դա իր խաղալիք դինոզավրն է։ «Ո՛չ, Լեո»,— ասում է Միլան։ Հետո նա մտնում է լոգարան ու ժպտում։ Թոֆին քնած է զամբյուղում՝ նրա ալբոմի վրա։ Միլան գրկում է ալբոմը, իսկ Թոֆին հորանջում է։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "mila-sketchbook",
+        "music": "library-rain.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-07-reading-mila-sketchbook/reading-mila-sketchbook.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-07-reading-mila-sketchbook/cover.jpg"
       }
     },
     {

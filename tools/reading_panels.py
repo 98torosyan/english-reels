@@ -37,8 +37,14 @@ def main():
     shutil.copy2(sheet, dest / "sheet.png")
     torch.set_num_threads(int(__import__("os").environ.get("THREADS", "2")))
     net = ModelLoader().load_from_file(str(ROOT / "weights" / "realesr-animevideov3.pth")).eval()
-    ps = keep_shape(dest / "sheet.png") or list(panels(dest / "sheet.png"))
-    if len(ps) != 6:   # gutters not found (a snowy or very light picture): cut the 3 × 2 grid evenly, a little inside each cell
+    boxes = dest / "cuts.json"   # a sheet with its own layout (e.g. five panels of different sizes): the boxes are given
+    if boxes.exists():
+        im = Image.open(dest / "sheet.png").convert("RGB")
+        ps = [im.crop(tuple(b)) for b in __import__("json").loads(boxes.read_text())["boxes"]]
+    else:
+        ps = keep_shape(dest / "sheet.png") or list(panels(dest / "sheet.png"))
+    if boxes.exists(): pass
+    elif len(ps) != 6:   # gutters not found (a snowy or very light picture): cut the 3 × 2 grid evenly, a little inside each cell
         im = Image.open(dest / "sheet.png").convert("RGB"); W, H = im.size; cw, ch = W / 3, H / 2; m = 0.02
         ps = [im.crop((round(c * cw + cw * m), round(r * ch + ch * m), round((c + 1) * cw - cw * m), round((r + 1) * ch - ch * m)))
               for r in range(2) for c in range(3)]
@@ -57,7 +63,7 @@ def main():
         out.append(Image.blend(a, p.convert("RGB").resize(size, Image.LANCZOS), 0.35))
     for k, a in enumerate(harmonise(out, .5), 1):
         a.save(dest / f"{k}.jpg", quality=93)
-    print(rid, "6 pictures")
+    print(rid, len(out), "pictures")
 
 
 if __name__ == "__main__":
