@@ -246,3 +246,10 @@ Open:
   5 words + Armenian per story (to be checked by the teacher).
 - youtube-lesson.yml now also runs Wed and Sat 09:07 Yerevan: `youtube_lesson.py next` picks the first lesson not on
   YouTube whose stories are all published on Instagram. publish/LESSONS still forces a lesson at once.
+
+## 2026-11-28 — word reels (12 words, IPA, Armenian)
+- reels/data/words.json: 21 sets; pictures for 19 (assets/words/<id>/sheet.png → 01–12.jpg in words.yml), Sonia voices.
+  Words fixed to match pictures: pancakes, goal (sports), trowel (garden), mug (kitchen).
+- publish/plan_words.py: Wed and Sat 13:00 from 2026-12-02 to 2027-02-03 (19 reels), Story card 13:30.
+- render_ahead.py kind "words"; crosspost uploads word reels to YouTube (words_meta); caption hashtags fixed set.
+- Open: pictures for transport and bedroom (then `python publish/plan_words.py --start <date>`); the teacher checks Armenian words.
