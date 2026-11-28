@@ -911,6 +911,846 @@
         "blue curtains",
         "a shelf with books"
       ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather",
+      "title_hy": "Եղանակ",
+      "music": "snow-celesta.m4a",
+      "intro": "Let's learn some new words! Weather.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "sun",
+          "/sʌn/",
+          "արև"
+        ],
+        [
+          "cloud",
+          "/klaʊd/",
+          "ամպ"
+        ],
+        [
+          "rain",
+          "/reɪn/",
+          "անձրև"
+        ],
+        [
+          "snow",
+          "/snəʊ/",
+          "ձյուն"
+        ],
+        [
+          "wind",
+          "/wɪnd/",
+          "քամի"
+        ],
+        [
+          "rainbow",
+          "/ˈreɪnbəʊ/",
+          "ծիածան"
+        ],
+        [
+          "storm",
+          "/stɔːm/",
+          "փոթորիկ"
+        ],
+        [
+          "fog",
+          "/fɒɡ/",
+          "մառախուղ"
+        ],
+        [
+          "ice",
+          "/aɪs/",
+          "սառույց"
+        ],
+        [
+          "puddle",
+          "/ˈpʌdl/",
+          "ջրափոս"
+        ],
+        [
+          "moon",
+          "/muːn/",
+          "լուսին"
+        ],
+        [
+          "thermometer",
+          "/θəˈmɒmɪtə/",
+          "ջերմաչափ"
+        ]
+      ],
+      "picture": [
+        "a bright yellow sun",
+        "a white fluffy cloud",
+        "a grey cloud with falling raindrops",
+        "falling snowflakes over a small snowy hill",
+        "a tree bending in the wind with flying leaves",
+        "a rainbow",
+        "a dark cloud with lightning",
+        "a small house in soft grey fog",
+        "a frozen puddle of shiny ice",
+        "a rain puddle with ripples",
+        "a crescent moon with two small stars",
+        "an old wall thermometer"
+      ]
+    },
+    {
+      "id": "garden",
+      "title": "In the garden",
+      "title_hy": "Այգում",
+      "music": "garden-guitar.m4a",
+      "intro": "Let's learn some new words! In the garden.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "flower",
+          "/ˈflaʊə/",
+          "ծաղիկ"
+        ],
+        [
+          "tree",
+          "/triː/",
+          "ծառ"
+        ],
+        [
+          "leaf",
+          "/liːf/",
+          "տերև"
+        ],
+        [
+          "grass",
+          "/ɡrɑːs/",
+          "խոտ"
+        ],
+        [
+          "bush",
+          "/bʊʃ/",
+          "թուփ"
+        ],
+        [
+          "bench",
+          "/bentʃ/",
+          "նստարան"
+        ],
+        [
+          "watering can",
+          "/ˈwɔːtərɪŋ kæn/",
+          "ջրցան"
+        ],
+        [
+          "spade",
+          "/speɪd/",
+          "բահ"
+        ],
+        [
+          "bee",
+          "/biː/",
+          "մեղու"
+        ],
+        [
+          "butterfly",
+          "/ˈbʌtəflaɪ/",
+          "թիթեռ"
+        ],
+        [
+          "snail",
+          "/sneɪl/",
+          "խխունջ"
+        ],
+        [
+          "nest",
+          "/nest/",
+          "բույն"
+        ]
+      ],
+      "picture": [
+        "a red flower",
+        "a green apple tree",
+        "a green leaf",
+        "a patch of green grass",
+        "a round green bush",
+        "a wooden garden bench",
+        "a green watering can",
+        "a small garden spade",
+        "a bee",
+        "a butterfly",
+        "a snail",
+        "a bird's nest with three blue eggs"
+      ]
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "title_hy": "Ընտանի կենդանիներ",
+      "music": "little-steps.m4a",
+      "intro": "Let's learn some new words! Pets.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "dog",
+          "/dɒɡ/",
+          "շուն"
+        ],
+        [
+          "cat",
+          "/kæt/",
+          "կատու"
+        ],
+        [
+          "parrot",
+          "/ˈpærət/",
+          "թութակ"
+        ],
+        [
+          "hamster",
+          "/ˈhæmstə/",
+          "համստեր"
+        ],
+        [
+          "fish",
+          "/fɪʃ/",
+          "ձուկ"
+        ],
+        [
+          "rabbit",
+          "/ˈræbɪt/",
+          "ճագար"
+        ],
+        [
+          "tortoise",
+          "/ˈtɔːtəs/",
+          "կրիա"
+        ],
+        [
+          "guinea pig",
+          "/ˈɡɪni pɪɡ/",
+          "ծովախոզուկ"
+        ],
+        [
+          "bowl",
+          "/bəʊl/",
+          "աման"
+        ],
+        [
+          "lead",
+          "/liːd/",
+          "կապ"
+        ],
+        [
+          "cage",
+          "/keɪdʒ/",
+          "վանդակ"
+        ],
+        [
+          "bone",
+          "/bəʊn/",
+          "ոսկոր"
+        ]
+      ],
+      "picture": [
+        "a puppy",
+        "a grey kitten",
+        "a green parrot",
+        "a hamster",
+        "a goldfish in a round bowl",
+        "a white rabbit",
+        "a tortoise",
+        "a guinea pig",
+        "a pet food bowl",
+        "a red dog lead",
+        "an empty bird cage",
+        "a dog bone toy"
+      ]
+    },
+    {
+      "id": "wild-animals",
+      "title": "Wild animals",
+      "title_hy": "Վայրի կենդանիներ",
+      "music": "morning-walk.m4a",
+      "intro": "Let's learn some new words! Wild animals.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "lion",
+          "/ˈlaɪən/",
+          "առյուծ"
+        ],
+        [
+          "tiger",
+          "/ˈtaɪɡə/",
+          "վագր"
+        ],
+        [
+          "elephant",
+          "/ˈelɪfənt/",
+          "փիղ"
+        ],
+        [
+          "giraffe",
+          "/dʒəˈrɑːf/",
+          "ընձուղտ"
+        ],
+        [
+          "monkey",
+          "/ˈmʌŋki/",
+          "կապիկ"
+        ],
+        [
+          "zebra",
+          "/ˈzebrə/",
+          "զեբր"
+        ],
+        [
+          "bear",
+          "/beə/",
+          "արջ"
+        ],
+        [
+          "wolf",
+          "/wʊlf/",
+          "գայլ"
+        ],
+        [
+          "fox",
+          "/fɒks/",
+          "աղվես"
+        ],
+        [
+          "deer",
+          "/dɪə/",
+          "եղնիկ"
+        ],
+        [
+          "owl",
+          "/aʊl/",
+          "բու"
+        ],
+        [
+          "snake",
+          "/sneɪk/",
+          "օձ"
+        ]
+      ],
+      "picture": [
+        "a lion",
+        "a tiger",
+        "an elephant",
+        "a giraffe",
+        "a monkey",
+        "a zebra",
+        "a brown bear",
+        "a grey wolf",
+        "a red fox",
+        "a deer",
+        "an owl",
+        "a friendly green snake"
+      ]
+    },
+    {
+      "id": "seaside",
+      "title": "At the seaside",
+      "title_hy": "Ծովափին",
+      "music": "sunny-marimba.m4a",
+      "intro": "Let's learn some new words! At the seaside.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "sea",
+          "/siː/",
+          "ծով"
+        ],
+        [
+          "beach",
+          "/biːtʃ/",
+          "լողափ"
+        ],
+        [
+          "sand",
+          "/sænd/",
+          "ավազ"
+        ],
+        [
+          "shell",
+          "/ʃel/",
+          "խեցի"
+        ],
+        [
+          "sandcastle",
+          "/ˈsændkɑːsl/",
+          "ավազե դղյակ"
+        ],
+        [
+          "bucket",
+          "/ˈbʌkɪt/",
+          "դույլ"
+        ],
+        [
+          "towel",
+          "/ˈtaʊəl/",
+          "սրբիչ"
+        ],
+        [
+          "sunglasses",
+          "/ˈsʌnɡlɑːsɪz/",
+          "արևային ակնոց"
+        ],
+        [
+          "crab",
+          "/kræb/",
+          "ծովախեցգետին"
+        ],
+        [
+          "starfish",
+          "/ˈstɑːfɪʃ/",
+          "ծովաստղ"
+        ],
+        [
+          "boat",
+          "/bəʊt/",
+          "նավակ"
+        ],
+        [
+          "ice cream",
+          "/ˌaɪs ˈkriːm/",
+          "պաղպաղակ"
+        ]
+      ],
+      "picture": [
+        "calm blue sea waves",
+        "a sandy beach",
+        "a small pile of sand",
+        "a seashell",
+        "a sandcastle",
+        "a red beach bucket",
+        "a striped beach towel",
+        "sunglasses",
+        "a red crab",
+        "an orange starfish",
+        "a small sailing boat",
+        "an ice cream cone"
+      ]
+    },
+    {
+      "id": "music",
+      "title": "Music",
+      "title_hy": "Երաժշտություն",
+      "music": "bright-day.m4a",
+      "intro": "Let's learn some new words! Music.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "piano",
+          "/piˈænəʊ/",
+          "դաշնամուր"
+        ],
+        [
+          "guitar",
+          "/ɡɪˈtɑː/",
+          "կիթառ"
+        ],
+        [
+          "violin",
+          "/ˌvaɪəˈlɪn/",
+          "ջութակ"
+        ],
+        [
+          "drum",
+          "/drʌm/",
+          "թմբուկ"
+        ],
+        [
+          "flute",
+          "/fluːt/",
+          "ֆլեյտա"
+        ],
+        [
+          "trumpet",
+          "/ˈtrʌmpɪt/",
+          "շեփոր"
+        ],
+        [
+          "duduk",
+          "/ˈduːdʊk/",
+          "դուդուկ"
+        ],
+        [
+          "harp",
+          "/hɑːp/",
+          "տավիղ"
+        ],
+        [
+          "accordion",
+          "/əˈkɔːdiən/",
+          "ակորդեոն"
+        ],
+        [
+          "xylophone",
+          "/ˈzaɪləfəʊn/",
+          "քսիլոֆոն"
+        ],
+        [
+          "microphone",
+          "/ˈmaɪkrəfəʊn/",
+          "խոսափող"
+        ],
+        [
+          "headphones",
+          "/ˈhedfəʊnz/",
+          "ականջակալներ"
+        ]
+      ],
+      "picture": [
+        "a piano",
+        "a guitar",
+        "a violin with a bow",
+        "a drum with sticks",
+        "a flute",
+        "a golden trumpet",
+        "an Armenian duduk, a wooden reed flute",
+        "a harp",
+        "an accordion",
+        "a colourful xylophone",
+        "a microphone",
+        "headphones"
+      ]
+    },
+    {
+      "id": "sports",
+      "title": "Sports things",
+      "title_hy": "Սպորտային պարագաներ",
+      "music": "bright-day.m4a",
+      "intro": "Let's learn some new words! Sports things.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "football",
+          "/ˈfʊtbɔːl/",
+          "ֆուտբոլի գնդակ"
+        ],
+        [
+          "basketball",
+          "/ˈbɑːskɪtbɔːl/",
+          "բասկետբոլի գնդակ"
+        ],
+        [
+          "tennis racket",
+          "/ˈtenɪs rækɪt/",
+          "թենիսի ռակետ"
+        ],
+        [
+          "skates",
+          "/skeɪts/",
+          "չմուշկներ"
+        ],
+        [
+          "skis",
+          "/skiːz/",
+          "դահուկներ"
+        ],
+        [
+          "helmet",
+          "/ˈhelmɪt/",
+          "սաղավարտ"
+        ],
+        [
+          "trainers",
+          "/ˈtreɪnəz/",
+          "մարզակոշիկներ"
+        ],
+        [
+          "medal",
+          "/ˈmedl/",
+          "մեդալ"
+        ],
+        [
+          "cup",
+          "/kʌp/",
+          "գավաթ"
+        ],
+        [
+          "net",
+          "/net/",
+          "ցանց"
+        ],
+        [
+          "whistle",
+          "/ˈwɪsl/",
+          "սուլիչ"
+        ],
+        [
+          "sledge",
+          "/sledʒ/",
+          "սահնակ"
+        ]
+      ],
+      "picture": [
+        "a football",
+        "a basketball",
+        "a tennis racket and ball",
+        "ice skates",
+        "a pair of skis",
+        "a bike helmet",
+        "a pair of trainers",
+        "a gold medal",
+        "a gold trophy cup",
+        "a football goal net",
+        "a silver whistle",
+        "a wooden sledge"
+      ]
+    },
+    {
+      "id": "bathroom",
+      "title": "In the bathroom",
+      "title_hy": "Լոգարանում",
+      "music": "quiet-page.m4a",
+      "intro": "Let's learn some new words! In the bathroom.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "soap",
+          "/səʊp/",
+          "օճառ"
+        ],
+        [
+          "towel",
+          "/ˈtaʊəl/",
+          "սրբիչ"
+        ],
+        [
+          "toothbrush",
+          "/ˈtuːθbrʌʃ/",
+          "ատամի խոզանակ"
+        ],
+        [
+          "toothpaste",
+          "/ˈtuːθpeɪst/",
+          "ատամի մածուկ"
+        ],
+        [
+          "comb",
+          "/kəʊm/",
+          "սանր"
+        ],
+        [
+          "brush",
+          "/brʌʃ/",
+          "մազի խոզանակ"
+        ],
+        [
+          "shampoo",
+          "/ʃæmˈpuː/",
+          "շամպուն"
+        ],
+        [
+          "sponge",
+          "/spʌndʒ/",
+          "սպունգ"
+        ],
+        [
+          "bath",
+          "/bɑːθ/",
+          "լոգարան"
+        ],
+        [
+          "shower",
+          "/ˈʃaʊə/",
+          "ցնցուղ"
+        ],
+        [
+          "sink",
+          "/sɪŋk/",
+          "լվացարան"
+        ],
+        [
+          "mirror",
+          "/ˈmɪrə/",
+          "հայելի"
+        ]
+      ],
+      "picture": [
+        "a bar of soap",
+        "a folded towel",
+        "a toothbrush",
+        "a tube of toothpaste",
+        "a comb",
+        "a hairbrush",
+        "a shampoo bottle",
+        "a yellow sponge",
+        "a bath with bubbles",
+        "a shower head with water",
+        "a sink with a tap",
+        "a bathroom mirror"
+      ]
+    },
+    {
+      "id": "summer-clothes",
+      "title": "Summer clothes",
+      "title_hy": "Ամառային հագուստ",
+      "music": "sunny-marimba.m4a",
+      "intro": "Let's learn some new words! Summer clothes.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "T-shirt",
+          "/ˈtiː ʃɜːt/",
+          "շապիկ"
+        ],
+        [
+          "shorts",
+          "/ʃɔːts/",
+          "շորտեր"
+        ],
+        [
+          "dress",
+          "/dres/",
+          "զգեստ"
+        ],
+        [
+          "skirt",
+          "/skɜːt/",
+          "կիսաշրջազգեստ"
+        ],
+        [
+          "sandals",
+          "/ˈsændlz/",
+          "սանդալներ"
+        ],
+        [
+          "cap",
+          "/kæp/",
+          "գլխարկ (կեպի)"
+        ],
+        [
+          "sun hat",
+          "/ˈsʌn hæt/",
+          "արևի գլխարկ"
+        ],
+        [
+          "swimsuit",
+          "/ˈswɪmsuːt/",
+          "լողազգեստ"
+        ],
+        [
+          "flip-flops",
+          "/ˈflɪp flɒps/",
+          "հողաթափեր"
+        ],
+        [
+          "shirt",
+          "/ʃɜːt/",
+          "վերնաշապիկ"
+        ],
+        [
+          "trousers",
+          "/ˈtraʊzəz/",
+          "տաբատ"
+        ],
+        [
+          "backpack",
+          "/ˈbækpæk/",
+          "ուսապարկ"
+        ]
+      ],
+      "picture": [
+        "a T-shirt",
+        "a pair of shorts",
+        "a summer dress",
+        "a skirt",
+        "a pair of sandals",
+        "a cap",
+        "a straw sun hat",
+        "a swimsuit",
+        "a pair of flip-flops",
+        "a shirt",
+        "a pair of light trousers",
+        "a backpack"
+      ]
+    },
+    {
+      "id": "sweets",
+      "title": "Sweet things",
+      "title_hy": "Քաղցրավենիք",
+      "music": "warm-tea.m4a",
+      "intro": "Let's learn some new words! Sweet things.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "cake",
+          "/keɪk/",
+          "տորթ"
+        ],
+        [
+          "biscuit",
+          "/ˈbɪskɪt/",
+          "թխվածքաբլիթ"
+        ],
+        [
+          "chocolate",
+          "/ˈtʃɒklət/",
+          "շոկոլադ"
+        ],
+        [
+          "sweet",
+          "/swiːt/",
+          "կոնֆետ"
+        ],
+        [
+          "lollipop",
+          "/ˈlɒlipɒp/",
+          "սառնաշաքար"
+        ],
+        [
+          "doughnut",
+          "/ˈdəʊnʌt/",
+          "պոնչիկ"
+        ],
+        [
+          "pancake",
+          "/ˈpænkeɪk/",
+          "նրբաբլիթ"
+        ],
+        [
+          "muffin",
+          "/ˈmʌfɪn/",
+          "մաֆին"
+        ],
+        [
+          "pie",
+          "/paɪ/",
+          "կարկանդակ"
+        ],
+        [
+          "gata",
+          "/ˈɡɑːtə/",
+          "գաթա"
+        ],
+        [
+          "honey cake",
+          "/ˈhʌni keɪk/",
+          "մեղրով տորթ"
+        ],
+        [
+          "ice cream",
+          "/ˌaɪs ˈkriːm/",
+          "պաղպաղակ"
+        ]
+      ],
+      "picture": [
+        "a cake",
+        "a biscuit",
+        "a bar of chocolate",
+        "a wrapped sweet",
+        "a lollipop",
+        "a doughnut",
+        "a stack of pancakes",
+        "a muffin",
+        "a fruit pie",
+        "Armenian gata, a round sweet pastry",
+        "a slice of honey layer cake",
+        "a bowl of ice cream"
+      ]
     }
   ]
 }
