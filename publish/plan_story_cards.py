@@ -37,6 +37,9 @@ def card_for(item, src):
         r = src["reading"][cid]; title, text = r["title"], r.get("en", ""); author = r.get("series") or "DAILY READING"
         pic = next((p for p in (f"assets/reading/{cid}/1.jpg", r.get("picture") and f"assets/{r['picture']}") if p and (ROOT / p).exists()), None)
         music = music or r.get("music")
+    if kind == "words" and cid in src["words"]:   # word reels: the first picture, the set name, a hook to open the reel
+        w = src["words"][cid]; title = w["title"]; author = "12 ENGLISH WORDS"; pic = f"assets/words/{cid}/01.jpg"
+        text = f"Learn 12 new words: {', '.join(x[0] for x in w['words'][:3])} and more!"; music = music or w.get("music")
     if not (pic and title and text and (ROOT / pic).exists()): return None
     music = "music/" + (music or "new/piano-glow.m4a").removeprefix("music/")
     if not (ROOT / music).exists(): music = "music/new/piano-glow.m4a"
@@ -49,7 +52,7 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--from", dest="start"); ap.add_argument("--dry-run", action="store_true"); a = ap.parse_args()
     start = a.start or dt.date.today().isoformat()
     q = json.loads(QUEUE.read_text(encoding="utf-8")); items = q["items"]
-    src = {"reading": data("reading")}
+    src = {"reading": data("reading"), "words": {x["id"]: x for x in json.loads((ROOT / "reels/data/words.json").read_text(encoding="utf-8"))["sets"]}}
     have = {(i.get("content_id"), i["date"]) for i in items if i["format"] == "STORIES" and i.get("kind") == "story-video"}
     taken = {(i["date"], i["time"]) for i in items}
     # a Story follows its post: held while the post is held, staged once the post is staged

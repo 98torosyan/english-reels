@@ -38,8 +38,45 @@ def _question(caption: str) -> str:
     return next((l.strip() for l in caption.split("\n") if l.startswith("Question:")), "")
 
 
+def _word_set(item: dict) -> dict:
+    sid = (item.get("render") or {}).get("words") or item.get("content_id")
+    try:
+        sets = json.loads((ROOT / "reels/data/words.json").read_text(encoding="utf-8"))["sets"]
+        return next((x for x in sets if x.get("id") == sid), {})
+    except Exception:
+        return {}
+
+
+STATUS = {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True, "embeddable": True,
+          "license": "youtube", "publicStatsViewable": True}
+
+
+def words_meta(item: dict) -> dict:
+    """Title, description and tags for one word-set Short: 12 words with British pronunciation and Armenian."""
+    w = _word_set(item); name = w.get("title", "English words"); hy = w.get("title_hy", "")
+    title = f"{name}: 12 English Words 🇬🇧 Pronunciation + Armenian | Անգլերեն բառեր"[:100]
+    lines = [f"{en} {ipa} — {arm}" for en, ipa, arm, *_ in w.get("words", [])]
+    parts = [f"Learn 12 English words about {name.lower()} — each word with a picture, clear British pronunciation (said twice), the IPA and the Armenian translation.",
+             "🎧 Listen and repeat every word out loud.", "", f"📝 Words · {hy}".rstrip(" ·"), *lines]
+    q = _question(item.get("caption", ""))
+    if q: parts += ["", "💬 " + q]
+    parts += ["", f"New English words every week. Subscribe 🔔 {CHANNEL}?sub_confirmation=1", f"📚 All lessons with audio: {LESSONS}",
+              f"📷 Instagram: {INSTAGRAM}", "✉️ Private and group English lessons in Yerevan: englishreadingroom.am@gmail.com",
+              "", "#Shorts #LearnEnglish #EnglishVocabulary #EnglishWords #Անգլերեն"]
+    desc = "\n".join(parts).replace("<", "‹").replace(">", "›")[:4900]
+    tags, total = [], 0
+    for t in [f"{name} in English", f"{name.lower()} vocabulary", "English vocabulary", "English words", "British pronunciation",
+              "English for kids", "Armenian English"] + BASE_TAGS + [x[0] for x in w.get("words", [])]:
+        if t not in tags and total + len(t) + 3 < 480: tags.append(t); total += len(t) + 3
+    meta = {"snippet": {"title": title, "description": desc, "categoryId": "27", "defaultLanguage": "en", "defaultAudioLanguage": "en-GB", "tags": tags},
+            "localizations": {}, "status": dict(STATUS)}
+    if hy: meta["localizations"]["hy"] = {"title": f"{hy} · 12 անգլերեն բառ 🇬🇧 | {name}"[:100], "description": desc}
+    return meta
+
+
 def youtube_meta(item: dict) -> dict:
     """Title, description, tags and status for one reading Short, written for YouTube search."""
+    if item.get("kind") == "words": return words_meta(item)
     s, caption = _story(item), item.get("caption", "")
     if not s.get("en"):   # a reel made outside the reading data: take the texts from its caption
         paras = [p.strip() for p in caption.split("\n\n")]
@@ -110,7 +147,7 @@ def run(item: dict) -> dict:
     """Returns the IDs it got, e.g. {"youtube_id": "...", "facebook_id": "..."}; prints and skips on errors."""
     out = {}
     if item.get("format") != "REELS" or not item.get("media", {}).get("video_url"): return out
-    for name, fn in (("youtube_id", lambda i: youtube(i) if i.get("kind") == "reading" else None),
+    for name, fn in (("youtube_id", lambda i: youtube(i) if i.get("kind") in ("reading", "words") else None),
                      ("facebook_id", lambda i: facebook(i["media"]["video_url"], i.get("caption", "")))):
         if item.get(name): continue
         try:
