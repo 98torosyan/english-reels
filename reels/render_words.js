@@ -34,7 +34,7 @@ function timeline(set) {
     const sayAt = t + 0.45; const again = sayAt + c.len + 0.4;
     plays.push({ ...c, at: sayAt }, { ...c, at: again });
     const len = Math.max(2.6, again + c.len + 0.45 - t);
-    cards.push({ at: r3(t), len: r3(len), again: r3(again - t) }); t += len;
+    cards.push({ at: r3(t), len: r3(len), again: r3(again - t) }); t += len - (k < set.words.length - 1 ? 0.2 : 0);   // the next picture starts while this one goes back
   });
   const outro = clip('outro');
   plays.push({ ...outro, at: t + 0.4 });
@@ -76,7 +76,7 @@ body{background:radial-gradient(ellipse 90% 70% at 50% 45%,#FBF6EC 0%,#F3EADB 70
 .ph img{width:100%;height:100%;object-fit:cover}
 .lab{position:absolute;left:10px;right:10px;bottom:10px;padding:5px 4px 7px;border-radius:18px;background:rgba(255,253,248,.93);box-shadow:0 4px 12px rgba(23,24,58,.12);text-align:center;font:600 42px/1.1 L;color:#17183A;white-space:nowrap;opacity:0}
 .dim{position:absolute;inset:0;z-index:1;background:rgba(246,239,227,.9);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0}
-.card{position:absolute;z-index:3;left:120px;top:250px;width:840px;border-radius:52px;background:#FFFDF8;box-shadow:0 40px 90px rgba(23,24,58,.22),0 8px 22px rgba(23,24,58,.1);overflow:hidden;opacity:0;transform-origin:50% 390px}
+.card{position:absolute;z-index:3;left:120px;top:250px;width:840px;border-radius:52px;background:#FFFDF8;box-shadow:0 40px 90px rgba(23,24,58,.22),0 8px 22px rgba(23,24,58,.1);overflow:hidden;opacity:0;transform-origin:50% 390px;will-change:transform}
 .card .big{width:840px;height:780px;display:block;object-fit:cover}
 .card .tx{padding:26px 40px 40px;text-align:center}
 .card .w{font:600 128px/1.0 L;color:#17183A;transform-origin:50% 60%}
@@ -89,7 +89,7 @@ body{background:radial-gradient(ellipse 90% 70% at 50% 45%,#FBF6EC 0%,#F3EADB 70
 <div class="head" id="head"><h1>${esc(set.title).replace(/(\S+)$/, '<i>$1</i>')}</h1><div class="hy">${esc(set.title_hy)}</div><div class="orn"><i></i><b></b><i></i></div></div>
 <div class="grid" id="grid">${tiles}</div>
 <div class="dim" id="dim"></div>
-<div class="card" id="card"><img class="big" id="cimg"><div class="tx"><div class="w" id="cw"></div><div class="ipa" id="ci"></div><div class="hy" id="ch"></div></div></div>
+${set.words.map((w,k)=>`<div class="card" id="card${k}"><img class="big" src="${pics[k]}"><div class="tx"><div class="w">${esc(curly(w[0]))}</div><div class="ipa">${esc(w[1])}</div><div class="hy">${esc(w[2])}</div></div></div>`).join('')}
 <div class="end" id="end"><div class="en">Say them <i>again!</i></div><div class="hy">Պահի՛ր ու կրկնի՛ր</div></div>
 <script>
 const T=${JSON.stringify({ intro: T.intro, cards: T.cards, outroAt: T.outroAt, total: T.total })};
@@ -100,28 +100,27 @@ const tiles=[...document.querySelectorAll('.tile')];
 const pos=(k)=>({x:37+(k%3)*300,y:Math.floor(k/3)*292});
 // at the end every picture shows its word on a soft label
 tiles.forEach((el,k)=>{const n=W[k][0].length; el.querySelector('.lab').style.fontSize=Math.min(42,Math.floor(236/(n*0.52)))+'px';});
+const cardsEl=T.cards.map((_,i)=>document.getElementById('card'+i));
 window.seek=(t)=>{
-  // the card of the word being learnt
-  let cur=-1,u=0; T.cards.forEach((c,i)=>{ if(t>=c.at&&t<c.at+c.len){cur=i;u=t-c.at;} });
-  let v=0,out=0; if(cur>=0){ const c=T.cards[cur]; out=ease((u-(c.len-0.36))/0.36); v=back(u/0.5)*(1-out); }
-  const head=document.getElementById('head'); head.style.opacity=(1-ease((t-T.outroAt)/0.5))*(1-cl(v*1.5));
+  const vs=T.cards.map((c,i)=>{const u=t-c.at; if(u<0||u>=c.len) return 0; return back(u/0.45)*(1-ease((u-(c.len-0.4))/0.4));});
+  const vmax=Math.max(0,...vs.map(v=>Math.min(1,v)));
+  // the grid stays softly dimmed through the whole lesson, so there is no flash of the full grid between words
+  const L=T.cards[T.cards.length-1]; const hold=(t>=T.cards[0].at+0.45&&t<L.at+L.len-0.4)?1:0; const dimv=Math.max(Math.min(1,vmax),hold);
+  const head=document.getElementById('head'); head.style.opacity=(1-ease((t-T.outroAt)/0.5))*(1-cl(dimv*1.5));
   const open=ease((t-T.outroAt)/0.7);
   tiles.forEach((el,k)=>{const p=pos(k); const ap=k*0.03; const s=back((t-ap)/0.35);
-    el.style.left=p.x+'px'; el.style.top=p.y+'px'; el.style.opacity=cl((t-ap)/0.2)*(k===cur?1-cl(v*4):1);
+    el.style.left=p.x+'px'; el.style.top=p.y+'px'; el.style.opacity=cl((t-ap)/0.2)*(1-cl(vs[k]*4));
     el.style.transform='scale('+(0.6+0.4*s)+')'; el.querySelector('.lab').style.opacity=open; });
-  const card=document.getElementById('card'), dim=document.getElementById('dim');
-  if(cur<0){card.style.opacity=0; dim.style.opacity=0; } else {
-    const c=T.cards[cur]; const p=pos(cur); const gx=78+p.x+125, gy=424+p.y+125;   // centre of its tile
-    const cx=540, cy=250+390;   // centre of the card picture
+  document.getElementById('dim').style.opacity=dimv;
+  T.cards.forEach((c,i)=>{ const card=cardsEl[i]; const v=vs[i]; const u=t-c.at;
+    if(v<=0){card.style.opacity=0; return;}
+    const p=pos(i); const gx=78+p.x+125, gy=424+p.y+125; const cx=540, cy=250+390;
     const x=gx+(cx-gx)*v, y=gy+(cy-gy)*v; const s0=250/840; const s=s0+(1-s0)*v;
-    card.style.opacity=cl(v*4); card.style.transform='translate('+(x-cx)+'px,'+(y-cy)+'px) scale('+s+')';
-    dim.style.opacity=cl(v);
-    if(card.dataset.k!=cur){ card.dataset.k=cur; document.getElementById('cimg').src=P[cur]; document.getElementById('cw').textContent=W[cur][0]; document.getElementById('ci').textContent=W[cur][1]; document.getElementById('ch').textContent=W[cur][2]; }
-    // the picture grows out of its tile first, then the word panel unfolds under it
-    const r=ease((u-0.22)/0.34)*(1-ease((u-(c.len-0.5))/0.25)); card.style.clipPath='inset(0 0 '+((1-r)*(card.offsetHeight-780))+'px 0 round 52px)';
-    const tx=card.querySelector('.tx'); tx.style.opacity=r;
-    // a soft lift on the word when it is said the second time: listen, then repeat
-    document.getElementById('cw').style.transform='scale('+(1+0.06*Math.sin(Math.PI*cl((u-c.again)/0.45)))+')'; }
+    card.style.opacity=u<c.len-0.4?cl(v*4):cl(v*2.5); card.style.zIndex=u<c.len-0.4?4:3;   // the arriving picture is in front
+    card.style.transform='translate('+(x-cx)+'px,'+(y-cy)+'px) scale('+s+')';
+    const r=ease((u-0.2)/0.32)*(1-ease((u-(c.len-0.5))/0.15)); card.style.clipPath='inset(0 0 '+((1-r)*(card.offsetHeight-780))+'px 0 round 52px)';
+    card.querySelector('.tx').style.opacity=r;
+    card.querySelector('.w').style.transform='scale('+(1+0.06*Math.sin(Math.PI*cl((u-c.again)/0.45)))+')'; });
   const end=document.getElementById('end'); end.style.opacity=ease((t-T.outroAt-0.4)/0.5); end.style.transform='translateY('+(1-ease((t-T.outroAt-0.4)/0.5))*24+'px)';
 };
 window.seek(0);
