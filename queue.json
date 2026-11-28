@@ -4460,7 +4460,7 @@
       "content_id": "mila-cake",
       "title": "Baking a cake story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/mila-cake/1.jpg",
@@ -4473,7 +4473,9 @@
       "hashtags": [],
       "media": {
         "video_url": "https://98torosyan.github.io/english-reels-media/2026-11-27-story-mila-cake/story.mp4"
-      }
+      },
+      "published_at": "2026-11-28T21:05+04:00",
+      "ig_media_id": "17920646661494518"
     },
     {
       "id": "2026-11-29-reading-neighbour",
