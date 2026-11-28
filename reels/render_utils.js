@@ -193,8 +193,8 @@ function encodeVideo(framesDirectory, audioPath, audioStart, duration, outputPat
     const fxLabels = fx.map((_, i) => `[f${i}]`).join('');
     args.push('-filter_complex',
       `[1:a]aresample=48000,${voiceLen ? `atrim=0:${voiceLen.toFixed(3)},afade=t=out:st=${Math.max(0, voiceLen - 0.25).toFixed(3)}:d=0.25,` : ''}${voiceDelay ? `adelay=${Math.round(voiceDelay * 1000)}|${Math.round(voiceDelay * 1000)},` : ''}${audioPath ? `${VOICE_FX},` : ''}apad,volume=${voice},asplit=2[v][sc];` +
-      `[2:a]aresample=48000,volume=${audioPath ? 0.16 : 0.45},afade=t=in:d=0.8,afade=t=out:st=${fadeOut}:d=1.2[m];` +
-      `[m][sc]sidechaincompress=threshold=0.02:ratio=5:attack=25:release=450[md];` + fxChains +
+      `[2:a]aresample=48000,volume=${audioPath ? (Number(process.env.MUSIC_GAIN) || 0.16) : 0.45},afade=t=in:d=0.8,afade=t=out:st=${fadeOut}:d=1.2[m];` +
+      `[m][sc]sidechaincompress=${process.env.DUCK === 'soft' ? 'threshold=0.05:ratio=2:attack=60:release=1200' : 'threshold=0.02:ratio=5:attack=25:release=450'}[md];` + fxChains +
       `[v][md]${fxLabels}amix=inputs=${2 + fx.length}:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,alimiter=limit=0.95[a]`);
     args.push('-map', '0:v:0', '-map', '[a]');
   } else {
