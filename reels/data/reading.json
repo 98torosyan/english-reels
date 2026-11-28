@@ -953,6 +953,113 @@
         55,
         68
       ]
+    },
+    {
+      "id": "ani-movingbox",
+      "number": 61,
+      "title": "The moving box",
+      "title_hy": "Շարժվող տուփը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "en": "Grandpa comes in from the snow. He has a big box with a red ribbon. 'This is for you, Ani!' he says. Ani sits next to the box. Suddenly, the box moves! Ani jumps back. Then she sees a little black nose. Ani opens the box. A fluffy puppy looks up at her! The puppy licks Ani's cheek. 'Thank you, Grandpa!' Ani laughs.",
+      "hy": "Պապիկը ձյան միջից ներս է մտնում։ Նա կարմիր ժապավենով մեծ տուփ ունի։ «Սա քեզ համար է, Անի՛»,— ասում է նա։ Անին նստում է տուփի կողքին։ Հանկարծ տուփը շարժվում է։ Անին ետ է ցատկում։ Հետո նա տեսնում է մի փոքրիկ սև քիթ։ Անին բացում է տուփը։ Մի փափլիկ շնիկ նայում է նրան։ Շնիկը լիզում է Անիի այտը։ «Շնորհակալություն, պապի՛կ»,— ծիծաղում է Անին։",
+      "pic_words": [
+        0,
+        22,
+        28,
+        35,
+        42,
+        53
+      ]
+    },
+    {
+      "id": "ani-glasses",
+      "number": 62,
+      "title": "Grandpa's glasses",
+      "title_hy": "Պապիկի ակնոցը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "en": "After lunch, Grandpa sleeps in his armchair. His glasses are on the table. Ani puts them on. They are very big! Now Grandma's cat looks huge. 'Oh!' says Ani. She walks with her arms out and nearly hits a plant. Grandpa wakes up. 'Where are my glasses?' he asks. Ani gives them back, and they both laugh.",
+      "hy": "Ճաշից հետո պապիկը քնում է իր բազկաթոռին։ Նրա ակնոցը սեղանին է։ Անին դնում է այն։ Ակնոցը շատ մեծ է։ Հիմա տատիկի կատուն հսկայական է թվում։ «Օ՜»,— ասում է Անին։ Նա քայլում է ձեռքերը առաջ պարզած և քիչ է մնում բախվի բույսին։ Պապիկն արթնանում է։ «Որտե՞ղ է իմ ակնոցը»,— հարցնում է նա։ Անին վերադարձնում է ակնոցը, և երկուսով ծիծաղում են։",
+      "pic_words": [
+        0,
+        13,
+        21,
+        29,
+        40,
+        49
+      ]
+    },
+    {
+      "id": "mila-gingerbread",
+      "number": 63,
+      "title": "The gingerbread house",
+      "title_hy": "Կոճապղպեղե տնակը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "en": "Mila, Leo and Mum make a gingerbread house. Mila puts the walls together. Leo holds the roof. Then Mila puts white icing on the roof, like snow. Leo puts sweets on the house, but he eats some too! The house is ready. It is beautiful! But wait... a piece of the roof is missing. And Leo has icing on his nose!",
+      "hy": "Միլան, Լեոն ու մայրիկը կոճապղպեղե տնակ են պատրաստում։ Միլան միացնում է պատերը։ Լեոն պահում է տանիքը։ Հետո Միլան տանիքին սպիտակ ջնարակ է քսում՝ ձյան պես։ Լեոն կոնֆետներ է դնում տնակի վրա, բայց մի քանիսն էլ ուտում է։ Տնակը պատրաստ է։ Այն գեղեցիկ է։ Բայց սպասե՛ք... տանիքից մի կտոր պակասում է։ Իսկ Լեոյի քթին ջնարակ կա։",
+      "pic_words": [
+        0,
+        8,
+        17,
+        27,
+        38,
+        45
+      ]
+    },
+    {
+      "id": "mila-fox",
+      "number": 64,
+      "title": "Footprints in the snow",
+      "title_hy": "Հետքեր ձյան մեջ",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "en": "It is a white winter morning. Mila and Leo run into Grandpa's garden. 'Look!' says Leo. There are small footprints in the snow. Mila takes her magnifying glass. They follow the footprints to the old shed. 'Shh!' says Mila. A little red fox is sitting in the snow! Then it runs away into the trees. Mila draws the fox in her sketchbook.",
+      "hy": "Սպիտակ ձմեռային առավոտ է։ Միլան ու Լեոն վազում են պապիկի այգի։ «Նայի՛ր»,— ասում է Լեոն։ Ձյան մեջ փոքրիկ ոտնահետքեր կան։ Միլան վերցնում է իր խոշորացույցը։ Նրանք հետքերով գնում են մինչև հին փայտե տնակը։ «Սո՜ւս»,— ասում է Միլան։ Ձյան մեջ մի փոքրիկ կարմիր աղվես է նստած։ Հետո այն փախչում է ծառերի մեջ։ Միլան իր ալբոմում նկարում է աղվեսին։",
+      "pic_words": [
+        0,
+        13,
+        23,
+        36,
+        48
+      ]
+    },
+    {
+      "id": "mila-fort",
+      "number": 65,
+      "title": "The blanket fort",
+      "title_hy": "Վերմակե ամրոցը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "en": "It is snowing outside. Mila and Leo take blankets and pillows. They build a big fort in the living room. Inside, there are lights and books. 'Our fort is perfect!' says Mila. They go to the kitchen for hot chocolate and biscuits. When they come back, they stop. Toffee is asleep in the fort, on the best pillow! Mila and Leo just laugh.",
+      "hy": "Դրսում ձյուն է գալիս։ Միլան ու Լեոն վերցնում են վերմակներ ու բարձեր։ Նրանք հյուրասենյակում մեծ ամրոց են կառուցում։ Ներսում լույսեր ու գրքեր կան։ «Մեր ամրոցը կատարյալ է»,— ասում է Միլան։ Նրանք խոհանոց են գնում տաք շոկոլադի ու թխվածքաբլիթների համար։ Երբ վերադառնում են, կանգ են առնում։ Թոֆին քնած է ամրոցում՝ ամենալավ բարձի վրա։ Միլան ու Լեոն պարզապես ծիծաղում են։",
+      "pic_words": [
+        0,
+        11,
+        20,
+        32,
+        42,
+        58
+      ]
+    },
+    {
+      "id": "mila-sketchbook",
+      "number": 66,
+      "title": "Where is my sketchbook?",
+      "title_hy": "Որտե՞ղ է իմ ալբոմը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "en": "Mila opens her bag. Her sketchbook is not there! She looks under the bed. Leo looks behind the curtains. Dad helps too. They look everywhere. 'Is this it?' asks Leo. It is his toy dinosaur! 'No, Leo!' says Mila. Then she goes into the bathroom and smiles. Toffee is asleep in the basket, on her sketchbook! Mila hugs her sketchbook, and Toffee yawns.",
+      "hy": "Միլան բացում է պայուսակը։ Նրա ալբոմն այնտեղ չէ։ Նա նայում է մահճակալի տակ։ Լեոն նայում է վարագույրների հետևում։ Հայրիկն էլ է օգնում։ Նրանք ամենուր են փնտրում։ «Սա՞ է»,— հարցնում է Լեոն։ Դա իր խաղալիք դինոզավրն է։ «Ո՛չ, Լեո»,— ասում է Միլան։ Հետո նա մտնում է լոգարան ու ժպտում։ Թոֆին քնած է զամբյուղում՝ նրա ալբոմի վրա։ Միլան գրկում է ալբոմը, իսկ Թոֆին հորանջում է։",
+      "pic_words": [
+        0,
+        9,
+        19,
+        25,
+        39,
+        56
+      ]
     }
   ]
 }
