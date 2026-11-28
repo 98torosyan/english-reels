@@ -31,10 +31,10 @@ function timeline(set) {
   let t = INTRO;
   set.words.forEach((_, k) => {
     const c = clip(String(k + 1).padStart(2, '0'));
-    const sayAt = t + 0.45; const again = sayAt + c.len + 0.4;
+    const sayAt = t + 0.7; const again = sayAt + c.len + 0.75;   // a calm pause to repeat the word
     plays.push({ ...c, at: sayAt }, { ...c, at: again });
-    const len = Math.max(2.6, again + c.len + 0.45 - t);
-    cards.push({ at: r3(t), len: r3(len), again: r3(again - t) }); t += len - (k < set.words.length - 1 ? 0.2 : 0);   // the next picture starts while this one goes back
+    const len = Math.max(3.4, again + c.len + 0.75 - t);
+    cards.push({ at: r3(t), len: r3(len), again: r3(again - t) }); t += len - (k < set.words.length - 1 ? 0.25 : 0);   // the next picture starts while this one goes back
   });
   const outro = clip('outro');
   plays.push({ ...outro, at: t + 0.4 });
@@ -102,13 +102,13 @@ const pos=(k)=>({x:37+(k%3)*300,y:Math.floor(k/3)*292});
 tiles.forEach((el,k)=>{const n=W[k][0].length; el.querySelector('.lab').style.fontSize=Math.min(42,Math.floor(236/(n*0.52)))+'px';});
 const cardsEl=T.cards.map((_,i)=>document.getElementById('card'+i));
 window.seek=(t)=>{
-  const vs=T.cards.map((c,i)=>{const u=t-c.at; if(u<0||u>=c.len) return 0; return back(u/0.45)*(1-ease((u-(c.len-0.4))/0.4));});
+  const vs=T.cards.map((c,i)=>{const u=t-c.at; if(u<0||u>=c.len) return 0; return back(u/0.6)*(1-ease((u-(c.len-0.5))/0.5));});
   const vmax=Math.max(0,...vs.map(v=>Math.min(1,v)));
   // the grid stays softly dimmed through the whole lesson, so there is no flash of the full grid between words
   const L=T.cards[T.cards.length-1]; const hold=(t>=T.cards[0].at+0.45&&t<L.at+L.len-0.4)?1:0; const dimv=Math.max(Math.min(1,vmax),hold);
   const head=document.getElementById('head'); head.style.opacity=(1-ease((t-T.outroAt)/0.5))*(1-cl(dimv*1.5));
   const open=ease((t-T.outroAt)/0.7);
-  tiles.forEach((el,k)=>{const p=pos(k); const ap=k*0.03; const s=back((t-ap)/0.35);
+  tiles.forEach((el,k)=>{const p=pos(k); const ap=k*0.05; const s=back((t-ap)/0.45);
     el.style.left=p.x+'px'; el.style.top=p.y+'px'; el.style.opacity=cl((t-ap)/0.2)*(1-cl(vs[k]*4));
     el.style.transform='scale('+(0.6+0.4*s)+')'; el.querySelector('.lab').style.opacity=open; });
   document.getElementById('dim').style.opacity=dimv;
@@ -116,9 +116,9 @@ window.seek=(t)=>{
     if(v<=0){card.style.opacity=0; return;}
     const p=pos(i); const gx=78+p.x+125, gy=424+p.y+125; const cx=540, cy=250+390;
     const x=gx+(cx-gx)*v, y=gy+(cy-gy)*v; const s0=250/840; const s=s0+(1-s0)*v;
-    card.style.opacity=u<c.len-0.4?cl(v*4):cl(v*2.5); card.style.zIndex=u<c.len-0.4?4:3;   // the arriving picture is in front
+    card.style.opacity=u<c.len-0.5?cl(v*4):cl(v*2.5); card.style.zIndex=u<c.len-0.5?4:3;   // the arriving picture is in front
     card.style.transform='translate('+(x-cx)+'px,'+(y-cy)+'px) scale('+s+')';
-    const r=ease((u-0.2)/0.32)*(1-ease((u-(c.len-0.5))/0.15)); card.style.clipPath='inset(0 0 '+((1-r)*(card.offsetHeight-780))+'px 0 round 52px)';
+    const r=ease((u-0.3)/0.4)*(1-ease((u-(c.len-0.68))/0.18)); card.style.clipPath='inset(0 0 '+((1-r)*(card.offsetHeight-780))+'px 0 round 52px)';
     card.querySelector('.tx').style.opacity=r;
     card.querySelector('.w').style.transform='scale('+(1+0.06*Math.sin(Math.PI*cl((u-c.again)/0.45)))+')'; });
   const end=document.getElementById('end'); end.style.opacity=ease((t-T.outroAt-0.4)/0.5); end.style.transform='translateY('+(1-ease((t-T.outroAt-0.4)/0.5))*24+'px)';
