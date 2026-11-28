@@ -4238,52 +4238,64 @@
       "ig_media_id": "18010095299791755"
     },
     {
-      "id": "2026-11-27-reading-mila-cake",
-      "date": "2026-11-28",
+      "id": "2026-11-28-reading-mila-sledge",
+      "date": "2026-11-27",
       "time": "20:30",
       "timezone": "Asia/Yerevan",
       "type": "REEL",
       "format": "REELS",
       "kind": "reading",
-      "content_id": "mila-cake",
-      "title": "Daily reading 27",
-      "caption": "Read and listen in English: Baking a cake\nԿարդանք միասին · Daily reading\nBaking a cake · Տորթ ենք թխում (A1)\n\nOn Sunday, Mum, Mila and Leo make a cake. They have flour, eggs and milk. Mila breaks an egg into the bowl. Leo adds the flour. Puff! A white cloud! Now his face is white too. Mum puts the cake in the oven. Soon, the cake is ready, with red strawberries on top. 'Mmm, it's yummy!' says Leo. Toffee wants some too!\n\nQuestion: What is your favourite cake? Answer in English in the comments!\n\nԹարգմանություն՝\nԿիրակի օրը մայրիկը, Միլան ու Լեոն տորթ են պատրաստում։ Նրանք ունեն ալյուր, ձու ու կաթ։ Միլան ձուն կոտրում է ամանի մեջ։ Լեոն ավելացնում է ալյուրը։ Փո՜ւֆ։ Սպիտակ ամպ։ Հիմա նրա դեմքն էլ է սպիտակ։ Մայրիկը տորթը դնում է ջեռոցը։ Շուտով տորթը պատրաստ է՝ վրան կարմիր ելակներով։ «Մմմ, համեղ է»,— ասում է Լեոն։ Թոֆին էլ է ուզում։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishpractice #englishlistening #readingpractice #englishshorts #անգլերենսովորել",
-      "review_status": "staged",
+      "content_id": "mila-sledge",
+      "title": "Daily reading 28",
+      "caption": "Read and listen in English: Sledging on the hill\nԿարդանք միասին · Daily reading\nSledging on the hill · Սահնակով բլրից (A1)\n\nMila and Leo pull their red sledge up the snowy hill. At the top, they sit down. 'Ready, steady, go!' says Mila. They go down the hill very, very fast. Oh no! The sledge turns over, and they fall into the soft snow. Leo is white like a snowman. They laugh and laugh. In the evening, they walk home, cold and happy.\n\nQuestion: What do you like to do in the snow? Answer in English in the comments!\n\nԹարգմանություն՝\nՄիլան ու Լեոն իրենց կարմիր սահնակը քաշում են ձյունոտ բլրի վրա։ Վերևում նրանք նստում են։ «Մեկ, երկու, երեք, գնացի՜նք»,— ասում է Միլան։ Նրանք շատ-շատ արագ սահում են բլրից ներքև։ Վա՜յ։ Սահնակը շրջվում է, և նրանք ընկնում են փափուկ ձյան մեջ։ Լեոն ձնեմարդու պես սպիտակ է։ Նրանք ծիծաղում են ու ծիծաղում։ Երեկոյան նրանք տուն են գնում՝ մրսած, բայց երջանիկ։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishpractice #englishlistening #readingpractice #englishshorts #անգլերենսովորել",
+      "review_status": "published",
       "thumb_offset": 1400,
       "render": {
-        "reading": "mila-cake",
-        "music": "new/kalimba-steps.m4a"
+        "reading": "mila-sledge",
+        "music": "new/jingle-lights.m4a"
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-11-27-reading-mila-cake/reading-mila-cake.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-11-27-reading-mila-cake/cover.jpg"
-      }
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-11-28-reading-mila-sledge/reading-mila-sledge.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-11-28-reading-mila-sledge/cover.jpg"
+      },
+      "hashtags": [
+        "#englishpractice",
+        "#englishlistening",
+        "#readingpractice",
+        "#englishshorts",
+        "#անգլերենսովորել"
+      ],
+      "published_at": "2026-11-27T20:32+04:00",
+      "ig_media_id": "17960075352290230",
+      "youtube_id": "3NEuxENkAhk"
     },
     {
-      "id": "2026-11-27-story-mila-cake",
-      "date": "2026-11-28",
+      "id": "2026-11-28-story-mila-sledge",
+      "date": "2026-11-27",
       "time": "21:00",
       "timezone": "Asia/Yerevan",
       "type": "STORY",
       "format": "STORIES",
       "kind": "story-video",
-      "content_id": "mila-cake",
-      "title": "Baking a cake story",
+      "content_id": "mila-sledge",
+      "title": "Sledging on the hill story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
-          "picture": "assets/reading/mila-cake/1.jpg",
-          "title": "Baking a cake",
+          "picture": "assets/reading/mila-sledge/1.jpg",
+          "title": "Sledging on the hill",
           "author": "DAILY READING",
-          "hook": "On Sunday, Mum, Mila and Leo\nmake a cake.",
-          "music": "music/new/kalimba-steps.m4a"
+          "hook": "Mila and Leo pull their red sledge\nup the snowy hill.",
+          "music": "music/new/jingle-lights.m4a"
         }
       },
       "hashtags": [],
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-11-27-story-mila-cake/story.mp4"
-      }
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-11-28-story-mila-sledge/story.mp4"
+      },
+      "published_at": "2026-11-27T21:06+04:00",
+      "ig_media_id": "18136706360495406"
     },
     {
       "id": "2026-11-28-reading-concert",
@@ -4406,64 +4418,52 @@
       "ig_media_id": "18113522894629169"
     },
     {
-      "id": "2026-11-28-reading-mila-sledge",
-      "date": "2026-11-27",
+      "id": "2026-11-27-reading-mila-cake",
+      "date": "2026-11-28",
       "time": "20:30",
       "timezone": "Asia/Yerevan",
       "type": "REEL",
       "format": "REELS",
       "kind": "reading",
-      "content_id": "mila-sledge",
-      "title": "Daily reading 28",
-      "caption": "Read and listen in English: Sledging on the hill\nԿարդանք միասին · Daily reading\nSledging on the hill · Սահնակով բլրից (A1)\n\nMila and Leo pull their red sledge up the snowy hill. At the top, they sit down. 'Ready, steady, go!' says Mila. They go down the hill very, very fast. Oh no! The sledge turns over, and they fall into the soft snow. Leo is white like a snowman. They laugh and laugh. In the evening, they walk home, cold and happy.\n\nQuestion: What do you like to do in the snow? Answer in English in the comments!\n\nԹարգմանություն՝\nՄիլան ու Լեոն իրենց կարմիր սահնակը քաշում են ձյունոտ բլրի վրա։ Վերևում նրանք նստում են։ «Մեկ, երկու, երեք, գնացի՜նք»,— ասում է Միլան։ Նրանք շատ-շատ արագ սահում են բլրից ներքև։ Վա՜յ։ Սահնակը շրջվում է, և նրանք ընկնում են փափուկ ձյան մեջ։ Լեոն ձնեմարդու պես սպիտակ է։ Նրանք ծիծաղում են ու ծիծաղում։ Երեկոյան նրանք տուն են գնում՝ մրսած, բայց երջանիկ։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishpractice #englishlistening #readingpractice #englishshorts #անգլերենսովորել",
-      "review_status": "published",
+      "content_id": "mila-cake",
+      "title": "Daily reading 27",
+      "caption": "Read and listen in English: Baking a cake\nԿարդանք միասին · Daily reading\nBaking a cake · Տորթ ենք թխում (A1)\n\nOn Sunday, Mum, Mila and Leo make a cake. They have flour, eggs and milk. Mila breaks an egg into the bowl. Leo adds the flour. Puff! A white cloud! Now his face is white too. Mum puts the cake in the oven. Soon, the cake is ready, with red strawberries on top. 'Mmm, it's yummy!' says Leo. Toffee wants some too!\n\nQuestion: What is your favourite cake? Answer in English in the comments!\n\nԹարգմանություն՝\nԿիրակի օրը մայրիկը, Միլան ու Լեոն տորթ են պատրաստում։ Նրանք ունեն ալյուր, ձու ու կաթ։ Միլան ձուն կոտրում է ամանի մեջ։ Լեոն ավելացնում է ալյուրը։ Փո՜ւֆ։ Սպիտակ ամպ։ Հիմա նրա դեմքն էլ է սպիտակ։ Մայրիկը տորթը դնում է ջեռոցը։ Շուտով տորթը պատրաստ է՝ վրան կարմիր ելակներով։ «Մմմ, համեղ է»,— ասում է Լեոն։ Թոֆին էլ է ուզում։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishpractice #englishlistening #readingpractice #englishshorts #անգլերենսովորել",
+      "review_status": "staged",
       "thumb_offset": 1400,
       "render": {
-        "reading": "mila-sledge",
-        "music": "new/jingle-lights.m4a"
+        "reading": "mila-cake",
+        "music": "new/kalimba-steps.m4a"
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-11-28-reading-mila-sledge/reading-mila-sledge.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-11-28-reading-mila-sledge/cover.jpg"
-      },
-      "hashtags": [
-        "#englishpractice",
-        "#englishlistening",
-        "#readingpractice",
-        "#englishshorts",
-        "#անգլերենսովորել"
-      ],
-      "published_at": "2026-11-27T20:32+04:00",
-      "ig_media_id": "17960075352290230",
-      "youtube_id": "3NEuxENkAhk"
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-11-27-reading-mila-cake/reading-mila-cake.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-11-27-reading-mila-cake/cover.jpg"
+      }
     },
     {
-      "id": "2026-11-28-story-mila-sledge",
-      "date": "2026-11-27",
+      "id": "2026-11-27-story-mila-cake",
+      "date": "2026-11-28",
       "time": "21:00",
       "timezone": "Asia/Yerevan",
       "type": "STORY",
       "format": "STORIES",
       "kind": "story-video",
-      "content_id": "mila-sledge",
-      "title": "Sledging on the hill story",
+      "content_id": "mila-cake",
+      "title": "Baking a cake story",
       "caption": "",
-      "review_status": "published",
+      "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/reading/mila-sledge/1.jpg",
-          "title": "Sledging on the hill",
+          "picture": "assets/reading/mila-cake/1.jpg",
+          "title": "Baking a cake",
           "author": "DAILY READING",
-          "hook": "Mila and Leo pull their red sledge\nup the snowy hill.",
-          "music": "music/new/jingle-lights.m4a"
+          "hook": "On Sunday, Mum, Mila and Leo\nmake a cake.",
+          "music": "music/new/kalimba-steps.m4a"
         }
       },
       "hashtags": [],
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-11-28-story-mila-sledge/story.mp4"
-      },
-      "published_at": "2026-11-27T21:06+04:00",
-      "ig_media_id": "18136706360495406"
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-11-27-story-mila-cake/story.mp4"
+      }
     },
     {
       "id": "2026-11-29-reading-neighbour",
@@ -4986,6 +4986,52 @@
       }
     },
     {
+      "id": "2026-12-02-words-winter-clothes",
+      "date": "2026-12-02",
+      "time": "13:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "winter-clothes",
+      "title": "12 words: Winter clothes",
+      "caption": "Winter clothes · Ձմեռային հագուստ\n12 բառ նկարներով · British pronunciation\n\n1. hat /hæt/ — գլխարկ\n2. scarf /skɑːf/ — շարֆ\n3. gloves /ɡlʌvz/ — ձեռնոցներ\n4. mittens /ˈmɪtnz/ — թաթմաններ\n5. coat /kəʊt/ — վերարկու\n6. jacket /ˈdʒækɪt/ — բաճկոն\n7. jumper /ˈdʒʌmpə/ — սվիտեր\n8. boots /buːts/ — երկարաճիտ կոշիկներ\n9. socks /sɒks/ — գուլպաներ\n10. earmuffs /ˈɪəmʌfs/ — ականջի տաքացուցիչներ\n11. umbrella /ʌmˈbrelə/ — անձրևանոց\n12. raincoat /ˈreɪŋkəʊt/ — անձրևի վերարկու\n\nQuestion: Which word is new for you? Write it in the comments!\n\nԼսի՛ր, կրկնի՛ր յուրաքանչյուր բառը բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կրկնես, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishwords #learnenglish #englishvocabulary #անգլերեն #անգլերենիդասեր",
+      "review_status": "staged",
+      "render": {
+        "words": "winter-clothes",
+        "music": "snow-celesta.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-words-winter-clothes/words-winter-clothes.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-words-winter-clothes/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-02-story-winter-clothes",
+      "date": "2026-12-02",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "winter-clothes",
+      "title": "Winter clothes story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/words/winter-clothes/01.jpg",
+          "title": "Winter clothes",
+          "author": "12 ENGLISH WORDS",
+          "hook": "Learn 12 new words: hat,\nscarf, gloves and more!",
+          "music": "music/snow-celesta.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-story-winter-clothes/story.mp4"
+      }
+    },
+    {
       "id": "2026-12-02-reading-st-paintbrush",
       "date": "2026-12-02",
       "time": "16:00",
@@ -5364,6 +5410,52 @@
       }
     },
     {
+      "id": "2026-12-05-words-breakfast",
+      "date": "2026-12-05",
+      "time": "13:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "breakfast",
+      "title": "12 words: At breakfast",
+      "caption": "At breakfast · Նախաճաշին\n12 բառ նկարներով · British pronunciation\n\n1. bread /bred/ — հաց\n2. butter /ˈbʌtə/ — կարագ\n3. cheese /tʃiːz/ — պանիր\n4. egg /eɡ/ — ձու\n5. milk /mɪlk/ — կաթ\n6. tea /tiː/ — թեյ\n7. honey /ˈhʌni/ — մեղր\n8. jam /dʒæm/ — ջեմ\n9. porridge /ˈpɒrɪdʒ/ — շիլա\n10. toast /təʊst/ — տոստ\n11. juice /dʒuːs/ — հյութ\n12. yoghurt /ˈjɒɡət/ — մածուն\n\nQuestion: Which word is new for you? Write it in the comments!\n\nԼսի՛ր, կրկնի՛ր յուրաքանչյուր բառը բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կրկնես, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishwords #learnenglish #englishvocabulary #անգլերեն #անգլերենիդասեր",
+      "review_status": "staged",
+      "render": {
+        "words": "breakfast",
+        "music": "calm-study.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-05-words-breakfast/words-breakfast.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-05-words-breakfast/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-05-story-breakfast",
+      "date": "2026-12-05",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "breakfast",
+      "title": "At breakfast story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/words/breakfast/01.jpg",
+          "title": "At breakfast",
+          "author": "12 ENGLISH WORDS",
+          "hook": "Learn 12 new words: bread,\nbutter, cheese and more!",
+          "music": "music/calm-study.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-05-story-breakfast/story.mp4"
+      }
+    },
+    {
       "id": "2026-12-05-reading-st-market",
       "date": "2026-12-05",
       "time": "16:00",
@@ -5458,6 +5550,282 @@
       }
     },
     {
+      "id": "2026-12-09-words-fruit",
+      "date": "2026-12-09",
+      "time": "13:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "fruit",
+      "title": "12 words: Fruit",
+      "caption": "Fruit · Մրգեր\n12 բառ նկարներով · British pronunciation\n\n1. apple /ˈæpl/ — խնձոր\n2. pear /peə/ — տանձ\n3. banana /bəˈnɑːnə/ — բանան\n4. orange /ˈɒrɪndʒ/ — նարինջ\n5. grapes /ɡreɪps/ — խաղող\n6. cherries /ˈtʃeriz/ — բալ\n7. apricot /ˈeɪprɪkɒt/ — ծիրան\n8. peach /piːtʃ/ — դեղձ\n9. lemon /ˈlemən/ — կիտրոն\n10. strawberry /ˈstrɔːbəri/ — ելակ\n11. pomegranate /ˈpɒmɪɡrænɪt/ — նուռ\n12. watermelon /ˈwɔːtəmelən/ — ձմերուկ\n\nQuestion: Which word is new for you? Write it in the comments!\n\nԼսի՛ր, կրկնի՛ր յուրաքանչյուր բառը բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կրկնես, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishwords #learnenglish #englishvocabulary #անգլերեն #անգլերենիդասեր",
+      "review_status": "staged",
+      "render": {
+        "words": "fruit",
+        "music": "sunny-marimba.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-09-words-fruit/words-fruit.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-09-words-fruit/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-09-story-fruit",
+      "date": "2026-12-09",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "fruit",
+      "title": "Fruit story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/words/fruit/01.jpg",
+          "title": "Fruit",
+          "author": "12 ENGLISH WORDS",
+          "hook": "Learn 12 new words: apple,\npear, banana and more!",
+          "music": "music/sunny-marimba.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-09-story-fruit/story.mp4"
+      }
+    },
+    {
+      "id": "2026-12-12-words-kitchen",
+      "date": "2026-12-12",
+      "time": "13:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "kitchen",
+      "title": "12 words: In the kitchen",
+      "caption": "In the kitchen · Խոհանոցում\n12 բառ նկարներով · British pronunciation\n\n1. mug /mʌɡ/ — գավաթ\n2. plate /pleɪt/ — ափսե\n3. bowl /bəʊl/ — աման\n4. spoon /spuːn/ — գդալ\n5. fork /fɔːk/ — պատառաքաղ\n6. knife /naɪf/ — դանակ\n7. glass /ɡlɑːs/ — ապակե բաժակ\n8. pan /pæn/ — տապակ\n9. kettle /ˈketl/ — թեյնիկ\n10. teapot /ˈtiːpɒt/ — թեյաման\n11. fridge /frɪdʒ/ — սառնարան\n12. oven /ˈʌvn/ — ջեռոց\n\nQuestion: Which word is new for you? Write it in the comments!\n\nԼսի՛ր, կրկնի՛ր յուրաքանչյուր բառը բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կրկնես, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishwords #learnenglish #englishvocabulary #անգլերեն #անգլերենիդասեր",
+      "review_status": "staged",
+      "render": {
+        "words": "kitchen",
+        "music": "warm-tea.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-12-words-kitchen/words-kitchen.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-12-words-kitchen/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-12-story-kitchen",
+      "date": "2026-12-12",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "kitchen",
+      "title": "In the kitchen story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/words/kitchen/01.jpg",
+          "title": "In the kitchen",
+          "author": "12 ENGLISH WORDS",
+          "hook": "Learn 12 new words: mug,\nplate, bowl and more!",
+          "music": "music/warm-tea.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-12-story-kitchen/story.mp4"
+      }
+    },
+    {
+      "id": "2026-12-16-words-toys",
+      "date": "2026-12-16",
+      "time": "13:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "toys",
+      "title": "12 words: Toys",
+      "caption": "Toys · Խաղալիքներ\n12 բառ նկարներով · British pronunciation\n\n1. ball /bɔːl/ — գնդակ\n2. doll /dɒl/ — տիկնիկ\n3. teddy bear /ˈtedi beə/ — արջուկ\n4. car /kɑː/ — մեքենա\n5. train /treɪn/ — գնացք\n6. kite /kaɪt/ — օդապարիկ\n7. blocks /blɒks/ — խորանարդիկներ\n8. puzzle /ˈpʌzl/ — փազլ\n9. robot /ˈrəʊbɒt/ — ռոբոտ\n10. drum /drʌm/ — թմբուկ\n11. yo-yo /ˈjəʊjəʊ/ — յո-յո\n12. skipping rope /ˈskɪpɪŋ rəʊp/ — ցատկապարան\n\nQuestion: Which word is new for you? Write it in the comments!\n\nԼսի՛ր, կրկնի՛ր յուրաքանչյուր բառը բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կրկնես, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishwords #learnenglish #englishvocabulary #անգլերեն #անգլերենիդասեր",
+      "review_status": "staged",
+      "render": {
+        "words": "toys",
+        "music": "little-steps.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-16-words-toys/words-toys.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-16-words-toys/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-16-story-toys",
+      "date": "2026-12-16",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "toys",
+      "title": "Toys story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/words/toys/01.jpg",
+          "title": "Toys",
+          "author": "12 ENGLISH WORDS",
+          "hook": "Learn 12 new words: ball,\ndoll, teddy bear and more!",
+          "music": "music/little-steps.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-16-story-toys/story.mp4"
+      }
+    },
+    {
+      "id": "2026-12-19-words-weather",
+      "date": "2026-12-19",
+      "time": "13:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "weather",
+      "title": "12 words: Weather",
+      "caption": "Weather · Եղանակ\n12 բառ նկարներով · British pronunciation\n\n1. sun /sʌn/ — արև\n2. cloud /klaʊd/ — ամպ\n3. rain /reɪn/ — անձրև\n4. snow /snəʊ/ — ձյուն\n5. wind /wɪnd/ — քամի\n6. rainbow /ˈreɪnbəʊ/ — ծիածան\n7. storm /stɔːm/ — փոթորիկ\n8. fog /fɒɡ/ — մառախուղ\n9. ice /aɪs/ — սառույց\n10. puddle /ˈpʌdl/ — ջրափոս\n11. moon /muːn/ — լուսին\n12. thermometer /θəˈmɒmɪtə/ — ջերմաչափ\n\nQuestion: Which word is new for you? Write it in the comments!\n\nԼսի՛ր, կրկնի՛ր յուրաքանչյուր բառը բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կրկնես, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishwords #learnenglish #englishvocabulary #անգլերեն #անգլերենիդասեր",
+      "review_status": "staged",
+      "render": {
+        "words": "weather",
+        "music": "snow-celesta.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-19-words-weather/words-weather.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-19-words-weather/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-19-story-weather",
+      "date": "2026-12-19",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "weather",
+      "title": "Weather story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/words/weather/01.jpg",
+          "title": "Weather",
+          "author": "12 ENGLISH WORDS",
+          "hook": "Learn 12 new words: sun,\ncloud, rain and more!",
+          "music": "music/snow-celesta.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-19-story-weather/story.mp4"
+      }
+    },
+    {
+      "id": "2026-12-23-words-new-year",
+      "date": "2026-12-23",
+      "time": "13:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "new-year",
+      "title": "12 words: New Year",
+      "caption": "New Year · Նոր տարի\n12 բառ նկարներով · British pronunciation\n\n1. tree /triː/ — տոնածառ\n2. star /stɑː/ — աստղ\n3. present /ˈpreznt/ — նվեր\n4. candle /ˈkændl/ — մոմ\n5. bell /bel/ — զանգակ\n6. snowflake /ˈsnəʊfleɪk/ — ձյան փաթիլ\n7. lights /laɪts/ — լույսեր\n8. ball /bɔːl/ — խաղալիք գունդ\n9. card /kɑːd/ — բացիկ\n10. sweets /swiːts/ — կոնֆետներ\n11. fireworks /ˈfaɪəwɜːks/ — հրավառություն\n12. snowman /ˈsnəʊmæn/ — ձնեմարդ\n\nQuestion: Which word is new for you? Write it in the comments!\n\nԼսի՛ր, կրկնի՛ր յուրաքանչյուր բառը բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կրկնես, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishwords #learnenglish #englishvocabulary #անգլերեն #անգլերենիդասեր",
+      "review_status": "staged",
+      "render": {
+        "words": "new-year",
+        "music": "snow-celesta.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-23-words-new-year/words-new-year.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-23-words-new-year/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-23-story-new-year",
+      "date": "2026-12-23",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "new-year",
+      "title": "New Year story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/words/new-year/01.jpg",
+          "title": "New Year",
+          "author": "12 ENGLISH WORDS",
+          "hook": "Learn 12 new words: tree,\nstar, present and more!",
+          "music": "music/snow-celesta.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-23-story-new-year/story.mp4"
+      }
+    },
+    {
+      "id": "2026-12-26-words-sweets",
+      "date": "2026-12-26",
+      "time": "13:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "sweets",
+      "title": "12 words: Sweet things",
+      "caption": "Sweet things · Քաղցրավենիք\n12 բառ նկարներով · British pronunciation\n\n1. cake /keɪk/ — տորթ\n2. biscuit /ˈbɪskɪt/ — թխվածքաբլիթ\n3. chocolate /ˈtʃɒklət/ — շոկոլադ\n4. sweet /swiːt/ — կոնֆետ\n5. lollipop /ˈlɒlipɒp/ — սառնաշաքար\n6. doughnut /ˈdəʊnʌt/ — պոնչիկ\n7. pancakes /ˈpænkeɪks/ — նրբաբլիթներ\n8. muffin /ˈmʌfɪn/ — մաֆին\n9. pie /paɪ/ — կարկանդակ\n10. gata /ˈɡɑːtə/ — գաթա\n11. honey cake /ˈhʌni keɪk/ — մեղրով տորթ\n12. ice cream /ˌaɪs ˈkriːm/ — պաղպաղակ\n\nQuestion: Which word is new for you? Write it in the comments!\n\nԼսի՛ր, կրկնի՛ր յուրաքանչյուր բառը բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կրկնես, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishwords #learnenglish #englishvocabulary #անգլերեն #անգլերենիդասեր",
+      "review_status": "staged",
+      "render": {
+        "words": "sweets",
+        "music": "warm-tea.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-26-words-sweets/words-sweets.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-26-words-sweets/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-26-story-sweets",
+      "date": "2026-12-26",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "sweets",
+      "title": "Sweet things story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/words/sweets/01.jpg",
+          "title": "Sweet things",
+          "author": "12 ENGLISH WORDS",
+          "hook": "Learn 12 new words: cake,\nbiscuit, chocolate and more!",
+          "music": "music/warm-tea.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-26-story-sweets/story.mp4"
+      }
+    },
+    {
       "id": "2026-12-27-reading-tree",
       "date": "2026-12-27",
       "time": "11:00",
@@ -5502,6 +5870,512 @@
       },
       "media": {
         "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-27-story-tree/story.mp4"
+      }
+    },
+    {
+      "id": "2026-12-30-words-farm-animals",
+      "date": "2026-12-30",
+      "time": "13:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "farm-animals",
+      "title": "12 words: Farm animals",
+      "caption": "Farm animals · Ագարակի կենդանիներ\n12 բառ նկարներով · British pronunciation\n\n1. cow /kaʊ/ — կով\n2. horse /hɔːs/ — ձի\n3. sheep /ʃiːp/ — ոչխար\n4. goat /ɡəʊt/ — այծ\n5. pig /pɪɡ/ — խոզ\n6. hen /hen/ — հավ\n7. rooster /ˈruːstə/ — աքաղաղ\n8. duck /dʌk/ — բադ\n9. donkey /ˈdɒŋki/ — էշ\n10. rabbit /ˈræbɪt/ — ճագար\n11. dog /dɒɡ/ — շուն\n12. cat /kæt/ — կատու\n\nQuestion: Which word is new for you? Write it in the comments!\n\nԼսի՛ր, կրկնի՛ր յուրաքանչյուր բառը բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կրկնես, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishwords #learnenglish #englishvocabulary #անգլերեն #անգլերենիդասեր",
+      "review_status": "staged",
+      "render": {
+        "words": "farm-animals",
+        "music": "morning-walk.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-words-farm-animals/words-farm-animals.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-words-farm-animals/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-30-story-farm-animals",
+      "date": "2026-12-30",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "farm-animals",
+      "title": "Farm animals story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/words/farm-animals/01.jpg",
+          "title": "Farm animals",
+          "author": "12 ENGLISH WORDS",
+          "hook": "Learn 12 new words: cow,\nhorse, sheep and more!",
+          "music": "music/morning-walk.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-story-farm-animals/story.mp4"
+      }
+    },
+    {
+      "id": "2027-01-02-words-pets",
+      "date": "2027-01-02",
+      "time": "13:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "pets",
+      "title": "12 words: Pets",
+      "caption": "Pets · Ընտանի կենդանիներ\n12 բառ նկարներով · British pronunciation\n\n1. dog /dɒɡ/ — շուն\n2. cat /kæt/ — կատու\n3. parrot /ˈpærət/ — թութակ\n4. hamster /ˈhæmstə/ — համստեր\n5. fish /fɪʃ/ — ձուկ\n6. rabbit /ˈræbɪt/ — ճագար\n7. tortoise /ˈtɔːtəs/ — կրիա\n8. guinea pig /ˈɡɪni pɪɡ/ — ծովախոզուկ\n9. bowl /bəʊl/ — աման\n10. lead /liːd/ — կապ\n11. cage /keɪdʒ/ — վանդակ\n12. bone /bəʊn/ — ոսկոր\n\nQuestion: Which word is new for you? Write it in the comments!\n\nԼսի՛ր, կրկնի՛ր յուրաքանչյուր բառը բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կրկնես, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishwords #learnenglish #englishvocabulary #անգլերեն #անգլերենիդասեր",
+      "review_status": "staged",
+      "render": {
+        "words": "pets",
+        "music": "little-steps.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-02-words-pets/words-pets.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-02-words-pets/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-02-story-pets",
+      "date": "2027-01-02",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "pets",
+      "title": "Pets story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/words/pets/01.jpg",
+          "title": "Pets",
+          "author": "12 ENGLISH WORDS",
+          "hook": "Learn 12 new words: dog,\ncat, parrot and more!",
+          "music": "music/little-steps.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-02-story-pets/story.mp4"
+      }
+    },
+    {
+      "id": "2027-01-06-words-vegetables",
+      "date": "2027-01-06",
+      "time": "13:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "vegetables",
+      "title": "12 words: Vegetables",
+      "caption": "Vegetables · Բանջարեղեն\n12 բառ նկարներով · British pronunciation\n\n1. tomato /təˈmɑːtəʊ/ — լոլիկ\n2. cucumber /ˈkjuːkʌmbə/ — վարունգ\n3. potato /pəˈteɪtəʊ/ — կարտոֆիլ\n4. carrot /ˈkærət/ — գազար\n5. onion /ˈʌnjən/ — սոխ\n6. garlic /ˈɡɑːlɪk/ — սխտոր\n7. pepper /ˈpepə/ — պղպեղ\n8. aubergine /ˈəʊbəʒiːn/ — սմբուկ\n9. cabbage /ˈkæbɪdʒ/ — կաղամբ\n10. beans /biːnz/ — լոբի\n11. corn /kɔːn/ — եգիպտացորեն\n12. pumpkin /ˈpʌmpkɪn/ — դդում\n\nQuestion: Which word is new for you? Write it in the comments!\n\nԼսի՛ր, կրկնի՛ր յուրաքանչյուր բառը բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կրկնես, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishwords #learnenglish #englishvocabulary #անգլերեն #անգլերենիդասեր",
+      "review_status": "staged",
+      "render": {
+        "words": "vegetables",
+        "music": "garden-guitar.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-06-words-vegetables/words-vegetables.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-06-words-vegetables/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-06-story-vegetables",
+      "date": "2027-01-06",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "vegetables",
+      "title": "Vegetables story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/words/vegetables/01.jpg",
+          "title": "Vegetables",
+          "author": "12 ENGLISH WORDS",
+          "hook": "Learn 12 new words: tomato,\ncucumber, potato and more!",
+          "music": "music/garden-guitar.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-06-story-vegetables/story.mp4"
+      }
+    },
+    {
+      "id": "2027-01-09-words-school",
+      "date": "2027-01-09",
+      "time": "13:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "school",
+      "title": "12 words: At school",
+      "caption": "At school · Դպրոցում\n12 բառ նկարներով · British pronunciation\n\n1. pencil /ˈpensl/ — մատիտ\n2. pen /pen/ — գրիչ\n3. rubber /ˈrʌbə/ — ռետին\n4. ruler /ˈruːlə/ — քանոն\n5. sharpener /ˈʃɑːpnə/ — սրիչ\n6. notebook /ˈnəʊtbʊk/ — տետր\n7. book /bʊk/ — գիրք\n8. school bag /ˈskuːl bæɡ/ — պայուսակ\n9. scissors /ˈsɪzəz/ — մկրատ\n10. glue /ɡluː/ — սոսինձ\n11. crayons /ˈkreɪɒnz/ — մոմամատիտներ\n12. pencil case /ˈpensl keɪs/ — գրչատուփ\n\nQuestion: Which word is new for you? Write it in the comments!\n\nԼսի՛ր, կրկնի՛ր յուրաքանչյուր բառը բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կրկնես, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishwords #learnenglish #englishvocabulary #անգլերեն #անգլերենիդասեր",
+      "review_status": "staged",
+      "render": {
+        "words": "school",
+        "music": "little-steps.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-09-words-school/words-school.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-09-words-school/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-09-story-school",
+      "date": "2027-01-09",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "school",
+      "title": "At school story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/words/school/01.jpg",
+          "title": "At school",
+          "author": "12 ENGLISH WORDS",
+          "hook": "Learn 12 new words: pencil,\npen, rubber and more!",
+          "music": "music/little-steps.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-09-story-school/story.mp4"
+      }
+    },
+    {
+      "id": "2027-01-13-words-wild-animals",
+      "date": "2027-01-13",
+      "time": "13:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "wild-animals",
+      "title": "12 words: Wild animals",
+      "caption": "Wild animals · Վայրի կենդանիներ\n12 բառ նկարներով · British pronunciation\n\n1. lion /ˈlaɪən/ — առյուծ\n2. tiger /ˈtaɪɡə/ — վագր\n3. elephant /ˈelɪfənt/ — փիղ\n4. giraffe /dʒəˈrɑːf/ — ընձուղտ\n5. monkey /ˈmʌŋki/ — կապիկ\n6. zebra /ˈzebrə/ — զեբր\n7. bear /beə/ — արջ\n8. wolf /wʊlf/ — գայլ\n9. fox /fɒks/ — աղվես\n10. deer /dɪə/ — եղնիկ\n11. owl /aʊl/ — բու\n12. snake /sneɪk/ — օձ\n\nQuestion: Which word is new for you? Write it in the comments!\n\nԼսի՛ր, կրկնի՛ր յուրաքանչյուր բառը բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կրկնես, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishwords #learnenglish #englishvocabulary #անգլերեն #անգլերենիդասեր",
+      "review_status": "staged",
+      "render": {
+        "words": "wild-animals",
+        "music": "morning-walk.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-13-words-wild-animals/words-wild-animals.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-13-words-wild-animals/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-13-story-wild-animals",
+      "date": "2027-01-13",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "wild-animals",
+      "title": "Wild animals story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/words/wild-animals/01.jpg",
+          "title": "Wild animals",
+          "author": "12 ENGLISH WORDS",
+          "hook": "Learn 12 new words: lion,\ntiger, elephant and more!",
+          "music": "music/morning-walk.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-13-story-wild-animals/story.mp4"
+      }
+    },
+    {
+      "id": "2027-01-16-words-bathroom",
+      "date": "2027-01-16",
+      "time": "13:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "bathroom",
+      "title": "12 words: In the bathroom",
+      "caption": "In the bathroom · Լոգարանում\n12 բառ նկարներով · British pronunciation\n\n1. soap /səʊp/ — օճառ\n2. towel /ˈtaʊəl/ — սրբիչ\n3. toothbrush /ˈtuːθbrʌʃ/ — ատամի խոզանակ\n4. toothpaste /ˈtuːθpeɪst/ — ատամի մածուկ\n5. comb /kəʊm/ — սանր\n6. brush /brʌʃ/ — մազի խոզանակ\n7. shampoo /ʃæmˈpuː/ — շամպուն\n8. sponge /spʌndʒ/ — սպունգ\n9. bath /bɑːθ/ — լոգարան\n10. shower /ˈʃaʊə/ — ցնցուղ\n11. sink /sɪŋk/ — լվացարան\n12. mirror /ˈmɪrə/ — հայելի\n\nQuestion: Which word is new for you? Write it in the comments!\n\nԼսի՛ր, կրկնի՛ր յուրաքանչյուր բառը բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կրկնես, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishwords #learnenglish #englishvocabulary #անգլերեն #անգլերենիդասեր",
+      "review_status": "staged",
+      "render": {
+        "words": "bathroom",
+        "music": "quiet-page.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-16-words-bathroom/words-bathroom.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-16-words-bathroom/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-16-story-bathroom",
+      "date": "2027-01-16",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "bathroom",
+      "title": "In the bathroom story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/words/bathroom/01.jpg",
+          "title": "In the bathroom",
+          "author": "12 ENGLISH WORDS",
+          "hook": "Learn 12 new words: soap,\ntowel, toothbrush and more!",
+          "music": "music/quiet-page.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-16-story-bathroom/story.mp4"
+      }
+    },
+    {
+      "id": "2027-01-20-words-music",
+      "date": "2027-01-20",
+      "time": "13:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "music",
+      "title": "12 words: Music",
+      "caption": "Music · Երաժշտություն\n12 բառ նկարներով · British pronunciation\n\n1. piano /piˈænəʊ/ — դաշնամուր\n2. guitar /ɡɪˈtɑː/ — կիթառ\n3. violin /ˌvaɪəˈlɪn/ — ջութակ\n4. drum /drʌm/ — թմբուկ\n5. flute /fluːt/ — ֆլեյտա\n6. trumpet /ˈtrʌmpɪt/ — շեփոր\n7. duduk /ˈduːdʊk/ — դուդուկ\n8. harp /hɑːp/ — տավիղ\n9. accordion /əˈkɔːdiən/ — ակորդեոն\n10. xylophone /ˈzaɪləfəʊn/ — քսիլոֆոն\n11. microphone /ˈmaɪkrəfəʊn/ — խոսափող\n12. headphones /ˈhedfəʊnz/ — ականջակալներ\n\nQuestion: Which word is new for you? Write it in the comments!\n\nԼսի՛ր, կրկնի՛ր յուրաքանչյուր բառը բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կրկնես, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishwords #learnenglish #englishvocabulary #անգլերեն #անգլերենիդասեր",
+      "review_status": "staged",
+      "render": {
+        "words": "music",
+        "music": "bright-day.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-20-words-music/words-music.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-20-words-music/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-20-story-music",
+      "date": "2027-01-20",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "music",
+      "title": "Music story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/words/music/01.jpg",
+          "title": "Music",
+          "author": "12 ENGLISH WORDS",
+          "hook": "Learn 12 new words: piano,\nguitar, violin and more!",
+          "music": "music/bright-day.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-20-story-music/story.mp4"
+      }
+    },
+    {
+      "id": "2027-01-23-words-sports",
+      "date": "2027-01-23",
+      "time": "13:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "sports",
+      "title": "12 words: Sports things",
+      "caption": "Sports things · Սպորտային պարագաներ\n12 բառ նկարներով · British pronunciation\n\n1. football /ˈfʊtbɔːl/ — ֆուտբոլի գնդակ\n2. basketball /ˈbɑːskɪtbɔːl/ — բասկետբոլի գնդակ\n3. tennis racket /ˈtenɪs rækɪt/ — թենիսի ռակետ\n4. skates /skeɪts/ — չմուշկներ\n5. skis /skiːz/ — դահուկներ\n6. helmet /ˈhelmɪt/ — սաղավարտ\n7. trainers /ˈtreɪnəz/ — մարզակոշիկներ\n8. medal /ˈmedl/ — մեդալ\n9. cup /kʌp/ — գավաթ\n10. goal /ɡəʊl/ — դարպաս\n11. whistle /ˈwɪsl/ — սուլիչ\n12. sledge /sledʒ/ — սահնակ\n\nQuestion: Which word is new for you? Write it in the comments!\n\nԼսի՛ր, կրկնի՛ր յուրաքանչյուր բառը բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կրկնես, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishwords #learnenglish #englishvocabulary #անգլերեն #անգլերենիդասեր",
+      "review_status": "staged",
+      "render": {
+        "words": "sports",
+        "music": "bright-day.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-23-words-sports/words-sports.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-23-words-sports/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-23-story-sports",
+      "date": "2027-01-23",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "sports",
+      "title": "Sports things story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/words/sports/01.jpg",
+          "title": "Sports things",
+          "author": "12 ENGLISH WORDS",
+          "hook": "Learn 12 new words: football,\nbasketball, tennis racket and...",
+          "music": "music/bright-day.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-23-story-sports/story.mp4"
+      }
+    },
+    {
+      "id": "2027-01-27-words-garden",
+      "date": "2027-01-27",
+      "time": "13:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "garden",
+      "title": "12 words: In the garden",
+      "caption": "In the garden · Այգում\n12 բառ նկարներով · British pronunciation\n\n1. flower /ˈflaʊə/ — ծաղիկ\n2. tree /triː/ — ծառ\n3. leaf /liːf/ — տերև\n4. grass /ɡrɑːs/ — խոտ\n5. bush /bʊʃ/ — թուփ\n6. bench /bentʃ/ — նստարան\n7. watering can /ˈwɔːtərɪŋ kæn/ — ջրցան\n8. trowel /ˈtraʊəl/ — բահիկ\n9. bee /biː/ — մեղու\n10. butterfly /ˈbʌtəflaɪ/ — թիթեռ\n11. snail /sneɪl/ — խխունջ\n12. nest /nest/ — բույն\n\nQuestion: Which word is new for you? Write it in the comments!\n\nԼսի՛ր, կրկնի՛ր յուրաքանչյուր բառը բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կրկնես, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishwords #learnenglish #englishvocabulary #անգլերեն #անգլերենիդասեր",
+      "review_status": "staged",
+      "render": {
+        "words": "garden",
+        "music": "garden-guitar.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-27-words-garden/words-garden.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-27-words-garden/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-27-story-garden",
+      "date": "2027-01-27",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "garden",
+      "title": "In the garden story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/words/garden/01.jpg",
+          "title": "In the garden",
+          "author": "12 ENGLISH WORDS",
+          "hook": "Learn 12 new words: flower,\ntree, leaf and more!",
+          "music": "music/garden-guitar.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-27-story-garden/story.mp4"
+      }
+    },
+    {
+      "id": "2027-01-30-words-seaside",
+      "date": "2027-01-30",
+      "time": "13:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "seaside",
+      "title": "12 words: At the seaside",
+      "caption": "At the seaside · Ծովափին\n12 բառ նկարներով · British pronunciation\n\n1. sea /siː/ — ծով\n2. beach /biːtʃ/ — լողափ\n3. sand /sænd/ — ավազ\n4. shell /ʃel/ — խեցի\n5. sandcastle /ˈsændkɑːsl/ — ավազե դղյակ\n6. bucket /ˈbʌkɪt/ — դույլ\n7. towel /ˈtaʊəl/ — սրբիչ\n8. sunglasses /ˈsʌnɡlɑːsɪz/ — արևային ակնոց\n9. crab /kræb/ — ծովախեցգետին\n10. starfish /ˈstɑːfɪʃ/ — ծովաստղ\n11. boat /bəʊt/ — նավակ\n12. ice cream /ˌaɪs ˈkriːm/ — պաղպաղակ\n\nQuestion: Which word is new for you? Write it in the comments!\n\nԼսի՛ր, կրկնի՛ր յուրաքանչյուր բառը բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կրկնես, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishwords #learnenglish #englishvocabulary #անգլերեն #անգլերենիդասեր",
+      "review_status": "staged",
+      "render": {
+        "words": "seaside",
+        "music": "sunny-marimba.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-30-words-seaside/words-seaside.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-30-words-seaside/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-30-story-seaside",
+      "date": "2027-01-30",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "seaside",
+      "title": "At the seaside story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/words/seaside/01.jpg",
+          "title": "At the seaside",
+          "author": "12 ENGLISH WORDS",
+          "hook": "Learn 12 new words: sea,\nbeach, sand and more!",
+          "music": "music/sunny-marimba.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-30-story-seaside/story.mp4"
+      }
+    },
+    {
+      "id": "2027-02-03-words-summer-clothes",
+      "date": "2027-02-03",
+      "time": "13:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "summer-clothes",
+      "title": "12 words: Summer clothes",
+      "caption": "Summer clothes · Ամառային հագուստ\n12 բառ նկարներով · British pronunciation\n\n1. T-shirt /ˈtiː ʃɜːt/ — շապիկ\n2. shorts /ʃɔːts/ — շորտեր\n3. dress /dres/ — զգեստ\n4. skirt /skɜːt/ — կիսաշրջազգեստ\n5. sandals /ˈsændlz/ — սանդալներ\n6. cap /kæp/ — գլխարկ (կեպի)\n7. sun hat /ˈsʌn hæt/ — արևի գլխարկ\n8. swimsuit /ˈswɪmsuːt/ — լողազգեստ\n9. flip-flops /ˈflɪp flɒps/ — հողաթափեր\n10. shirt /ʃɜːt/ — վերնաշապիկ\n11. trousers /ˈtraʊzəz/ — տաբատ\n12. backpack /ˈbækpæk/ — ուսապարկ\n\nQuestion: Which word is new for you? Write it in the comments!\n\nԼսի՛ր, կրկնի՛ր յուրաքանչյուր բառը բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կրկնես, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishwords #learnenglish #englishvocabulary #անգլերեն #անգլերենիդասեր",
+      "review_status": "staged",
+      "render": {
+        "words": "summer-clothes",
+        "music": "sunny-marimba.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-02-03-words-summer-clothes/words-summer-clothes.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-02-03-words-summer-clothes/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-02-03-story-summer-clothes",
+      "date": "2027-02-03",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "summer-clothes",
+      "title": "Summer clothes story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/words/summer-clothes/01.jpg",
+          "title": "Summer clothes",
+          "author": "12 ENGLISH WORDS",
+          "hook": "Learn 12 new words: T-shirt,\nshorts, dress and more!",
+          "music": "music/sunny-marimba.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-02-03-story-summer-clothes/story.mp4"
       }
     }
   ]

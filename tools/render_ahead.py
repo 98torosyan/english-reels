@@ -1,5 +1,5 @@
 """Just-in-time media: for staged posts due within --days days whose files are not in the media repo yet, render them
-and put them in place. Posts say how in item["render"]: {"reading": "<reading id>"} (reels/render_reading.js) or
+and put them in place. Posts say how in item["render"]: {"reading": "<reading id>"} (reels/render_reading.js), {"words": "<set id>"} (reels/render_words.js) or
 {"story_card": {...}} (a Story video for a reel, tools/story_card.py). Any other kind is reported, never skipped silently.
 This keeps the public media site small (only the next few days live there) and needs no computer: the daily
 "Render ahead" workflow runs it. Usage: python tools/render_ahead.py --media-repo ../english-reels-media [--days 3]"""
@@ -33,8 +33,15 @@ def render(item, media):
         (work / "spec.json").write_text(json.dumps(c), encoding="utf-8")
         subprocess.run(["python", str(ROOT / "tools" / "story_card.py"), str(work / "spec.json"), str(folder / "story.mp4")], cwd=ROOT, check=True)
         shutil.rmtree(work)
+    elif "words" in spec:   # a word-set reel (reels/render_words.js): 12 pictures, word, IPA, Armenian, voice twice
+        i = spec["words"]; env = {**os.environ}
+        if spec.get("music"): env["MUSIC_TRACK"] = str(ROOT / "music" / spec["music"])
+        subprocess.run(["node", "reels/render_words.js", i], cwd=ROOT, check=True, stdout=subprocess.DEVNULL, env=env)
+        shutil.copy2(OUT / f"words-{i}.mp4", folder / f"words-{i}.mp4")
+        from PIL import Image
+        Image.open(OUT / f"words-{i}.png").convert("RGB").save(folder / "cover.jpg", "JPEG", quality=92)
     else:
-        raise ValueError(f"unknown render kind {sorted(spec)}: only reading and story_card exist now")
+        raise ValueError(f"unknown render kind {sorted(spec)}: only reading, words and story_card exist now")
 
 
 def main():

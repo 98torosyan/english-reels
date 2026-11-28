@@ -37,7 +37,11 @@ FORMAT = {"REELS": ["#englishreels", "#learnenglishwithreels", "#englishlesson",
 LOCAL = ["#անգլերեն", "#անգլերենիդասեր", "#անգլերենսովորել", "#yerevan", "#armenia", "#englishinarmenia", "#հայաստան"]
 
 
+WORDS_TAGS = ["#englishwords", "#learnenglish", "#englishvocabulary", "#անգլերեն", "#անգլերենիդասեր"]
+
+
 def tags(item):
+    if item.get("kind") == "words": return list(WORDS_TAGS)   # one steady set, so the series is easy to find
     h = int(hashlib.sha1(item.get("id", "").encode()).hexdigest(), 16)
     pick = lambda pool, k, skip=(): [t for t in (pool[(h // (7 ** n)) % len(pool)] for n in range(len(pool) * 3)) if t not in skip][:k]
     topic = TOPICS[KIND.get(item.get("kind"), "words")]
@@ -53,7 +57,8 @@ HOOK = {"mistake": "Common English mistake: can you spot it?", "rule": "English 
         "phrasal": "Phrasal verbs you will use every day: {t}", "dialogue": "Everyday English conversation: {t}", "reading": "Read and listen in English: {t}",
         "storyvideo": "Learn English with a short story: {t}", "story": "Learn English with a short story: {t}", "picstory": "A picture story in easy English: {t}",
         "feelstory": "A short story in easy English: {t}", "classic": "Classic books in easy English: {t}", "opposites": "English opposites in one picture: {t}",
-        "countries": "Learn English and travel: {t}", "motion": "A beautiful story in easy English: {t}"}
+        "countries": "Learn English and travel: {t}", "motion": "A beautiful story in easy English: {t}",
+        "words": "12 English words: {t}"}
 ARM = re.compile(r"[Ա-և]")
 HOOK_START = tuple(h.split("{t}")[0].split(":")[0] for h in HOOK.values())
 
