@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: "50 7,10,13,16,19 * * *"   # 11:50 … 23:50 Yerevan
   workflow_dispatch:
+    inputs:
+      test_alert:
+        description: "Only send a test message to Telegram (to check that alerts arrive)"
+        type: boolean
+        default: false
 permissions:
   contents: read
   issues: write
@@ -19,13 +24,23 @@ jobs:
         id: w
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           GH_TOKEN: ${{ github.token }}
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
-        run: python publish/watchdog.py || echo "late=1" >> "$GITHUB_OUTPUT"
+          TEST_ALERT: ${{ inputs.test_alert }}
+        run: |
+          # Problems must not fail the scheduled run (the issue below is the alert), but they must be visible.
+          if python publish/watchdog.py; then
+            echo "Watchdog: all clear."
+          else
+            code=$?
+            echo "::warning title=Watchdog::Something needs attention (exit $code), see the log above and watchdog.md"
+            echo "late=1" >> "$GITHUB_OUTPUT"
+          fi
       - name: Open an issue (GitHub e-mails the owner)
-        if: steps.w.outputs.late == '1'
+        if: steps.w.outputs.late == '1' && hashFiles('watchdog.md') != ''
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
