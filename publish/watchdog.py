@@ -32,7 +32,7 @@ def youtube_missing(now=None, items=None):
     if not os.environ.get("YT_REFRESH_TOKEN", "").strip(): return []   # YouTube not connected: nothing to report
     now = now or dt.datetime.now(dt.timezone.utc); out = []
     for i in items if items is not None else queue_items():
-        if i.get("kind") != "reading" or i.get("format") != "REELS" or not i.get("published_at") or i.get("youtube_id"): continue
+        if i.get("kind") not in ("reading", "words") or i.get("format") != "REELS" or not i.get("published_at") or i.get("youtube_id"): continue
         try: at = dt.datetime.fromisoformat(i["published_at"])
         except ValueError: continue
         if at.tzinfo is None: at = at.replace(tzinfo=ZoneInfo("Asia/Yerevan"))
@@ -137,15 +137,24 @@ def token_warning(days=10):
     return "\n".join(out)
 
 
-def runway(min_days=4):
-    """Warn early when the plan is about to run dry, so the page never goes quiet."""
+def runway(min_days=6):
+    """Warn early when any series is about to run dry, so the page never goes quiet (checked per series, not overall)."""
     today = dt.datetime.now(ZoneInfo("Asia/Yerevan")).date()
-    ready = sorted({i["date"] for i in json.loads((ROOT / "queue.json").read_text(encoding="utf-8"))["items"]
-                    if i.get("review_status") == "staged" and not i.get("published_at") and i.get("format") != "STORIES" and i["date"] >= today.isoformat()})
-    left = (dt.date.fromisoformat(ready[-1]) - today).days if ready else -1
-    if left < min_days:
-        return f"Պատրաստ գրառումները բավական են միայն **{max(left, 0)} օր**ի համար (մինչև {ready[-1] if ready else '—'})։ Ժամանակն է նոր նյութ պատրաստելու։"
-    return ""
+    def series(i):
+        cid = str(i.get("content_id", ""))
+        if i.get("kind") == "reading": return "Միլա և Լեո" if cid.startswith("mila") else "Story time" if cid.startswith("st-") else "Ընթերցանություն (Անի)"
+        return {"words": "Բառերի ռիլեր"}.get(i.get("kind"))
+    last = {}
+    for i in json.loads((ROOT / "queue.json").read_text(encoding="utf-8"))["items"]:
+        name = series(i)
+        if not name or i.get("format") == "STORIES" or i.get("published_at"): continue
+        if i.get("review_status") == "staged" and i["date"] >= today.isoformat(): last[name] = max(last.get(name, ""), i["date"])
+        else: last.setdefault(name, "")
+    out = []
+    for name, d in sorted(last.items()):
+        left = (dt.date.fromisoformat(d) - today).days if d else -1
+        if left < min_days: out.append(f"«{name}»՝ պատրաստ է միայն **{max(left, 0)} օր**ի համար (մինչև {d or '—'})։")
+    return ("Ժամանակն է նոր նյութ պատրաստելու.\n" + "\n".join(out)) if out else ""
 
 
 def main():

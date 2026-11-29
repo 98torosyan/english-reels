@@ -47,7 +47,7 @@ def render(item, media):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--media-repo", required=True); ap.add_argument("--days", type=int, default=3)
     ap.add_argument("--only", nargs="*", help="render these item ids whatever their date"); a = ap.parse_args()
-    media = Path(a.media_repo).resolve(); today = dt.date.today()
+    media = Path(a.media_repo).resolve(); today = dt.datetime.now(__import__("zoneinfo").ZoneInfo("Asia/Yerevan")).date()   # the plan is in Yerevan time
     items = json.loads((ROOT / "queue.json").read_text(encoding="utf-8"))["items"]; failed = []
     for it in items:
         if not it.get("render") or it.get("review_status") not in ("staged", "draft"): continue

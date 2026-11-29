@@ -80,7 +80,10 @@ def main() -> int:
         except publish.PublishError as error:
             print(f"Publishing failed for {item['id']}: {error}"); code = 1
             # Safety 3: at most 3 attempts per post, then it waits for a person (the watchdog e-mails the owner).
-            item["attempts"] = item.get("attempts", 0) + 1; item["last_error"] = str(error)[:300]
+            # a short outage (rate limit, expired session, server error) is not the post's fault: retry it next run
+            # without using up an attempt; the 6-hour lateness limit still stops endless retries
+            transient = any(s in str(error) for s in ("code 4)", "code 17)", "code 32)", "code 190)", "code 2)", "HTTP 429", "HTTP 500", "HTTP 502", "HTTP 503"))
+            item["attempts"] = item.get("attempts", 0) + (0 if transient else 1); item["last_error"] = str(error)[:300]
             if publish.LAST_CONTAINER_ID: item["container_id"] = publish.LAST_CONTAINER_ID
             if item["attempts"] >= 3: item["review_status"] = "failed"
             if not dry: QUEUE.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

@@ -12,6 +12,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 10   # a stuck run must never hold the publishing queue for hours
     steps:
       - uses: actions/checkout@v4
       - name: Find late posts, YouTube gaps, missing media, failed runs; check the token

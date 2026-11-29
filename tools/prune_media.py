@@ -10,13 +10,13 @@ ROOT = Path(__file__).resolve().parents[1]
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--media-repo", required=True); ap.add_argument("--days", type=int, default=3)
     ap.add_argument("--dry-run", action="store_true"); a = ap.parse_args()
-    media = Path(a.media_repo).resolve(); today = dt.date.today()
+    media = Path(a.media_repo).resolve(); today = dt.datetime.now(__import__("zoneinfo").ZoneInfo("Asia/Yerevan")).date()   # the plan is in Yerevan time
     items = json.loads((ROOT / "queue.json").read_text(encoding="utf-8"))["items"]
     freed = 0
     for i in items:
         if i.get("review_status") != "published": continue
         if (today - dt.date.fromisoformat(i["date"])).days <= a.days: continue
-        if i.get("kind") == "reading" and i.get("format") == "REELS" and not i.get("youtube_id"): continue  # still needed for YouTube
+        if i.get("kind") in ("reading", "words") and i.get("format") == "REELS" and not i.get("youtube_id"): continue  # still needed for YouTube
         d = media / i["id"]
         if not d.is_dir(): continue
         size = sum(f.stat().st_size for f in d.rglob("*") if f.is_file()); freed += size
