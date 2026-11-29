@@ -6009,6 +6009,31 @@
       }
     },
     {
+      "id": "2026-12-08-story-birdfeeder",
+      "date": "2026-12-08",
+      "time": "11:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "birdfeeder",
+      "title": "The bird feeder story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/birdfeeder/1.jpg",
+          "title": "The bird feeder",
+          "author": "DAILY READING",
+          "hook": "It is very cold, and\nthe birds are hungry.",
+          "music": "music/calm-study.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-08-story-birdfeeder/story.mp4"
+      }
+    },
+    {
       "id": "2026-12-08-reading-mila-nightsky",
       "date": "2026-12-08",
       "time": "20:30",
@@ -6028,6 +6053,31 @@
       "media": {
         "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-08-reading-mila-nightsky/reading-mila-nightsky.mp4",
         "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-08-reading-mila-nightsky/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-08-story-mila-nightsky",
+      "date": "2026-12-08",
+      "time": "21:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "mila-nightsky",
+      "title": "The night sky story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/mila-nightsky/1.jpg",
+          "title": "The night sky",
+          "author": "DAILY READING",
+          "hook": "After dinner, Dad takes a\ntelescope to the balcony.",
+          "music": "music/calm-study.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-08-story-mila-nightsky/story.mp4"
       }
     },
     {
@@ -6146,6 +6196,31 @@
       }
     },
     {
+      "id": "2026-12-09-story-mila-snowcastle",
+      "date": "2026-12-09",
+      "time": "21:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "mila-snowcastle",
+      "title": "The snow castle story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/mila-snowcastle/1.jpg",
+          "title": "The snow castle",
+          "author": "DAILY READING",
+          "hook": "The family goes\nto the mountains.",
+          "music": "music/calm-study.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-09-story-mila-snowcastle/story.mp4"
+      }
+    },
+    {
       "id": "2026-12-10-reading-toyshop",
       "date": "2026-12-10",
       "time": "10:30",
@@ -6165,6 +6240,31 @@
       "media": {
         "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-10-reading-toyshop/reading-toyshop.mp4",
         "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-10-reading-toyshop/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-10-story-toyshop",
+      "date": "2026-12-10",
+      "time": "11:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "toyshop",
+      "title": "The toy shop window story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/toyshop/1.jpg",
+          "title": "The toy shop window",
+          "author": "DAILY READING",
+          "hook": "In the city centre, there\nis a little toy shop.",
+          "music": "music/calm-study.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-10-story-toyshop/story.mp4"
       }
     },
     {
@@ -6190,6 +6290,31 @@
       }
     },
     {
+      "id": "2026-12-10-story-mila-bakery",
+      "date": "2026-12-10",
+      "time": "21:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "mila-bakery",
+      "title": "At the bakery story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/mila-bakery/1.jpg",
+          "title": "At the bakery",
+          "author": "DAILY READING",
+          "hook": "On Saturday morning, Mila\nand Leo go to the bakery.",
+          "music": "music/calm-study.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-10-story-mila-bakery/story.mp4"
+      }
+    },
+    {
       "id": "2026-12-11-reading-snowday",
       "date": "2026-12-11",
       "time": "10:30",
@@ -6209,6 +6334,31 @@
       "media": {
         "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-reading-snowday/reading-snowday.mp4",
         "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-reading-snowday/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-11-story-snowday",
+      "date": "2026-12-11",
+      "time": "11:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "snowday",
+      "title": "Snow day story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/snowday/1.jpg",
+          "title": "Snow day",
+          "author": "DAILY READING",
+          "hook": "In the morning, Ani\nlooks out of the window.",
+          "music": "music/calm-study.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-story-snowday/story.mp4"
       }
     },
     {
@@ -6280,6 +6430,31 @@
       }
     },
     {
+      "id": "2026-12-11-story-mila-kitten",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "mila-kitten",
+      "title": "Toffee comes home story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/mila-kitten/1.jpg",
+          "title": "Toffee comes home",
+          "author": "DAILY READING",
+          "hook": "One cold morning, Mila and Leo\nfind a little ginger kitten in...",
+          "music": "music/calm-study.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-story-mila-kitten/story.mp4"
+      }
+    },
+    {
       "id": "2026-12-12-reading-dolma",
       "date": "2026-12-12",
       "time": "10:30",
@@ -6299,6 +6474,31 @@
       "media": {
         "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-12-reading-dolma/reading-dolma.mp4",
         "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-12-reading-dolma/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-12-story-dolma",
+      "date": "2026-12-12",
+      "time": "11:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "dolma",
+      "title": "Dolma with Grandma story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/dolma/1.jpg",
+          "title": "Dolma with Grandma",
+          "author": "DAILY READING",
+          "hook": "On Sunday, Ani\nvisits Grandma.",
+          "music": "music/calm-study.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-12-story-dolma/story.mp4"
       }
     },
     {
@@ -6324,6 +6524,31 @@
       }
     },
     {
+      "id": "2026-12-12-story-mila-giftgrandpa",
+      "date": "2026-12-12",
+      "time": "21:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "mila-giftgrandpa",
+      "title": "A gift for Grandpa story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/mila-giftgrandpa/1.jpg",
+          "title": "A gift for Grandpa",
+          "author": "DAILY READING",
+          "hook": "It is Grandpa's\nbirthday.",
+          "music": "music/calm-study.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-12-story-mila-giftgrandpa/story.mp4"
+      }
+    },
+    {
       "id": "2026-12-13-reading-ani-snowangel",
       "date": "2026-12-13",
       "time": "10:30",
@@ -6343,6 +6568,31 @@
       "media": {
         "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-13-reading-ani-snowangel/reading-ani-snowangel.mp4",
         "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-13-reading-ani-snowangel/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-13-story-ani-snowangel",
+      "date": "2026-12-13",
+      "time": "11:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "ani-snowangel",
+      "title": "The big snow angel story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/ani-snowangel/1.jpg",
+          "title": "The big snow angel",
+          "author": "DAILY READING",
+          "hook": "Ani and Dad go to\nthe snowy park.",
+          "music": "music/calm-study.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-13-story-ani-snowangel/story.mp4"
       }
     },
     {
@@ -6503,6 +6753,31 @@
       "media": {
         "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-20-reading-frostletter/reading-frostletter.mp4",
         "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-20-reading-frostletter/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-20-story-frostletter",
+      "date": "2026-12-20",
+      "time": "11:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "frostletter",
+      "title": "A letter to Grandpa Frost story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/frostletter/1.jpg",
+          "title": "A letter to Grandpa Frost",
+          "author": "DAILY READING",
+          "hook": "Ani sits at her desk\nwith a pencil and paper.",
+          "music": "music/calm-study.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-20-story-frostletter/story.mp4"
       }
     },
     {
@@ -6805,6 +7080,31 @@
       }
     },
     {
+      "id": "2026-12-30-story-mila-market",
+      "date": "2026-12-30",
+      "time": "21:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "mila-market",
+      "title": "New Year at home story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/mila-market/1.jpg",
+          "title": "New Year at home",
+          "author": "DAILY READING",
+          "hook": "It is the last\nday of the year.",
+          "music": "music/calm-study.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-story-mila-market/story.mp4"
+      }
+    },
+    {
       "id": "2026-12-31-reading-nye",
       "date": "2026-12-31",
       "time": "10:30",
@@ -6824,6 +7124,31 @@
       "media": {
         "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-31-reading-nye/reading-nye.mp4",
         "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-31-reading-nye/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-31-story-nye",
+      "date": "2026-12-31",
+      "time": "11:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "nye",
+      "title": "New Year's Eve story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/nye/1.jpg",
+          "title": "New Year's Eve",
+          "author": "DAILY READING",
+          "hook": "It is New Year's Eve. Ani and\nMum make gingerbread cookies.",
+          "music": "music/calm-study.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-31-story-nye/story.mp4"
       }
     },
     {
