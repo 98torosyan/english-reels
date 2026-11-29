@@ -253,3 +253,10 @@ Open:
 - publish/plan_words.py: Wed and Sat 13:00 from 2026-12-02 to 2027-02-03 (19 reels), Story card 13:30.
 - render_ahead.py kind "words"; crosspost uploads word reels to YouTube (words_meta); caption hashtags fixed set.
 - Open: pictures for transport and bedroom (then `python publish/plan_words.py --start <date>`); the teacher checks Armenian words.
+
+## 2026-11-29 — audit and safety
+- Word reels: Mon/Wed/Fri 18:30 (first 29.11 14:00, on IG + YouTube); captions keyword-first, rotating learner hashtags, fixed #անգլերեն.
+- CI: timeouts on all jobs; transient IG errors do not use attempts; per-series runway warning (6 days); words Shorts watched for YouTube.
+- Media repo: unused folders pruned; weekly clean-up (Sat 03:40 Yerevan) replaces history with one commit; ticker logs refused wake-ups.
+- New GPT chats: docs/ani-gpt-chat-2.txt, mila-gpt-chat-2.txt, storytime-gpt-chat.txt (+ storytime-new-texts.md for new texts).
+- Open: content ends ~Dec 9 per series; check PUBLISH_TOKEN expiry; consider re-minting YouTube refresh token; main repo ~3.7 GB.
