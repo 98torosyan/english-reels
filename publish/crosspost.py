@@ -3,7 +3,7 @@
 Each target is used only when its secrets are set, and a failure never blocks Instagram:
   YouTube:  YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN   (YouTube Data API v3, OAuth)
   Facebook: FB_PAGE_ID, FB_PAGE_TOKEN                         (Graph API, page video by URL)"""
-import json, os, urllib.parse, urllib.request
+import json, os, re, urllib.parse, urllib.request
 from pathlib import Path
 
 GRAPH = f"https://graph.facebook.com/{os.environ.get('META_GRAPH_API_VERSION', 'v27.0')}"
@@ -38,6 +38,9 @@ def _question(caption: str) -> str:
     return next((l.strip() for l in caption.split("\n") if l.startswith("Question:")), "")
 
 
+ARM_RE = re.compile(r"[Ա-և]")
+
+
 def _word_set(item: dict) -> dict:
     sid = (item.get("render") or {}).get("words") or item.get("content_id")
     try:
@@ -58,7 +61,7 @@ def words_meta(item: dict) -> dict:
     lines = [f"{en} {ipa} — {arm}" for en, ipa, arm, *_ in w.get("words", [])]
     parts = [f"Learn 12 English words about {name.lower()} — each word with a picture, clear British pronunciation (said twice), the IPA and the Armenian translation.",
              "🎧 Listen and repeat every word out loud.", "", f"📝 Words · {hy}".rstrip(" ·"), *lines]
-    q = _question(item.get("caption", ""))
+    q = next((l.replace("🇬🇧", "").strip() for l in item.get("caption", "").split("\n") if l.rstrip().endswith("🇬🇧") and "?" in l and not ARM_RE.search(l)), "")
     if q: parts += ["", "💬 " + q]
     parts += ["", f"New English words every week. Subscribe 🔔 {CHANNEL}?sub_confirmation=1", f"📚 All lessons with audio: {LESSONS}",
               f"📷 Instagram: {INSTAGRAM}", "✉️ Private and group English lessons in Yerevan: englishreadingroom.am@gmail.com",

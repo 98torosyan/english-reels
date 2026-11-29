@@ -67,9 +67,14 @@
         ],
         [
           "raincoat",
-          "/ˈreɪŋkəʊt/",
+          "/ˈreɪnkəʊt/",
           "անձրևի վերարկու"
         ]
+      ],
+      "emoji": "🧣",
+      "tags": [
+        "#clothesinenglish",
+        "#wintervocabulary"
       ]
     },
     {
@@ -154,7 +159,13 @@
         "two slices of golden toast",
         "a glass of orange juice",
         "a small bowl of white yoghurt with a spoon"
-      ]
+      ],
+      "emoji": "🍳",
+      "tags": [
+        "#breakfastvocabulary",
+        "#foodvocabulary"
+      ],
+      "seo": "Breakfast"
     },
     {
       "id": "kitchen",
@@ -238,7 +249,14 @@
         "a white teapot with flowers",
         "a small cream fridge",
         "a kitchen oven with a glass door"
-      ]
+      ],
+      "emoji": "🍽️",
+      "tags": [
+        "#kitchenvocabulary",
+        "#kitchenwords",
+        "#homevocabulary"
+      ],
+      "seo": "Kitchen"
     },
     {
       "id": "fruit",
@@ -322,6 +340,12 @@
         "a red strawberry",
         "a red pomegranate, one half open with bright seeds",
         "a slice of watermelon"
+      ],
+      "emoji": "🍎",
+      "tags": [
+        "#fruitvocabulary",
+        "#fruitsinenglish",
+        "#fruitnames"
       ]
     },
     {
@@ -406,6 +430,12 @@
         "a small bowl of wrapped sweets",
         "colourful fireworks in a dark sky",
         "a small happy snowman with a carrot nose"
+      ],
+      "emoji": "🎄",
+      "tags": [
+        "#newyearvocabulary",
+        "#christmasvocabulary",
+        "#newyearwords"
       ]
     },
     {
@@ -490,7 +520,14 @@
         "a glue stick",
         "a box of colourful crayons",
         "a zip pencil case with stars"
-      ]
+      ],
+      "emoji": "🎒",
+      "tags": [
+        "#schoolsupplies",
+        "#schoolvocabulary",
+        "#classroomenglish"
+      ],
+      "seo": "School"
     },
     {
       "id": "farm-animals",
@@ -574,6 +611,12 @@
         "a brown rabbit",
         "a friendly farm dog",
         "a ginger cat sitting"
+      ],
+      "emoji": "🐄",
+      "tags": [
+        "#farmanimals",
+        "#animalsinenglish",
+        "#animalnames"
       ]
     },
     {
@@ -658,6 +701,12 @@
         "green beans",
         "a yellow corn cob",
         "an orange pumpkin"
+      ],
+      "emoji": "🥕",
+      "tags": [
+        "#vegetablesinenglish",
+        "#vegetablevocabulary",
+        "#foodvocabulary"
       ]
     },
     {
@@ -742,6 +791,12 @@
         "a toy drum with sticks",
         "a green yo-yo",
         "a skipping rope with wooden handles"
+      ],
+      "emoji": "🧸",
+      "tags": [
+        "#toysvocabulary",
+        "#toysinenglish",
+        "#kidsvocabulary"
       ]
     },
     {
@@ -826,6 +881,12 @@
         "a red helicopter",
         "a kick scooter",
         "a green tram"
+      ],
+      "emoji": "🚌",
+      "tags": [
+        "#transportvocabulary",
+        "#vehicles",
+        "#transportation"
       ]
     },
     {
@@ -910,7 +971,14 @@
         "a small patterned rug",
         "blue curtains",
         "a shelf with books"
-      ]
+      ],
+      "emoji": "🛏️",
+      "tags": [
+        "#bedroomvocabulary",
+        "#housevocabulary",
+        "#homevocabulary"
+      ],
+      "seo": "Bedroom"
     },
     {
       "id": "weather",
@@ -994,6 +1062,12 @@
         "a rain puddle with ripples",
         "a crescent moon with two small stars",
         "an old wall thermometer"
+      ],
+      "emoji": "🌦️",
+      "tags": [
+        "#weathervocabulary",
+        "#weatherinenglish",
+        "#weatherwords"
       ]
     },
     {
@@ -1078,7 +1152,14 @@
         "a butterfly",
         "a snail",
         "a bird's nest with three blue eggs"
-      ]
+      ],
+      "emoji": "🌷",
+      "tags": [
+        "#gardenvocabulary",
+        "#gardenwords",
+        "#naturevocabulary"
+      ],
+      "seo": "Garden"
     },
     {
       "id": "pets",
@@ -1162,6 +1243,12 @@
         "a red dog lead",
         "an empty bird cage",
         "a dog bone toy"
+      ],
+      "emoji": "🐶",
+      "tags": [
+        "#petsvocabulary",
+        "#petsinenglish",
+        "#animalsinenglish"
       ]
     },
     {
@@ -1246,6 +1333,12 @@
         "a deer",
         "an owl",
         "a friendly green snake"
+      ],
+      "emoji": "🦁",
+      "tags": [
+        "#wildanimals",
+        "#animalsinenglish",
+        "#animalnames"
       ]
     },
     {
@@ -1330,7 +1423,14 @@
         "an orange starfish",
         "a small sailing boat",
         "an ice cream cone"
-      ]
+      ],
+      "emoji": "🏖️",
+      "tags": [
+        "#beachvocabulary",
+        "#summervocabulary",
+        "#seasidewords"
+      ],
+      "seo": "Seaside"
     },
     {
       "id": "music",
@@ -1414,6 +1514,12 @@
         "a colourful xylophone",
         "a microphone",
         "headphones"
+      ],
+      "emoji": "🎵",
+      "tags": [
+        "#musicalinstruments",
+        "#musicvocabulary",
+        "#instrumentsinenglish"
       ]
     },
     {
@@ -1498,7 +1604,14 @@
         "a football goal net",
         "a silver whistle",
         "a wooden sledge"
-      ]
+      ],
+      "emoji": "⚽",
+      "tags": [
+        "#sportsvocabulary",
+        "#sportsinenglish",
+        "#sportwords"
+      ],
+      "seo": "Sports"
     },
     {
       "id": "bathroom",
@@ -1582,7 +1695,14 @@
         "a shower head with water",
         "a sink with a tap",
         "a bathroom mirror"
-      ]
+      ],
+      "emoji": "🛁",
+      "tags": [
+        "#bathroomvocabulary",
+        "#housevocabulary",
+        "#dailyroutine"
+      ],
+      "seo": "Bathroom"
     },
     {
       "id": "summer-clothes",
@@ -1666,6 +1786,11 @@
         "a shirt",
         "a pair of light trousers",
         "a backpack"
+      ],
+      "emoji": "👕",
+      "tags": [
+        "#clothesinenglish",
+        "#clothesvocabulary"
       ]
     },
     {
@@ -1750,7 +1875,14 @@
         "Armenian gata, a round sweet pastry",
         "a slice of honey layer cake",
         "a bowl of ice cream"
-      ]
+      ],
+      "emoji": "🍰",
+      "tags": [
+        "#sweetsvocabulary",
+        "#dessertsinenglish",
+        "#foodvocabulary"
+      ],
+      "seo": "Sweets"
     }
   ]
 }
