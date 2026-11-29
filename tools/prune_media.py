@@ -22,6 +22,18 @@ def main():
         size = sum(f.stat().st_size for f in d.rglob("*") if f.is_file()); freed += size
         print("remove", i["id"], f"{size / 1e6:.0f} MB")
         if not a.dry_run: shutil.rmtree(d)
+    # folders that no plan item uses any more (a post taken off the plan), dated more than --days days ago
+    import re
+    used = {i["id"] for i in items} | set(re.findall(r"english-reels-media/([^/\"]+)/", json.dumps(items)))
+    back = ROOT / "publish" / "YOUTUBE_BACKFILL"
+    if back.exists(): used |= {l.strip() for l in back.read_text().splitlines() if l.strip()}
+    for d in sorted(media.iterdir()):
+        m = re.match(r"(\d{4}-\d\d-\d\d)-", d.name)
+        if not d.is_dir() or not m or d.name in used: continue
+        if (today - dt.date.fromisoformat(m.group(1))).days <= a.days: continue
+        size = sum(f.stat().st_size for f in d.rglob("*") if f.is_file()); freed += size
+        print("remove unused", d.name, f"{size / 1e6:.0f} MB")
+        if not a.dry_run: shutil.rmtree(d)
     print(f"freed {freed / 1e6:.0f} MB")
 
 
