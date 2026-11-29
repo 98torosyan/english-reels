@@ -47,7 +47,7 @@ def need(path, key, fields):
             if not s.get(k): bad(f"data: {path} '{s.get('id')}' has no {k}")
 need("reels/data/reading.json", "stories", ["id", "title", "title_hy", "level", "voice", "en", "hy"])
 PAGE_VOICES = {"chatterbox:sonia", "en-GB-SoniaNeural", "en-GB-LibbyNeural", "en-GB-RyanNeural"}
-_q = {i.get("content_id") for i in json.loads((ROOT / "queue.json").read_text(encoding="utf-8"))["items"] if i.get("review_status") in ("staged", "draft")}
+_q = {i.get("content_id") for i in json.loads((ROOT / "queue.json").read_text(encoding="utf-8"))["items"] if i.get("review_status") in ("staged", "draft") and i.get("kind") == "reading"}
 for s in json.loads((ROOT / "reels/data/reading.json").read_text(encoding="utf-8"))["stories"]:
     if s["id"] in _q and s.get("voice") not in PAGE_VOICES: bad(f"data: reading '{s['id']}' uses voice {s.get('voice')}, not one of the page's voices")
 
