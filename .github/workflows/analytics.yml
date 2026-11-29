@@ -16,6 +16,7 @@ concurrency:
 jobs:
   insights:
     runs-on: ubuntu-latest
+    timeout-minutes: 20   # a stuck run must never hold the publishing queue for hours
     env:
       IG_TOKEN: ${{ secrets.IG_TOKEN }}
       IG_USER_ID: ${{ secrets.IG_USER_ID }}

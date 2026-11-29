@@ -6,6 +6,7 @@ on:
 jobs:
   english:
     runs-on: ubuntu-latest
+    timeout-minutes: 20   # a stuck run must never hold the publishing queue for hours
     services:
       languagetool:
         image: erikvl87/languagetool:latest
