@@ -12,6 +12,10 @@ YT_SINCE = dt.datetime(2026, 11, 26, 11, 0, tzinfo=ZoneInfo("Asia/Yerevan"))   #
 YT_GRACE = dt.timedelta(hours=2)
 REPO, MEDIA_REPO, MEDIA_BRANCH = "98torosyan/english-reels", "98torosyan/english-reels-media", "media"
 WATCHED = ("Render ahead", "Publish due post", "YouTube backfill")
+GRAPH_VERSION = os.environ.get("META_GRAPH_API_VERSION", "v27.0")   # same default as publish.py
+AUTH_CODES = (190, 10, 200)   # Graph error codes for a dead token or a missing permission
+STALE_AFTER = dt.timedelta(minutes=75)
+STALE_WINDOW = (dt.time(10, 50), dt.time(23, 10))   # Yerevan hours when the ticker must wake the publisher
 
 
 def queue_items():
@@ -81,14 +85,33 @@ def failed_runs(now=None, hours=24):
     return out
 
 
+def stale_publisher(now=None):
+    """Warn when "Publish due post" has not run for a while during posting hours: the ticker stopped waking it."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    local = now.astimezone(ZoneInfo("Asia/Yerevan")).time()
+    if not STALE_WINDOW[0] <= local <= STALE_WINDOW[1]: return ""
+    try:
+        runs = _gh(f"repos/{REPO}/actions/workflows/publish.yml/runs?per_page=1").get("workflow_runs", [])
+        at = dt.datetime.fromisoformat(runs[0]["created_at"].replace("Z", "+00:00")) if runs else None
+    except Exception as e:
+        print("publisher check skipped:", type(e).__name__); return ""
+    if at and now - at <= STALE_AFTER:
+        print("publisher ok (last run", f"{at:%H:%M} UTC)"); return ""
+    since = f"{at.astimezone(ZoneInfo('Asia/Yerevan')):%Y-%m-%d %H:%M}-ից" if at else "երբեք"
+    return (f"**Publish due post**-ը չի գործարկվել {since}՝ հրապարակողին ոչ ոք չի արթնացնում։ "
+            "Ստուգե՛ք english-reels-media-ի ticker-ը և PUBLISH_TOKEN-ը։")
+
+
 def telegram(text):
+    """Send `text` to the owner's Telegram; True when it was sent."""
     tok, chat = os.environ.get("TG_BOT_TOKEN", "").strip(), os.environ.get("TG_CHAT_ID", "").strip()
-    if not (tok and chat and text.strip()): return
+    if not (tok and chat and text.strip()): return False
     try:
         data = urllib.parse.urlencode({"chat_id": chat, "text": text[:4000], "disable_web_page_preview": "true"}).encode()
         urllib.request.urlopen(f"https://api.telegram.org/bot{tok}/sendMessage", data, timeout=30)
+        return True
     except Exception as e:
-        print("telegram failed:", type(e).__name__)
+        print("telegram failed:", type(e).__name__); return False
 
 
 def late(now=None):
@@ -103,12 +126,38 @@ def late(now=None):
     return out
 
 
+def _graph_error_code(err):
+    """The Graph API error code inside an HTTPError body (0 when it cannot be read)."""
+    try: return int(json.loads(err.read().decode()).get("error", {}).get("code", 0))
+    except Exception: return 0
+
+
+def publish_access_warning(tries=2):
+    """Ask for the publishing quota, the call publishing itself depends on: an auth error there means posts will fail."""
+    tok, uid = os.environ.get("IG_TOKEN", "").strip(), os.environ.get("IG_USER_ID", "").strip()
+    if not (tok and uid): return ""
+    url = f"https://graph.facebook.com/{GRAPH_VERSION}/{uid}/content_publishing_limit?fields=quota_usage,config"
+    for attempt in range(tries):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"Authorization": f"Bearer {tok}"}), timeout=30) as r:
+                d = (json.loads(r.read().decode()).get("data") or [{}])[0]
+            print("publishing access ok (quota used:", d.get("quota_usage", "?"), ")"); return ""
+        except urllib.error.HTTPError as h:
+            code = _graph_error_code(h)
+            if code in AUTH_CODES:
+                return f"Instagram token-ը **չունի հրապարակելու իրավունք** (Graph error {code})։ Հրապարակումները կձախողվեն, պետք է նոր token։"
+            print("publishing limit check failed: HTTP", h.code, "code", code); return ""
+        except Exception as e:   # network trouble: never alarm on it, just note it and try once more
+            print(f"publishing limit check: network error {type(e).__name__} (try {attempt + 1}/{tries})")
+    return ""
+
+
 def token_warning(days=10):
     """Warn well before the Instagram token (or its data access) expires, so posting never stops by surprise."""
     tok = os.environ.get("IG_TOKEN", "").strip()
     if not tok:
         return ""
-    ver = os.environ.get("META_GRAPH_API_VERSION", "v27.0")
+    ver = GRAPH_VERSION
     url = f"https://graph.facebook.com/{ver}/debug_token?" + urllib.parse.urlencode({"input_token": tok})
     try:
         req = urllib.request.Request(url, headers={"Authorization": f"Bearer {tok}"})
@@ -119,13 +168,15 @@ def token_warning(days=10):
         try:
             req = urllib.request.Request(f"https://graph.facebook.com/{ver}/me?fields=id", headers={"Authorization": f"Bearer {tok}"})
             with urllib.request.urlopen(req, timeout=30):
-                print("token ok (valid)"); return ""
+                print("token ok (valid)"); return publish_access_warning()
         except urllib.error.HTTPError as h:
             if h.code in (400, 401, 403):
                 return "Instagram token-ը **այլևս չի աշխատում**։ Հրապարակումները կանգնած են, պետք է նոր token։"
             return ""
         except Exception:
             return ""
+    access = publish_access_warning()
+    if access: return access
     if not d.get("is_valid", True):
         return "Instagram token-ը **անվավեր է**։ Հրապարակումները կանգնած են, պետք է նոր token։"
     now = dt.datetime.now(dt.timezone.utc).timestamp(); out = []
@@ -158,7 +209,11 @@ def runway(min_days=6):
 
 
 def main():
-    items = late(); warn = token_warning(); dry = runway()
+    if os.environ.get("TEST_ALERT", "").strip().lower() in ("1", "true", "yes"):
+        sent = telegram("English Reading Room · պահակ\n\nWatchdog test ✅ Ծանուցումները հասնում են։")
+        print("test alert sent to Telegram" if sent else "test alert NOT sent (TG_BOT_TOKEN / TG_CHAT_ID missing or Telegram failed)")
+        return 0
+    items = late(); warn = (token_warning() + "\n" + stale_publisher()).strip(); dry = runway()
     if dry and dt.datetime.now(ZoneInfo("Asia/Yerevan")).hour < 13: warn = (warn + "\n" + dry).strip()   # once a day is enough
     yt, media, runs = youtube_missing(), media_missing(), failed_runs()
     if not (items or warn or yt or media or runs):
