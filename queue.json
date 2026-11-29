@@ -4572,6 +4572,52 @@
       }
     },
     {
+      "id": "2026-12-02-words-winter-clothes",
+      "date": "2026-11-29",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "winter-clothes",
+      "title": "12 words: Winter clothes",
+      "caption": "Winter clothes · Ձմեռային հագուստ\n12 բառ նկարներով · British pronunciation\n\n1. hat /hæt/ — գլխարկ\n2. scarf /skɑːf/ — շարֆ\n3. gloves /ɡlʌvz/ — ձեռնոցներ\n4. mittens /ˈmɪtnz/ — թաթմաններ\n5. coat /kəʊt/ — վերարկու\n6. jacket /ˈdʒækɪt/ — բաճկոն\n7. jumper /ˈdʒʌmpə/ — սվիտեր\n8. boots /buːts/ — երկարաճիտ կոշիկներ\n9. socks /sɒks/ — գուլպաներ\n10. earmuffs /ˈɪəmʌfs/ — ականջի տաքացուցիչներ\n11. umbrella /ʌmˈbrelə/ — անձրևանոց\n12. raincoat /ˈreɪŋkəʊt/ — անձրևի վերարկու\n\nQuestion: Which word is new for you? Write it in the comments!\n\nԼսի՛ր, կրկնի՛ր յուրաքանչյուր բառը բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կրկնես, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishwords #learnenglish #englishvocabulary #անգլերեն #անգլերենիդասեր",
+      "review_status": "staged",
+      "render": {
+        "words": "winter-clothes",
+        "music": "new/snow-celesta.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-words-winter-clothes/words-winter-clothes.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-words-winter-clothes/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-02-story-winter-clothes",
+      "date": "2026-11-29",
+      "time": "14:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "winter-clothes",
+      "title": "Winter clothes story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/words/winter-clothes/01.jpg",
+          "title": "Winter clothes",
+          "author": "12 ENGLISH WORDS",
+          "hook": "Learn 12 new words: hat,\nscarf, gloves and more!",
+          "music": "music/new/snow-celesta.m4a"
+        }
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-story-winter-clothes/story.mp4"
+      }
+    },
+    {
       "id": "2026-11-29-reading-st-newpupil",
       "date": "2026-11-29",
       "time": "16:00",
@@ -4995,52 +5041,6 @@
       },
       "media": {
         "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-story-snowcat/story.mp4"
-      }
-    },
-    {
-      "id": "2026-12-02-words-winter-clothes",
-      "date": "2026-12-02",
-      "time": "13:00",
-      "timezone": "Asia/Yerevan",
-      "type": "REEL",
-      "format": "REELS",
-      "kind": "words",
-      "content_id": "winter-clothes",
-      "title": "12 words: Winter clothes",
-      "caption": "Winter clothes · Ձմեռային հագուստ\n12 բառ նկարներով · British pronunciation\n\n1. hat /hæt/ — գլխարկ\n2. scarf /skɑːf/ — շարֆ\n3. gloves /ɡlʌvz/ — ձեռնոցներ\n4. mittens /ˈmɪtnz/ — թաթմաններ\n5. coat /kəʊt/ — վերարկու\n6. jacket /ˈdʒækɪt/ — բաճկոն\n7. jumper /ˈdʒʌmpə/ — սվիտեր\n8. boots /buːts/ — երկարաճիտ կոշիկներ\n9. socks /sɒks/ — գուլպաներ\n10. earmuffs /ˈɪəmʌfs/ — ականջի տաքացուցիչներ\n11. umbrella /ʌmˈbrelə/ — անձրևանոց\n12. raincoat /ˈreɪŋkəʊt/ — անձրևի վերարկու\n\nQuestion: Which word is new for you? Write it in the comments!\n\nԼսի՛ր, կրկնի՛ր յուրաքանչյուր բառը բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կրկնես, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishwords #learnenglish #englishvocabulary #անգլերեն #անգլերենիդասեր",
-      "review_status": "staged",
-      "render": {
-        "words": "winter-clothes",
-        "music": "new/snow-celesta.m4a"
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-words-winter-clothes/words-winter-clothes.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-words-winter-clothes/cover.jpg"
-      }
-    },
-    {
-      "id": "2026-12-02-story-winter-clothes",
-      "date": "2026-12-02",
-      "time": "13:30",
-      "timezone": "Asia/Yerevan",
-      "type": "STORY",
-      "format": "STORIES",
-      "kind": "story-video",
-      "content_id": "winter-clothes",
-      "title": "Winter clothes story",
-      "caption": "",
-      "review_status": "staged",
-      "render": {
-        "story_card": {
-          "picture": "assets/words/winter-clothes/01.jpg",
-          "title": "Winter clothes",
-          "author": "12 ENGLISH WORDS",
-          "hook": "Learn 12 new words: hat,\nscarf, gloves and more!",
-          "music": "music/new/snow-celesta.m4a"
-        }
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-story-winter-clothes/story.mp4"
       }
     },
     {
