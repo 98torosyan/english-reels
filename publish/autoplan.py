@@ -1,7 +1,7 @@
 """Keeps the page running on its own: every night it puts ready, not yet planned posts into the free days.
 - A reading is ready when its pictures and voice are in assets/reading/<id>/ (1.jpg, p.json, p.mp3); it goes to the
   day with the fewest readings (gaps first), at a free slot of READING_SLOTS.
-- A word set is ready when plan_words.ready() says so; one set at 18:30, never two days in a row.
+- A word set is ready when plan_words.ready() says so; one set a day at 18:30.
 - New Year content ("season": "newyear" in reels/data) is only planned up to NEWYEAR_LAST; after that it waits a year.
 - Days that still have no post at all get a Story of an earlier reading (a still picture, the "Read and listen" card),
   so the page never goes quiet.
@@ -69,8 +69,8 @@ def main():
         s = by_id.get(sid)
         if not s or ("words", sid) in planned or s.get("hold") or not plan_words.ready(s): continue
         for day in days:
-            ds = day.isoformat(); prev = (day - dt.timedelta(days=1)).isoformat(); nxt = (day + dt.timedelta(days=1)).isoformat()
-            if ds in words_days or prev in words_days or nxt in words_days or (ds, WORDS_AT) in taken or not newyear_ok(day, s): continue
+            ds = day.isoformat()
+            if ds in words_days or (ds, WORDS_AT) in taken or not newyear_ok(day, s): continue
             words_days.add(ds); taken.add((ds, WORDS_AT))
             runs.append(["python", "publish/plan_words.py", "--start", ds, "--days", "0,1,2,3,4,5,6", "--time", WORDS_AT, "--only", sid])
             break
