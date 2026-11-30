@@ -3833,6 +3833,81 @@
         "#clothes",
         "#englishvocabulary"
       ]
+    },
+    {
+      "id": "housework",
+      "title": "Housework",
+      "title_hy": "Տնային գործեր",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! Housework.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "laundry basket",
+          "/ˈlɔːndri ˌbɑːskɪt/",
+          "լվացքի զամբյուղ"
+        ],
+        [
+          "washing machine",
+          "/ˈwɒʃɪŋ məˌʃiːn/",
+          "լվացքի մեքենա"
+        ],
+        [
+          "detergent",
+          "/dɪˈtɜːdʒənt/",
+          "լվացքի հեղուկ"
+        ],
+        [
+          "iron",
+          "/ˈaɪən/",
+          "արդուկ"
+        ],
+        [
+          "vacuum cleaner",
+          "/ˈvækjuːm ˌkliːnə/",
+          "փոշեկուլ"
+        ],
+        [
+          "mop",
+          "/mɒp/",
+          "հատակի ջնջոց"
+        ],
+        [
+          "broom",
+          "/bruːm/",
+          "ավել"
+        ],
+        [
+          "dustpan",
+          "/ˈdʌstpæn/",
+          "աղբաքաշ"
+        ],
+        [
+          "spray bottle",
+          "/ˈspreɪ ˌbɒtl/",
+          "ցողացիր"
+        ],
+        [
+          "rubber gloves",
+          "/ˌrʌbə ˈɡlʌvz/",
+          "ռետինե ձեռնոցներ"
+        ],
+        [
+          "sponge",
+          "/spʌndʒ/",
+          "սպունգ"
+        ],
+        [
+          "kitchen roll",
+          "/ˌkɪtʃɪn ˈrəʊl/",
+          "թղթե սրբիչ"
+        ]
+      ],
+      "emoji": "🧹",
+      "tags": [
+        "#housework",
+        "#englishvocabulary"
+      ]
     }
   ]
 }
