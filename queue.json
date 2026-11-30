@@ -4814,13 +4814,12 @@
         "story_card": {
           "picture": "assets/reading/firstsnow/1.jpg",
           "title": "The first snow",
-          "author": "DAILY READING",
           "hook": "When Ani wakes up, the\nroom is very bright.",
-          "music": "music/new/snow-celesta.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-11-30-story-firstsnow/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-11-30-story-firstsnow/story.jpg"
       }
     },
     {
@@ -4861,13 +4860,12 @@
         "story_card": {
           "picture": "assets/reading/st-parrot/1.jpg",
           "title": "Grandma's clever parrot",
-          "author": "STORY TIME",
           "hook": "Grandma had a green\nparrot called Kiko.",
-          "music": "music/library-rain.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-11-30-story-st-parrot/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-11-30-story-st-parrot/story.jpg"
       }
     },
     {
@@ -4905,15 +4903,62 @@
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/words/breakfast/01.jpg",
           "title": "At breakfast",
-          "author": "12 ENGLISH WORDS",
-          "hook": "Learn 12 new words: bread,\nbutter, cheese and more!",
-          "music": "music/new/warm-guitar.m4a"
+          "words": [
+            [
+              "bread",
+              "assets/words/breakfast/01.jpg"
+            ],
+            [
+              "butter",
+              "assets/words/breakfast/02.jpg"
+            ],
+            [
+              "cheese",
+              "assets/words/breakfast/03.jpg"
+            ],
+            [
+              "egg",
+              "assets/words/breakfast/04.jpg"
+            ],
+            [
+              "milk",
+              "assets/words/breakfast/05.jpg"
+            ],
+            [
+              "tea",
+              "assets/words/breakfast/06.jpg"
+            ],
+            [
+              "honey",
+              "assets/words/breakfast/07.jpg"
+            ],
+            [
+              "jam",
+              "assets/words/breakfast/08.jpg"
+            ],
+            [
+              "porridge",
+              "assets/words/breakfast/09.jpg"
+            ],
+            [
+              "toast",
+              "assets/words/breakfast/10.jpg"
+            ],
+            [
+              "juice",
+              "assets/words/breakfast/11.jpg"
+            ],
+            [
+              "yoghurt",
+              "assets/words/breakfast/12.jpg"
+            ]
+          ],
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-11-30-story-breakfast/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-11-30-story-breakfast/story.jpg"
       }
     },
     {
@@ -4954,14 +4999,13 @@
         "story_card": {
           "picture": "assets/reading/mila-tooth/1.jpg",
           "title": "Leo's wobbly tooth",
-          "author": "DAILY READING",
-          "hook": "At breakfast, Leo touches\nhis front tooth.",
-          "music": "music/new/harp-dream.m4a"
+          "hook": "At breakfast, Leo\ntouches his front tooth.",
+          "style": "peach"
         }
       },
       "hashtags": [],
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-11-30-story-mila-tooth/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-11-30-story-mila-tooth/story.jpg"
       }
     },
     {
@@ -5002,13 +5046,12 @@
         "story_card": {
           "picture": "assets/reading/winterwalk/1.jpg",
           "title": "A winter walk",
-          "author": "DAILY READING",
           "hook": "It is a cold morning. Ani puts\non her red hat and warm boots.",
-          "music": "music/new/snow-celesta.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-01-story-winterwalk/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-01-story-winterwalk/story.jpg"
       }
     },
     {
@@ -5049,13 +5092,12 @@
         "story_card": {
           "picture": "assets/reading/st-pumpkin/1.jpg",
           "title": "The giant pumpkin",
-          "author": "STORY TIME",
           "hook": "In spring, Vahe planted a pumpkin\nseed in Grandpa's garden.",
-          "music": "music/soft-evening.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-01-story-st-pumpkin/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-01-story-st-pumpkin/story.jpg"
       }
     },
     {
@@ -5096,14 +5138,13 @@
         "story_card": {
           "picture": "assets/reading/mila-village/1.jpg",
           "title": "A day in the village",
-          "author": "DAILY READING",
-          "hook": "Today, Mila and Leo visit Grandpa\nin his village.",
-          "music": "music/new/nylon-garden.m4a"
+          "hook": "Today, Mila and Leo visit\nGrandpa in his village.",
+          "style": "peach"
         }
       },
       "hashtags": [],
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-01-story-mila-village/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-01-story-mila-village/story.jpg"
       }
     },
     {
@@ -5144,13 +5185,12 @@
         "story_card": {
           "picture": "assets/reading/snowcat/1.jpg",
           "title": "The snow cat",
-          "author": "DAILY READING",
           "hook": "It snows all night. In the\nmorning, Ani runs into the garden.",
-          "music": "music/calm-study.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-story-snowcat/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-story-snowcat/story.jpg"
       }
     },
     {
@@ -5191,13 +5231,12 @@
         "story_card": {
           "picture": "assets/reading/st-paintbrush/1.jpg",
           "title": "The bird on the page",
-          "author": "STORY TIME",
           "hook": "One evening, Lusine painted\na little blue bird in her...",
-          "music": "music/felt-piano.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-story-st-paintbrush/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-story-st-paintbrush/story.jpg"
       }
     },
     {
@@ -5235,15 +5274,62 @@
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/words/fruit/01.jpg",
           "title": "Fruit",
-          "author": "12 ENGLISH WORDS",
-          "hook": "Learn 12 new words: apple,\npear, banana and more!",
-          "music": "music/new/marimba-sunrise.m4a"
+          "words": [
+            [
+              "apple",
+              "assets/words/fruit/01.jpg"
+            ],
+            [
+              "pear",
+              "assets/words/fruit/02.jpg"
+            ],
+            [
+              "banana",
+              "assets/words/fruit/03.jpg"
+            ],
+            [
+              "orange",
+              "assets/words/fruit/04.jpg"
+            ],
+            [
+              "grapes",
+              "assets/words/fruit/05.jpg"
+            ],
+            [
+              "cherries",
+              "assets/words/fruit/06.jpg"
+            ],
+            [
+              "apricot",
+              "assets/words/fruit/07.jpg"
+            ],
+            [
+              "peach",
+              "assets/words/fruit/08.jpg"
+            ],
+            [
+              "lemon",
+              "assets/words/fruit/09.jpg"
+            ],
+            [
+              "strawberry",
+              "assets/words/fruit/10.jpg"
+            ],
+            [
+              "pomegranate",
+              "assets/words/fruit/11.jpg"
+            ],
+            [
+              "watermelon",
+              "assets/words/fruit/12.jpg"
+            ]
+          ],
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-story-fruit/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-story-fruit/story.jpg"
       }
     },
     {
@@ -5284,14 +5370,13 @@
         "story_card": {
           "picture": "assets/reading/mila-goldfish/1.jpg",
           "title": "The goldfish",
-          "author": "DAILY READING",
-          "hook": "Dad, Mila and Leo go\nto a pet shop.",
-          "music": "music/new/book-waltz.m4a"
+          "hook": "Dad, Mila and Leo\ngo to a pet shop.",
+          "style": "peach"
         }
       },
       "hashtags": [],
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-story-mila-goldfish/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-story-mila-goldfish/story.jpg"
       }
     },
     {
@@ -5332,13 +5417,12 @@
         "story_card": {
           "picture": "assets/reading/hiccups/1.jpg",
           "title": "Ani has hiccups",
-          "author": "DAILY READING",
           "hook": "At breakfast,\nAni has hiccups.",
-          "music": "music/lofi-notes.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-03-story-hiccups/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-03-story-hiccups/story.jpg"
       }
     },
     {
@@ -5379,13 +5463,12 @@
         "story_card": {
           "picture": "assets/reading/st-radio/1.jpg",
           "title": "Grandpa's old radio",
-          "author": "STORY TIME",
           "hook": "In the attic, Narek\nfound an old radio.",
-          "music": "music/quiet-page.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-03-story-st-radio/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-03-story-st-radio/story.jpg"
       }
     },
     {
@@ -5426,14 +5509,13 @@
         "story_card": {
           "picture": "assets/reading/mila-toffee/1.jpg",
           "title": "Where is Toffee?",
-          "author": "DAILY READING",
-          "hook": "It is dinner time for Toffee,\nbut where is she?",
-          "music": "music/new/evening-strings.m4a"
+          "hook": "It is dinner time for\nToffee, but where is she?",
+          "style": "peach"
         }
       },
       "hashtags": [],
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-03-story-mila-toffee/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-03-story-mila-toffee/story.jpg"
       }
     },
     {
@@ -5474,13 +5556,12 @@
         "story_card": {
           "picture": "assets/reading/pyjamaday/1.jpg",
           "title": "Pyjama day",
-          "author": "DAILY READING",
           "hook": "Today is pyjama day\nat Ani's school.",
-          "music": "music/warm-tea.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-04-story-pyjamaday/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-04-story-pyjamaday/story.jpg"
       }
     },
     {
@@ -5521,13 +5602,12 @@
         "story_card": {
           "picture": "assets/reading/st-pancakes/1.jpg",
           "title": "Pancakes for Mum",
-          "author": "STORY TIME",
           "hook": "It was Mum's birthday, and\nArsen wanted to make pancakes.",
-          "music": "music/coffee-lofi.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-04-story-st-pancakes/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-04-story-st-pancakes/story.jpg"
       }
     },
     {
@@ -5565,15 +5645,62 @@
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/words/kitchen/01.jpg",
           "title": "In the kitchen",
-          "author": "12 ENGLISH WORDS",
-          "hook": "Learn 12 new words: mug,\nplate, bowl and more!",
-          "music": "music/new/cafe-accordion.m4a"
+          "words": [
+            [
+              "mug",
+              "assets/words/kitchen/01.jpg"
+            ],
+            [
+              "plate",
+              "assets/words/kitchen/02.jpg"
+            ],
+            [
+              "bowl",
+              "assets/words/kitchen/03.jpg"
+            ],
+            [
+              "spoon",
+              "assets/words/kitchen/04.jpg"
+            ],
+            [
+              "fork",
+              "assets/words/kitchen/05.jpg"
+            ],
+            [
+              "knife",
+              "assets/words/kitchen/06.jpg"
+            ],
+            [
+              "glass",
+              "assets/words/kitchen/07.jpg"
+            ],
+            [
+              "pan",
+              "assets/words/kitchen/08.jpg"
+            ],
+            [
+              "kettle",
+              "assets/words/kitchen/09.jpg"
+            ],
+            [
+              "teapot",
+              "assets/words/kitchen/10.jpg"
+            ],
+            [
+              "fridge",
+              "assets/words/kitchen/11.jpg"
+            ],
+            [
+              "oven",
+              "assets/words/kitchen/12.jpg"
+            ]
+          ],
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-04-story-kitchen/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-04-story-kitchen/story.jpg"
       }
     },
     {
@@ -5614,13 +5741,12 @@
         "story_card": {
           "picture": "assets/reading/mila-gingerbread/1.jpg",
           "title": "The gingerbread house",
-          "author": "DAILY READING",
           "hook": "Mila, Leo and Mum make\na gingerbread house.",
-          "music": "music/calm-study.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-04-story-mila-gingerbread/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-04-story-mila-gingerbread/story.jpg"
       }
     },
     {
@@ -5661,13 +5787,12 @@
         "story_card": {
           "picture": "assets/reading/snowman/1.jpg",
           "title": "Ani's snowman",
-          "author": "DAILY READING",
           "hook": "After school, Ani and her\nfriend Davit go outside.",
-          "music": "music/new/jingle-lights.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-05-story-snowman/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-05-story-snowman/story.jpg"
       }
     },
     {
@@ -5708,13 +5833,12 @@
         "story_card": {
           "picture": "assets/reading/st-market/1.jpg",
           "title": "The winter market",
-          "author": "STORY TIME",
           "hook": "Before New Year, Anna and her mum\nwent to the winter market in...",
-          "music": "music/marimba-walk.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-05-story-st-market/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-05-story-st-market/story.jpg"
       }
     },
     {
@@ -5755,13 +5879,12 @@
         "story_card": {
           "picture": "assets/reading/mila-fox/1.jpg",
           "title": "Footprints in the snow",
-          "author": "DAILY READING",
           "hook": "It is a white\nwinter morning.",
-          "music": "music/lofi-notes.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-05-story-mila-fox/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-05-story-mila-fox/story.jpg"
       }
     },
     {
@@ -5802,13 +5925,12 @@
         "story_card": {
           "picture": "assets/reading/ani-movingbox/1.jpg",
           "title": "The moving box",
-          "author": "DAILY READING",
           "hook": "Grandpa comes in\nfrom the snow.",
-          "music": "music/calm-study.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-06-story-ani-movingbox/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-06-story-ani-movingbox/story.jpg"
       }
     },
     {
@@ -5849,13 +5971,12 @@
         "story_card": {
           "picture": "assets/reading/mila-fort/1.jpg",
           "title": "The blanket fort",
-          "author": "DAILY READING",
           "hook": "It is snowing outside. Mila and\nLeo take blankets and pillows.",
-          "music": "music/warm-tea.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-06-story-mila-fort/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-06-story-mila-fort/story.jpg"
       }
     },
     {
@@ -5896,13 +6017,12 @@
         "story_card": {
           "picture": "assets/reading/ani-glasses/1.jpg",
           "title": "Grandpa's glasses",
-          "author": "DAILY READING",
           "hook": "After lunch, Grandpa\nsleeps in his armchair.",
-          "music": "music/lofi-notes.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-07-story-ani-glasses/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-07-story-ani-glasses/story.jpg"
       }
     },
     {
@@ -5940,15 +6060,62 @@
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/words/toys/01.jpg",
           "title": "Toys",
-          "author": "12 ENGLISH WORDS",
-          "hook": "Learn 12 new words: ball,\ndoll, teddy bear and more!",
-          "music": "music/new/kalimba-steps.m4a"
+          "words": [
+            [
+              "ball",
+              "assets/words/toys/01.jpg"
+            ],
+            [
+              "doll",
+              "assets/words/toys/02.jpg"
+            ],
+            [
+              "teddy bear",
+              "assets/words/toys/03.jpg"
+            ],
+            [
+              "car",
+              "assets/words/toys/04.jpg"
+            ],
+            [
+              "train",
+              "assets/words/toys/05.jpg"
+            ],
+            [
+              "kite",
+              "assets/words/toys/06.jpg"
+            ],
+            [
+              "blocks",
+              "assets/words/toys/07.jpg"
+            ],
+            [
+              "puzzle",
+              "assets/words/toys/08.jpg"
+            ],
+            [
+              "robot",
+              "assets/words/toys/09.jpg"
+            ],
+            [
+              "drum",
+              "assets/words/toys/10.jpg"
+            ],
+            [
+              "yo-yo",
+              "assets/words/toys/11.jpg"
+            ],
+            [
+              "skipping rope",
+              "assets/words/toys/12.jpg"
+            ]
+          ],
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-07-story-toys/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-07-story-toys/story.jpg"
       }
     },
     {
@@ -5989,13 +6156,12 @@
         "story_card": {
           "picture": "assets/reading/mila-sketchbook/1.jpg",
           "title": "Where is my sketchbook?",
-          "author": "DAILY READING",
           "hook": "Mila opens her bag. Her\nsketchbook is not there!",
-          "music": "music/library-rain.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-07-story-mila-sketchbook/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-07-story-mila-sketchbook/story.jpg"
       }
     },
     {
@@ -6036,13 +6202,12 @@
         "story_card": {
           "picture": "assets/reading/birdfeeder/1.jpg",
           "title": "The bird feeder",
-          "author": "DAILY READING",
           "hook": "It is very cold, and\nthe birds are hungry.",
-          "music": "music/calm-study.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-08-story-birdfeeder/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-08-story-birdfeeder/story.jpg"
       }
     },
     {
@@ -6083,13 +6248,12 @@
         "story_card": {
           "picture": "assets/reading/mila-nightsky/1.jpg",
           "title": "The night sky",
-          "author": "DAILY READING",
           "hook": "After dinner, Dad takes a\ntelescope to the balcony.",
-          "music": "music/calm-study.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-08-story-mila-nightsky/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-08-story-mila-nightsky/story.jpg"
       }
     },
     {
@@ -6130,13 +6294,12 @@
         "story_card": {
           "picture": "assets/reading/cookies/1.jpg",
           "title": "Cookies with Grandma",
-          "author": "DAILY READING",
           "hook": "On Sunday, Ani\nvisits her grandma.",
-          "music": "music/new/piano-glow.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-09-story-cookies/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-09-story-cookies/story.jpg"
       }
     },
     {
@@ -6174,15 +6337,62 @@
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/words/weather/01.jpg",
           "title": "Weather",
-          "author": "12 ENGLISH WORDS",
-          "hook": "Learn 12 new words: sun,\ncloud, rain and more!",
-          "music": "music/new/piano-glow.m4a"
+          "words": [
+            [
+              "sun",
+              "assets/words/weather/01.jpg"
+            ],
+            [
+              "cloud",
+              "assets/words/weather/02.jpg"
+            ],
+            [
+              "rain",
+              "assets/words/weather/03.jpg"
+            ],
+            [
+              "snow",
+              "assets/words/weather/04.jpg"
+            ],
+            [
+              "wind",
+              "assets/words/weather/05.jpg"
+            ],
+            [
+              "rainbow",
+              "assets/words/weather/06.jpg"
+            ],
+            [
+              "storm",
+              "assets/words/weather/07.jpg"
+            ],
+            [
+              "fog",
+              "assets/words/weather/08.jpg"
+            ],
+            [
+              "ice",
+              "assets/words/weather/09.jpg"
+            ],
+            [
+              "puddle",
+              "assets/words/weather/10.jpg"
+            ],
+            [
+              "moon",
+              "assets/words/weather/11.jpg"
+            ],
+            [
+              "thermometer",
+              "assets/words/weather/12.jpg"
+            ]
+          ],
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-09-story-weather/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-09-story-weather/story.jpg"
       }
     },
     {
@@ -6223,13 +6433,12 @@
         "story_card": {
           "picture": "assets/reading/mila-snowcastle/1.jpg",
           "title": "The snow castle",
-          "author": "DAILY READING",
           "hook": "The family goes\nto the mountains.",
-          "music": "music/calm-study.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-09-story-mila-snowcastle/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-09-story-mila-snowcastle/story.jpg"
       }
     },
     {
@@ -6270,13 +6479,12 @@
         "story_card": {
           "picture": "assets/reading/toyshop/1.jpg",
           "title": "The toy shop window",
-          "author": "DAILY READING",
           "hook": "In the city centre, there\nis a little toy shop.",
-          "music": "music/calm-study.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-10-story-toyshop/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-10-story-toyshop/story.jpg"
       }
     },
     {
@@ -6317,13 +6525,12 @@
         "story_card": {
           "picture": "assets/reading/mila-bakery/1.jpg",
           "title": "At the bakery",
-          "author": "DAILY READING",
           "hook": "On Saturday morning, Mila\nand Leo go to the bakery.",
-          "music": "music/calm-study.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-10-story-mila-bakery/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-10-story-mila-bakery/story.jpg"
       }
     },
     {
@@ -6364,13 +6571,12 @@
         "story_card": {
           "picture": "assets/reading/snowday/1.jpg",
           "title": "Snow day",
-          "author": "DAILY READING",
           "hook": "In the morning, Ani\nlooks out of the window.",
-          "music": "music/calm-study.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-story-snowday/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-story-snowday/story.jpg"
       }
     },
     {
@@ -6408,15 +6614,62 @@
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/words/new-year/01.jpg",
           "title": "New Year",
-          "author": "12 ENGLISH WORDS",
-          "hook": "Learn 12 new words: tree,\nstar, present and more!",
-          "music": "music/new/jingle-lights.m4a"
+          "words": [
+            [
+              "tree",
+              "assets/words/new-year/01.jpg"
+            ],
+            [
+              "star",
+              "assets/words/new-year/02.jpg"
+            ],
+            [
+              "present",
+              "assets/words/new-year/03.jpg"
+            ],
+            [
+              "candle",
+              "assets/words/new-year/04.jpg"
+            ],
+            [
+              "bell",
+              "assets/words/new-year/05.jpg"
+            ],
+            [
+              "snowflake",
+              "assets/words/new-year/06.jpg"
+            ],
+            [
+              "lights",
+              "assets/words/new-year/07.jpg"
+            ],
+            [
+              "ball",
+              "assets/words/new-year/08.jpg"
+            ],
+            [
+              "card",
+              "assets/words/new-year/09.jpg"
+            ],
+            [
+              "sweets",
+              "assets/words/new-year/10.jpg"
+            ],
+            [
+              "fireworks",
+              "assets/words/new-year/11.jpg"
+            ],
+            [
+              "snowman",
+              "assets/words/new-year/12.jpg"
+            ]
+          ],
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-story-new-year/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-story-new-year/story.jpg"
       }
     },
     {
@@ -6457,13 +6710,12 @@
         "story_card": {
           "picture": "assets/reading/mila-kitten/1.jpg",
           "title": "Toffee comes home",
-          "author": "DAILY READING",
           "hook": "One cold morning, Mila and Leo\nfind a little ginger kitten in...",
-          "music": "music/calm-study.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-story-mila-kitten/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-story-mila-kitten/story.jpg"
       }
     },
     {
@@ -6504,13 +6756,12 @@
         "story_card": {
           "picture": "assets/reading/dolma/1.jpg",
           "title": "Dolma with Grandma",
-          "author": "DAILY READING",
           "hook": "On Sunday, Ani\nvisits Grandma.",
-          "music": "music/calm-study.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-12-story-dolma/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-12-story-dolma/story.jpg"
       }
     },
     {
@@ -6551,13 +6802,12 @@
         "story_card": {
           "picture": "assets/reading/mila-giftgrandpa/1.jpg",
           "title": "A gift for Grandpa",
-          "author": "DAILY READING",
           "hook": "It is Grandpa's\nbirthday.",
-          "music": "music/calm-study.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-12-story-mila-giftgrandpa/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-12-story-mila-giftgrandpa/story.jpg"
       }
     },
     {
@@ -6598,13 +6848,12 @@
         "story_card": {
           "picture": "assets/reading/ani-snowangel/1.jpg",
           "title": "The big snow angel",
-          "author": "DAILY READING",
           "hook": "Ani and Dad go to\nthe snowy park.",
-          "music": "music/calm-study.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-13-story-ani-snowangel/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-13-story-ani-snowangel/story.jpg"
       }
     },
     {
@@ -6642,15 +6891,62 @@
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/words/sweets/01.jpg",
           "title": "Sweet things",
-          "author": "12 ENGLISH WORDS",
-          "hook": "Learn 12 new words: cake,\nbiscuit, chocolate and more!",
-          "music": "music/new/book-waltz.m4a"
+          "words": [
+            [
+              "cake",
+              "assets/words/sweets/01.jpg"
+            ],
+            [
+              "biscuit",
+              "assets/words/sweets/02.jpg"
+            ],
+            [
+              "chocolate",
+              "assets/words/sweets/03.jpg"
+            ],
+            [
+              "sweet",
+              "assets/words/sweets/04.jpg"
+            ],
+            [
+              "lollipop",
+              "assets/words/sweets/05.jpg"
+            ],
+            [
+              "doughnut",
+              "assets/words/sweets/06.jpg"
+            ],
+            [
+              "pancakes",
+              "assets/words/sweets/07.jpg"
+            ],
+            [
+              "muffin",
+              "assets/words/sweets/08.jpg"
+            ],
+            [
+              "pie",
+              "assets/words/sweets/09.jpg"
+            ],
+            [
+              "gata",
+              "assets/words/sweets/10.jpg"
+            ],
+            [
+              "honey cake",
+              "assets/words/sweets/11.jpg"
+            ],
+            [
+              "ice cream",
+              "assets/words/sweets/12.jpg"
+            ]
+          ],
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-14-story-sweets/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-14-story-sweets/story.jpg"
       }
     },
     {
@@ -6688,15 +6984,62 @@
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/words/farm-animals/01.jpg",
           "title": "Farm animals",
-          "author": "12 ENGLISH WORDS",
-          "hook": "Learn 12 new words: cow,\nhorse, sheep and more!",
-          "music": "music/new/nylon-garden.m4a"
+          "words": [
+            [
+              "cow",
+              "assets/words/farm-animals/01.jpg"
+            ],
+            [
+              "horse",
+              "assets/words/farm-animals/02.jpg"
+            ],
+            [
+              "sheep",
+              "assets/words/farm-animals/03.jpg"
+            ],
+            [
+              "goat",
+              "assets/words/farm-animals/04.jpg"
+            ],
+            [
+              "pig",
+              "assets/words/farm-animals/05.jpg"
+            ],
+            [
+              "hen",
+              "assets/words/farm-animals/06.jpg"
+            ],
+            [
+              "rooster",
+              "assets/words/farm-animals/07.jpg"
+            ],
+            [
+              "duck",
+              "assets/words/farm-animals/08.jpg"
+            ],
+            [
+              "donkey",
+              "assets/words/farm-animals/09.jpg"
+            ],
+            [
+              "rabbit",
+              "assets/words/farm-animals/10.jpg"
+            ],
+            [
+              "dog",
+              "assets/words/farm-animals/11.jpg"
+            ],
+            [
+              "cat",
+              "assets/words/farm-animals/12.jpg"
+            ]
+          ],
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-16-story-farm-animals/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-16-story-farm-animals/story.jpg"
       }
     },
     {
@@ -6734,15 +7077,62 @@
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/words/pets/01.jpg",
           "title": "Pets",
-          "author": "12 ENGLISH WORDS",
-          "hook": "Learn 12 new words: dog,\ncat, parrot and more!",
-          "music": "music/new/marimba-sunrise.m4a"
+          "words": [
+            [
+              "dog",
+              "assets/words/pets/01.jpg"
+            ],
+            [
+              "cat",
+              "assets/words/pets/02.jpg"
+            ],
+            [
+              "parrot",
+              "assets/words/pets/03.jpg"
+            ],
+            [
+              "hamster",
+              "assets/words/pets/04.jpg"
+            ],
+            [
+              "fish",
+              "assets/words/pets/05.jpg"
+            ],
+            [
+              "rabbit",
+              "assets/words/pets/06.jpg"
+            ],
+            [
+              "tortoise",
+              "assets/words/pets/07.jpg"
+            ],
+            [
+              "guinea pig",
+              "assets/words/pets/08.jpg"
+            ],
+            [
+              "bowl",
+              "assets/words/pets/09.jpg"
+            ],
+            [
+              "lead",
+              "assets/words/pets/10.jpg"
+            ],
+            [
+              "cage",
+              "assets/words/pets/11.jpg"
+            ],
+            [
+              "bone",
+              "assets/words/pets/12.jpg"
+            ]
+          ],
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-18-story-pets/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-18-story-pets/story.jpg"
       }
     },
     {
@@ -6783,13 +7173,12 @@
         "story_card": {
           "picture": "assets/reading/frostletter/1.jpg",
           "title": "A letter to Grandpa Frost",
-          "author": "DAILY READING",
           "hook": "Ani sits at her desk\nwith a pencil and paper.",
-          "music": "music/calm-study.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-20-story-frostletter/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-20-story-frostletter/story.jpg"
       }
     },
     {
@@ -6827,15 +7216,62 @@
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/words/vegetables/01.jpg",
           "title": "Vegetables",
-          "author": "12 ENGLISH WORDS",
-          "hook": "Learn 12 new words: tomato,\ncucumber, potato and more!",
-          "music": "music/new/book-waltz.m4a"
+          "words": [
+            [
+              "tomato",
+              "assets/words/vegetables/01.jpg"
+            ],
+            [
+              "cucumber",
+              "assets/words/vegetables/02.jpg"
+            ],
+            [
+              "potato",
+              "assets/words/vegetables/03.jpg"
+            ],
+            [
+              "carrot",
+              "assets/words/vegetables/04.jpg"
+            ],
+            [
+              "onion",
+              "assets/words/vegetables/05.jpg"
+            ],
+            [
+              "garlic",
+              "assets/words/vegetables/06.jpg"
+            ],
+            [
+              "pepper",
+              "assets/words/vegetables/07.jpg"
+            ],
+            [
+              "aubergine",
+              "assets/words/vegetables/08.jpg"
+            ],
+            [
+              "cabbage",
+              "assets/words/vegetables/09.jpg"
+            ],
+            [
+              "beans",
+              "assets/words/vegetables/10.jpg"
+            ],
+            [
+              "corn",
+              "assets/words/vegetables/11.jpg"
+            ],
+            [
+              "pumpkin",
+              "assets/words/vegetables/12.jpg"
+            ]
+          ],
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-21-story-vegetables/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-21-story-vegetables/story.jpg"
       }
     },
     {
@@ -6873,15 +7309,62 @@
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/words/school/01.jpg",
           "title": "At school",
-          "author": "12 ENGLISH WORDS",
-          "hook": "Learn 12 new words: pencil,\npen, rubber and more!",
-          "music": "music/new/kalimba-steps.m4a"
+          "words": [
+            [
+              "pencil",
+              "assets/words/school/01.jpg"
+            ],
+            [
+              "pen",
+              "assets/words/school/02.jpg"
+            ],
+            [
+              "rubber",
+              "assets/words/school/03.jpg"
+            ],
+            [
+              "ruler",
+              "assets/words/school/04.jpg"
+            ],
+            [
+              "sharpener",
+              "assets/words/school/05.jpg"
+            ],
+            [
+              "notebook",
+              "assets/words/school/06.jpg"
+            ],
+            [
+              "book",
+              "assets/words/school/07.jpg"
+            ],
+            [
+              "school bag",
+              "assets/words/school/08.jpg"
+            ],
+            [
+              "scissors",
+              "assets/words/school/09.jpg"
+            ],
+            [
+              "glue",
+              "assets/words/school/10.jpg"
+            ],
+            [
+              "crayons",
+              "assets/words/school/11.jpg"
+            ],
+            [
+              "pencil case",
+              "assets/words/school/12.jpg"
+            ]
+          ],
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-23-story-school/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-23-story-school/story.jpg"
       }
     },
     {
@@ -6919,15 +7402,62 @@
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/words/wild-animals/01.jpg",
           "title": "Wild animals",
-          "author": "12 ENGLISH WORDS",
-          "hook": "Learn 12 new words: lion,\ntiger, elephant and more!",
-          "music": "music/new/warm-guitar.m4a"
+          "words": [
+            [
+              "lion",
+              "assets/words/wild-animals/01.jpg"
+            ],
+            [
+              "tiger",
+              "assets/words/wild-animals/02.jpg"
+            ],
+            [
+              "elephant",
+              "assets/words/wild-animals/03.jpg"
+            ],
+            [
+              "giraffe",
+              "assets/words/wild-animals/04.jpg"
+            ],
+            [
+              "monkey",
+              "assets/words/wild-animals/05.jpg"
+            ],
+            [
+              "zebra",
+              "assets/words/wild-animals/06.jpg"
+            ],
+            [
+              "bear",
+              "assets/words/wild-animals/07.jpg"
+            ],
+            [
+              "wolf",
+              "assets/words/wild-animals/08.jpg"
+            ],
+            [
+              "fox",
+              "assets/words/wild-animals/09.jpg"
+            ],
+            [
+              "deer",
+              "assets/words/wild-animals/10.jpg"
+            ],
+            [
+              "owl",
+              "assets/words/wild-animals/11.jpg"
+            ],
+            [
+              "snake",
+              "assets/words/wild-animals/12.jpg"
+            ]
+          ],
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-25-story-wild-animals/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-25-story-wild-animals/story.jpg"
       }
     },
     {
@@ -6968,13 +7498,12 @@
         "story_card": {
           "picture": "assets/reading/tree/1.jpg",
           "title": "The New Year tree",
-          "author": "DAILY READING",
           "hook": "It is December, and the\nNew Year is coming.",
-          "music": "music/new/jingle-lights.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-27-story-tree/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-27-story-tree/story.jpg"
       }
     },
     {
@@ -7012,15 +7541,62 @@
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/words/bathroom/01.jpg",
           "title": "In the bathroom",
-          "author": "12 ENGLISH WORDS",
-          "hook": "Learn 12 new words: soap,\ntowel, toothbrush and more!",
-          "music": "music/new/piano-glow.m4a"
+          "words": [
+            [
+              "soap",
+              "assets/words/bathroom/01.jpg"
+            ],
+            [
+              "towel",
+              "assets/words/bathroom/02.jpg"
+            ],
+            [
+              "toothbrush",
+              "assets/words/bathroom/03.jpg"
+            ],
+            [
+              "toothpaste",
+              "assets/words/bathroom/04.jpg"
+            ],
+            [
+              "comb",
+              "assets/words/bathroom/05.jpg"
+            ],
+            [
+              "brush",
+              "assets/words/bathroom/06.jpg"
+            ],
+            [
+              "shampoo",
+              "assets/words/bathroom/07.jpg"
+            ],
+            [
+              "sponge",
+              "assets/words/bathroom/08.jpg"
+            ],
+            [
+              "bath",
+              "assets/words/bathroom/09.jpg"
+            ],
+            [
+              "shower",
+              "assets/words/bathroom/10.jpg"
+            ],
+            [
+              "sink",
+              "assets/words/bathroom/11.jpg"
+            ],
+            [
+              "mirror",
+              "assets/words/bathroom/12.jpg"
+            ]
+          ],
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-28-story-bathroom/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-28-story-bathroom/story.jpg"
       }
     },
     {
@@ -7058,15 +7634,62 @@
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/words/music/01.jpg",
           "title": "Music",
-          "author": "12 ENGLISH WORDS",
-          "hook": "Learn 12 new words: piano,\nguitar, violin and more!",
-          "music": "music/new/book-waltz.m4a"
+          "words": [
+            [
+              "piano",
+              "assets/words/music/01.jpg"
+            ],
+            [
+              "guitar",
+              "assets/words/music/02.jpg"
+            ],
+            [
+              "violin",
+              "assets/words/music/03.jpg"
+            ],
+            [
+              "drum",
+              "assets/words/music/04.jpg"
+            ],
+            [
+              "flute",
+              "assets/words/music/05.jpg"
+            ],
+            [
+              "trumpet",
+              "assets/words/music/06.jpg"
+            ],
+            [
+              "duduk",
+              "assets/words/music/07.jpg"
+            ],
+            [
+              "harp",
+              "assets/words/music/08.jpg"
+            ],
+            [
+              "accordion",
+              "assets/words/music/09.jpg"
+            ],
+            [
+              "xylophone",
+              "assets/words/music/10.jpg"
+            ],
+            [
+              "microphone",
+              "assets/words/music/11.jpg"
+            ],
+            [
+              "headphones",
+              "assets/words/music/12.jpg"
+            ]
+          ],
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-story-music/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-story-music/story.jpg"
       }
     },
     {
@@ -7107,13 +7730,12 @@
         "story_card": {
           "picture": "assets/reading/mila-market/1.jpg",
           "title": "New Year at home",
-          "author": "DAILY READING",
           "hook": "It is the last\nday of the year.",
-          "music": "music/calm-study.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-story-mila-market/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-story-mila-market/story.jpg"
       }
     },
     {
@@ -7154,13 +7776,12 @@
         "story_card": {
           "picture": "assets/reading/nye/1.jpg",
           "title": "New Year's Eve",
-          "author": "DAILY READING",
           "hook": "It is New Year's Eve. Ani and\nMum make gingerbread cookies.",
-          "music": "music/calm-study.m4a"
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-31-story-nye/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-31-story-nye/story.jpg"
       }
     },
     {
@@ -7198,15 +7819,62 @@
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/words/sports/01.jpg",
           "title": "Sports things",
-          "author": "12 ENGLISH WORDS",
-          "hook": "Learn 12 new words: football,\nbasketball, tennis racket and...",
-          "music": "music/new/lofi-desk.m4a"
+          "words": [
+            [
+              "football",
+              "assets/words/sports/01.jpg"
+            ],
+            [
+              "basketball",
+              "assets/words/sports/02.jpg"
+            ],
+            [
+              "tennis racket",
+              "assets/words/sports/03.jpg"
+            ],
+            [
+              "skates",
+              "assets/words/sports/04.jpg"
+            ],
+            [
+              "skis",
+              "assets/words/sports/05.jpg"
+            ],
+            [
+              "helmet",
+              "assets/words/sports/06.jpg"
+            ],
+            [
+              "trainers",
+              "assets/words/sports/07.jpg"
+            ],
+            [
+              "medal",
+              "assets/words/sports/08.jpg"
+            ],
+            [
+              "cup",
+              "assets/words/sports/09.jpg"
+            ],
+            [
+              "goal",
+              "assets/words/sports/10.jpg"
+            ],
+            [
+              "whistle",
+              "assets/words/sports/11.jpg"
+            ],
+            [
+              "sledge",
+              "assets/words/sports/12.jpg"
+            ]
+          ],
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-01-story-sports/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-01-story-sports/story.jpg"
       }
     },
     {
@@ -7244,15 +7912,62 @@
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/words/garden/01.jpg",
           "title": "In the garden",
-          "author": "12 ENGLISH WORDS",
-          "hook": "Learn 12 new words: flower,\ntree, leaf and more!",
-          "music": "music/new/nylon-garden.m4a"
+          "words": [
+            [
+              "flower",
+              "assets/words/garden/01.jpg"
+            ],
+            [
+              "tree",
+              "assets/words/garden/02.jpg"
+            ],
+            [
+              "leaf",
+              "assets/words/garden/03.jpg"
+            ],
+            [
+              "grass",
+              "assets/words/garden/04.jpg"
+            ],
+            [
+              "bush",
+              "assets/words/garden/05.jpg"
+            ],
+            [
+              "bench",
+              "assets/words/garden/06.jpg"
+            ],
+            [
+              "watering can",
+              "assets/words/garden/07.jpg"
+            ],
+            [
+              "trowel",
+              "assets/words/garden/08.jpg"
+            ],
+            [
+              "bee",
+              "assets/words/garden/09.jpg"
+            ],
+            [
+              "butterfly",
+              "assets/words/garden/10.jpg"
+            ],
+            [
+              "snail",
+              "assets/words/garden/11.jpg"
+            ],
+            [
+              "nest",
+              "assets/words/garden/12.jpg"
+            ]
+          ],
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-04-story-garden/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-04-story-garden/story.jpg"
       }
     },
     {
@@ -7290,15 +8005,62 @@
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/words/seaside/01.jpg",
           "title": "At the seaside",
-          "author": "12 ENGLISH WORDS",
-          "hook": "Learn 12 new words: sea,\nbeach, sand and more!",
-          "music": "music/new/marimba-sunrise.m4a"
+          "words": [
+            [
+              "sea",
+              "assets/words/seaside/01.jpg"
+            ],
+            [
+              "beach",
+              "assets/words/seaside/02.jpg"
+            ],
+            [
+              "sand",
+              "assets/words/seaside/03.jpg"
+            ],
+            [
+              "shell",
+              "assets/words/seaside/04.jpg"
+            ],
+            [
+              "sandcastle",
+              "assets/words/seaside/05.jpg"
+            ],
+            [
+              "bucket",
+              "assets/words/seaside/06.jpg"
+            ],
+            [
+              "towel",
+              "assets/words/seaside/07.jpg"
+            ],
+            [
+              "sunglasses",
+              "assets/words/seaside/08.jpg"
+            ],
+            [
+              "crab",
+              "assets/words/seaside/09.jpg"
+            ],
+            [
+              "starfish",
+              "assets/words/seaside/10.jpg"
+            ],
+            [
+              "boat",
+              "assets/words/seaside/11.jpg"
+            ],
+            [
+              "ice cream",
+              "assets/words/seaside/12.jpg"
+            ]
+          ],
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-06-story-seaside/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-06-story-seaside/story.jpg"
       }
     },
     {
@@ -7336,15 +8098,62 @@
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/words/summer-clothes/01.jpg",
           "title": "Summer clothes",
-          "author": "12 ENGLISH WORDS",
-          "hook": "Learn 12 new words: T-shirt,\nshorts, dress and more!",
-          "music": "music/new/cafe-accordion.m4a"
+          "words": [
+            [
+              "T-shirt",
+              "assets/words/summer-clothes/01.jpg"
+            ],
+            [
+              "shorts",
+              "assets/words/summer-clothes/02.jpg"
+            ],
+            [
+              "dress",
+              "assets/words/summer-clothes/03.jpg"
+            ],
+            [
+              "skirt",
+              "assets/words/summer-clothes/04.jpg"
+            ],
+            [
+              "sandals",
+              "assets/words/summer-clothes/05.jpg"
+            ],
+            [
+              "cap",
+              "assets/words/summer-clothes/06.jpg"
+            ],
+            [
+              "sun hat",
+              "assets/words/summer-clothes/07.jpg"
+            ],
+            [
+              "swimsuit",
+              "assets/words/summer-clothes/08.jpg"
+            ],
+            [
+              "flip-flops",
+              "assets/words/summer-clothes/09.jpg"
+            ],
+            [
+              "shirt",
+              "assets/words/summer-clothes/10.jpg"
+            ],
+            [
+              "trousers",
+              "assets/words/summer-clothes/11.jpg"
+            ],
+            [
+              "backpack",
+              "assets/words/summer-clothes/12.jpg"
+            ]
+          ],
+          "style": "peach"
         }
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-08-story-summer-clothes/story.mp4"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-08-story-summer-clothes/story.jpg"
       }
     }
   ]

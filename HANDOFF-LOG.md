@@ -260,3 +260,9 @@ Open:
 - Media repo: unused folders pruned; weekly clean-up (Sat 03:40 Yerevan) replaces history with one commit; ticker logs refused wake-ups.
 - New GPT chats: docs/ani-gpt-chat-2.txt, mila-gpt-chat-2.txt, storytime-gpt-chat.txt (+ storytime-new-texts.md for new texts).
 - Open: content ends ~Dec 9 per series; check PUBLISH_TOKEN expiry; consider re-minting YouTube refresh token; main repo ~3.7 GB.
+
+## 2026-11-30 — still Story pictures
+- Stories are now one still, sharp picture (reels/story_still.js, 2160x3840 JPEG, style "peach" chosen by the owner)
+  instead of the 12 s video card: readings show the whole picture (no side crop) melting into the page, a big title and
+  hook visible at once; word sets show all 12 pictures with their words. plan_story_cards.py turned the 55 waiting
+  Stories into image_url story.jpg; render_ahead.py renders them. tools/story_card.py and reels/story_card.js are unused now.
