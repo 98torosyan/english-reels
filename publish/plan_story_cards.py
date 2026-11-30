@@ -1,6 +1,7 @@
-"""Give every reel and carousel its own Story half an hour later: the post's picture full screen with a slow camera
-move, the gold book frame, the title, a one-line hook (the post's first sentence) and music (tools/story_card.py,
-rendered two days ahead by "Render ahead"). Posts that already have their Story are skipped.
+"""Give every reel and carousel its own Story half an hour later: one still, sharp picture Story (reels/story_still.js,
+rendered ahead by "Render ahead"). A reading shows its whole picture, the title and a large hook (the post's first
+sentence); a word set shows all 12 pictures with their words. Posts that already have their Story are skipped.
+Also turns Stories still waiting to be posted into this still form.
 Usage: python publish/plan_story_cards.py [--from YYYY-MM-DD] [--dry-run]"""
 import argparse, datetime as dt, json, re
 from pathlib import Path
@@ -9,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 QUEUE = ROOT / "queue.json"
 BASE = "https://98torosyan.github.io/english-reels-media"
 GAP = 30   # minutes after the post
+STYLE = "peach"   # the owner's choice (warm picture-book page)
 
 
 def data(name):
@@ -32,20 +34,16 @@ def hook_of(text):
 
 def card_for(item, src):
     kind, cid = item.get("kind"), item.get("content_id")
-    pic = title = text = None; author = "A STORY IN EASY ENGLISH"; music = (item.get("render") or {}).get("music"); line = None
+    pic = title = text = None
     if kind == "reading" and cid in src["reading"]:
-        r = src["reading"][cid]; title, text = r["title"], r.get("en", ""); author = r.get("series") or "DAILY READING"
+        r = src["reading"][cid]; title, text = r["title"], r.get("en", "")
         pic = next((p for p in (f"assets/reading/{cid}/1.jpg", r.get("picture") and f"assets/{r['picture']}") if p and (ROOT / p).exists()), None)
-        music = music or r.get("music")
-    if kind == "words" and cid in src["words"]:   # word reels: the first picture, the set name, a hook to open the reel
-        w = src["words"][cid]; title = w["title"]; author = "12 ENGLISH WORDS"; pic = f"assets/words/{cid}/01.jpg"
-        text = f"Learn 12 new words: {', '.join(x[0] for x in w['words'][:3])} and more!"; music = music or w.get("music")
+    if kind == "words" and cid in src["words"]:   # word reels: all 12 pictures with their words
+        w = src["words"][cid]; pics = [[x[0], f"assets/words/{cid}/{k + 1:02d}.jpg"] for k, x in enumerate(w["words"][:12])]
+        if len(pics) < 12 or not all((ROOT / f).exists() for _, f in pics): return None
+        return {"title": clean(w["title"]), "words": pics, "style": STYLE}
     if not (pic and title and text and (ROOT / pic).exists()): return None
-    music = "music/" + (music or "new/piano-glow.m4a").removeprefix("music/")
-    if not (ROOT / music).exists(): music = "music/new/piano-glow.m4a"
-    card = {"picture": pic, "title": clean(title), "author": author, "hook": hook_of(text), "music": music}
-    if line: card["line"] = line
-    return card
+    return {"picture": pic, "title": clean(title), "hook": hook_of(text), "style": STYLE}
 
 
 def main():
@@ -63,6 +61,12 @@ def main():
             p = posts.get((st.get("content_id"), st["date"]))
             if p and p["review_status"] in ("staged", "draft") and st["review_status"] != p["review_status"]:
                 st["review_status"] = p["review_status"]; synced += 1
+    for st in items:   # Stories still waiting: from the old video card to the still picture
+        if st["format"] == "STORIES" and st.get("kind") == "story-video" and st["date"] >= start and st["review_status"] in ("staged", "draft") \
+                and "video_url" in st.get("media", {}):
+            p = posts.get((st.get("content_id"), st["date"])); card = p and card_for(p, src)
+            if card:
+                st["render"] = {"story_card": card}; st["media"] = {"image_url": f"{BASE}/{st['id']}/story.jpg"}; synced += 1
     added = []
     for it in sorted(items, key=lambda x: (x["date"], x["time"])):
         if it["date"] < start or it["format"] not in ("REELS", "CAROUSEL") or it.get("review_status") not in ("staged", "draft"): continue
@@ -74,7 +78,7 @@ def main():
         sid = f"{it['date']}-story-{it['content_id']}"
         new = {"id": sid, "date": it["date"], "time": t.strftime("%H:%M"), "timezone": it.get("timezone", "Asia/Yerevan"), "type": "STORY",
                "format": "STORIES", "kind": "story-video", "content_id": it["content_id"], "title": f"{card['title']} story", "caption": "",
-               "review_status": it["review_status"], "render": {"story_card": card}, "media": {"video_url": f"{BASE}/{sid}/story.mp4"}}
+               "review_status": it["review_status"], "render": {"story_card": card}, "media": {"image_url": f"{BASE}/{sid}/story.jpg"}}
         items.append(new); taken.add((new["date"], new["time"])); added.append(new)
         print(new["date"], new["time"], card["title"], "|", card["hook"].replace("\n", " / "))
     if a.dry_run or not (added or synced): return

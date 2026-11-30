@@ -1,6 +1,6 @@
 """Just-in-time media: for staged posts due within --days days whose files are not in the media repo yet, render them
 and put them in place. Posts say how in item["render"]: {"reading": "<reading id>"} (reels/render_reading.js), {"words": "<set id>"} (reels/render_words.js) or
-{"story_card": {...}} (a Story video for a reel, tools/story_card.py). Any other kind is reported, never skipped silently.
+{"story_card": {...}} (a still Story picture for a post, reels/story_still.js). Any other kind is reported, never skipped silently.
 This keeps the public media site small (only the next few days live there) and needs no computer: the daily
 "Render ahead" workflow runs it. Usage: python tools/render_ahead.py --media-repo ../english-reels-media [--days 3]"""
 import argparse, datetime as dt, json, os, shutil, subprocess
@@ -12,7 +12,7 @@ OUT = (ROOT / ".." / ".." / "outputs" / "english-reels-samples").resolve()
 
 def files_for(item):
     m = item["media"]
-    return [u.split("english-reels-media/", 1)[1] for u in [m.get("video_url"), m.get("cover_url"), *(m.get("slides") or [])] if u]
+    return [u.split("english-reels-media/", 1)[1] for u in [m.get("video_url"), m.get("image_url"), m.get("cover_url"), *(m.get("slides") or [])] if u]
 
 
 def render(item, media):
@@ -27,11 +27,12 @@ def render(item, media):
         shutil.copy2(OUT / f"reading-{i}.mp4", folder / f"reading-{i}.mp4")
         from PIL import Image
         Image.open(OUT / f"reading-{i}.png").convert("RGB").save(folder / "cover.jpg", "JPEG", quality=92)
-    elif "story_card" in spec:   # a Story video for a reel (tools/story_card.py)
+    elif "story_card" in spec:   # a still Story picture for a post (reels/story_still.js)
         c = dict(spec["story_card"]); work = folder / ".card"; work.mkdir(exist_ok=True)
-        c["picture"] = str(ROOT / c["picture"])
+        if c.get("picture"): c["picture"] = str(ROOT / c["picture"])
+        if c.get("words"): c["words"] = [[w, str(ROOT / f)] for w, f in c["words"]]
         (work / "spec.json").write_text(json.dumps(c), encoding="utf-8")
-        subprocess.run(["python", str(ROOT / "tools" / "story_card.py"), str(work / "spec.json"), str(folder / "story.mp4")], cwd=ROOT, check=True)
+        subprocess.run(["node", str(ROOT / "reels" / "story_still.js"), str(work / "spec.json"), str(folder / "story.jpg")], cwd=ROOT, check=True)
         shutil.rmtree(work)
     elif "words" in spec:   # a word-set reel (reels/render_words.js): 12 pictures, word, IPA, Armenian, voice twice
         i = spec["words"]; env = {**os.environ}
