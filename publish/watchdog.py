@@ -188,7 +188,7 @@ def token_warning(days=10):
     return "\n".join(out)
 
 
-def runway(min_days=6):
+def runway(min_days=10):
     """Warn early when any series is about to run dry, so the page never goes quiet (checked per series, not overall)."""
     today = dt.datetime.now(ZoneInfo("Asia/Yerevan")).date()
     def series(i):
