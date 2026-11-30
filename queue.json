@@ -5043,7 +5043,7 @@
       "content_id": "mila-tooth",
       "title": "Leo's wobbly tooth story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/mila-tooth/1.jpg",
@@ -5055,7 +5055,9 @@
       "hashtags": [],
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-11-30-story-mila-tooth/story.jpg"
-      }
+      },
+      "published_at": "2026-11-30T21:06+04:00",
+      "ig_media_id": "18649564735048426"
     },
     {
       "id": "2026-12-01-reading-winterwalk",
