@@ -1883,6 +1883,156 @@
         "#foodvocabulary"
       ],
       "seo": "Sweets"
+    },
+    {
+      "id": "winter-fun",
+      "title": "Winter fun",
+      "title_hy": "Ձմեռային խաղեր",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! Winter fun.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "snowman",
+          "/ˈsnəʊmæn/",
+          "ձնեմարդ"
+        ],
+        [
+          "snowball",
+          "/ˈsnəʊbɔːl/",
+          "ձնագնդի"
+        ],
+        [
+          "sledge",
+          "/sledʒ/",
+          "սահնակ"
+        ],
+        [
+          "skis",
+          "/skiːz/",
+          "դահուկներ"
+        ],
+        [
+          "snowboard",
+          "/ˈsnəʊbɔːd/",
+          "սնոուբորդ"
+        ],
+        [
+          "ice",
+          "/aɪs/",
+          "սառույց"
+        ],
+        [
+          "icicle",
+          "/ˈaɪsɪkl/",
+          "սառցալեզվակ"
+        ],
+        [
+          "snowflake",
+          "/ˈsnəʊfleɪk/",
+          "ձյան փաթիլ"
+        ],
+        [
+          "igloo",
+          "/ˈɪɡluː/",
+          "իգլու"
+        ],
+        [
+          "fireplace",
+          "/ˈfaɪəpleɪs/",
+          "բուխարի"
+        ],
+        [
+          "hot chocolate",
+          "/ˌhɒt ˈtʃɒklət/",
+          "տաք շոկոլադ"
+        ],
+        [
+          "footprints",
+          "/ˈfʊtprɪnts/",
+          "ոտնահետքեր"
+        ]
+      ],
+      "emoji": "⛄",
+      "tags": [
+        "#winterfun",
+        "#wintervocabulary"
+      ]
+    },
+    {
+      "id": "nuts-dried-fruit",
+      "title": "Nuts and dried fruit",
+      "title_hy": "Ընկույզ և չրեր",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! Nuts and dried fruit.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "tangerine",
+          "/ˌtændʒəˈriːn/",
+          "մանդարին"
+        ],
+        [
+          "pomegranate",
+          "/ˈpɒmɪɡrænɪt/",
+          "նուռ"
+        ],
+        [
+          "walnuts",
+          "/ˈwɔːlnʌts/",
+          "ընկույզ"
+        ],
+        [
+          "almonds",
+          "/ˈɑːməndz/",
+          "նուշ"
+        ],
+        [
+          "hazelnuts",
+          "/ˈheɪzlnʌts/",
+          "պնդուկ"
+        ],
+        [
+          "chestnuts",
+          "/ˈtʃesnʌts/",
+          "շագանակ"
+        ],
+        [
+          "raisins",
+          "/ˈreɪznz/",
+          "չամիչ"
+        ],
+        [
+          "dried apricots",
+          "/ˌdraɪd ˈeɪprɪkɒts/",
+          "ծիրանաչիր"
+        ],
+        [
+          "figs",
+          "/fɪɡz/",
+          "թուզ"
+        ],
+        [
+          "dates",
+          "/deɪts/",
+          "արմավ"
+        ],
+        [
+          "prunes",
+          "/pruːnz/",
+          "սալորաչիր"
+        ],
+        [
+          "grapes",
+          "/ɡreɪps/",
+          "խաղող"
+        ]
+      ],
+      "emoji": "🌰",
+      "tags": [
+        "#foodvocabulary",
+        "#newyeartable"
+      ]
     }
   ]
 }

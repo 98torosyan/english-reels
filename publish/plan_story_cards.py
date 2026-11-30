@@ -46,11 +46,15 @@ def card_for(item, src):
     return {"picture": pic, "title": clean(title), "hook": hook_of(text), "style": STYLE}
 
 
+def sources():
+    return {"reading": data("reading"), "words": {x["id"]: x for x in json.loads((ROOT / "reels/data/words.json").read_text(encoding="utf-8"))["sets"]}}
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--from", dest="start"); ap.add_argument("--dry-run", action="store_true"); a = ap.parse_args()
     start = a.start or dt.date.today().isoformat()
     q = json.loads(QUEUE.read_text(encoding="utf-8")); items = q["items"]
-    src = {"reading": data("reading"), "words": {x["id"]: x for x in json.loads((ROOT / "reels/data/words.json").read_text(encoding="utf-8"))["sets"]}}
+    src = sources()
     have = {(i.get("content_id"), i["date"]) for i in items if i["format"] == "STORIES" and i.get("kind") == "story-video"}
     taken = {(i["date"], i["time"]) for i in items}
     # a Story follows its post: held while the post is held, staged once the post is staged

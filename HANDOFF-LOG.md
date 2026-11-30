@@ -266,3 +266,12 @@ Open:
   instead of the 12 s video card: readings show the whole picture (no side crop) melting into the page, a big title and
   hook visible at once; word sets show all 12 pictures with their words. plan_story_cards.py turned the 55 waiting
   Stories into image_url story.jpg; render_ahead.py renders them. tools/story_card.py and reels/story_card.js are unused now.
+
+## 2026-11-30 — runs on its own
+- publish/autoplan.py (nightly, in Render ahead): ready readings (1.jpg + p.json + p.mp3) go to the days with the fewest
+  readings (max 2 a day, 10:30/20:30/16:00), ready word sets to 18:30 (never two days in a row); "season": "newyear"
+  content only until 10 January; days with no post get a Story of an older reading (13:00, "quiet": true).
+- 10 new New Year Story-time texts (st-star … st-globe) in reading.json and 2 word sets (winter-fun, nuts-dried-fruit);
+  Armenian to be checked by Gayane. Picture chats: docs/newyear-storytime-gpt-chat.txt (1–20), docs/newyear-word-pictures-for-gpt.txt (1–4).
+- The owner only adds the pictures (assets/reading/<id>/sheet.png, assets/words/<id>/sheet.png); the rest is automatic.
+- Watchdog warns at 10 days of runway (was 6).

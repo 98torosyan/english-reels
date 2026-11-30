@@ -795,7 +795,8 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "en": "Ani wants to make a gift for Mum. She takes paper, glue and her colour pencils. She makes a card with a big red heart. Inside, she writes, 'I love you, Mum.' Ani hides the card under her bed. On New Year's Eve, she gives it to Mum. Mum reads it and hugs her. 'This is the best gift,' she says.",
-      "hy": "Անին ուզում է նվեր պատրաստել մայրիկի համար։ Նա վերցնում է թուղթ, սոսինձ ու գունավոր մատիտներ։ Նա մեծ կարմիր սրտով բացիկ է պատրաստում։ Ներսում գրում է. «Սիրում եմ քեզ, մայրիկ»։ Անին բացիկը թաքցնում է մահճակալի տակ։ Ամանորի գիշերը նա այն նվիրում է մայրիկին։ Մայրիկը կարդում է ու գրկում նրան։ «Սա ամենալավ նվերն է»,— ասում է նա։"
+      "hy": "Անին ուզում է նվեր պատրաստել մայրիկի համար։ Նա վերցնում է թուղթ, սոսինձ ու գունավոր մատիտներ։ Նա մեծ կարմիր սրտով բացիկ է պատրաստում։ Ներսում գրում է. «Սիրում եմ քեզ, մայրիկ»։ Անին բացիկը թաքցնում է մահճակալի տակ։ Ամանորի գիշերը նա այն նվիրում է մայրիկին։ Մայրիկը կարդում է ու գրկում նրան։ «Սա ամենալավ նվերն է»,— ասում է նա։",
+      "season": "newyear"
     },
     {
       "id": "nye",
@@ -1438,6 +1439,126 @@
         53,
         59
       ]
+    },
+    {
+      "id": "st-star",
+      "number": 84,
+      "title": "The lost star",
+      "title_hy": "Կորած աստղը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "season": "newyear",
+      "en": "Gor and Grandpa decorate the New Year tree. They hang red and gold balls. But where is the big gold star? It is not in the box. Gor looks under the sofa. Grandpa looks behind the curtains. Then Gor laughs. Snowball, the white cat, is asleep in her basket, with the star! Grandpa lifts Gor up, and Gor puts the star on top.",
+      "hy": "Գոռն ու պապիկը զարդարում են տոնածառը։ Նրանք կախում են կարմիր ու ոսկեգույն խաղալիքներ։ Բայց որտե՞ղ է մեծ ոսկե աստղը։ Տուփի մեջ չէ։ Գոռը նայում է բազմոցի տակ։ Պապիկը նայում է վարագույրների հետևում։ Հետո Գոռը ծիծաղում է։ Ձնագնդին՝ սպիտակ կատուն, քնած է իր զամբյուղում՝ աստղի հետ։ Պապիկը բարձրացնում է Գոռին, և Գոռը աստղը դնում է ամենավերևում։"
+    },
+    {
+      "id": "st-gata",
+      "number": 85,
+      "title": "The coin in the gata",
+      "title_hy": "Մետաղադրամը գաթայի մեջ",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "season": "newyear",
+      "en": "It is New Year’s Eve. Lilit and Grandma make gata in the kitchen. Grandma shows Lilit a little coin. ‘This is for luck,’ she says, and she hides it in the dough. Soon, a big golden gata comes out of the oven. Grandma cuts it, and everyone takes a piece. Lilit bites her piece. ‘I have the coin!’ she shouts.",
+      "hy": "Ամանորի նախօրեն է։ Լիլիթն ու տատիկը խոհանոցում գաթա են թխում։ Տատիկը Լիլիթին մի փոքրիկ մետաղադրամ է ցույց տալիս։ «Սա բախտի համար է»,— ասում է նա ու այն թաքցնում խմորի մեջ։ Շուտով մեծ, ոսկեգույն գաթան դուրս է գալիս ջեռոցից։ Տատիկը կտրում է այն, և բոլորը մի կտոր են վերցնում։ Լիլիթը կծում է իր կտորը։ «Մետաղադրամն ինձ մոտ է»,— բղավում է նա։"
+    },
+    {
+      "id": "st-snowman",
+      "number": 86,
+      "title": "The snowman at the door",
+      "title_hy": "Ձնեմարդը դռան մոտ",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "season": "newyear",
+      "en": "On New Year’s night, Narek is asleep. Outside, it snows and snows. Dad goes out quietly. He makes a big snowman by the door. He gives it a carrot nose and his red scarf. In the morning, Narek opens the door. ‘Wow! A snowman!’ he says. Dad smiles. ‘Happy New Year!’ Narek hugs Dad in the snow.",
+      "hy": "Ամանորի գիշերը Նարեկը քնած է։ Դրսում ձյուն է գալիս ու գալիս։ Հայրիկը կամացուկ դուրս է գալիս։ Նա դռան մոտ մեծ ձնեմարդ է սարքում։ Ձնեմարդին գազարե քիթ ու իր կարմիր շարֆն է տալիս։ Առավոտյան Նարեկը բացում է դուռը։ «Վա՜յ, ձնեմարդ»,— ասում է նա։ Հայրիկը ժպտում է. «Շնորհավոր Նոր տարի»։ Նարեկը ձյան մեջ գրկում է հայրիկին։"
+    },
+    {
+      "id": "st-pomegranate",
+      "number": 87,
+      "title": "The pomegranate",
+      "title_hy": "Նուռը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "season": "newyear",
+      "en": "It is the last day of the year. Sona and Mum are making the New Year table. Mum gives Sona a big red pomegranate. Sona opens it, and red seeds jump everywhere! One seed lands on little Aram’s nose. Aram eats it and laughs. Mum helps them put the seeds in a glass bowl. Now the table looks beautiful.",
+      "hy": "Տարվա վերջին օրն է։ Սոնան ու մայրիկը ամանորյա սեղանն են պատրաստում։ Մայրիկը Սոնային մեծ կարմիր նուռ է տալիս։ Սոնան բացում է այն, և կարմիր հատիկները թռչում են ամեն կողմ։ Մի հատիկ ընկնում է փոքրիկ Արամի քթին։ Արամն ուտում է այն ու ծիծաղում։ Մայրիկն օգնում է նրանց հատիկները լցնել ապակե ամանի մեջ։ Հիմա սեղանը շատ գեղեցիկ է։"
+    },
+    {
+      "id": "st-tangerines",
+      "number": 88,
+      "title": "The New Year smell",
+      "title_hy": "Նոր տարվա բույրը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "season": "newyear",
+      "en": "Grandma brings a big bowl of tangerines. Arman takes one and peels it. The peel comes off in one long piece! Grandma puts the peels on the warm radiator. Soon, the whole flat smells sweet and fresh. Arman closes his eyes. ‘It smells like New Year!’ he says. They eat tangerines by the window and watch the snow.",
+      "hy": "Տատիկը մի մեծ աման մանդարին է բերում։ Արմանը մեկը վերցնում ու կլպում է։ Կեղևը պոկվում է մեկ երկար կտորով։ Տատիկը կեղևները դնում է տաք մարտկոցին։ Շուտով ամբողջ բնակարանում քաղցր ու թարմ բույր է տարածվում։ Արմանը փակում է աչքերը. «Նոր տարվա հոտ է գալիս»,— ասում է նա։ Նրանք պատուհանի մոտ մանդարին են ուտում ու նայում ձյանը։"
+    },
+    {
+      "id": "st-frost",
+      "number": 89,
+      "title": "Grandpa Frost's shoes",
+      "title_hy": "Ձմեռ պապի կոշիկները",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "season": "newyear",
+      "en": "On New Year’s Eve, the doorbell rings. Mane runs to the door. It is Grandpa Frost, with a long white beard and a big bag! He gives Mane a present with a gold bow. Then Mane looks down at his feet. He has bright orange trainers, just like Uncle Aro’s! Mane laughs. Grandpa Frost puts a finger to his lips and winks.",
+      "hy": "Ամանորի գիշերը դռան զանգը հնչում է։ Մանեն վազում է դեպի դուռը։ Ձմեռ պապն է՝ երկար սպիտակ մորուքով ու մեծ պարկով։ Նա Մանեին ոսկե ժապավենով նվեր է տալիս։ Հետո Մանեն նայում է նրա ոտքերին։ Նա վառ նարնջագույն սպորտային կոշիկներ ունի՝ ճիշտ Արո քեռու կոշիկների պես։ Մանեն ծիծաղում է։ Ձմեռ պապը մատը դնում է շուրթերին ու աչքով անում։"
+    },
+    {
+      "id": "st-card",
+      "number": 90,
+      "title": "A card for Mrs Nune",
+      "title_hy": "Բացիկ տիկին Նունեի համար",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "season": "newyear",
+      "en": "Mrs Nune lives across the yard. She is old, and she is often alone. Hasmik wants to make her happy. She makes a New Year card with a tree and a gold star. Then she climbs the stairs and knocks on the door. Mrs Nune opens it. She looks at the card and smiles. ‘Come in, dear. Let’s have tea together!’",
+      "hy": "Տիկին Նունեն ապրում է բակի մյուս կողմում։ Նա տարեց է և հաճախ մենակ է։ Հասմիկն ուզում է ուրախացնել նրան։ Նա ամանորյա բացիկ է պատրաստում՝ տոնածառով ու ոսկե աստղով։ Հետո բարձրանում է աստիճաններով ու թակում դուռը։ Տիկին Նունեն բացում է դուռը։ Նա նայում է բացիկին ու ժպտում. «Ներս արի, սիրելիս։ Եկ միասին թեյ խմենք»։"
+    },
+    {
+      "id": "st-fireworks",
+      "number": 91,
+      "title": "Bobo and the fireworks",
+      "title_hy": "Բոբոն ու հրավառությունը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "season": "newyear",
+      "en": "It is midnight. ‘Happy New Year!’ says everyone. Outside, there are big, loud fireworks. But where is Bobo, the little dog? Tigran finds him under the bed. Bobo is scared. Tigran lies down next to him and talks softly. He puts a warm blanket around Bobo. Bobo licks his face. Then they watch the fireworks from the window, together.",
+      "hy": "Կեսգիշեր է։ «Շնորհավոր Նոր տարի»,— ասում են բոլորը։ Դրսում մեծ ու աղմկոտ հրավառություն է։ Բայց որտե՞ղ է Բոբոն՝ փոքրիկ շնիկը։ Տիգրանը գտնում է նրան մահճակալի տակ։ Բոբոն վախեցած է։ Տիգրանը պառկում է նրա կողքին ու մեղմ խոսում։ Նա տաք վերմակով փաթաթում է Բոբոյին։ Բոբոն լիզում է նրա դեմքը։ Հետո նրանք միասին պատուհանից նայում են հրավառությանը։"
+    },
+    {
+      "id": "st-jan1",
+      "number": 92,
+      "title": "The first morning",
+      "title_hy": "Առաջին առավոտը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "season": "newyear",
+      "en": "It is the first morning of the year. The flat is very quiet. Everyone is asleep after the party. Elen gets up first. She goes to the kitchen and makes breakfast: bread, cheese, honey and milk. She makes a funny face with tangerines on a plate. Then she takes the tray to the bedroom. ‘Good morning! Happy New Year!’",
+      "hy": "Տարվա առաջին առավոտն է։ Բնակարանում շատ հանգիստ է։ Տոնից հետո բոլորը քնած են։ Էլենն առաջինն է արթնանում։ Նա գնում է խոհանոց ու նախաճաշ պատրաստում՝ հաց, պանիր, մեղր ու կաթ։ Ափսեի մեջ մանդարինից ծիծաղելի դեմք է սարքում։ Հետո սկուտեղը տանում է ննջասենյակ. «Բարի լույս։ Շնորհավոր Նոր տարի»։"
+    },
+    {
+      "id": "st-globe",
+      "number": 93,
+      "title": "The snow globe",
+      "title_hy": "Ձյունե գունդը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "season": "newyear",
+      "en": "Davit and Dad go to a little gift shop. Davit wants a present for Grandma. He sees a snow globe with a tiny town and a mountain inside. He shakes it, and the snow falls slowly. ‘This one!’ he says. At Grandma’s house, she opens the present. She shakes the globe and smiles. ‘It’s beautiful, just like you!’",
+      "hy": "Դավիթն ու հայրիկը գնում են նվերների փոքրիկ խանութ։ Դավիթը նվեր է ուզում տատիկի համար։ Նա տեսնում է ձյունե գունդ, որի մեջ փոքրիկ քաղաք ու սար կա։ Նա թափահարում է այն, և ձյունը դանդաղ իջնում է։ «Սա՛»,— ասում է նա։ Տատիկի տանը տատիկը բացում է նվերը։ Նա թափահարում է գունդն ու ժպտում. «Շատ գեղեցիկ է, ճիշտ քեզ պես»։"
     }
   ]
 }

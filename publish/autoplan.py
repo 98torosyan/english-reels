@@ -1,0 +1,111 @@
+"""Keeps the page running on its own: every night it puts ready, not yet planned posts into the free days.
+- A reading is ready when its pictures and voice are in assets/reading/<id>/ (1.jpg, p.json, p.mp3); it goes to the
+  day with the fewest readings (gaps first), at a free slot of READING_SLOTS.
+- A word set is ready when plan_words.ready() says so; one set at 18:30, never two days in a row.
+- New Year content ("season": "newyear" in reels/data) is only planned up to NEWYEAR_LAST; after that it waits a year.
+- Days that still have no post at all get a Story of an earlier reading (a still picture, the "Read and listen" card),
+  so the page never goes quiet.
+Posts are planned from two days ahead (Render ahead makes them in time) up to HORIZON days.
+Usage: python publish/autoplan.py --media-repo media [--dry-run]"""
+import argparse, datetime as dt, json, os, subprocess, sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "publish"))
+import plan_words  # noqa: E402
+
+QUEUE = ROOT / "queue.json"
+BASE = "https://98torosyan.github.io/english-reels-media"
+READING_SLOTS = ["10:30", "20:30", "16:00"]   # the first free one is used; Story time prefers 16:00
+WORDS_AT = "18:30"
+QUIET_STORY_AT = "13:00"
+HORIZON = 75
+MAX_READINGS_A_DAY = 2
+
+
+def newyear_ok(day, item):
+    if item.get("season") != "newyear": return True
+    last = dt.date(day.year if day.month == 12 else day.year - 1, 12, 31) + dt.timedelta(days=10)   # until 10 January
+    return dt.date(day.year, 12, 1) <= day <= last if day.month == 12 else day <= last
+
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument("--media-repo", required=True); ap.add_argument("--dry-run", action="store_true")
+    a = ap.parse_args()
+    today = dt.date.fromisoformat(os.environ["AUTOPLAN_TODAY"]) if os.environ.get("AUTOPLAN_TODAY") else dt.datetime.now(dt.timezone(dt.timedelta(hours=4))).date()
+    first = today + dt.timedelta(days=2)
+    days = [first + dt.timedelta(days=k) for k in range(HORIZON)]
+    items = json.loads(QUEUE.read_text(encoding="utf-8"))["items"]
+    live = [i for i in items if i["review_status"] in ("staged", "published", "draft")]
+    planned = {(i.get("kind"), i.get("content_id")) for i in items if i["format"] != "STORIES"}
+    taken = {(i["date"], i["time"]) for i in live}
+    per_day = {}
+    for i in live:
+        if i.get("kind") == "reading": per_day[i["date"]] = per_day.get(i["date"], 0) + 1
+    words_days = {i["date"] for i in live if i.get("kind") == "words"}
+    runs = []
+
+    readings = json.loads((ROOT / "reels/data/reading.json").read_text(encoding="utf-8"))["stories"]
+    for r in readings:
+        d = ROOT / "assets" / "reading" / r["id"]
+        if ("reading", r["id"]) in planned or r.get("hold") or not all((d / f).exists() for f in ("1.jpg", "p.json", "p.mp3")): continue
+        slots = (["16:00"] + READING_SLOTS[:2]) if r.get("series") == "STORY TIME" else READING_SLOTS
+        best = None
+        for day in days:
+            n = per_day.get(day.isoformat(), 0)
+            if n >= MAX_READINGS_A_DAY or not newyear_ok(day, r): continue
+            slot = next((s for s in slots if (day.isoformat(), s) not in taken), None)
+            if slot and (best is None or n < best[0]): best = (n, day, slot)
+            if best and best[0] == 0: break
+        if not best: continue
+        _, day, slot = best; ds = day.isoformat()
+        taken.add((ds, slot)); per_day[ds] = per_day.get(ds, 0) + 1
+        runs.append(["python", "publish/plan_reading.py", "--media-repo", a.media_repo, "--start", ds, "--only", r["id"], "--ahead", "--time", slot])
+
+    sets = json.loads((ROOT / "reels/data/words.json").read_text(encoding="utf-8"))["sets"]
+    order = [s for s in plan_words.ORDER] + [s["id"] for s in sets if s["id"] not in plan_words.ORDER]
+    by_id = {s["id"]: s for s in sets}
+    for sid in order:
+        s = by_id.get(sid)
+        if not s or ("words", sid) in planned or s.get("hold") or not plan_words.ready(s): continue
+        for day in days:
+            ds = day.isoformat(); prev = (day - dt.timedelta(days=1)).isoformat(); nxt = (day + dt.timedelta(days=1)).isoformat()
+            if ds in words_days or prev in words_days or nxt in words_days or (ds, WORDS_AT) in taken or not newyear_ok(day, s): continue
+            words_days.add(ds); taken.add((ds, WORDS_AT))
+            runs.append(["python", "publish/plan_words.py", "--start", ds, "--days", "0,1,2,3,4,5,6", "--time", WORDS_AT, "--only", sid])
+            break
+
+    for cmd in runs:
+        print(" ".join(cmd[1:]))
+        if not a.dry_run: subprocess.run(cmd, cwd=ROOT, check=True)
+
+    # quiet days in the next week: a Story of an earlier, already published reading
+    q = json.loads(QUEUE.read_text(encoding="utf-8")); items = q["items"]
+    busy = {i["date"] for i in items if i["review_status"] in ("staged", "published")}
+    import plan_story_cards
+    src = plan_story_cards.sources()
+    old = [i for i in items if i.get("kind") == "reading" and i["review_status"] == "published"]
+    used = {i.get("content_id") for i in items if i.get("kind") == "story-video" and i.get("quiet")}
+    added = 0
+    for k in range(7):
+        day = first + dt.timedelta(days=k); ds = day.isoformat()
+        if ds in busy: continue
+        pick = card = None
+        for p in sorted(old, key=lambda p: p["date"]):   # the oldest reading that has a picture and no quiet-day Story yet
+            if p.get("content_id") in used: continue
+            card = plan_story_cards.card_for(p, src)
+            if card: pick = p; break
+        if not card: continue
+        sid = f"{ds}-story-{pick['content_id']}"
+        items.append({"id": sid, "date": ds, "time": QUIET_STORY_AT, "timezone": "Asia/Yerevan", "type": "STORY", "format": "STORIES",
+                      "kind": "story-video", "content_id": pick["content_id"], "quiet": True, "title": f"{card['title']} story", "caption": "",
+                      "review_status": "staged", "render": {"story_card": card}, "media": {"image_url": f"{BASE}/{sid}/story.jpg"}})
+        used.add(pick["content_id"]); added += 1; print("quiet-day story", ds, pick["content_id"])
+    if added and not a.dry_run:
+        items.sort(key=lambda i: (i["date"], i["time"], i["id"]))
+        QUEUE.write_text(json.dumps(q, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"{len(runs)} post(s) planned, {added} quiet-day stor{'y' if added == 1 else 'ies'}")
+
+
+if __name__ == "__main__":
+    main()
