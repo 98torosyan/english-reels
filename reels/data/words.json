@@ -2033,6 +2033,1881 @@
         "#foodvocabulary",
         "#newyeartable"
       ]
+    },
+    {
+      "id": "body",
+      "title": "My body",
+      "title_hy": "Իմ մարմինը",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! My body.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "head",
+          "/hed/",
+          "գլուխ"
+        ],
+        [
+          "eye",
+          "/aɪ/",
+          "աչք"
+        ],
+        [
+          "ear",
+          "/ɪə/",
+          "ականջ"
+        ],
+        [
+          "nose",
+          "/nəʊz/",
+          "քիթ"
+        ],
+        [
+          "mouth",
+          "/maʊθ/",
+          "բերան"
+        ],
+        [
+          "tooth",
+          "/tuːθ/",
+          "ատամ"
+        ],
+        [
+          "hair",
+          "/heə/",
+          "մազեր"
+        ],
+        [
+          "hand",
+          "/hænd/",
+          "ձեռք"
+        ],
+        [
+          "finger",
+          "/ˈfɪŋɡə/",
+          "մատ"
+        ],
+        [
+          "arm",
+          "/ɑːm/",
+          "բազուկ"
+        ],
+        [
+          "leg",
+          "/leɡ/",
+          "ոտք"
+        ],
+        [
+          "foot",
+          "/fʊt/",
+          "ոտնաթաթ"
+        ]
+      ],
+      "emoji": "🖐️",
+      "tags": [
+        "#bodyparts",
+        "#englishforkids"
+      ]
+    },
+    {
+      "id": "jobs",
+      "title": "Jobs",
+      "title_hy": "Մասնագիտություններ",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! Jobs.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "doctor",
+          "/ˈdɒktə/",
+          "բժիշկ"
+        ],
+        [
+          "nurse",
+          "/nɜːs/",
+          "բուժքույր"
+        ],
+        [
+          "teacher",
+          "/ˈtiːtʃə/",
+          "ուսուցիչ"
+        ],
+        [
+          "chef",
+          "/ʃef/",
+          "խոհարար"
+        ],
+        [
+          "firefighter",
+          "/ˈfaɪəfaɪtə/",
+          "հրշեջ"
+        ],
+        [
+          "police officer",
+          "/pəˈliːs ˌɒfɪsə/",
+          "ոստիկան"
+        ],
+        [
+          "farmer",
+          "/ˈfɑːmə/",
+          "ֆերմեր"
+        ],
+        [
+          "pilot",
+          "/ˈpaɪlət/",
+          "օդաչու"
+        ],
+        [
+          "builder",
+          "/ˈbɪldə/",
+          "շինարար"
+        ],
+        [
+          "dentist",
+          "/ˈdentɪst/",
+          "ատամնաբույժ"
+        ],
+        [
+          "painter",
+          "/ˈpeɪntə/",
+          "նկարիչ"
+        ],
+        [
+          "postman",
+          "/ˈpəʊstmən/",
+          "փոստատար"
+        ]
+      ],
+      "emoji": "👩‍⚕️",
+      "tags": [
+        "#jobs",
+        "#englishvocabulary"
+      ]
+    },
+    {
+      "id": "shapes",
+      "title": "Shapes",
+      "title_hy": "Երկրաչափական պատկերներ",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! Shapes.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "circle",
+          "/ˈsɜːkl/",
+          "շրջան"
+        ],
+        [
+          "square",
+          "/skweə/",
+          "քառակուսի"
+        ],
+        [
+          "triangle",
+          "/ˈtraɪæŋɡl/",
+          "եռանկյունի"
+        ],
+        [
+          "rectangle",
+          "/ˈrektæŋɡl/",
+          "ուղղանկյուն"
+        ],
+        [
+          "oval",
+          "/ˈəʊvl/",
+          "օվալ"
+        ],
+        [
+          "heart",
+          "/hɑːt/",
+          "սիրտ"
+        ],
+        [
+          "diamond",
+          "/ˈdaɪəmənd/",
+          "շեղանկյուն"
+        ],
+        [
+          "cube",
+          "/kjuːb/",
+          "խորանարդ"
+        ],
+        [
+          "cone",
+          "/kəʊn/",
+          "կոն"
+        ],
+        [
+          "cylinder",
+          "/ˈsɪlɪndə/",
+          "գլան"
+        ],
+        [
+          "sphere",
+          "/sfɪə/",
+          "գունդ"
+        ],
+        [
+          "pyramid",
+          "/ˈpɪrəmɪd/",
+          "բուրգ"
+        ]
+      ],
+      "emoji": "🔺",
+      "tags": [
+        "#shapes",
+        "#englishforkids"
+      ]
+    },
+    {
+      "id": "house",
+      "title": "My house",
+      "title_hy": "Իմ տունը",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! My house.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "door",
+          "/dɔː/",
+          "դուռ"
+        ],
+        [
+          "window",
+          "/ˈwɪndəʊ/",
+          "պատուհան"
+        ],
+        [
+          "roof",
+          "/ruːf/",
+          "տանիք"
+        ],
+        [
+          "wall",
+          "/wɔːl/",
+          "պատ"
+        ],
+        [
+          "floor",
+          "/flɔː/",
+          "հատակ"
+        ],
+        [
+          "stairs",
+          "/steəz/",
+          "աստիճաններ"
+        ],
+        [
+          "chimney",
+          "/ˈtʃɪmni/",
+          "ծխնելույզ"
+        ],
+        [
+          "balcony",
+          "/ˈbælkəni/",
+          "պատշգամբ"
+        ],
+        [
+          "gate",
+          "/ɡeɪt/",
+          "դարպաս"
+        ],
+        [
+          "fence",
+          "/fens/",
+          "ցանկապատ"
+        ],
+        [
+          "key",
+          "/kiː/",
+          "բանալի"
+        ],
+        [
+          "doorbell",
+          "/ˈdɔːbel/",
+          "դռան զանգ"
+        ]
+      ],
+      "emoji": "🏠",
+      "tags": [
+        "#house",
+        "#englishvocabulary"
+      ]
+    },
+    {
+      "id": "living-room",
+      "title": "The living room",
+      "title_hy": "Հյուրասենյակ",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! The living room.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "sofa",
+          "/ˈsəʊfə/",
+          "բազմոց"
+        ],
+        [
+          "armchair",
+          "/ˈɑːmtʃeə/",
+          "բազկաթոռ"
+        ],
+        [
+          "cushion",
+          "/ˈkʊʃn/",
+          "բարձիկ"
+        ],
+        [
+          "television",
+          "/ˈtelɪvɪʒn/",
+          "հեռուստացույց"
+        ],
+        [
+          "remote control",
+          "/rɪˌməʊt kənˈtrəʊl/",
+          "հեռակառավարման վահանակ"
+        ],
+        [
+          "coffee table",
+          "/ˈkɒfi ˌteɪbl/",
+          "սուրճի սեղան"
+        ],
+        [
+          "bookcase",
+          "/ˈbʊkkeɪs/",
+          "գրապահարան"
+        ],
+        [
+          "vase",
+          "/vɑːz/",
+          "ծաղկաման"
+        ],
+        [
+          "plant",
+          "/plɑːnt/",
+          "բույս"
+        ],
+        [
+          "photo frame",
+          "/ˈfəʊtəʊ freɪm/",
+          "լուսանկարի շրջանակ"
+        ],
+        [
+          "painting",
+          "/ˈpeɪntɪŋ/",
+          "կտավ"
+        ],
+        [
+          "radio",
+          "/ˈreɪdiəʊ/",
+          "ռադիո"
+        ]
+      ],
+      "emoji": "🛋️",
+      "tags": [
+        "#home",
+        "#englishvocabulary"
+      ]
+    },
+    {
+      "id": "insects",
+      "title": "Bugs and insects",
+      "title_hy": "Միջատներ",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! Bugs and insects.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "ant",
+          "/ænt/",
+          "մրջյուն"
+        ],
+        [
+          "spider",
+          "/ˈspaɪdə/",
+          "սարդ"
+        ],
+        [
+          "ladybird",
+          "/ˈleɪdibɜːd/",
+          "զատիկ"
+        ],
+        [
+          "caterpillar",
+          "/ˈkætəpɪlə/",
+          "թրթուր"
+        ],
+        [
+          "dragonfly",
+          "/ˈdræɡənflaɪ/",
+          "ճպուռ"
+        ],
+        [
+          "grasshopper",
+          "/ˈɡrɑːshɒpə/",
+          "մորեխ"
+        ],
+        [
+          "fly",
+          "/flaɪ/",
+          "ճանճ"
+        ],
+        [
+          "mosquito",
+          "/məˈskiːtəʊ/",
+          "մոծակ"
+        ],
+        [
+          "beetle",
+          "/ˈbiːtl/",
+          "բզեզ"
+        ],
+        [
+          "worm",
+          "/wɜːm/",
+          "որդ"
+        ],
+        [
+          "moth",
+          "/mɒθ/",
+          "ցեց"
+        ],
+        [
+          "wasp",
+          "/wɒsp/",
+          "կրետ"
+        ]
+      ],
+      "emoji": "🐞",
+      "tags": [
+        "#insects",
+        "#englishforkids"
+      ]
+    },
+    {
+      "id": "sea-animals",
+      "title": "Sea animals",
+      "title_hy": "Ծովային կենդանիներ",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! Sea animals.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "dolphin",
+          "/ˈdɒlfɪn/",
+          "դելֆին"
+        ],
+        [
+          "whale",
+          "/weɪl/",
+          "կետ"
+        ],
+        [
+          "shark",
+          "/ʃɑːk/",
+          "շնաձուկ"
+        ],
+        [
+          "octopus",
+          "/ˈɒktəpəs/",
+          "ութոտնուկ"
+        ],
+        [
+          "jellyfish",
+          "/ˈdʒelifɪʃ/",
+          "մեդուզա"
+        ],
+        [
+          "seahorse",
+          "/ˈsiːhɔːs/",
+          "ծովաձի"
+        ],
+        [
+          "turtle",
+          "/ˈtɜːtl/",
+          "ծովային կրիա"
+        ],
+        [
+          "seal",
+          "/siːl/",
+          "փոկ"
+        ],
+        [
+          "penguin",
+          "/ˈpeŋɡwɪn/",
+          "պինգվին"
+        ],
+        [
+          "lobster",
+          "/ˈlɒbstə/",
+          "օմար"
+        ],
+        [
+          "squid",
+          "/skwɪd/",
+          "կաղամար"
+        ],
+        [
+          "coral",
+          "/ˈkɒrəl/",
+          "մարջան"
+        ]
+      ],
+      "emoji": "🐬",
+      "tags": [
+        "#seaanimals",
+        "#englishforkids"
+      ]
+    },
+    {
+      "id": "birds",
+      "title": "Birds",
+      "title_hy": "Թռչուններ",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! Birds.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "eagle",
+          "/ˈiːɡl/",
+          "արծիվ"
+        ],
+        [
+          "swan",
+          "/swɒn/",
+          "կարապ"
+        ],
+        [
+          "pigeon",
+          "/ˈpɪdʒɪn/",
+          "աղավնի"
+        ],
+        [
+          "sparrow",
+          "/ˈspærəʊ/",
+          "ճնճղուկ"
+        ],
+        [
+          "flamingo",
+          "/fləˈmɪŋɡəʊ/",
+          "ֆլամինգո"
+        ],
+        [
+          "peacock",
+          "/ˈpiːkɒk/",
+          "սիրամարգ"
+        ],
+        [
+          "stork",
+          "/stɔːk/",
+          "արագիլ"
+        ],
+        [
+          "crow",
+          "/krəʊ/",
+          "ագռավ"
+        ],
+        [
+          "seagull",
+          "/ˈsiːɡʌl/",
+          "ճայ"
+        ],
+        [
+          "woodpecker",
+          "/ˈwʊdpekə/",
+          "փայտփորիկ"
+        ],
+        [
+          "robin",
+          "/ˈrɒbɪn/",
+          "կարմրալանջ"
+        ],
+        [
+          "ostrich",
+          "/ˈɒstrɪtʃ/",
+          "ջայլամ"
+        ]
+      ],
+      "emoji": "🦢",
+      "tags": [
+        "#birds",
+        "#englishvocabulary"
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "Tools",
+      "title_hy": "Գործիքներ",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! Tools.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "hammer",
+          "/ˈhæmə/",
+          "մուրճ"
+        ],
+        [
+          "saw",
+          "/sɔː/",
+          "սղոց"
+        ],
+        [
+          "screwdriver",
+          "/ˈskruːdraɪvə/",
+          "պտուտակահան"
+        ],
+        [
+          "nail",
+          "/neɪl/",
+          "մեխ"
+        ],
+        [
+          "drill",
+          "/drɪl/",
+          "գայլիկոն"
+        ],
+        [
+          "spanner",
+          "/ˈspænə/",
+          "պտուտակաբանալի"
+        ],
+        [
+          "pliers",
+          "/ˈplaɪəz/",
+          "աքցան"
+        ],
+        [
+          "tape measure",
+          "/ˈteɪp ˌmeʒə/",
+          "չափերիզ"
+        ],
+        [
+          "ladder",
+          "/ˈlædə/",
+          "սանդուղք"
+        ],
+        [
+          "paintbrush",
+          "/ˈpeɪntbrʌʃ/",
+          "վրձին"
+        ],
+        [
+          "shovel",
+          "/ˈʃʌvl/",
+          "բահ"
+        ],
+        [
+          "wheelbarrow",
+          "/ˈwiːlbærəʊ/",
+          "ձեռնասայլակ"
+        ]
+      ],
+      "emoji": "🔨",
+      "tags": [
+        "#tools",
+        "#englishvocabulary"
+      ]
+    },
+    {
+      "id": "city",
+      "title": "In the city",
+      "title_hy": "Քաղաքում",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! In the city.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "hospital",
+          "/ˈhɒspɪtl/",
+          "հիվանդանոց"
+        ],
+        [
+          "school",
+          "/skuːl/",
+          "դպրոց"
+        ],
+        [
+          "library",
+          "/ˈlaɪbrəri/",
+          "գրադարան"
+        ],
+        [
+          "museum",
+          "/mjuˈziːəm/",
+          "թանգարան"
+        ],
+        [
+          "bank",
+          "/bæŋk/",
+          "բանկ"
+        ],
+        [
+          "post office",
+          "/ˈpəʊst ˌɒfɪs/",
+          "փոստ"
+        ],
+        [
+          "cinema",
+          "/ˈsɪnəmə/",
+          "կինոթատրոն"
+        ],
+        [
+          "theatre",
+          "/ˈθɪətə/",
+          "թատրոն"
+        ],
+        [
+          "café",
+          "/ˈkæfeɪ/",
+          "սրճարան"
+        ],
+        [
+          "bakery",
+          "/ˈbeɪkəri/",
+          "հացատուն"
+        ],
+        [
+          "pharmacy",
+          "/ˈfɑːməsi/",
+          "դեղատուն"
+        ],
+        [
+          "supermarket",
+          "/ˈsuːpəmɑːkɪt/",
+          "սուպերմարկետ"
+        ]
+      ],
+      "emoji": "🏙️",
+      "tags": [
+        "#city",
+        "#englishvocabulary"
+      ]
+    },
+    {
+      "id": "more-vegetables",
+      "title": "More vegetables",
+      "title_hy": "Բանջարեղեն 2",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! More vegetables.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "broccoli",
+          "/ˈbrɒkəli/",
+          "բրոկոլի"
+        ],
+        [
+          "cauliflower",
+          "/ˈkɒliflaʊə/",
+          "ծաղկակաղամբ"
+        ],
+        [
+          "lettuce",
+          "/ˈletɪs/",
+          "հազար"
+        ],
+        [
+          "spinach",
+          "/ˈspɪnɪdʒ/",
+          "սպանախ"
+        ],
+        [
+          "peas",
+          "/piːz/",
+          "ոլոռ"
+        ],
+        [
+          "mushroom",
+          "/ˈmʌʃrʊm/",
+          "սունկ"
+        ],
+        [
+          "radish",
+          "/ˈrædɪʃ/",
+          "բողկ"
+        ],
+        [
+          "beetroot",
+          "/ˈbiːtruːt/",
+          "ճակնդեղ"
+        ],
+        [
+          "courgette",
+          "/kʊəˈʒet/",
+          "դդմիկ"
+        ],
+        [
+          "celery",
+          "/ˈseləri/",
+          "նեխուր"
+        ],
+        [
+          "leek",
+          "/liːk/",
+          "պրաս"
+        ],
+        [
+          "sweet potato",
+          "/ˌswiːt pəˈteɪtəʊ/",
+          "բատատ"
+        ]
+      ],
+      "emoji": "🥦",
+      "tags": [
+        "#vegetables",
+        "#englishforkids"
+      ]
+    },
+    {
+      "id": "accessories",
+      "title": "Accessories",
+      "title_hy": "Աքսեսուարներ",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! Accessories.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "watch",
+          "/wɒtʃ/",
+          "ձեռքի ժամացույց"
+        ],
+        [
+          "ring",
+          "/rɪŋ/",
+          "մատանի"
+        ],
+        [
+          "necklace",
+          "/ˈnekləs/",
+          "վզնոց"
+        ],
+        [
+          "bracelet",
+          "/ˈbreɪslət/",
+          "ապարանջան"
+        ],
+        [
+          "earrings",
+          "/ˈɪərɪŋz/",
+          "ականջօղեր"
+        ],
+        [
+          "belt",
+          "/belt/",
+          "գոտի"
+        ],
+        [
+          "tie",
+          "/taɪ/",
+          "փողկապ"
+        ],
+        [
+          "wallet",
+          "/ˈwɒlɪt/",
+          "դրամապանակ"
+        ],
+        [
+          "handbag",
+          "/ˈhændbæɡ/",
+          "ձեռքի պայուսակ"
+        ],
+        [
+          "glasses",
+          "/ˈɡlɑːsɪz/",
+          "ակնոց"
+        ],
+        [
+          "button",
+          "/ˈbʌtn/",
+          "կոճակ"
+        ],
+        [
+          "zip",
+          "/zɪp/",
+          "կայծակաճարմանդ"
+        ]
+      ],
+      "emoji": "⌚",
+      "tags": [
+        "#accessories",
+        "#englishvocabulary"
+      ]
+    },
+    {
+      "id": "camping",
+      "title": "Camping",
+      "title_hy": "Արշավ",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! Camping.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "tent",
+          "/tent/",
+          "վրան"
+        ],
+        [
+          "campfire",
+          "/ˈkæmpfaɪə/",
+          "խարույկ"
+        ],
+        [
+          "torch",
+          "/tɔːtʃ/",
+          "լապտեր"
+        ],
+        [
+          "sleeping bag",
+          "/ˈsliːpɪŋ bæɡ/",
+          "քնապարկ"
+        ],
+        [
+          "map",
+          "/mæp/",
+          "քարտեզ"
+        ],
+        [
+          "compass",
+          "/ˈkʌmpəs/",
+          "կողմնացույց"
+        ],
+        [
+          "binoculars",
+          "/bɪˈnɒkjələz/",
+          "հեռադիտակ"
+        ],
+        [
+          "lantern",
+          "/ˈlæntən/",
+          "կանթեղ"
+        ],
+        [
+          "water bottle",
+          "/ˈwɔːtə ˌbɒtl/",
+          "ջրի շիշ"
+        ],
+        [
+          "hammock",
+          "/ˈhæmək/",
+          "գամակ"
+        ],
+        [
+          "marshmallow",
+          "/ˌmɑːʃˈmæləʊ/",
+          "մարշմելոու"
+        ],
+        [
+          "rucksack",
+          "/ˈrʌksæk/",
+          "ուսապարկ"
+        ]
+      ],
+      "emoji": "⛺",
+      "tags": [
+        "#camping",
+        "#englishvocabulary"
+      ]
+    },
+    {
+      "id": "space",
+      "title": "Space",
+      "title_hy": "Տիեզերք",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! Space.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "rocket",
+          "/ˈrɒkɪt/",
+          "հրթիռ"
+        ],
+        [
+          "astronaut",
+          "/ˈæstrənɔːt/",
+          "տիեզերագնաց"
+        ],
+        [
+          "spacesuit",
+          "/ˈspeɪssuːt/",
+          "սկաֆանդր"
+        ],
+        [
+          "planet",
+          "/ˈplænɪt/",
+          "մոլորակ"
+        ],
+        [
+          "Earth",
+          "/ɜːθ/",
+          "Երկիր"
+        ],
+        [
+          "comet",
+          "/ˈkɒmɪt/",
+          "գիսաստղ"
+        ],
+        [
+          "telescope",
+          "/ˈtelɪskəʊp/",
+          "աստղադիտակ"
+        ],
+        [
+          "satellite",
+          "/ˈsætəlaɪt/",
+          "արբանյակ"
+        ],
+        [
+          "space station",
+          "/ˈspeɪs ˌsteɪʃn/",
+          "տիեզերակայան"
+        ],
+        [
+          "crater",
+          "/ˈkreɪtə/",
+          "խառնարան"
+        ],
+        [
+          "meteorite",
+          "/ˈmiːtiəraɪt/",
+          "երկնաքար"
+        ],
+        [
+          "UFO",
+          "/ˌjuː ef ˈəʊ/",
+          "ՉԹՕ"
+        ]
+      ],
+      "emoji": "🚀",
+      "tags": [
+        "#space",
+        "#englishforkids"
+      ]
+    },
+    {
+      "id": "baking",
+      "title": "Baking",
+      "title_hy": "Թխում",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! Baking.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "flour",
+          "/ˈflaʊə/",
+          "ալյուր"
+        ],
+        [
+          "sugar",
+          "/ˈʃʊɡə/",
+          "շաքար"
+        ],
+        [
+          "salt",
+          "/sɔːlt/",
+          "աղ"
+        ],
+        [
+          "dough",
+          "/dəʊ/",
+          "խմոր"
+        ],
+        [
+          "rolling pin",
+          "/ˈrəʊlɪŋ pɪn/",
+          "գրտնակ"
+        ],
+        [
+          "whisk",
+          "/wɪsk/",
+          "հարիչ"
+        ],
+        [
+          "mixing bowl",
+          "/ˈmɪksɪŋ bəʊl/",
+          "խառնելու աման"
+        ],
+        [
+          "sieve",
+          "/sɪv/",
+          "մաղ"
+        ],
+        [
+          "baking tray",
+          "/ˈbeɪkɪŋ treɪ/",
+          "թխելու սկուտեղ"
+        ],
+        [
+          "oven glove",
+          "/ˈʌvn ɡlʌv/",
+          "խոհանոցային ձեռնոց"
+        ],
+        [
+          "measuring jug",
+          "/ˈmeʒərɪŋ dʒʌɡ/",
+          "չափիչ բաժակ"
+        ],
+        [
+          "cupcake",
+          "/ˈkʌpkeɪk/",
+          "կեքս"
+        ]
+      ],
+      "emoji": "🧁",
+      "tags": [
+        "#baking",
+        "#englishvocabulary"
+      ]
+    },
+    {
+      "id": "playground",
+      "title": "The playground",
+      "title_hy": "Խաղահրապարակ",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! The playground.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "slide",
+          "/slaɪd/",
+          "սահարան"
+        ],
+        [
+          "swing",
+          "/swɪŋ/",
+          "ճոճանակ"
+        ],
+        [
+          "seesaw",
+          "/ˈsiːsɔː/",
+          "ճոճախաղ"
+        ],
+        [
+          "sandpit",
+          "/ˈsændpɪt/",
+          "ավազարկղ"
+        ],
+        [
+          "climbing frame",
+          "/ˈklaɪmɪŋ freɪm/",
+          "մագլցելու համալիր"
+        ],
+        [
+          "roundabout",
+          "/ˈraʊndəbaʊt/",
+          "պտտվող կարուսել"
+        ],
+        [
+          "trampoline",
+          "/ˈtræmpəliːn/",
+          "բատուտ"
+        ],
+        [
+          "monkey bars",
+          "/ˈmʌŋki bɑːz/",
+          "հորիզոնական սանդուղք"
+        ],
+        [
+          "tunnel",
+          "/ˈtʌnl/",
+          "թունել"
+        ],
+        [
+          "hopscotch",
+          "/ˈhɒpskɒtʃ/",
+          "կլասիկներ (խաղ)"
+        ],
+        [
+          "rope",
+          "/rəʊp/",
+          "պարան"
+        ],
+        [
+          "paddling pool",
+          "/ˈpædlɪŋ puːl/",
+          "մանկական լողավազան"
+        ]
+      ],
+      "emoji": "🛝",
+      "tags": [
+        "#playground",
+        "#englishforkids"
+      ]
+    },
+    {
+      "id": "technology",
+      "title": "Technology",
+      "title_hy": "Տեխնիկա",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! Technology.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "computer",
+          "/kəmˈpjuːtə/",
+          "համակարգիչ"
+        ],
+        [
+          "laptop",
+          "/ˈlæptɒp/",
+          "նոութբուք"
+        ],
+        [
+          "mobile phone",
+          "/ˌməʊbaɪl ˈfəʊn/",
+          "բջջային հեռախոս"
+        ],
+        [
+          "tablet",
+          "/ˈtæblət/",
+          "պլանշետ"
+        ],
+        [
+          "keyboard",
+          "/ˈkiːbɔːd/",
+          "ստեղնաշար"
+        ],
+        [
+          "mouse",
+          "/maʊs/",
+          "մկնիկ"
+        ],
+        [
+          "printer",
+          "/ˈprɪntə/",
+          "տպիչ"
+        ],
+        [
+          "camera",
+          "/ˈkæmərə/",
+          "ֆոտոխցիկ"
+        ],
+        [
+          "speaker",
+          "/ˈspiːkə/",
+          "բարձրախոս"
+        ],
+        [
+          "charger",
+          "/ˈtʃɑːdʒə/",
+          "լիցքավորիչ"
+        ],
+        [
+          "battery",
+          "/ˈbætri/",
+          "մարտկոց"
+        ],
+        [
+          "USB stick",
+          "/ˌjuː es ˈbiː stɪk/",
+          "ֆլեշ կրիչ"
+        ]
+      ],
+      "emoji": "💻",
+      "tags": [
+        "#technology",
+        "#englishvocabulary"
+      ]
+    },
+    {
+      "id": "nature",
+      "title": "Nature",
+      "title_hy": "Բնություն",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! Nature.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "mountain",
+          "/ˈmaʊntɪn/",
+          "լեռ"
+        ],
+        [
+          "hill",
+          "/hɪl/",
+          "բլուր"
+        ],
+        [
+          "river",
+          "/ˈrɪvə/",
+          "գետ"
+        ],
+        [
+          "lake",
+          "/leɪk/",
+          "լիճ"
+        ],
+        [
+          "forest",
+          "/ˈfɒrɪst/",
+          "անտառ"
+        ],
+        [
+          "waterfall",
+          "/ˈwɔːtəfɔːl/",
+          "ջրվեժ"
+        ],
+        [
+          "island",
+          "/ˈaɪlənd/",
+          "կղզի"
+        ],
+        [
+          "desert",
+          "/ˈdezət/",
+          "անապատ"
+        ],
+        [
+          "volcano",
+          "/vɒlˈkeɪnəʊ/",
+          "հրաբուխ"
+        ],
+        [
+          "cave",
+          "/keɪv/",
+          "քարանձավ"
+        ],
+        [
+          "valley",
+          "/ˈvæli/",
+          "հովիտ"
+        ],
+        [
+          "field",
+          "/fiːld/",
+          "դաշտ"
+        ]
+      ],
+      "emoji": "🏔️",
+      "tags": [
+        "#nature",
+        "#englishvocabulary"
+      ]
+    },
+    {
+      "id": "dinner",
+      "title": "Dinner time",
+      "title_hy": "Ընթրիք",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! Dinner time.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "soup",
+          "/suːp/",
+          "ապուր"
+        ],
+        [
+          "pasta",
+          "/ˈpæstə/",
+          "մակարոնեղեն"
+        ],
+        [
+          "pizza",
+          "/ˈpiːtsə/",
+          "պիցցա"
+        ],
+        [
+          "rice",
+          "/raɪs/",
+          "բրինձ"
+        ],
+        [
+          "salad",
+          "/ˈsæləd/",
+          "աղցան"
+        ],
+        [
+          "sandwich",
+          "/ˈsænwɪdʒ/",
+          "սենդվիչ"
+        ],
+        [
+          "chicken",
+          "/ˈtʃɪkɪn/",
+          "հավի միս"
+        ],
+        [
+          "sausage",
+          "/ˈsɒsɪdʒ/",
+          "երշիկ"
+        ],
+        [
+          "chips",
+          "/tʃɪps/",
+          "ֆրի կարտոֆիլ"
+        ],
+        [
+          "burger",
+          "/ˈbɜːɡə/",
+          "բուրգեր"
+        ],
+        [
+          "meatballs",
+          "/ˈmiːtbɔːlz/",
+          "կոլոլակ"
+        ],
+        [
+          "omelette",
+          "/ˈɒmlət/",
+          "ձվածեղ"
+        ]
+      ],
+      "emoji": "🍝",
+      "tags": [
+        "#food",
+        "#englishforkids"
+      ]
+    },
+    {
+      "id": "more-fruit",
+      "title": "More fruit",
+      "title_hy": "Մրգեր 2",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! More fruit.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "mango",
+          "/ˈmæŋɡəʊ/",
+          "մանգո"
+        ],
+        [
+          "pineapple",
+          "/ˈpaɪnæpl/",
+          "արքայախնձոր"
+        ],
+        [
+          "kiwi",
+          "/ˈkiːwiː/",
+          "կիվի"
+        ],
+        [
+          "plum",
+          "/plʌm/",
+          "սալոր"
+        ],
+        [
+          "melon",
+          "/ˈmelən/",
+          "սեխ"
+        ],
+        [
+          "coconut",
+          "/ˈkəʊkənʌt/",
+          "կոկոս"
+        ],
+        [
+          "raspberry",
+          "/ˈrɑːzbəri/",
+          "ազնվամորի"
+        ],
+        [
+          "blueberry",
+          "/ˈbluːbəri/",
+          "հապալաս"
+        ],
+        [
+          "avocado",
+          "/ˌævəˈkɑːdəʊ/",
+          "ավոկադո"
+        ],
+        [
+          "lime",
+          "/laɪm/",
+          "լայմ"
+        ],
+        [
+          "quince",
+          "/kwɪns/",
+          "սերկևիլ"
+        ],
+        [
+          "mulberry",
+          "/ˈmʌlbəri/",
+          "թութ"
+        ]
+      ],
+      "emoji": "🥭",
+      "tags": [
+        "#fruit",
+        "#englishforkids"
+      ]
+    },
+    {
+      "id": "street",
+      "title": "On the street",
+      "title_hy": "Փողոցում",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! On the street.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "traffic lights",
+          "/ˈtræfɪk laɪts/",
+          "լուսացույց"
+        ],
+        [
+          "zebra crossing",
+          "/ˌzebrə ˈkrɒsɪŋ/",
+          "հետիոտնային անցում"
+        ],
+        [
+          "bus stop",
+          "/ˈbʌs stɒp/",
+          "ավտոբուսի կանգառ"
+        ],
+        [
+          "pavement",
+          "/ˈpeɪvmənt/",
+          "մայթ"
+        ],
+        [
+          "street lamp",
+          "/ˈstriːt læmp/",
+          "լապտերասյուն"
+        ],
+        [
+          "road sign",
+          "/ˈrəʊd saɪn/",
+          "ճանապարհային նշան"
+        ],
+        [
+          "bridge",
+          "/brɪdʒ/",
+          "կամուրջ"
+        ],
+        [
+          "crossroads",
+          "/ˈkrɒsrəʊdz/",
+          "խաչմերուկ"
+        ],
+        [
+          "petrol station",
+          "/ˈpetrəl ˌsteɪʃn/",
+          "բենզալցակայան"
+        ],
+        [
+          "car park",
+          "/ˈkɑː pɑːk/",
+          "կայանատեղի"
+        ],
+        [
+          "bin",
+          "/bɪn/",
+          "աղբաման"
+        ],
+        [
+          "postbox",
+          "/ˈpəʊstbɒks/",
+          "փոստարկղ"
+        ]
+      ],
+      "emoji": "🚦",
+      "tags": [
+        "#street",
+        "#englishvocabulary"
+      ]
+    },
+    {
+      "id": "wild-animals-2",
+      "title": "More wild animals",
+      "title_hy": "Վայրի կենդանիներ 2",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! More wild animals.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "kangaroo",
+          "/ˌkæŋɡəˈruː/",
+          "ագեվազ"
+        ],
+        [
+          "panda",
+          "/ˈpændə/",
+          "պանդա"
+        ],
+        [
+          "koala",
+          "/kəʊˈɑːlə/",
+          "կոալա"
+        ],
+        [
+          "hippo",
+          "/ˈhɪpəʊ/",
+          "գետաձի"
+        ],
+        [
+          "camel",
+          "/ˈkæml/",
+          "ուղտ"
+        ],
+        [
+          "crocodile",
+          "/ˈkrɒkədaɪl/",
+          "կոկորդիլոս"
+        ],
+        [
+          "gorilla",
+          "/ɡəˈrɪlə/",
+          "գորիլա"
+        ],
+        [
+          "polar bear",
+          "/ˌpəʊlə ˈbeə/",
+          "սպիտակ արջ"
+        ],
+        [
+          "squirrel",
+          "/ˈskwɪrəl/",
+          "սկյուռ"
+        ],
+        [
+          "hedgehog",
+          "/ˈhedʒhɒɡ/",
+          "ոզնի"
+        ],
+        [
+          "bat",
+          "/bæt/",
+          "չղջիկ"
+        ],
+        [
+          "rhino",
+          "/ˈraɪnəʊ/",
+          "ռնգեղջյուր"
+        ]
+      ],
+      "emoji": "🐼",
+      "tags": [
+        "#animals",
+        "#englishforkids"
+      ]
+    },
+    {
+      "id": "actions",
+      "title": "Actions",
+      "title_hy": "Գործողություններ",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! Actions.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "run",
+          "/rʌn/",
+          "վազել"
+        ],
+        [
+          "jump",
+          "/dʒʌmp/",
+          "ցատկել"
+        ],
+        [
+          "swim",
+          "/swɪm/",
+          "լողալ"
+        ],
+        [
+          "climb",
+          "/klaɪm/",
+          "մագլցել"
+        ],
+        [
+          "read",
+          "/riːd/",
+          "կարդալ"
+        ],
+        [
+          "write",
+          "/raɪt/",
+          "գրել"
+        ],
+        [
+          "draw",
+          "/drɔː/",
+          "նկարել"
+        ],
+        [
+          "sing",
+          "/sɪŋ/",
+          "երգել"
+        ],
+        [
+          "dance",
+          "/dɑːns/",
+          "պարել"
+        ],
+        [
+          "cook",
+          "/kʊk/",
+          "եփել"
+        ],
+        [
+          "sleep",
+          "/sliːp/",
+          "քնել"
+        ],
+        [
+          "wash",
+          "/wɒʃ/",
+          "լվանալ"
+        ]
+      ],
+      "emoji": "🏃",
+      "tags": [
+        "#verbs",
+        "#englishforkids"
+      ]
+    },
+    {
+      "id": "clothes-3",
+      "title": "More clothes",
+      "title_hy": "Հագուստ 2",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! More clothes.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "pyjamas",
+          "/pəˈdʒɑːməz/",
+          "գիշերազգեստ"
+        ],
+        [
+          "slippers",
+          "/ˈslɪpəz/",
+          "հողաթափեր"
+        ],
+        [
+          "wellies",
+          "/ˈweliz/",
+          "ռետինե երկարաճիտ կոշիկներ"
+        ],
+        [
+          "dressing gown",
+          "/ˈdresɪŋ ɡaʊn/",
+          "խալաթ"
+        ],
+        [
+          "tracksuit",
+          "/ˈtræksuːt/",
+          "սպորտային կոստյում"
+        ],
+        [
+          "hoodie",
+          "/ˈhʊdi/",
+          "կապյուշոնով բաճկոն"
+        ],
+        [
+          "waistcoat",
+          "/ˈweɪskəʊt/",
+          "ժիլետ"
+        ],
+        [
+          "apron",
+          "/ˈeɪprən/",
+          "գոգնոց"
+        ],
+        [
+          "shoes",
+          "/ʃuːz/",
+          "կոշիկներ"
+        ],
+        [
+          "tights",
+          "/taɪts/",
+          "զուգագուլպա"
+        ],
+        [
+          "blouse",
+          "/blaʊz/",
+          "բլուզ"
+        ],
+        [
+          "suit",
+          "/suːt/",
+          "կոստյում"
+        ]
+      ],
+      "emoji": "🥿",
+      "tags": [
+        "#clothes",
+        "#englishvocabulary"
+      ]
+    },
+    {
+      "id": "housework",
+      "title": "Housework",
+      "title_hy": "Տնային գործեր",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! Housework.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "laundry basket",
+          "/ˈlɔːndri ˌbɑːskɪt/",
+          "լվացքի զամբյուղ"
+        ],
+        [
+          "washing machine",
+          "/ˈwɒʃɪŋ məˌʃiːn/",
+          "լվացքի մեքենա"
+        ],
+        [
+          "detergent",
+          "/dɪˈtɜːdʒənt/",
+          "լվացքի հեղուկ"
+        ],
+        [
+          "iron",
+          "/ˈaɪən/",
+          "արդուկ"
+        ],
+        [
+          "vacuum cleaner",
+          "/ˈvækjuːm ˌkliːnə/",
+          "փոշեկուլ"
+        ],
+        [
+          "mop",
+          "/mɒp/",
+          "հատակի ջնջոց"
+        ],
+        [
+          "broom",
+          "/bruːm/",
+          "ավել"
+        ],
+        [
+          "dustpan",
+          "/ˈdʌstpæn/",
+          "աղբաքաշ"
+        ],
+        [
+          "spray bottle",
+          "/ˈspreɪ ˌbɒtl/",
+          "ցողացիր"
+        ],
+        [
+          "rubber gloves",
+          "/ˌrʌbə ˈɡlʌvz/",
+          "ռետինե ձեռնոցներ"
+        ],
+        [
+          "sponge",
+          "/spʌndʒ/",
+          "սպունգ"
+        ],
+        [
+          "kitchen roll",
+          "/ˌkɪtʃɪn ˈrəʊl/",
+          "թղթե սրբիչ"
+        ]
+      ],
+      "emoji": "🧹",
+      "tags": [
+        "#housework",
+        "#englishvocabulary"
+      ]
     }
   ]
 }
