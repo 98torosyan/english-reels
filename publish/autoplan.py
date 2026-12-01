@@ -20,7 +20,7 @@ READING_SLOTS = ["10:30", "20:30", "16:00"]   # the first free one is used; Stor
 WORDS_AT = "18:30"
 QUIET_STORY_AT = "13:00"
 HORIZON = 75
-MAX_READINGS_A_DAY = 2
+MAX_READINGS_A_DAY = 3
 
 
 def newyear_ok(day, item):
