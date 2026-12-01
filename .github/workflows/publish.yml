@@ -47,10 +47,4 @@ jobs:
           python publish/run_due.py
       - name: Save published status (always, even when one post failed, so nothing is ever published twice)
         if: always()
-        run: |
-          if ! git diff --quiet queue.json; then
-            git config user.name 98torosyan
-            git config user.email 98torosyan@gmail.com
-            git commit -m "Նշել հրապարակված նյութը" queue.json
-            for k in 1 2 3 4 5; do git pull --rebase && git push && break; sleep 7; done
-          fi
+        run: bash tools/save_queue.sh "Նշել հրապարակված նյութը"

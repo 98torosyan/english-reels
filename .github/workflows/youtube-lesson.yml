@@ -61,10 +61,13 @@ jobs:
           PY
           done
       - name: Save
+        if: always()
         run: |
           if ! git diff --quiet reels/data/lessons.json; then
             git config user.name 98torosyan
             git config user.email "$(git log -1 --format=%ae)"
             git commit -m "YouTube: նշել ներբեռնված դասը" reels/data/lessons.json
-            for k in 1 2 3 4 5; do git pull --rebase && git push && break; sleep 7; done
+            ok=; for k in 1 2 3 4 5; do git pull --rebase && git push && ok=1 && break; git rebase --abort 2>/dev/null || true; sleep 7; done
+            # a lesson whose video id is not saved would go up again next time: make it loud
+            [ -n "$ok" ] || { echo "::error::lessons.json (YouTube id) could not be saved"; exit 1; }
           fi

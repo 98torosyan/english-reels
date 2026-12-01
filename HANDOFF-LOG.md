@@ -275,3 +275,19 @@ Open:
   Armenian to be checked by Gayane. Picture chats: docs/newyear-storytime-gpt-chat.txt (1–20), docs/newyear-word-pictures-for-gpt.txt (1–4).
 - The owner only adds the pictures (assets/reading/<id>/sheet.png, assets/words/<id>/sheet.png); the rest is automatic.
 - Watchdog warns at 10 days of runway (was 6).
+
+## 2026-12-01 — reliability audit (unattended weeks)
+- queue.json is now saved by tools/save_queue.sh (publish, YouTube backfill, Render ahead): it merges this run's item
+  changes into the newest queue (tools/queue_merge.py) instead of a text rebase, and the run turns red if it could not
+  save. Before, a rebase conflict could silently drop a "published" mark (a Story could then be posted twice).
+- run_due.py saves the "published" mark before the YouTube upload; one 4-minute wait budget for media links per run.
+- Render ahead: one broken post no longer stops saving and pruning the others (media is saved, the run is red at the end);
+  never commits when the media repo was not checked out; leftover .card folders are not published.
+- prune_media.py: also removes old shared folders (11-10…11-17 "-stories", old morning/breakfast, ~50 MB); reels
+  waiting for YouTube stay at most 14 days. YouTube backfill retries failed new Shorts by itself (14 days).
+- system_check.py (nightly Code check, red every night): 2160x3840 Stories, word-reel emoji captions and not yet
+  planned stories without pictures are no longer failures (unplanned ones are warnings).
+- plan_reading.py: music by date and slot (every autoplanned reel had calm-study.m4a).
+- youtube-lesson.yml: a lesson id that cannot be saved turns the run red (else the lesson would go up twice).
+- Open: still Story picture shows a visible line at its top edge (st-pancakes) — owner to look; repo is public;
+  GitHub cron is late by hours (Watchdog ran ~1×/day); PUBLISH_TOKEN expiry date unknown.

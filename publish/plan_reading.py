@@ -39,7 +39,8 @@ def main():
     if a.only: chosen.sort(key=lambda l: a.only.index(l["id"]))   # the order given on the command line
     for k, l in enumerate(chosen):
         day = (start + dt.timedelta(days=k)).isoformat()
-        track = music(k + 2); rid = f"{day}-reading-{l['id']}"
+        # music by date and slot: autoplan plans one story per call, so the old index k + 2 gave every reel the same track
+        track = music(dt.date.fromisoformat(day).toordinal() * 2 + (a.time >= "15:00")); rid = f"{day}-reading-{l['id']}"
         if not a.ahead:
             subprocess.run(["node", "reels/render_reading.js", l["id"]], cwd=ROOT, check=True, env={**os.environ, "MUSIC_TRACK": track})
             rdir = media / rid; rdir.mkdir(parents=True, exist_ok=True)

@@ -45,7 +45,7 @@ def main():
         if st in {"draft", "approved"} and when < now + dt.timedelta(days=2) and when > now: warn(f"{iid}: still {st}, due {i['date']} {i['time']}")
         if i["format"] != "STORIES": slots[(i["date"], i["time"], i["format"])].append(iid)
         cap = i.get("caption", "")
-        if EMOJI.search(cap): fail(f"{iid}: emoji in caption: {EMOJI.findall(cap)}")
+        if EMOJI.search(cap) and i.get("kind") != "words": fail(f"{iid}: emoji in caption: {EMOJI.findall(cap)}")   # word reel captions use emoji by design
         if FORBIDDEN.search(cap): fail(f"{iid}: forbidden word in caption")
         if len(cap) > 2200: fail(f"{iid}: caption too long ({len(cap)})")
         if cap.count("#") > 30: fail(f"{iid}: too many hashtags")
@@ -76,8 +76,8 @@ def main():
             elif f.suffix.lower() in {".jpg", ".jpeg"}:
                 from PIL import Image
                 w, h = Image.open(f).size
-                want = (1080, 1920) if i["format"] == "STORIES" else (1080, 1350)
-                if (w, h) != want: fail(f"{iid}: image {w}x{h}, expected {want}")
+                want = [(1080, 1920), (2160, 3840)] if i["format"] == "STORIES" else [(1080, 1350)]   # still Stories are 2160x3840
+                if (w, h) not in want: fail(f"{iid}: image {w}x{h}, expected {want}")
             else:
                 fail(f"{iid}: unsupported media type {f.suffix}")
         if i["format"] == "CAROUSEL" and not 2 <= len(urls) <= 10: fail(f"{iid}: carousel has {len(urls)} slides")
@@ -89,11 +89,14 @@ def main():
     r = subprocess.run(["git", "log", "--oneline", "@{u}..HEAD"], cwd=media, capture_output=True, text=True)
     if r.stdout.strip(): fail("media repo has unpushed commits")
     # content data
+    planned = {i.get("content_id") for i in q if i.get("kind") == "reading" and i.get("review_status") in ("staged", "draft")}
     for st in json.loads((ROOT / "reels/data/reading.json").read_text(encoding="utf-8"))["stories"]:
         tj = ROOT / "assets/reading" / st["id"] / "p.json"
+        # a story that is not planned yet only waits for its pictures/voice (autoplan plans it once they are there)
+        miss = fail if st["id"] in planned else warn
         if not ((ROOT / "assets/reading" / f"{st['id']}.jpg").exists() or (ROOT / "assets/reading" / st["id"] / "1.jpg").exists()):
-            fail(f"reading {st['id']}: picture missing")
-        if not tj.exists(): fail(f"reading {st['id']}: voice missing"); continue
+            miss(f"reading {st['id']}: picture missing")
+        if not tj.exists(): miss(f"reading {st['id']}: voice missing"); continue
         j = json.loads(tj.read_text())
         if j.get("text") != st["en"] or j.get("tag") != st["voice"] or len(j.get("words", [])) != len(st["en"].split()): fail(f"reading {st['id']}: voice stale")
     for f in [ROOT / "reels/data/reading.json"]:
