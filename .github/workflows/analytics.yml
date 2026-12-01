@@ -46,5 +46,5 @@ jobs:
           if ! git diff --cached --quiet; then
             git config user.name 98torosyan; git config user.email 98torosyan@gmail.com
             git commit -m "Վիճակագրություն $(TZ=Asia/Yerevan date +%Y-%m-%d)"
-            for k in 1 2 3 4 5; do git pull --rebase && git push && break; sleep 7; done
+            ok=0; for k in 1 2 3 4 5; do git pull --rebase && git push && ok=1 && break; git rebase --abort 2>/dev/null || true; sleep 7; done; [ "$ok" = 1 ]
           fi

@@ -11,11 +11,12 @@ GRACE = dt.timedelta(minutes=40)
 YT_SINCE = dt.datetime(2026, 11, 26, 11, 0, tzinfo=ZoneInfo("Asia/Yerevan"))   # YouTube cross-posting started here
 YT_GRACE = dt.timedelta(hours=2)
 REPO, MEDIA_REPO, MEDIA_BRANCH = "98torosyan/english-reels", "98torosyan/english-reels-media", "media"
-WATCHED = ("Render ahead", "Publish due post", "YouTube backfill")
+WATCHED = ("Render ahead", "Publish due post", "YouTube backfill", "Code check", "YouTube listening lesson",
+           "Make voices", "Word sets", "Reading sheets to pictures")
 GRAPH_VERSION = os.environ.get("META_GRAPH_API_VERSION", "v27.0")   # same default as publish.py
 AUTH_CODES = (190, 10, 200)   # Graph error codes for a dead token or a missing permission
 STALE_AFTER = dt.timedelta(minutes=75)
-STALE_WINDOW = (dt.time(10, 50), dt.time(23, 10))   # Yerevan hours when the ticker must wake the publisher
+STALE_WINDOW = (dt.time(9, 50), dt.time(23, 10))   # the first post of the day is at 10:00   # Yerevan hours when the ticker must wake the publisher
 
 
 def queue_items():
@@ -77,7 +78,8 @@ def failed_runs(now=None, hours=24):
         print("run check skipped:", type(e).__name__); return []
     latest = {}
     for r in runs:   # newest first
-        if r.get("name") in WATCHED and r.get("status") == "completed" and r["name"] not in latest: latest[r["name"]] = r
+        if r.get("name") in WATCHED and r.get("status") == "completed" and r.get("head_branch") == "main" and r["name"] not in latest:
+            latest[r["name"]] = r   # only main: a red check on a work branch is not an outage
     out = []
     for name, r in latest.items():
         at = dt.datetime.fromisoformat(r["created_at"].replace("Z", "+00:00"))
