@@ -291,3 +291,9 @@ Open:
 - youtube-lesson.yml: a lesson id that cannot be saved turns the run red (else the lesson would go up twice).
 - Open: still Story picture shows a visible line at its top edge (st-pancakes) — owner to look; repo is public;
   GitHub cron is late by hours (Watchdog ran ~1×/day); PUBLISH_TOKEN expiry date unknown.
+
+## 2026-12-01 — polish after the audit
+- Watchdog: the publisher window starts at 09:50 (first post 10:00); it also watches Code check, YouTube listening
+  lesson, Make voices, Word sets and Reading sheets (main branch only).
+- Voices, Voice check, Word sets and Analytics now fail loudly when their commit cannot be pushed (was silent).
+- Story pictures melt on all four sides (two nested masks; the single composite mask did not apply).

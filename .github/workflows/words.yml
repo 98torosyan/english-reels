@@ -36,5 +36,5 @@ jobs:
             git config user.name 98torosyan
             git config user.email "$(git log -1 --format=%ae)"
             git commit -m "Բառերի նկարներ և ձայներ"
-            for k in 1 2 3 4 5; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin HEAD:"${GITHUB_REF_NAME}" && break; sleep 7; done
+            ok=0; for k in 1 2 3 4 5; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin HEAD:"${GITHUB_REF_NAME}" && ok=1 && break; git rebase --abort 2>/dev/null || true; sleep 7; done; [ "$ok" = 1 ]
           fi
