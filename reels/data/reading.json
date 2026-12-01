@@ -1559,6 +1559,122 @@
       "season": "newyear",
       "en": "Davit and Dad go to a little gift shop. Davit wants a present for Grandma. He sees a snow globe with a tiny town and a mountain inside. He shakes it, and the snow falls slowly. ‘This one!’ he says. At Grandma’s house, she opens the present. She shakes the globe and smiles. ‘It’s beautiful, just like you!’",
       "hy": "Դավիթն ու հայրիկը գնում են նվերների փոքրիկ խանութ։ Դավիթը նվեր է ուզում տատիկի համար։ Նա տեսնում է ձյունե գունդ, որի մեջ փոքրիկ քաղաք ու սար կա։ Նա թափահարում է այն, և ձյունը դանդաղ իջնում է։ «Սա՛»,— ասում է նա։ Տատիկի տանը տատիկը բացում է նվերը։ Նա թափահարում է գունդն ու ժպտում. «Շատ գեղեցիկ է, ճիշտ քեզ պես»։"
+    },
+    {
+      "id": "nare-bambak",
+      "number": 94,
+      "title": "A new friend",
+      "title_hy": "Նոր ընկերը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "NARE & BAMBAK",
+      "en": "It is a cold December morning. Nare hears a small sound by the door. She opens it and sees a white puppy in the snow. He is cold and hungry. Nare brings him inside. Grandma gives him warm milk. The puppy wags his tail. ‘He is like a ball of cotton,’ says Nare. ‘Let’s call him Bambak!’",
+      "hy": "Դեկտեմբերյան ցուրտ առավոտ է։ Նարեն դռան մոտ մի փոքրիկ ձայն է լսում։ Նա բացում է դուռը և ձյան մեջ սպիտակ շնիկ է տեսնում։ Շնիկը մրսում է և սոված է։ Նարեն նրան ներս է բերում։ Տատիկը նրան տաք կաթ է տալիս։ Շնիկը պոչն է շարժում։ «Նա բամբակի գնդիկի է նման,— ասում է Նարեն։— Եկեք նրան Բամբակ անվանենք»։"
+    },
+    {
+      "id": "nare-tree",
+      "number": 95,
+      "title": "The big tree",
+      "title_hy": "Մեծ տոնածառը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "NARE & BAMBAK",
+      "en": "Tonight, Nare and Dad go to the city centre. There is a very tall New Year tree in the square. It is dark, and many people are waiting. Then, one, two, three… the lights come on! The tree is red, gold and blue. Everyone claps. Nare holds Dad’s hand. ‘It’s magic!’ she says. Bambak barks happily.",
+      "hy": "Այս երեկո Նարեն ու հայրիկը գնում են քաղաքի կենտրոն։ Հրապարակում շատ բարձր տոնածառ կա։ Մութ է, ու շատ մարդիկ սպասում են։ Հետո՝ մեկ, երկու, երեք… լույսերը վառվում են։ Տոնածառը կարմիր է, ոսկեգույն ու կապույտ։ Բոլորը ծափ են տալիս։ Նարեն բռնում է հայրիկի ձեռքը. «Կախարդանք է»,— ասում է նա։ Բամբակը ուրախ հաչում է։",
+      "season": "newyear"
+    },
+    {
+      "id": "nare-anushapur",
+      "number": 96,
+      "title": "Grandma’s anushapur",
+      "title_hy": "Տատիկի անուշապուրը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "NARE & BAMBAK",
+      "en": "Grandma Arpi is making anushapur, a sweet New Year pudding. Nare helps her. First, they cook the wheat in a big pot. Then Nare adds dried apricots, raisins and walnuts. Grandma adds honey and stirs. The kitchen smells wonderful. Bambak sits and waits with big eyes. ‘Not for dogs!’ laughs Nare, and she gives him a little biscuit.",
+      "hy": "Արփի տատիկը անուշապուր է եփում՝ քաղցր ամանորյա ճաշատեսակ։ Նարեն օգնում է նրան։ Նախ նրանք մեծ կաթսայում ցորենն են եփում։ Հետո Նարեն ավելացնում է ծիրանաչիր, չամիչ ու ընկույզ։ Տատիկը մեղր է ավելացնում ու խառնում։ Խոհանոցում հրաշալի բույր է։ Բամբակը նստած սպասում է՝ մեծ-մեծ աչքերով։ «Շների համար չէ»,— ծիծաղում է Նարեն ու նրան մի փոքրիկ թխվածքաբլիթ տալիս։",
+      "season": "newyear"
+    },
+    {
+      "id": "nare-neighbour",
+      "number": 97,
+      "title": "Shopping for Mr Hakob",
+      "title_hy": "Գնումներ Հակոբ պապի համար",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "NARE & BAMBAK",
+      "en": "There is a lot of snow today. Old Mr Hakob lives next door. He can’t walk to the shop in the snow. Nare and Dad knock on his door. ‘Can we help you?’ asks Nare. Mr Hakob smiles. They buy bread, milk and apples for him. When they come back, Mr Hakob gives Nare a little wooden bird. ‘Thank you, my dear!’",
+      "hy": "Այսօր շատ ձյուն կա։ Հարևանությամբ ապրում է ծեր Հակոբ պապը։ Նա ձյան մեջ չի կարող քայլել մինչև խանութ։ Նարեն ու հայրիկը թակում են նրա դուռը։ «Կարո՞ղ ենք օգնել ձեզ»,— հարցնում է Նարեն։ Հակոբ պապը ժպտում է։ Նրանք նրա համար հաց, կաթ ու խնձոր են գնում։ Երբ վերադառնում են, Հակոբ պապը Նարեին փայտե փոքրիկ թռչուն է տալիս. «Շնորհակալություն, սիրելիս»։"
+    },
+    {
+      "id": "nare-recycle",
+      "number": 98,
+      "title": "Decorations from old things",
+      "title_hy": "Զարդեր հին իրերից",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "NARE & BAMBAK",
+      "en": "Nare wants to make New Year decorations. She does not go to the shop. She looks in the recycling box! She finds old jars, paper and bottle tops. She paints the jars and puts small lights in them. She makes paper stars and snowflakes. Mum looks at the room. ‘It’s beautiful, and it’s good for our planet!’ Bambak plays with a paper star.",
+      "hy": "Նարեն ուզում է ամանորյա զարդեր սարքել։ Նա խանութ չի գնում։ Նա նայում է վերամշակման տուփի մեջ։ Գտնում է հին բանկաներ, թուղթ ու շշերի կափարիչներ։ Նա ներկում է բանկաները և մեջը փոքրիկ լույսեր դնում։ Թղթից աստղեր ու փաթիլներ է սարքում։ Մայրիկը նայում է սենյակին. «Շատ գեղեցիկ է, ու լավ է մեր մոլորակի համար»։ Բամբակը խաղում է թղթե աստղի հետ։"
+    },
+    {
+      "id": "nare-bus",
+      "number": 99,
+      "title": "A seat on the bus",
+      "title_hy": "Տեղ ավտոբուսում",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "NARE & BAMBAK",
+      "en": "Nare and Mum take the bus to the market. The bus is full. Nare has a seat by the window. Then an old woman gets on with heavy bags. Nare stands up at once. ‘Please, sit here,’ she says. The woman smiles and sits down. ‘What a kind girl!’ she says, and she gives Nare a sweet. Mum is very proud.",
+      "hy": "Նարեն ու մայրիկը ավտոբուսով գնում են շուկա։ Ավտոբուսը լիքն է։ Նարեն նստած է պատուհանի մոտ։ Հետո ավտոբուս է բարձրանում մի տարեց կին՝ ծանր պայուսակներով։ Նարեն անմիջապես վեր է կենում. «Խնդրում եմ, նստեք այստեղ»,— ասում է նա։ Կինը ժպտում է ու նստում։ «Ինչ բարի աղջիկ է»,— ասում է նա ու Նարեին մի կոնֆետ տալիս։ Մայրիկը շատ հպարտ է։"
+    },
+    {
+      "id": "nare-concert",
+      "number": 100,
+      "title": "The school concert",
+      "title_hy": "Դպրոցական համերգը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "NARE & BAMBAK",
+      "en": "Today is the New Year concert at school. Nare must sing a song alone. She is very nervous. Her hands are cold. Then she sees her family in the hall. Grandma waves, and Dad gives her a thumbs up. Nare takes a deep breath and starts to sing. Her voice is clear and beautiful. At the end, everyone claps!",
+      "hy": "Այսօր դպրոցում ամանորյա համերգ է։ Նարեն պետք է մենակ երգ երգի։ Նա շատ է հուզվում։ Ձեռքերը սառն են։ Հետո նա դահլիճում տեսնում է իր ընտանիքին։ Տատիկը ձեռքով է անում, իսկ հայրիկը բութ մատն է բարձրացնում։ Նարեն խորը շունչ է քաշում ու սկսում երգել։ Նրա ձայնը մաքուր է ու գեղեցիկ։ Վերջում բոլորը ծափահարում են։",
+      "season": "newyear"
+    },
+    {
+      "id": "nare-footprints",
+      "number": 101,
+      "title": "Bambak’s footprints",
+      "title_hy": "Բամբակի ոտնահետքերը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "NARE & BAMBAK",
+      "en": "In the morning, Bambak is not in his bed! Nare looks everywhere. Then she sees little footprints in the snow. She follows them down the street. The footprints stop at the bakery. Bambak is sitting by the door, and the baker is giving him a piece of bread. Nare laughs. ‘You are a clever dog, but please don’t go alone again!’",
+      "hy": "Առավոտյան Բամբակը իր անկողնում չէ։ Նարեն ամենուր փնտրում է։ Հետո ձյան մեջ փոքրիկ ոտնահետքեր է տեսնում։ Նա հետևում է դրանց փողոցով։ Ոտնահետքերը կանգ են առնում հացատան մոտ։ Բամբակը նստած է դռան մոտ, իսկ հացթուխը նրան մի կտոր հաց է տալիս։ Նարեն ծիծաղում է. «Դու խելացի շուն ես, բայց էլ մենակ չգնաս, լա՞վ»։"
+    },
+    {
+      "id": "nare-wish",
+      "number": 102,
+      "title": "Nare’s wish",
+      "title_hy": "Նարեի երազանքը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "NARE & BAMBAK",
+      "en": "Nare writes a letter to Grandpa Frost. She thinks for a long time. She doesn’t want a new toy. Dad works a lot, and he is always tired. Nare writes: ‘Please give my dad a free day. I want to play with him in the snow.’ Dad finds the letter and reads it. On Sunday, he stays at home, and they go sledging together.",
+      "hy": "Նարեն նամակ է գրում Ձմեռ պապին։ Նա երկար մտածում է։ Նա նոր խաղալիք չի ուզում։ Հայրիկը շատ է աշխատում ու միշտ հոգնած է։ Նարեն գրում է. «Խնդրում եմ, հայրիկիս մի ազատ օր նվիրիր։ Ուզում եմ նրա հետ ձյան մեջ խաղալ»։ Հայրիկը գտնում ու կարդում է նամակը։ Կիրակի օրը նա տանն է մնում, ու նրանք միասին սահնակով սահում են։",
+      "season": "newyear"
+    },
+    {
+      "id": "nare-visits",
+      "number": 103,
+      "title": "New Year visits",
+      "title_hy": "Ամանորյա այցելություններ",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "NARE & BAMBAK",
+      "en": "After New Year, people in Armenia visit their family and friends. Nare and her family go to Aunt Lusine’s house. The table is full of food: dolma, salads, cakes and fruit. ‘Eat, eat!’ says Aunt Lusine. Then they visit Uncle Gor and Grandma’s friend. In the evening, Nare is very tired and very full. Bambak is full too!",
+      "hy": "Ամանորից հետո Հայաստանում մարդիկ այցելում են իրենց հարազատներին ու ընկերներին։ Նարեն ու իր ընտանիքը գնում են Լուսինե մորաքրոջ տուն։ Սեղանը լիքն է ուտելիքով՝ տոլմա, աղցաններ, տորթեր ու մրգեր։ «Կերե՛ք, կերե՛ք»,— ասում է Լուսինե մորաքույրը։ Հետո նրանք այցելում են Գոռ քեռուն ու տատիկի ընկերուհուն։ Երեկոյան Նարեն շատ հոգնած է ու շատ կուշտ։ Բամբակն էլ է կուշտ։",
+      "season": "newyear",
+      "not_before": "01-01"
     }
   ]
 }

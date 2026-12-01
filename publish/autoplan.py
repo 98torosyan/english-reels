@@ -29,11 +29,13 @@ def series_of(r):
     import re
     rid, en = r.get("id") or "", r.get("en") or ""
     if rid.startswith("mila") or re.search(r"\b(Mila|Leo)\b", en): return "mila"
-    if rid.startswith("ani") or re.search(r"\bAni\b", en): return "ani"
+    if rid.startswith(("ani", "nare")) or re.search(r"\b(Ani|Nare)\b", en): return "ani"   # the 10:00 slot: Ani, then Nare & Bambak
     return "other"
 
 
 def newyear_ok(day, item):
+    nb = item.get("not_before")   # "MM-DD": a January story waits for its own days
+    if nb and not (day.month == int(nb[:2]) and day.day >= int(nb[3:])): return False
     if item.get("season") != "newyear": return True
     last = dt.date(day.year if day.month == 12 else day.year - 1, 12, 31) + dt.timedelta(days=10)   # until 10 January
     return dt.date(day.year, 12, 1) <= day <= last if day.month == 12 else day <= last
@@ -58,6 +60,7 @@ def main():
     runs = []
 
     readings = json.loads((ROOT / "reels/data/reading.json").read_text(encoding="utf-8"))["stories"]
+    readings.sort(key=lambda r: series_of(r) == "other")   # the 10:00 and 20:30 series first; other stories fill the gaps
     for r in readings:
         d = ROOT / "assets" / "reading" / r["id"]
         if ("reading", r["id"]) in planned or r.get("hold") or not all((d / f).exists() for f in ("1.jpg", "p.json", "p.mp3")): continue
