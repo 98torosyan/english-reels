@@ -18,11 +18,11 @@ QUEUE = ROOT / "queue.json"
 BASE = "https://98torosyan.github.io/english-reels-media"
 # One slot per series, Asia/Yerevan (the owner's plan, 1 Dec 2026): Ani in the morning, other stories at lunch,
 # words after school, Mila in the evening. Each Story follows its post half an hour later.
-SERIES_AT = {"ani": "10:00", "other": "13:00", "mila": "20:30"}
+SERIES_AT = {"ani": "10:00", "mila": "20:30"}   # other stories fill a day that misses Ani or Mila, at that slot
 WORDS_AT = "17:00"
 QUIET_STORY_AT = "13:00"
 HORIZON = 75
-MAX_READINGS_A_DAY = 3
+MAX_READINGS_A_DAY = 2   # three posts a day: Ani, words, Mila
 
 
 def series_of(r):
@@ -61,11 +61,15 @@ def main():
     for r in readings:
         d = ROOT / "assets" / "reading" / r["id"]
         if ("reading", r["id"]) in planned or r.get("hold") or not all((d / f).exists() for f in ("1.jpg", "p.json", "p.mp3")): continue
-        ser = series_of(r); slot = SERIES_AT[ser]; best = None
+        ser = series_of(r); best = None
         for day in days:
             ds = day.isoformat()
-            if per_day.get(ds, 0) >= MAX_READINGS_A_DAY or (ds, slot) in taken or (ds, ser) in series_days or not newyear_ok(day, r): continue
-            best = (0, day, slot); break
+            if per_day.get(ds, 0) >= MAX_READINGS_A_DAY or not newyear_ok(day, r): continue
+            for own in ([ser] if ser != "other" else ["ani", "mila"]):
+                slot = SERIES_AT[own]
+                if (ds, slot) not in taken and (ds, own) not in series_days:
+                    best = (0, day, slot); ser = own; break
+            if best: break
         if not best: continue
         _, day, slot = best; ds = day.isoformat()
         taken.add((ds, slot)); per_day[ds] = per_day.get(ds, 0) + 1; series_days.add((ds, ser))
