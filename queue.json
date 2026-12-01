@@ -5220,7 +5220,7 @@
       "content_id": "mila-village",
       "title": "A day in the village story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/mila-village/1.jpg",
@@ -5232,7 +5232,9 @@
       "hashtags": [],
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-01-story-mila-village/story.jpg"
-      }
+      },
+      "published_at": "2026-12-01T21:06+04:00",
+      "ig_media_id": "18132426008310239"
     },
     {
       "id": "2026-12-02-reading-snowcat",
