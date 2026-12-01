@@ -1,0 +1,281 @@
+NARE & BAMBAK — PICTURES FOR GEMINI (English Reading Room)
+
+HOW TO USE
+1. Open gemini.google.com and start a new chat. Copy PROMPT 0 and send it. Save that picture: it is the character sheet.
+2. For every story: start a NEW chat, attach the character sheet picture, copy the whole prompt of that number and send it.
+3. Send me each finished picture as a file, with its number.
+
+============================================================
+PROMPT 0 — CHARACTER SHEET
+============================================================
+Create a character reference sheet for a children's picture-book series: one landscape image on a plain warm-cream background. Show NARE three times (front view smiling, side view, in her outdoor winter clothes), BAMBAK the puppy twice (sitting, running), and GRANDMA ARPI, DAD and MUM once each, standing, full body, front view. All in the same style.
+
+CHARACTERS (keep them exactly the same in every panel; match the attached character sheet):
+- NARE: an 8-year-old Armenian girl, big warm brown eyes, long dark-brown wavy hair tied with a red satin ribbon, rosy cheeks, a bright smile. Indoors: a cream cable-knit jumper and a dark-green corduroy pinafore dress. Outdoors: a mustard-yellow hooded winter coat, a red knitted scarf, red mittens and brown boots.
+- BAMBAK: a small, round, very fluffy white Armenian gampr puppy, soft like cotton, a black button nose, big shiny dark eyes, floppy ears, a blue collar.
+- GRANDMA ARPI: about 70, silver hair in a neat bun, round gold glasses, a kind smile, a lilac cardigan over a dark-blue dress; in the kitchen an embroidered white apron.
+- DAD: about 38, short black hair, a short neat beard, a dark-blue jumper; outdoors a brown winter jacket and a grey knitted hat.
+- MUM: about 36, long straight chestnut hair, a forest-green jumper; outdoors a long camel coat.
+
+STYLE: a warm, detailed children's picture-book illustration, soft gouache and coloured-pencil texture, gentle clean lines, cosy golden winter light, rich but soft colours, depth and atmosphere. Not photo-realistic, not 3D, not anime, not flat vector. Calm, heart-warming and a little funny. Faces big, clear and expressive. Simple scenes a young child understands at a glance; nothing scary or sad.
+No text, letters, names or labels anywhere.
+
+============================================================
+PROMPT 1 — A NEW FRIEND  (nare-bambak)
+============================================================
+Use the attached character sheet: Nare, Bambak and the family must look exactly like it. Create one picture-book page that tells this story in six panels.
+
+STYLE: a warm, detailed children's picture-book illustration, soft gouache and coloured-pencil texture, gentle clean lines, cosy golden winter light, rich but soft colours, depth and atmosphere. Not photo-realistic, not 3D, not anime, not flat vector. Calm, heart-warming and a little funny. Faces big, clear and expressive. Simple scenes a young child understands at a glance; nothing scary or sad.
+LAYOUT: ONE landscape image, 3:2, made of a grid of 3 columns x 2 rows = six equal square panels with thin white gutters, read left to right, top to bottom. Every panel shows one clear moment. Characters are whole, never cut by the panel edge.
+NO TEXT: absolutely no text, letters, numbers, signs, labels, logos, speech bubbles or watermarks anywhere. Paper and letters show only soft wavy lines; shops and buses have no signs.
+
+CHARACTERS (keep them exactly the same in every panel; match the attached character sheet):
+- NARE: an 8-year-old Armenian girl, big warm brown eyes, long dark-brown wavy hair tied with a red satin ribbon, rosy cheeks, a bright smile. Indoors: a cream cable-knit jumper and a dark-green corduroy pinafore dress. Outdoors: a mustard-yellow hooded winter coat, a red knitted scarf, red mittens and brown boots.
+- BAMBAK: a small, round, very fluffy white Armenian gampr puppy, soft like cotton, a black button nose, big shiny dark eyes, floppy ears, a blue collar.
+- GRANDMA ARPI: about 70, silver hair in a neat bun, round gold glasses, a kind smile, a lilac cardigan over a dark-blue dress; in the kitchen an embroidered white apron.
+- DAD: about 38, short black hair, a short neat beard, a dark-blue jumper; outdoors a brown winter jacket and a grey knitted hat.
+- MUM: about 36, long straight chestnut hair, a forest-green jumper; outdoors a long camel coat.
+
+PLACE: Nare's snowy front door and cosy kitchen in Yerevan, early winter morning; Bambak is a tiny lost puppy here, a little thinner, with no collar yet.
+
+PANELS:
+1. Nare in her pyjamas and slippers stands at the frosty window, listening, one hand at her ear, surprised.
+2. Nare opens the front door: a tiny white fluffy puppy sits in the deep snow, shivering, looking up at her with big dark eyes.
+3. Nare carries the puppy inside, wrapped in her warm scarf, her face full of care.
+4. In the cosy kitchen Grandma Arpi puts a small bowl of warm milk on the floor; steam rises.
+5. Close-up: the puppy drinks the milk and wags his fluffy tail; Nare kneels beside him, smiling.
+6. Nare hugs the happy puppy by the warm stove and laughs; Grandma smiles in the background.
+
+============================================================
+PROMPT 2 — THE BIG TREE  (nare-tree)
+============================================================
+Use the attached character sheet: Nare, Bambak and the family must look exactly like it. Create one picture-book page that tells this story in six panels.
+
+STYLE: a warm, detailed children's picture-book illustration, soft gouache and coloured-pencil texture, gentle clean lines, cosy golden winter light, rich but soft colours, depth and atmosphere. Not photo-realistic, not 3D, not anime, not flat vector. Calm, heart-warming and a little funny. Faces big, clear and expressive. Simple scenes a young child understands at a glance; nothing scary or sad.
+LAYOUT: ONE landscape image, 3:2, made of a grid of 3 columns x 2 rows = six equal square panels with thin white gutters, read left to right, top to bottom. Every panel shows one clear moment. Characters are whole, never cut by the panel edge.
+NO TEXT: absolutely no text, letters, numbers, signs, labels, logos, speech bubbles or watermarks anywhere. Paper and letters show only soft wavy lines; shops and buses have no signs.
+
+CHARACTERS (keep them exactly the same in every panel; match the attached character sheet):
+- NARE: an 8-year-old Armenian girl, big warm brown eyes, long dark-brown wavy hair tied with a red satin ribbon, rosy cheeks, a bright smile. Indoors: a cream cable-knit jumper and a dark-green corduroy pinafore dress. Outdoors: a mustard-yellow hooded winter coat, a red knitted scarf, red mittens and brown boots.
+- BAMBAK: a small, round, very fluffy white Armenian gampr puppy, soft like cotton, a black button nose, big shiny dark eyes, floppy ears, a blue collar.
+- GRANDMA ARPI: about 70, silver hair in a neat bun, round gold glasses, a kind smile, a lilac cardigan over a dark-blue dress; in the kitchen an embroidered white apron.
+- DAD: about 38, short black hair, a short neat beard, a dark-blue jumper; outdoors a brown winter jacket and a grey knitted hat.
+- MUM: about 36, long straight chestnut hair, a forest-green jumper; outdoors a long camel coat.
+
+PLACE: A big city square in Yerevan on a winter evening: pink-stone buildings with arches around it, a crowd of people in warm coats, light snow. No signs, no writing.
+
+PANELS:
+1. Nare and Dad walk along a snowy evening street towards the square; Bambak trots beside them on his blue lead.
+2. Wide view: a very tall dark New Year tree in the middle of the square; many people wait around it in the blue evening.
+3. Close-up: Nare on Dad's shoulders, counting on her fingers, excited.
+4. The tree suddenly lights up in red, gold and blue; sparkles everywhere; the crowd looks up in wonder.
+5. People clap and smile; Nare's face glows with the coloured light, her mouth open in joy.
+6. Nare holds Dad's hand by the shining tree; Bambak barks happily at their feet.
+
+============================================================
+PROMPT 3 — GRANDMA’S ANUSHAPUR  (nare-anushapur)
+============================================================
+Use the attached character sheet: Nare, Bambak and the family must look exactly like it. Create one picture-book page that tells this story in six panels.
+
+STYLE: a warm, detailed children's picture-book illustration, soft gouache and coloured-pencil texture, gentle clean lines, cosy golden winter light, rich but soft colours, depth and atmosphere. Not photo-realistic, not 3D, not anime, not flat vector. Calm, heart-warming and a little funny. Faces big, clear and expressive. Simple scenes a young child understands at a glance; nothing scary or sad.
+LAYOUT: ONE landscape image, 3:2, made of a grid of 3 columns x 2 rows = six equal square panels with thin white gutters, read left to right, top to bottom. Every panel shows one clear moment. Characters are whole, never cut by the panel edge.
+NO TEXT: absolutely no text, letters, numbers, signs, labels, logos, speech bubbles or watermarks anywhere. Paper and letters show only soft wavy lines; shops and buses have no signs.
+
+CHARACTERS (keep them exactly the same in every panel; match the attached character sheet):
+- NARE: an 8-year-old Armenian girl, big warm brown eyes, long dark-brown wavy hair tied with a red satin ribbon, rosy cheeks, a bright smile. Indoors: a cream cable-knit jumper and a dark-green corduroy pinafore dress. Outdoors: a mustard-yellow hooded winter coat, a red knitted scarf, red mittens and brown boots.
+- BAMBAK: a small, round, very fluffy white Armenian gampr puppy, soft like cotton, a black button nose, big shiny dark eyes, floppy ears, a blue collar.
+- GRANDMA ARPI: about 70, silver hair in a neat bun, round gold glasses, a kind smile, a lilac cardigan over a dark-blue dress; in the kitchen an embroidered white apron.
+- DAD: about 38, short black hair, a short neat beard, a dark-blue jumper; outdoors a brown winter jacket and a grey knitted hat.
+- MUM: about 36, long straight chestnut hair, a forest-green jumper; outdoors a long camel coat.
+
+PLACE: Grandma's warm Armenian kitchen in December: a big copper pot on the stove, clay bowls, a window with snow, dried fruit and nuts on the wooden table.
+
+PANELS:
+1. Grandma Arpi and Nare (with a small apron) stand at the stove; wheat bubbles in a big copper pot.
+2. Close-up: Nare pours orange dried apricots, raisins and walnuts into the pot from small clay bowls.
+3. Grandma pours golden honey and stirs with a long wooden spoon; warm steam rises.
+4. Nare closes her eyes and smells the sweet steam, a dreamy happy face.
+5. Bambak sits on the floor, looking up at the pot with big hopeful eyes, his tongue out.
+6. Nare laughs and gives Bambak a tiny biscuit; a bowl of anushapur decorated with nuts and pomegranate seeds stands on the table.
+
+============================================================
+PROMPT 4 — SHOPPING FOR MR HAKOB  (nare-neighbour)
+============================================================
+Use the attached character sheet: Nare, Bambak and the family must look exactly like it. Create one picture-book page that tells this story in six panels.
+
+STYLE: a warm, detailed children's picture-book illustration, soft gouache and coloured-pencil texture, gentle clean lines, cosy golden winter light, rich but soft colours, depth and atmosphere. Not photo-realistic, not 3D, not anime, not flat vector. Calm, heart-warming and a little funny. Faces big, clear and expressive. Simple scenes a young child understands at a glance; nothing scary or sad.
+LAYOUT: ONE landscape image, 3:2, made of a grid of 3 columns x 2 rows = six equal square panels with thin white gutters, read left to right, top to bottom. Every panel shows one clear moment. Characters are whole, never cut by the panel edge.
+NO TEXT: absolutely no text, letters, numbers, signs, labels, logos, speech bubbles or watermarks anywhere. Paper and letters show only soft wavy lines; shops and buses have no signs.
+
+CHARACTERS (keep them exactly the same in every panel; match the attached character sheet):
+- NARE: an 8-year-old Armenian girl, big warm brown eyes, long dark-brown wavy hair tied with a red satin ribbon, rosy cheeks, a bright smile. Indoors: a cream cable-knit jumper and a dark-green corduroy pinafore dress. Outdoors: a mustard-yellow hooded winter coat, a red knitted scarf, red mittens and brown boots.
+- BAMBAK: a small, round, very fluffy white Armenian gampr puppy, soft like cotton, a black button nose, big shiny dark eyes, floppy ears, a blue collar.
+- GRANDMA ARPI: about 70, silver hair in a neat bun, round gold glasses, a kind smile, a lilac cardigan over a dark-blue dress; in the kitchen an embroidered white apron.
+- DAD: about 38, short black hair, a short neat beard, a dark-blue jumper; outdoors a brown winter jacket and a grey knitted hat.
+- MUM: about 36, long straight chestnut hair, a forest-green jumper; outdoors a long camel coat.
+
+PLACE: An old stone building and a snowy yard in Yerevan, a small corner shop with no sign. MR HAKOB: an old man of about 80 with white hair, a white beard, a walking stick, a grey wool cardigan and a flat cap.
+
+PANELS:
+1. Mr Hakob looks out of his window at the deep snow in the yard, holding his walking stick, a little worried.
+2. Nare and Dad, in their winter clothes, knock on Mr Hakob's old wooden door.
+3. Mr Hakob opens the door and smiles warmly at Nare.
+4. In the little corner shop Nare puts bread, a bottle of milk and red apples into a basket; Dad helps.
+5. Nare and Dad carry the bags through the snow back to the old building.
+6. Mr Hakob gives Nare a small hand-carved wooden bird; she holds it in her hands, delighted.
+
+============================================================
+PROMPT 5 — DECORATIONS FROM OLD THINGS  (nare-recycle)
+============================================================
+Use the attached character sheet: Nare, Bambak and the family must look exactly like it. Create one picture-book page that tells this story in six panels.
+
+STYLE: a warm, detailed children's picture-book illustration, soft gouache and coloured-pencil texture, gentle clean lines, cosy golden winter light, rich but soft colours, depth and atmosphere. Not photo-realistic, not 3D, not anime, not flat vector. Calm, heart-warming and a little funny. Faces big, clear and expressive. Simple scenes a young child understands at a glance; nothing scary or sad.
+LAYOUT: ONE landscape image, 3:2, made of a grid of 3 columns x 2 rows = six equal square panels with thin white gutters, read left to right, top to bottom. Every panel shows one clear moment. Characters are whole, never cut by the panel edge.
+NO TEXT: absolutely no text, letters, numbers, signs, labels, logos, speech bubbles or watermarks anywhere. Paper and letters show only soft wavy lines; shops and buses have no signs.
+
+CHARACTERS (keep them exactly the same in every panel; match the attached character sheet):
+- NARE: an 8-year-old Armenian girl, big warm brown eyes, long dark-brown wavy hair tied with a red satin ribbon, rosy cheeks, a bright smile. Indoors: a cream cable-knit jumper and a dark-green corduroy pinafore dress. Outdoors: a mustard-yellow hooded winter coat, a red knitted scarf, red mittens and brown boots.
+- BAMBAK: a small, round, very fluffy white Armenian gampr puppy, soft like cotton, a black button nose, big shiny dark eyes, floppy ears, a blue collar.
+- GRANDMA ARPI: about 70, silver hair in a neat bun, round gold glasses, a kind smile, a lilac cardigan over a dark-blue dress; in the kitchen an embroidered white apron.
+- DAD: about 38, short black hair, a short neat beard, a dark-blue jumper; outdoors a brown winter jacket and a grey knitted hat.
+- MUM: about 36, long straight chestnut hair, a forest-green jumper; outdoors a long camel coat.
+
+PLACE: Nare's bright family living room in December, a big wooden table covered with craft things, a window with snowy roofs.
+
+PANELS:
+1. Nare looks into a cardboard recycling box full of clean glass jars, old paper and colourful bottle tops.
+2. At the table Nare paints a glass jar with white snowflakes, paint on her fingers, concentrating.
+3. Close-up: Nare puts tiny warm fairy lights into the painted jars; they glow softly.
+4. Nare folds and cuts paper stars and snowflakes; paper pieces all around her.
+5. Mum stands in the doorway and looks at the glowing jars and paper stars around the room, proud and happy.
+6. Bambak rolls on the carpet, playing with a paper star; Nare laughs.
+
+============================================================
+PROMPT 6 — A SEAT ON THE BUS  (nare-bus)
+============================================================
+Use the attached character sheet: Nare, Bambak and the family must look exactly like it. Create one picture-book page that tells this story in six panels.
+
+STYLE: a warm, detailed children's picture-book illustration, soft gouache and coloured-pencil texture, gentle clean lines, cosy golden winter light, rich but soft colours, depth and atmosphere. Not photo-realistic, not 3D, not anime, not flat vector. Calm, heart-warming and a little funny. Faces big, clear and expressive. Simple scenes a young child understands at a glance; nothing scary or sad.
+LAYOUT: ONE landscape image, 3:2, made of a grid of 3 columns x 2 rows = six equal square panels with thin white gutters, read left to right, top to bottom. Every panel shows one clear moment. Characters are whole, never cut by the panel edge.
+NO TEXT: absolutely no text, letters, numbers, signs, labels, logos, speech bubbles or watermarks anywhere. Paper and letters show only soft wavy lines; shops and buses have no signs.
+
+CHARACTERS (keep them exactly the same in every panel; match the attached character sheet):
+- NARE: an 8-year-old Armenian girl, big warm brown eyes, long dark-brown wavy hair tied with a red satin ribbon, rosy cheeks, a bright smile. Indoors: a cream cable-knit jumper and a dark-green corduroy pinafore dress. Outdoors: a mustard-yellow hooded winter coat, a red knitted scarf, red mittens and brown boots.
+- BAMBAK: a small, round, very fluffy white Armenian gampr puppy, soft like cotton, a black button nose, big shiny dark eyes, floppy ears, a blue collar.
+- GRANDMA ARPI: about 70, silver hair in a neat bun, round gold glasses, a kind smile, a lilac cardigan over a dark-blue dress; in the kitchen an embroidered white apron.
+- DAD: about 38, short black hair, a short neat beard, a dark-blue jumper; outdoors a brown winter jacket and a grey knitted hat.
+- MUM: about 36, long straight chestnut hair, a forest-green jumper; outdoors a long camel coat.
+
+PLACE: A yellow city bus in Yerevan on a winter day, inside full of people in warm coats; no signs, numbers or writing anywhere. THE OLD WOMAN: about 75, grey hair under a purple headscarf, a long brown coat, two heavy shopping bags.
+
+PANELS:
+1. A yellow city bus stops at a snowy bus stop; Nare and Mum get on.
+2. Inside the full bus, Nare sits by the window and looks out at the snowy street; Mum stands beside her.
+3. The old woman in the purple headscarf gets on with two heavy bags, looking tired.
+4. Nare stands up at once and shows her seat with an open hand, smiling kindly.
+5. The old woman sits down, smiles and gives Nare a wrapped sweet.
+6. Close-up: Mum puts her hand on Nare's shoulder, proud; Nare holds the sweet and beams.
+
+============================================================
+PROMPT 7 — THE SCHOOL CONCERT  (nare-concert)
+============================================================
+Use the attached character sheet: Nare, Bambak and the family must look exactly like it. Create one picture-book page that tells this story in six panels.
+
+STYLE: a warm, detailed children's picture-book illustration, soft gouache and coloured-pencil texture, gentle clean lines, cosy golden winter light, rich but soft colours, depth and atmosphere. Not photo-realistic, not 3D, not anime, not flat vector. Calm, heart-warming and a little funny. Faces big, clear and expressive. Simple scenes a young child understands at a glance; nothing scary or sad.
+LAYOUT: ONE landscape image, 3:2, made of a grid of 3 columns x 2 rows = six equal square panels with thin white gutters, read left to right, top to bottom. Every panel shows one clear moment. Characters are whole, never cut by the panel edge.
+NO TEXT: absolutely no text, letters, numbers, signs, labels, logos, speech bubbles or watermarks anywhere. Paper and letters show only soft wavy lines; shops and buses have no signs.
+
+CHARACTERS (keep them exactly the same in every panel; match the attached character sheet):
+- NARE: an 8-year-old Armenian girl, big warm brown eyes, long dark-brown wavy hair tied with a red satin ribbon, rosy cheeks, a bright smile. Indoors: a cream cable-knit jumper and a dark-green corduroy pinafore dress. Outdoors: a mustard-yellow hooded winter coat, a red knitted scarf, red mittens and brown boots.
+- BAMBAK: a small, round, very fluffy white Armenian gampr puppy, soft like cotton, a black button nose, big shiny dark eyes, floppy ears, a blue collar.
+- GRANDMA ARPI: about 70, silver hair in a neat bun, round gold glasses, a kind smile, a lilac cardigan over a dark-blue dress; in the kitchen an embroidered white apron.
+- DAD: about 38, short black hair, a short neat beard, a dark-blue jumper; outdoors a brown winter jacket and a grey knitted hat.
+- MUM: about 36, long straight chestnut hair, a forest-green jumper; outdoors a long camel coat.
+
+PLACE: A school hall decorated for New Year: a small stage with a red curtain, garlands, a decorated tree, rows of parents. Nare wears a dark-blue velvet dress with a white collar and her red hair ribbon in every panel of this story.
+
+PANELS:
+1. Backstage behind the red curtain, Nare holds her cold hands together, nervous, biting her lip.
+2. Nare peeks through the curtain at the hall full of parents.
+3. In the audience, Grandma Arpi waves and Dad gives a big thumbs up; Mum smiles.
+4. Close-up: Nare on the stage closes her eyes and takes a deep breath.
+5. Nare sings in the warm spotlight, her face calm and happy, the tree glowing beside the stage.
+6. Everyone in the hall stands and claps; Nare bows and smiles shyly.
+
+============================================================
+PROMPT 8 — BAMBAK’S FOOTPRINTS  (nare-footprints)
+============================================================
+Use the attached character sheet: Nare, Bambak and the family must look exactly like it. Create one picture-book page that tells this story in six panels.
+
+STYLE: a warm, detailed children's picture-book illustration, soft gouache and coloured-pencil texture, gentle clean lines, cosy golden winter light, rich but soft colours, depth and atmosphere. Not photo-realistic, not 3D, not anime, not flat vector. Calm, heart-warming and a little funny. Faces big, clear and expressive. Simple scenes a young child understands at a glance; nothing scary or sad.
+LAYOUT: ONE landscape image, 3:2, made of a grid of 3 columns x 2 rows = six equal square panels with thin white gutters, read left to right, top to bottom. Every panel shows one clear moment. Characters are whole, never cut by the panel edge.
+NO TEXT: absolutely no text, letters, numbers, signs, labels, logos, speech bubbles or watermarks anywhere. Paper and letters show only soft wavy lines; shops and buses have no signs.
+
+CHARACTERS (keep them exactly the same in every panel; match the attached character sheet):
+- NARE: an 8-year-old Armenian girl, big warm brown eyes, long dark-brown wavy hair tied with a red satin ribbon, rosy cheeks, a bright smile. Indoors: a cream cable-knit jumper and a dark-green corduroy pinafore dress. Outdoors: a mustard-yellow hooded winter coat, a red knitted scarf, red mittens and brown boots.
+- BAMBAK: a small, round, very fluffy white Armenian gampr puppy, soft like cotton, a black button nose, big shiny dark eyes, floppy ears, a blue collar.
+- GRANDMA ARPI: about 70, silver hair in a neat bun, round gold glasses, a kind smile, a lilac cardigan over a dark-blue dress; in the kitchen an embroidered white apron.
+- DAD: about 38, short black hair, a short neat beard, a dark-blue jumper; outdoors a brown winter jacket and a grey knitted hat.
+- MUM: about 36, long straight chestnut hair, a forest-green jumper; outdoors a long camel coat.
+
+PLACE: Nare's home, then a quiet snowy street in old Yerevan with stone houses, and a small warm bakery with lavash and round breads in the window, no sign. THE BAKER: a cheerful round man of about 50 with a black moustache, a white apron and a white cap.
+
+PANELS:
+1. Morning: Nare stands by Bambak's empty basket, worried, holding his blue lead.
+2. Nare looks under the table and behind the sofa, calling for him.
+3. Close-up: small paw prints in fresh white snow outside the door.
+4. Nare in her coat follows the paw prints down the snowy street.
+5. At the bakery door, the smiling baker gives Bambak a piece of warm bread; Bambak wags his tail.
+6. Nare laughs and hugs Bambak in the snow in front of the bakery.
+
+============================================================
+PROMPT 9 — NARE’S WISH  (nare-wish)
+============================================================
+Use the attached character sheet: Nare, Bambak and the family must look exactly like it. Create one picture-book page that tells this story in six panels.
+
+STYLE: a warm, detailed children's picture-book illustration, soft gouache and coloured-pencil texture, gentle clean lines, cosy golden winter light, rich but soft colours, depth and atmosphere. Not photo-realistic, not 3D, not anime, not flat vector. Calm, heart-warming and a little funny. Faces big, clear and expressive. Simple scenes a young child understands at a glance; nothing scary or sad.
+LAYOUT: ONE landscape image, 3:2, made of a grid of 3 columns x 2 rows = six equal square panels with thin white gutters, read left to right, top to bottom. Every panel shows one clear moment. Characters are whole, never cut by the panel edge.
+NO TEXT: absolutely no text, letters, numbers, signs, labels, logos, speech bubbles or watermarks anywhere. Paper and letters show only soft wavy lines; shops and buses have no signs.
+
+CHARACTERS (keep them exactly the same in every panel; match the attached character sheet):
+- NARE: an 8-year-old Armenian girl, big warm brown eyes, long dark-brown wavy hair tied with a red satin ribbon, rosy cheeks, a bright smile. Indoors: a cream cable-knit jumper and a dark-green corduroy pinafore dress. Outdoors: a mustard-yellow hooded winter coat, a red knitted scarf, red mittens and brown boots.
+- BAMBAK: a small, round, very fluffy white Armenian gampr puppy, soft like cotton, a black button nose, big shiny dark eyes, floppy ears, a blue collar.
+- GRANDMA ARPI: about 70, silver hair in a neat bun, round gold glasses, a kind smile, a lilac cardigan over a dark-blue dress; in the kitchen an embroidered white apron.
+- DAD: about 38, short black hair, a short neat beard, a dark-blue jumper; outdoors a brown winter jacket and a grey knitted hat.
+- MUM: about 36, long straight chestnut hair, a forest-green jumper; outdoors a long camel coat.
+
+PLACE: Nare's cosy home in the evening with a small New Year tree, then a snowy hill on a sunny Sunday.
+
+PANELS:
+1. Nare sits at her desk with a pencil and a sheet of paper, thinking, her chin on her hand; Bambak sleeps at her feet.
+2. Dad comes home late, tired, taking off his coat in the hallway; Nare watches him from her door.
+3. Close-up: Nare's hand writes on the paper (only soft wavy lines, no letters) and draws a small heart.
+4. Dad finds the folded letter under the New Year tree and reads it; he puts a hand on his heart, moved.
+5. Sunday morning: Dad, smiling, holds a wooden sledge at the door; Nare jumps with joy.
+6. Dad and Nare slide down a snowy hill together on the sledge, laughing; Bambak runs after them.
+
+============================================================
+PROMPT 10 — NEW YEAR VISITS  (nare-visits)
+============================================================
+Use the attached character sheet: Nare, Bambak and the family must look exactly like it. Create one picture-book page that tells this story in six panels.
+
+STYLE: a warm, detailed children's picture-book illustration, soft gouache and coloured-pencil texture, gentle clean lines, cosy golden winter light, rich but soft colours, depth and atmosphere. Not photo-realistic, not 3D, not anime, not flat vector. Calm, heart-warming and a little funny. Faces big, clear and expressive. Simple scenes a young child understands at a glance; nothing scary or sad.
+LAYOUT: ONE landscape image, 3:2, made of a grid of 3 columns x 2 rows = six equal square panels with thin white gutters, read left to right, top to bottom. Every panel shows one clear moment. Characters are whole, never cut by the panel edge.
+NO TEXT: absolutely no text, letters, numbers, signs, labels, logos, speech bubbles or watermarks anywhere. Paper and letters show only soft wavy lines; shops and buses have no signs.
+
+CHARACTERS (keep them exactly the same in every panel; match the attached character sheet):
+- NARE: an 8-year-old Armenian girl, big warm brown eyes, long dark-brown wavy hair tied with a red satin ribbon, rosy cheeks, a bright smile. Indoors: a cream cable-knit jumper and a dark-green corduroy pinafore dress. Outdoors: a mustard-yellow hooded winter coat, a red knitted scarf, red mittens and brown boots.
+- BAMBAK: a small, round, very fluffy white Armenian gampr puppy, soft like cotton, a black button nose, big shiny dark eyes, floppy ears, a blue collar.
+- GRANDMA ARPI: about 70, silver hair in a neat bun, round gold glasses, a kind smile, a lilac cardigan over a dark-blue dress; in the kitchen an embroidered white apron.
+- DAD: about 38, short black hair, a short neat beard, a dark-blue jumper; outdoors a brown winter jacket and a grey knitted hat.
+- MUM: about 36, long straight chestnut hair, a forest-green jumper; outdoors a long camel coat.
+
+PLACE: Warm Armenian family homes during the New Year holidays: long festive tables, carpets, small decorated trees, snow outside. AUNT LUSINE: about 45, short curly black hair, a red dress, a big warm smile. UNCLE GOR: about 50, bald with a grey moustache, a green jumper.
+
+PANELS:
+1. The family in winter coats rings the doorbell of Aunt Lusine's house; Nare holds a small present, Bambak on his lead.
+2. Wide view: a long festive table full of dolma, salads, cakes, tangerines and pomegranates; the family sits around it.
+3. Aunt Lusine puts more food on Nare's plate with a big smile; Nare's eyes go wide.
+4. At Uncle Gor's home, he gives Nare a tangerine; everyone laughs.
+5. Evening: Nare falls asleep on the sofa in her coat, her cheeks pink, holding a tangerine.
+6. Close-up: Bambak lies on his back on the carpet with a round full tummy, sleeping happily.
