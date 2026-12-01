@@ -1,6 +1,6 @@
 """Keeps the page running on its own: every night it puts ready, not yet planned posts into the free days.
 - A reading is ready when its pictures and voice are in assets/reading/<id>/ (1.jpg, p.json, p.mp3); it goes to the
-  day with the fewest readings (gaps first), at a free slot of READING_SLOTS.
+  first day that has no post of its series yet, at the series' own time (SERIES_AT).
 - A word set is ready when plan_words.ready() says so; one set a day at 18:30.
 - New Year content ("season": "newyear" in reels/data) is only planned up to NEWYEAR_LAST; after that it waits a year.
 - Days that still have no post at all get a Story of an earlier reading (a still picture, the "Read and listen" card),
@@ -16,11 +16,21 @@ import plan_words  # noqa: E402
 
 QUEUE = ROOT / "queue.json"
 BASE = "https://98torosyan.github.io/english-reels-media"
-READING_SLOTS = ["10:30", "20:30", "16:00"]   # the first free one is used; Story time prefers 16:00
-WORDS_AT = "18:30"
+# One slot per series, Asia/Yerevan (the owner's plan, 1 Dec 2026): Ani in the morning, other stories at lunch,
+# words after school, Mila in the evening. Each Story follows its post half an hour later.
+SERIES_AT = {"ani": "10:00", "other": "13:00", "mila": "20:30"}
+WORDS_AT = "17:00"
 QUIET_STORY_AT = "13:00"
 HORIZON = 75
 MAX_READINGS_A_DAY = 3
+
+
+def series_of(r):
+    import re
+    rid, en = r.get("id") or "", r.get("en") or ""
+    if rid.startswith("mila") or re.search(r"\b(Mila|Leo)\b", en): return "mila"
+    if rid.startswith("ani") or re.search(r"\bAni\b", en): return "ani"
+    return "other"
 
 
 def newyear_ok(day, item):
@@ -43,23 +53,22 @@ def main():
     for i in live:
         if i.get("kind") == "reading": per_day[i["date"]] = per_day.get(i["date"], 0) + 1
     words_days = {i["date"] for i in live if i.get("kind") == "words"}
+    rmap = {x["id"]: x for x in json.loads((ROOT / "reels/data/reading.json").read_text(encoding="utf-8"))["stories"]}
+    series_days = {(i["date"], series_of(rmap.get(i.get("content_id"), {"id": i.get("content_id") or ""}))) for i in live if i.get("kind") == "reading"}
     runs = []
 
     readings = json.loads((ROOT / "reels/data/reading.json").read_text(encoding="utf-8"))["stories"]
     for r in readings:
         d = ROOT / "assets" / "reading" / r["id"]
         if ("reading", r["id"]) in planned or r.get("hold") or not all((d / f).exists() for f in ("1.jpg", "p.json", "p.mp3")): continue
-        slots = (["16:00"] + READING_SLOTS[:2]) if r.get("series") == "STORY TIME" else READING_SLOTS
-        best = None
+        ser = series_of(r); slot = SERIES_AT[ser]; best = None
         for day in days:
-            n = per_day.get(day.isoformat(), 0)
-            if n >= MAX_READINGS_A_DAY or not newyear_ok(day, r): continue
-            slot = next((s for s in slots if (day.isoformat(), s) not in taken), None)
-            if slot and (best is None or n < best[0]): best = (n, day, slot)
-            if best and best[0] == 0: break
+            ds = day.isoformat()
+            if per_day.get(ds, 0) >= MAX_READINGS_A_DAY or (ds, slot) in taken or (ds, ser) in series_days or not newyear_ok(day, r): continue
+            best = (0, day, slot); break
         if not best: continue
         _, day, slot = best; ds = day.isoformat()
-        taken.add((ds, slot)); per_day[ds] = per_day.get(ds, 0) + 1
+        taken.add((ds, slot)); per_day[ds] = per_day.get(ds, 0) + 1; series_days.add((ds, ser))
         runs.append(["python", "publish/plan_reading.py", "--media-repo", a.media_repo, "--start", ds, "--only", r["id"], "--ahead", "--time", slot])
 
     sets = json.loads((ROOT / "reels/data/words.json").read_text(encoding="utf-8"))["sets"]
