@@ -5161,7 +5161,7 @@
       "content_id": "st-pumpkin",
       "title": "The giant pumpkin story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/st-pumpkin/1.jpg",
@@ -5172,7 +5172,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-01-story-st-pumpkin/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-01T16:36+04:00",
+      "ig_media_id": "18129747541935329"
     },
     {
       "id": "2026-12-01-reading-mila-village",
