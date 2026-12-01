@@ -84,7 +84,7 @@ def main():
                "format": "STORIES", "kind": "story-video", "content_id": it["content_id"], "title": f"{card['title']} story", "caption": "",
                "review_status": it["review_status"], "render": {"story_card": card}, "media": {"image_url": f"{BASE}/{sid}/story.jpg"}}
         items.append(new); taken.add((new["date"], new["time"])); added.append(new)
-        print(new["date"], new["time"], card["title"], "|", card["hook"].replace("\n", " / "))
+        print(new["date"], new["time"], card["title"], "|", card.get("hook", f"{len(card.get('words', []))} words").replace("\n", " / "))
     if a.dry_run or not (added or synced): return
     items.sort(key=lambda x: (x["date"], x["time"], x["id"]))
     QUEUE.write_text(json.dumps(q, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
