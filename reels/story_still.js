@@ -29,8 +29,10 @@ const styles = {
     btn: 'background:#D9572B;color:#FFF6E6', icon: '#FFF6E6' },
 };
 const s = styles[spec.style] || styles.peach;
-const soft = spec.style === 'night' ? [24, 70, 18] : [13, 80, 9];   // a dark page needs a wider melt around a light picture
-const melt = `linear-gradient(transparent 0,#000 ${soft[0]}%,#000 ${soft[1]}%,transparent 100%),linear-gradient(90deg,transparent 0,#000 ${soft[2]}%,#000 ${100 - soft[2]}%,transparent 100%)`;
+const soft = spec.style === 'night' ? [24, 70, 18] : [24, 78, 13];   // a dark page needs a wider melt around a light picture
+// two nested masks (one per direction) melt the picture on all four sides; a single composite mask is not reliable
+const meltV = `linear-gradient(transparent 0,#000 ${soft[0]}%,#000 ${soft[1]}%,transparent 100%)`;
+const meltH = `linear-gradient(90deg,transparent 0,#000 ${soft[2]}%,#000 ${100 - soft[2]}%,transparent 100%)`;
 const html = `<!doctype html><html><head><style>
 @font-face{font-family:L;src:url(${fnt('literata', 'literata-latin-wght-normal.woff2')})}
 @font-face{font-family:L;font-style:italic;src:url(${fnt('literata', 'literata-latin-wght-italic.woff2')})}
@@ -40,8 +42,8 @@ const html = `<!doctype html><html><head><style>
 *{margin:0;box-sizing:border-box}
 body{width:1080px;height:1920px;overflow:hidden;background:${s.bg}}
 .all{position:absolute;left:0;right:0;top:200px;bottom:290px;display:flex;flex-direction:column;align-items:center;justify-content:center}
-.pic{position:relative;width:1180px;margin:0 -50px;flex:none}
-.pic img{display:block;width:100%;max-height:1080px;object-fit:cover;-webkit-mask-image:${melt};-webkit-mask-composite:source-in;mask-image:${melt};mask-composite:intersect}
+.pic{position:relative;width:1180px;margin:0 -50px;flex:none;-webkit-mask-image:${meltH};mask-image:${meltH}}
+.pic img{display:block;width:100%;max-height:1080px;object-fit:cover;-webkit-mask-image:${meltV};mask-image:${meltV}}
 .txt{width:100%;padding:0 80px;display:flex;flex-direction:column;align-items:center;text-align:center;margin-top:-30px;flex:none}
 h1{font-family:${s.font};${s.title};font-size:140px;line-height:1.02;letter-spacing:-1.5px;padding:0 4px .08em}
 .rule{width:110px;height:6px;border-radius:6px;background:${s.rule};margin:34px 0 32px}
