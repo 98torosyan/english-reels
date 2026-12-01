@@ -5214,7 +5214,7 @@
     {
       "id": "2026-12-02-reading-snowcat",
       "date": "2026-12-02",
-      "time": "10:30",
+      "time": "10:00",
       "timezone": "Asia/Yerevan",
       "type": "REEL",
       "format": "REELS",
@@ -5236,7 +5236,7 @@
     {
       "id": "2026-12-02-story-snowcat",
       "date": "2026-12-02",
-      "time": "11:00",
+      "time": "10:30",
       "timezone": "Asia/Yerevan",
       "type": "STORY",
       "format": "STORIES",
@@ -5258,55 +5258,9 @@
       }
     },
     {
-      "id": "2026-12-02-reading-st-paintbrush",
-      "date": "2026-12-02",
-      "time": "16:00",
-      "timezone": "Asia/Yerevan",
-      "type": "REEL",
-      "format": "REELS",
-      "kind": "reading",
-      "content_id": "st-paintbrush",
-      "title": "Story time 42",
-      "caption": "Պատմության ժամ · Story time\nThe bird on the page · Թռչունը էջի վրա (A2)\n\nOne evening, Lusine painted a little blue bird in her sketchbook. It looked almost real. Then she went to bed. In the middle of the night, she heard a sweet song. The blue bird was flying around her room! It sang at the window and looked at the moon. In the morning, the bird was back on the page. But there was a small blue feather on her desk.\n\nԹարգմանություն՝\nՄի երեկո Լուսինեն իր նկարչական ալբոմում փոքրիկ կապույտ թռչուն նկարեց։ Այն գրեթե իսկական էր թվում։ Հետո նա գնաց քնելու։ Կեսգիշերին նա մի քաղցր երգ լսեց։ Կապույտ թռչունը թռչում էր նրա սենյակում։ Այն երգում էր պատուհանի մոտ ու նայում լուսնին։ Առավոտյան թռչունը նորից էջի վրա էր։ Բայց նրա գրասեղանին մի փոքրիկ կապույտ փետուր կար։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
-      "review_status": "staged",
-      "thumb_offset": 1400,
-      "render": {
-        "reading": "st-paintbrush",
-        "music": "felt-piano.m4a"
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-reading-st-paintbrush/reading-st-paintbrush.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-reading-st-paintbrush/cover.jpg"
-      }
-    },
-    {
-      "id": "2026-12-02-story-st-paintbrush",
-      "date": "2026-12-02",
-      "time": "16:30",
-      "timezone": "Asia/Yerevan",
-      "type": "STORY",
-      "format": "STORIES",
-      "kind": "story-video",
-      "content_id": "st-paintbrush",
-      "title": "The bird on the page story",
-      "caption": "",
-      "review_status": "staged",
-      "render": {
-        "story_card": {
-          "picture": "assets/reading/st-paintbrush/1.jpg",
-          "title": "The bird on the page",
-          "hook": "One evening, Lusine painted\na little blue bird in her...",
-          "style": "peach"
-        }
-      },
-      "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-story-st-paintbrush/story.jpg"
-      }
-    },
-    {
       "id": "2026-12-02-words-fruit",
       "date": "2026-12-02",
-      "time": "18:30",
+      "time": "17:00",
       "timezone": "Asia/Yerevan",
       "type": "REEL",
       "format": "REELS",
@@ -5327,7 +5281,7 @@
     {
       "id": "2026-12-02-story-fruit",
       "date": "2026-12-02",
-      "time": "19:00",
+      "time": "17:30",
       "timezone": "Asia/Yerevan",
       "type": "STORY",
       "format": "STORIES",
@@ -5397,50 +5351,49 @@
       }
     },
     {
-      "id": "2026-12-02-reading-mila-goldfish",
+      "id": "2026-12-02-reading-st-paintbrush",
       "date": "2026-12-02",
       "time": "20:30",
       "timezone": "Asia/Yerevan",
       "type": "REEL",
       "format": "REELS",
       "kind": "reading",
-      "content_id": "mila-goldfish",
-      "title": "Daily reading 32",
-      "caption": "Read and listen in English: The goldfish\nԿարդանք միասին · Daily reading\nThe goldfish · Ոսկե ձկնիկը (A1)\n\nDad, Mila and Leo go to a pet shop. There are fish everywhere! Leo looks at the orange goldfish. 'Can we have one, please?' Dad smiles and buys a little goldfish. At home, Mila puts it in a round bowl. Toffee looks at the fish with big eyes. 'No, Toffee, it's our friend!' says Leo. Leo gives the fish its food, and Mila draws it.\n\nQuestion: Do you have a pet? What is its name? Answer in English in the comments!\n\nԹարգմանություն՝\nՀայրիկը, Միլան ու Լեոն գնում են կենդանիների խանութ։ Ամենուր ձկներ են։ Լեոն նայում է նարնջագույն ոսկե ձկնիկներին։ «Կարո՞ղ ենք մեկը վերցնել, խնդրում եմ»։ Հայրիկը ժպտում է և մի փոքրիկ ոսկե ձկնիկ է գնում։ Տանը Միլան այն դնում է կլոր ակվարիումի մեջ։ Թոֆին մեծ-մեծ աչքերով նայում է ձկնիկին։ «Ո՛չ, Թոֆի, սա մեր ընկերն է»,— ասում է Լեոն։ Լեոն ձկնիկին կեր է տալիս, իսկ Միլան նկարում է այն։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishpractice #englishlistening #readingpractice #englishshorts #անգլերենսովորել",
+      "content_id": "st-paintbrush",
+      "title": "Story time 42",
+      "caption": "Պատմության ժամ · Story time\nThe bird on the page · Թռչունը էջի վրա (A2)\n\nOne evening, Lusine painted a little blue bird in her sketchbook. It looked almost real. Then she went to bed. In the middle of the night, she heard a sweet song. The blue bird was flying around her room! It sang at the window and looked at the moon. In the morning, the bird was back on the page. But there was a small blue feather on her desk.\n\nԹարգմանություն՝\nՄի երեկո Լուսինեն իր նկարչական ալբոմում փոքրիկ կապույտ թռչուն նկարեց։ Այն գրեթե իսկական էր թվում։ Հետո նա գնաց քնելու։ Կեսգիշերին նա մի քաղցր երգ լսեց։ Կապույտ թռչունը թռչում էր նրա սենյակում։ Այն երգում էր պատուհանի մոտ ու նայում լուսնին։ Առավոտյան թռչունը նորից էջի վրա էր։ Բայց նրա գրասեղանին մի փոքրիկ կապույտ փետուր կար։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
       "review_status": "staged",
       "thumb_offset": 1400,
       "render": {
-        "reading": "mila-goldfish",
-        "music": "new/book-waltz.m4a"
+        "reading": "st-paintbrush",
+        "music": "felt-piano.m4a"
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-reading-mila-goldfish/reading-mila-goldfish.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-reading-mila-goldfish/cover.jpg"
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-reading-st-paintbrush/reading-st-paintbrush.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-reading-st-paintbrush/cover.jpg"
       }
     },
     {
-      "id": "2026-12-02-story-mila-goldfish",
+      "id": "2026-12-02-story-st-paintbrush",
       "date": "2026-12-02",
       "time": "21:00",
       "timezone": "Asia/Yerevan",
       "type": "STORY",
       "format": "STORIES",
       "kind": "story-video",
-      "content_id": "mila-goldfish",
-      "title": "The goldfish story",
+      "content_id": "st-paintbrush",
+      "title": "The bird on the page story",
       "caption": "",
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/reading/mila-goldfish/1.jpg",
-          "title": "The goldfish",
-          "hook": "Dad, Mila and Leo\ngo to a pet shop.",
+          "picture": "assets/reading/st-paintbrush/1.jpg",
+          "title": "The bird on the page",
+          "hook": "One evening, Lusine painted\na little blue bird in her...",
           "style": "peach"
         }
       },
-      "hashtags": [],
       "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-story-mila-goldfish/story.jpg"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-story-st-paintbrush/story.jpg"
       }
     },
     {
@@ -7662,6 +7615,53 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-05-story-st-market/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-02-reading-mila-goldfish",
+      "date": "2026-12-15",
+      "time": "10:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "mila-goldfish",
+      "title": "Daily reading 32",
+      "caption": "Read and listen in English: The goldfish\nԿարդանք միասին · Daily reading\nThe goldfish · Ոսկե ձկնիկը (A1)\n\nDad, Mila and Leo go to a pet shop. There are fish everywhere! Leo looks at the orange goldfish. 'Can we have one, please?' Dad smiles and buys a little goldfish. At home, Mila puts it in a round bowl. Toffee looks at the fish with big eyes. 'No, Toffee, it's our friend!' says Leo. Leo gives the fish its food, and Mila draws it.\n\nQuestion: Do you have a pet? What is its name? Answer in English in the comments!\n\nԹարգմանություն՝\nՀայրիկը, Միլան ու Լեոն գնում են կենդանիների խանութ։ Ամենուր ձկներ են։ Լեոն նայում է նարնջագույն ոսկե ձկնիկներին։ «Կարո՞ղ ենք մեկը վերցնել, խնդրում եմ»։ Հայրիկը ժպտում է և մի փոքրիկ ոսկե ձկնիկ է գնում։ Տանը Միլան այն դնում է կլոր ակվարիումի մեջ։ Թոֆին մեծ-մեծ աչքերով նայում է ձկնիկին։ «Ո՛չ, Թոֆի, սա մեր ընկերն է»,— ասում է Լեոն։ Լեոն ձկնիկին կեր է տալիս, իսկ Միլան նկարում է այն։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishpractice #englishlistening #readingpractice #englishshorts #անգլերենսովորել",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "mila-goldfish",
+        "music": "new/book-waltz.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-reading-mila-goldfish/reading-mila-goldfish.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-reading-mila-goldfish/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-02-story-mila-goldfish",
+      "date": "2026-12-15",
+      "time": "10:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "mila-goldfish",
+      "title": "The goldfish story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/mila-goldfish/1.jpg",
+          "title": "The goldfish",
+          "hook": "Dad, Mila and Leo\ngo to a pet shop.",
+          "style": "peach"
+        }
+      },
+      "hashtags": [],
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-story-mila-goldfish/story.jpg"
       }
     },
     {
