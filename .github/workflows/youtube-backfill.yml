@@ -1,7 +1,7 @@
 name: YouTube backfill
 
 # Older reading reels go to YouTube two a day (each upload costs 1,600 of the 10,000 daily API units;
-# the two new readings of the day are posted by the publisher itself).
+# the two new readings of the day are posted by the publisher itself). New reels whose upload failed are retried here too.
 on:
   schedule:
     - cron: "17 14 * * *"   # 18:17 Yerevan
@@ -39,8 +39,19 @@ jobs:
           import json, os, sys
           sys.path.insert(0, "publish")
           import crosspost
+          import datetime as dt
           ids = [l.strip() for l in open("publish/YOUTUBE_BACKFILL") if l.strip() and not l.startswith("#")]
           q = json.load(open("queue.json"))
+          # first new reels whose YouTube upload failed at publish time (quota, outage): tried again here, oldest first,
+          # for 14 days (their files stay on the media site until they are on YouTube)
+          now = dt.datetime.now(dt.timezone.utc); retry = []
+          for i in q["items"]:
+              if i.get("kind") not in ("reading", "words") or i.get("format") != "REELS" or i.get("youtube_id") or not i.get("published_at"): continue
+              try: at = dt.datetime.fromisoformat(i["published_at"])
+              except ValueError: continue
+              if at.tzinfo and dt.timedelta(hours=3) < now - at < dt.timedelta(days=14) and at >= dt.datetime(2026, 11, 26, 7, tzinfo=dt.timezone.utc) and i["id"] not in ids:
+                  retry.append(i["id"])
+          ids = retry + ids
           left = int(os.environ["PER_RUN"])
           for rid in ids:
               item = next((i for i in q["items"] if i["id"] == rid), None)
@@ -55,10 +66,6 @@ jobs:
           open("queue.json", "a").write("\n")
           PY
       - name: Save
+        if: always()
         run: |
-          if ! git diff --quiet queue.json; then
-            git config user.name 98torosyan
-            git config user.email "$(git log -1 --format=%ae)"
-            git commit -m "YouTube: նշել ներբեռնված տեսանյութերը" queue.json
-            for k in 1 2 3 4 5; do git pull --rebase && git push && break; sleep 7; done
-          fi
+          bash tools/save_queue.sh "YouTube: նշել ներբեռնված տեսանյութերը"

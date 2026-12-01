@@ -62,6 +62,7 @@ def main() -> int:
         print(f"{now:%Y-%m-%d %H:%M} Yerevan: nothing due.")
         return 0
     code = 0
+    wait_until = time.monotonic() + 240   # one waiting budget for the whole run: eight late links must not hit the job's time limit
     for item in items[:8]:
         item["caption"] = caption_reach.improve(item)   # English first line + five reach hashtags for the mixed audience
         item["hashtags"] = [w for w in item["caption"].split() if w.startswith("#")]   # kept, so analytics can tell which tags work
@@ -71,7 +72,7 @@ def main() -> int:
             json.dump(content, f, ensure_ascii=False)
         print(f"Due: {item['id']} ({item['format']}).")
         if not dry:
-            missing = media_ready(item["media"])
+            missing = media_ready(item["media"], max(0.0, wait_until - time.monotonic()))
             if missing:   # not a failed attempt: the files are still being deployed, the next run tries again
                 print(f"Waiting for {len(missing)} media link(s) of {item['id']} (e.g. {missing[0]}); trying on the next run."); continue
         publish.LAST_MEDIA_ID = None; publish.LAST_CONTAINER_ID = None
@@ -92,6 +93,8 @@ def main() -> int:
             item["published_at"] = now.isoformat(timespec="minutes")
             item["review_status"] = "published"
             if publish.LAST_MEDIA_ID: item["ig_media_id"] = publish.LAST_MEDIA_ID
+            # saved before the slow YouTube upload: a run stopped by its time limit must still know this post is live
+            QUEUE.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
             item.update(crosspost.run(item))
             QUEUE.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         code = code or rc

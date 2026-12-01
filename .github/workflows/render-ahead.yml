@@ -52,21 +52,32 @@ jobs:
         run: |
           python publish/autoplan.py --media-repo media
           python publish/plan_story_cards.py
-          git add queue.json
-          if ! git diff --cached --quiet; then
-            git config user.name 98torosyan; git config user.email 98torosyan@gmail.com
-            git commit -qm "Stories for the new posts"
-            for k in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; git rebase --abort 2>/dev/null || true; sleep 6; done
-          fi
+          bash tools/save_queue.sh "Stories for the new posts"
       - name: Render what is due soon
+        # runs even when planning failed: the posts already planned must still get their files
+        if: ${{ !cancelled() }}
         env:
           ONLY: ${{ inputs.only }}
         run: |
-          if [ -n "$ONLY" ]; then python tools/render_ahead.py --media-repo media --only $ONLY; else python tools/render_ahead.py --media-repo media --days 3; fi
-          python tools/prune_media.py --media-repo media --days 3
+          # one broken post must not stop the others: render, prune and save always; the run turns red at the end
+          rc=0
+          if [ -n "$ONLY" ]; then python tools/render_ahead.py --media-repo media --only $ONLY || rc=$?; else python tools/render_ahead.py --media-repo media --days 3 || rc=$?; fi
+          python tools/prune_media.py --media-repo media --days 3 || rc=1
+          echo "rc=$rc" >> "$GITHUB_ENV"
       - name: Save media
+        if: ${{ !cancelled() }}
         working-directory: media
         run: |
+          # never commit from a folder that is not the media checkout (it would land in this repo instead)
+          [ -e .git ] || { echo "::error::the media repo was not checked out"; exit 1; }
           git config user.name 98torosyan; git config user.email 98torosyan@gmail.com
+          find . -name .card -type d -prune -exec rm -rf {} +   # half-made Story work folders never go public
           git add -A
-          if ! git diff --cached --quiet; then git commit -qm "Մոտակա օրերի տեսանյութերը (ամպում ռենդեր)"; for i in 1 2 3 4 5; do git pull -q --rebase && git push && break; sleep 5; done; fi
+          if ! git diff --cached --quiet; then
+            git commit -qm "Մոտակա օրերի տեսանյութերը (ամպում ռենդեր)"
+            ok=; for i in 1 2 3 4 5; do git pull -q --rebase && git push && ok=1 && break; git rebase --abort 2>/dev/null || true; sleep 5; done
+            [ -n "$ok" ] || { echo "::error::media could not be pushed"; exit 1; }
+          fi
+      - name: Report posts that could not be rendered
+        if: ${{ !cancelled() && env.rc != '0' && env.rc != '' }}
+        run: echo "::error::Some posts were not rendered (see the render step above)"; exit 1
