@@ -1688,6 +1688,17 @@
       "hy": "Մի ձյունոտ առավոտ Հայկն ու Լիան ծիրանենու տակ բվի ձագ են գտնում։ Այն մրսում է ու չի կարողանում թռչել։ Հայկը նրան տուն է տանում իր շարֆի մեջ։ Լիան փափուկ սրբիչով տաք տուփ է պատրաստում։ «Եկ նրան Կոկո անվանենք»,— ասում է նա։ Հաջորդ առավոտ բուն արդեն ուժեղ է։ Նա թռչում է ծառի վրա ու նայում նրանց։ «Ցտեսություն, Կոկո»։"
     },
     {
+      "id": "hayk-puppy",
+      "number": 114,
+      "title": "A home for Toto",
+      "title_hy": "Տուն Տոտոյի համար",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "HAYK & LIA",
+      "en": "One cold morning, Hayk and Lia find a little puppy in the snow. He has no home. They wrap him in a warm blanket and take him inside. Mum, Dad and Grandma smile. ‘Can he stay with us?’ asks Lia. ‘Yes, he can,’ says Dad. They call him Toto. Now Toto plays with them every day. In the evening, they sit together and look at Mount Ararat.",
+      "hy": "Մի ցուրտ առավոտ Հայկն ու Լիան ձյան մեջ փոքրիկ շնիկ են գտնում։ Նա տուն չունի։ Նրանք նրան փաթաթում են տաք վերմակի մեջ ու ներս տանում։ Մայրիկը, հայրիկը և տատիկը ժպտում են։ «Կարո՞ղ է մեզ մոտ մնալ»,— հարցնում է Լիան։ «Այո, կարող է»,— ասում է հայրիկը։ Նրանք նրան Տոտո են անվանում։ Հիմա Տոտոն ամեն օր խաղում է նրանց հետ։ Երեկոյան նրանք միասին նստում են ու նայում Արարատին։"
+    },
+    {
       "id": "hayk-library",
       "number": 105,
       "title": "Saturday at the library",
@@ -1706,8 +1717,8 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "HAYK & LIA",
-      "en": "Lia wants to skate like Hayk. But the ice is slippery, and she falls down. ‘I can’t do it!’ she cries. Hayk holds her hands. ‘Small steps, Lia. Look at me.’ They go slowly around the ice rink. Lia falls again, but she gets up and tries again. Soon, she can skate alone! ‘Look, Hayk, I’m skating!’",
-      "hy": "Լիան ուզում է Հայկի պես սահել։ Բայց սառույցը սայթաքուն է, ու նա ընկնում է։ «Չեմ կարողանում»,— լաց է լինում նա։ Հայկը բռնում է նրա ձեռքերը. «Փոքր քայլեր, Լիա։ Ինձ նայիր»։ Նրանք դանդաղ պտտվում են սահադաշտում։ Լիան նորից է ընկնում, բայց վեր է կենում ու նորից փորձում։ Շուտով նա կարողանում է մենակ սահել. «Նայիր, Հայկ, ես սահում եմ»։"
+      "en": "Lia wants to skate like Hayk. Hayk helps her put on her new red skates. At first, Lia goes very slowly. Then she slips and falls down! ‘Don’t worry,’ says Hayk, and he helps her up. They skate together, hand in hand. Mum, Dad and Grandma clap and cheer. Soon, Lia is skating and laughing. ‘Look at me, Hayk!’",
+      "hy": "Լիան ուզում է Հայկի պես սահել։ Հայկն օգնում է նրան հագնել իր նոր կարմիր չմուշկները։ Սկզբում Լիան շատ դանդաղ է սահում։ Հետո սայթաքում ու ընկնում է։ «Մի՛ անհանգստացիր»,— ասում է Հայկը ու օգնում նրան վեր կենալ։ Նրանք սահում են միասին՝ ձեռք ձեռքի տված։ Մայրիկը, հայրիկը և տատիկը ծափ են տալիս ու ուրախ բացականչում։ Շուտով Լիան սահում է ու ծիծաղում. «Նայիր ինձ, Հայկ»։"
     },
     {
       "id": "hayk-cookies",
@@ -1747,13 +1758,24 @@
     {
       "id": "hayk-kitten",
       "number": 110,
-      "title": "The snowstorm",
-      "title_hy": "Ձնաբուքը",
+      "title": "The little kitten",
+      "title_hy": "Փոքրիկ ձագուկը",
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "HAYK & LIA",
-      "en": "Tonight there is a big snowstorm. The wind is loud and cold. Hayk and Lia are at home by the warm stove. Then they hear a small sound at the door. It is a little grey kitten. It is wet and cold. ‘Mum, can it come in?’ asks Lia. Mum smiles and says yes. Hayk gives it some milk, and the kitten sleeps on Lia’s lap.",
-      "hy": "Այս գիշեր ուժեղ ձնաբուք է։ Քամին աղմկոտ է ու սառը։ Հայկն ու Լիան տանն են՝ տաք վառարանի մոտ։ Հետո դռան մոտ մի մեղմ ձայն են լսում։ Մի փոքրիկ մոխրագույն կատվի ձագ է։ Նա թաց է ու մրսած։ «Մայրիկ, կարո՞ղ է ներս գալ»,— հարցնում է Լիան։ Մայրիկը ժպտում է ու համաձայնում։ Հայկը նրան մի քիչ կաթ է տալիս, և կատվի ձագը քնում է Լիայի գրկում։"
+      "en": "Hayk and Lia find a tiny kitten in the snow. It is cold and hungry. They take it home and put it by the warm fire. Hayk gives it milk from a little bottle. Soon, the kitten is warm and sleepy. The next day, it plays with Grandma’s ball of wool. The whole family loves it. ‘Welcome home, little kitten!’ says Lia.",
+      "hy": "Հայկն ու Լիան ձյան մեջ մի փոքրիկ կատվի ձագ են գտնում։ Այն մրսած է ու սոված։ Նրանք նրան տուն են տանում ու դնում տաք բուխարու մոտ։ Հայկը նրան փոքրիկ շշով կաթ է տալիս։ Շուտով կատվի ձագը տաքանում է ու քնկոտ դառնում։ Հաջորդ օրը այն խաղում է տատիկի բրդե կծիկի հետ։ Ամբողջ ընտանիքը սիրում է նրան։ «Բարի գալուստ տուն, փոքրիկ ձագուկ»,— ասում է Լիան։"
+    },
+    {
+      "id": "hayk-hedgehog",
+      "number": 115,
+      "title": "The sleepy hedgehog",
+      "title_hy": "Քնկոտ ոզնին",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "HAYK & LIA",
+      "en": "In the yard, Hayk and Lia see a little hedgehog in the snow. ‘Hedgehogs sleep in winter,’ says Hayk. ‘It needs a warm place.’ They carry it gently in a blanket. They give it water and some apple. Then they make a cosy bed of leaves under the bushes in the garden. The hedgehog walks to its new home. ‘Sleep well, little friend!’ says Lia.",
+      "hy": "Բակում Հայկն ու Լիան ձյան մեջ փոքրիկ ոզնի են տեսնում։ «Ոզնիները ձմռանը քնում են,— ասում է Հայկը։— Նրան տաք տեղ է պետք»։ Նրանք զգուշորեն տանում են նրան վերմակի մեջ։ Նրան ջուր ու մի քիչ խնձոր են տալիս։ Հետո այգում՝ թփերի տակ, տերևներից հարմարավետ անկողին են պատրաստում։ Ոզնին գնում է դեպի իր նոր տունը։ «Լավ քնիր, փոքրիկ ընկեր»,— ասում է Լիան։"
     },
     {
       "id": "hayk-sledge",
@@ -1781,13 +1803,13 @@
     {
       "id": "hayk-snowboy",
       "number": 113,
-      "title": "The snow boy",
-      "title_hy": "Ձնե տղան",
+      "title": "Our snowman",
+      "title_hy": "Մեր ձնեմարդը",
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "HAYK & LIA",
-      "en": "After the New Year, there is a lot of fresh snow. ‘Let’s make a snowman!’ says Lia. ‘Let’s make a snow Hayk!’ says Hayk. They roll three big snowballs. Lia gives it two stones for eyes and a carrot nose. Hayk gives it his old glasses and his rainbow scarf. ‘It looks just like you!’ laughs Lia. Hayk is very proud.",
-      "hy": "Ամանորից հետո շատ թարմ ձյուն կա։ «Եկ ձնեմարդ սարքենք»,— ասում է Լիան։ «Եկ ձնե Հայկ սարքենք»,— ասում է Հայկը։ Նրանք երեք մեծ ձնագնդի են գլորում։ Լիան նրան աչքերի համար երկու քար ու գազարե քիթ է տալիս։ Հայկը նրան տալիս է իր հին ակնոցն ու ծիածանագույն շարֆը։ «Ճիշտ քեզ նման է»,— ծիծաղում է Լիան։ Հայկը շատ հպարտ է։",
+      "en": "After the New Year, there is a lot of fresh snow. Hayk, Lia and Toto run into the yard. They roll a big snowball for the snowman’s body. Then they give him a black hat, a red scarf, a carrot nose and two stick arms. ‘He is perfect!’ shouts Lia. In the evening, they sit next to their snowman and watch the sun go down. Then they give him a big hug.",
+      "hy": "Ամանորից հետո շատ թարմ ձյուն կա։ Հայկը, Լիան ու Տոտոն վազում են բակ։ Նրանք մեծ ձնագնդի են գլորում ձնեմարդու մարմնի համար։ Հետո նրան սև գլխարկ, կարմիր շարֆ, գազարե քիթ ու փայտե երկու ձեռք են տալիս։ «Կատարյալ է»,— բղավում է Լիան։ Երեկոյան նրանք նստում են իրենց ձնեմարդու կողքին ու նայում մայրամուտին։ Հետո ամուր գրկում են նրան։",
       "season": "newyear",
       "not_before": "01-01"
     }
