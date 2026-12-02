@@ -5444,7 +5444,7 @@
       "content_id": "mila-goldfish",
       "title": "The goldfish story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/mila-goldfish/1.jpg",
@@ -5456,7 +5456,9 @@
       "hashtags": [],
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-story-mila-goldfish/story.jpg"
-      }
+      },
+      "published_at": "2026-12-02T21:05+04:00",
+      "ig_media_id": "18512176924102952"
     },
     {
       "id": "2026-12-03-reading-hiccups",
