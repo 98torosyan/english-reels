@@ -1675,6 +1675,121 @@
       "hy": "Ամանորից հետո Հայաստանում մարդիկ այցելում են իրենց հարազատներին ու ընկերներին։ Նարեն ու իր ընտանիքը գնում են Լուսինե մորաքրոջ տուն։ Սեղանը լիքն է ուտելիքով՝ տոլմա, աղցաններ, տորթեր ու մրգեր։ «Կերե՛ք, կերե՛ք»,— ասում է Լուսինե մորաքույրը։ Հետո նրանք այցելում են Գոռ քեռուն ու տատիկի ընկերուհուն։ Երեկոյան Նարեն շատ հոգնած է ու շատ կուշտ։ Բամբակն էլ է կուշտ։",
       "season": "newyear",
       "not_before": "01-01"
+    },
+    {
+      "id": "pip-koko",
+      "number": 104,
+      "title": "A new friend in the snow",
+      "title_hy": "Նոր ընկերը ձյան մեջ",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "PIP & KOKO",
+      "en": "Pip is a little hedgehog. He lives in a teacup house under an apricot tree. One snowy morning, he hears a small ‘hoo’. A baby owl is sitting in the snow. ‘I can’t fly well yet,’ she says. ‘I’m Koko.’ Pip takes her to his warm house. They drink hot tea and eat apple slices. Now they are friends.",
+      "hy": "Փիփը փոքրիկ ոզնի է։ Նա ապրում է բաժակ-տնակում՝ ծիրանենու տակ։ Մի ձյունոտ առավոտ նա մի մեղմ «հուու» է լսում։ Ձյան մեջ բվի ձագ է նստած։ «Ես դեռ լավ չեմ կարողանում թռչել,— ասում է նա։— Ես Կոկոն եմ»։ Փիփը նրան տանում է իր տաք տնակը։ Նրանք տաք թեյ են խմում ու խնձորի կտորներ ուտում։ Հիմա նրանք ընկերներ են։"
+    },
+    {
+      "id": "pip-book",
+      "number": 105,
+      "title": "The library window",
+      "title_hy": "Գրադարանի պատուհանը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "PIP & KOKO",
+      "en": "Every evening, Pip and Koko sit by the old library window. Inside, there are hundreds of books. The kind librarian leaves one small book outside for them. Pip opens it and reads a story aloud. Koko listens with big round eyes. She loves the pictures. At the end of the story, Koko is asleep. Pip smiles and covers her with his scarf.",
+      "hy": "Ամեն երեկո Փիփն ու Կոկոն նստում են հին գրադարանի պատուհանի մոտ։ Ներսում հարյուրավոր գրքեր կան։ Բարի գրադարանավարուհին նրանց համար դրսում մի փոքրիկ գիրք է թողնում։ Փիփը բացում է այն ու բարձրաձայն պատմություն կարդում։ Կոկոն լսում է մեծ-մեծ կլոր աչքերով։ Նա սիրում է նկարները։ Պատմության վերջում Կոկոն քնած է։ Փիփը ժպտում է ու նրան ծածկում իր շարֆով։"
+    },
+    {
+      "id": "pip-fly",
+      "number": 106,
+      "title": "Koko learns to fly",
+      "title_hy": "Կոկոն սովորում է թռչել",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "PIP & KOKO",
+      "en": "Koko wants to fly, but it is difficult. She jumps from a box and falls in the snow. ‘I can’t do it!’ she cries. ‘Try again,’ says Pip. ‘Open your wings wide.’ Koko tries again and again. Then, one sunny morning, she flies up, up, up, to the top of the apricot tree! ‘I can fly!’ she shouts. Pip claps his little paws.",
+      "hy": "Կոկոն ուզում է թռչել, բայց դժվար է։ Նա ցատկում է տուփից ու ընկնում ձյան մեջ։ «Չեմ կարողանում»,— լաց է լինում նա։ «Նորից փորձիր,— ասում է Փիփը։— Թևերդ լայն բաց արա»։ Կոկոն նորից ու նորից է փորձում։ Եվ մի արևոտ առավոտ նա թռչում է վեր, վեր, վեր՝ մինչև ծիրանենու կատարը։ «Ես թռչում եմ»,— բղավում է նա։ Փիփը ծափ է տալիս իր փոքրիկ թաթիկներով։"
+    },
+    {
+      "id": "pip-cookies",
+      "number": 107,
+      "title": "Cookies for everyone",
+      "title_hy": "Թխվածքաբլիթ բոլորի համար",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "PIP & KOKO",
+      "en": "It is almost New Year. Pip and Koko bake star cookies. The little house smells of honey and cinnamon. ‘Let’s give some to our neighbours,’ says Pip. They put the cookies in a small basket. They give some to the sparrows, to the old squirrel and to the grey cat. Everyone says thank you. Only two cookies are left, one for Pip and one for Koko.",
+      "hy": "Քիչ է մնացել Նոր տարվան։ Փիփն ու Կոկոն աստղաձև թխվածքաբլիթներ են թխում։ Փոքրիկ տնակում մեղրի ու դարչինի բույր է։ «Եկ մի քիչ էլ հարևաններին տանք»,— ասում է Փիփը։ Նրանք թխվածքաբլիթները դնում են փոքրիկ զամբյուղի մեջ։ Մի քանիսը տալիս են ճնճղուկներին, ծեր սկյուռին և մոխրագույն կատվին։ Բոլորը շնորհակալություն են հայտնում։ Մնում է միայն երկու թխվածքաբլիթ՝ մեկը Փիփի, մեկը Կոկոյի համար։",
+      "season": "newyear"
+    },
+    {
+      "id": "pip-tree",
+      "number": 108,
+      "title": "A tree for the birds",
+      "title_hy": "Տոնածառ թռչունների համար",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "PIP & KOKO",
+      "en": "Pip and Koko want a New Year tree, but they don’t want to cut a tree. They find a small pine in the garden. They decorate it with dried orange slices, red berries and nuts. ‘These decorations are food for the birds,’ says Pip. In the morning, the tree is full of happy birds. ‘It’s the best tree in the world!’ says Koko.",
+      "hy": "Փիփն ու Կոկոն տոնածառ են ուզում, բայց չեն ուզում ծառ կտրել։ Այգում նրանք մի փոքրիկ սոճի են գտնում։ Զարդարում են այն չորացրած նարնջի կտորներով, կարմիր հատապտուղներով ու ընկույզներով։ «Այս զարդերը թռչունների համար կեր են»,— ասում է Փիփը։ Առավոտյան ծառը լիքն է ուրախ թռչուններով։ «Սա աշխարհի ամենալավ տոնածառն է»,— ասում է Կոկոն։",
+      "season": "newyear"
+    },
+    {
+      "id": "pip-glasses",
+      "number": 109,
+      "title": "Where are my glasses?",
+      "title_hy": "Որտե՞ղ է իմ ակնոցը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "PIP & KOKO",
+      "en": "Pip cannot find his glasses. He looks under the bed. He looks in the teapot. He looks in his book bag. ‘Koko, I can’t read without my glasses!’ he says. Koko looks at him and starts to laugh. ‘Pip, your glasses are on your head!’ Pip touches his head. Oh! He laughs too. ‘Thank you, Koko!’",
+      "hy": "Փիփը չի կարողանում գտնել իր ակնոցը։ Նա նայում է մահճակալի տակ։ Նայում է թեյամանի մեջ։ Նայում է իր գրքի պայուսակում։ «Կոկո, առանց ակնոցի չեմ կարողանում կարդալ»,— ասում է նա։ Կոկոն նայում է նրան ու սկսում ծիծաղել. «Փիփ, ակնոցդ գլխիդ է»։ Փիփը ձեռք է տալիս գլխին։ Օ՜։ Նա էլ է ծիծաղում. «Շնորհակալություն, Կոկո»։"
+    },
+    {
+      "id": "pip-storm",
+      "number": 110,
+      "title": "The snowstorm",
+      "title_hy": "Ձնաբուքը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "PIP & KOKO",
+      "en": "Tonight there is a big snowstorm. The wind is loud and cold. Pip and Koko are in their warm house. Then they hear a knock at the door. It is a little mouse. He is wet and cold. ‘Come in, come in!’ says Pip. Koko gives him a blanket, and Pip makes hot soup. The three friends sleep together by the fire. Outside, the storm stops.",
+      "hy": "Այս գիշեր ուժեղ ձնաբուք է։ Քամին աղմկոտ է ու սառը։ Փիփն ու Կոկոն իրենց տաք տնակում են։ Հետո դռան թակոց են լսում։ Մի փոքրիկ մուկ է։ Նա թաց է ու մրսած։ «Ներս արի, ներս արի»,— ասում է Փիփը։ Կոկոն նրան վերմակ է տալիս, իսկ Փիփը տաք ապուր է եփում։ Երեք ընկերները միասին քնում են կրակի մոտ։ Դրսում ձնաբուքը դադարում է։"
+    },
+    {
+      "id": "pip-ice",
+      "number": 111,
+      "title": "On the ice",
+      "title_hy": "Սառույցի վրա",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "PIP & KOKO",
+      "en": "The little pond is frozen. Koko wants to skate. She slides and slips, and she falls on her tail. Pip laughs. ‘Watch me!’ he says. He rolls into a ball and spins across the ice, round and round. Then he can’t stop! He rolls into a big pile of snow. Koko flies to help him. They laugh and laugh until the evening.",
+      "hy": "Փոքրիկ լճակը սառել է։ Կոկոն ուզում է սահել։ Նա սահում է, սայթաքում ու ընկնում պոչի վրա։ Փիփը ծիծաղում է. «Ինձ նայիր»,— ասում է նա։ Նա գնդիկ է դառնում ու պտտվելով սահում սառույցի վրայով՝ շուրջ ու շուրջ։ Հետո չի կարողանում կանգ առնել և գլորվում է ձյան մեծ կույտի մեջ։ Կոկոն թռչում է նրան օգնելու։ Մինչև երեկո նրանք ծիծաղում են ու ծիծաղում։"
+    },
+    {
+      "id": "pip-gift",
+      "number": 112,
+      "title": "The secret gift",
+      "title_hy": "Գաղտնի նվերը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "PIP & KOKO",
+      "en": "It is New Year’s Eve. Koko has a secret. For many days, she knits something every night. At midnight, she gives Pip a small box. Inside, there is a little red hat with a white pompom! ‘For your cold ears,’ she says. Pip puts it on. It is perfect. ‘I have something for you too,’ he says, and he gives her a tiny book of stories.",
+      "hy": "Ամանորի գիշերն է։ Կոկոն գաղտնիք ունի։ Շատ օրեր նա ամեն գիշեր ինչ-որ բան է գործում։ Կեսգիշերին նա Փիփին մի փոքրիկ տուփ է տալիս։ Մեջը սպիտակ փոմփոնով փոքրիկ կարմիր գլխարկ է։ «Քո մրսած ականջների համար»,— ասում է նա։ Փիփը դնում է գլխարկը։ Ճիշտ իր չափն է։ «Ես էլ քեզ համար մի բան ունեմ»,— ասում է նա ու նրան պատմությունների փոքրիկ գիրք է տալիս։",
+      "season": "newyear"
+    },
+    {
+      "id": "pip-snowhog",
+      "number": 113,
+      "title": "The snow-hedgehog",
+      "title_hy": "Ձնե ոզնին",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "PIP & KOKO",
+      "en": "After the New Year, there is a lot of fresh snow. ‘Let’s make a snowman!’ says Koko. ‘No,’ says Pip, ‘let’s make a snow-hedgehog!’ They roll a big snowball. Pip puts pine needles on its back. Koko gives it two little stones for eyes and Pip’s old glasses. ‘It looks like you!’ laughs Koko. Pip is very proud.",
+      "hy": "Ամանորից հետո շատ թարմ ձյուն կա։ «Եկ ձնեմարդ սարքենք»,— ասում է Կոկոն։ «Ոչ,— ասում է Փիփը,— եկ ձնե ոզնի սարքենք»։ Նրանք մեծ ձնագնդի են գլորում։ Փիփը նրա մեջքին սոճու փշատերևներ է դնում։ Կոկոն նրան աչքերի համար երկու փոքրիկ քար ու Փիփի հին ակնոցն է տալիս։ «Քեզ նման է»,— ծիծաղում է Կոկոն։ Փիփը շատ հպարտ է։",
+      "season": "newyear",
+      "not_before": "01-01"
     }
   ]
 }
