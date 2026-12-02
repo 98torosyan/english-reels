@@ -5337,7 +5337,7 @@
       "content_id": "fruit",
       "title": "Fruit story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "title": "Fruit",
@@ -5396,7 +5396,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-story-fruit/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-02T17:36+04:00",
+      "ig_media_id": "18110553173371168"
     },
     {
       "id": "2026-12-02-reading-mila-goldfish",
