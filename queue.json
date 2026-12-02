@@ -5279,7 +5279,7 @@
       "content_id": "snowcat",
       "title": "The snow cat story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/snowcat/1.jpg",
@@ -5290,7 +5290,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-story-snowcat/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-02T10:36+04:00",
+      "ig_media_id": "17970995355233862"
     },
     {
       "id": "2026-12-02-words-fruit",
