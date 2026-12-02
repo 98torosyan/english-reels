@@ -1812,6 +1812,141 @@
       "hy": "Ամանորից հետո շատ թարմ ձյուն կա։ Հայկը, Լիան ու Տոտոն վազում են բակ։ Նրանք մեծ ձնագնդի են գլորում ձնեմարդու մարմնի համար։ Հետո նրան սև գլխարկ, կարմիր շարֆ, գազարե քիթ ու փայտե երկու ձեռք են տալիս։ «Կատարյալ է»,— բղավում է Լիան։ Երեկոյան նրանք նստում են իրենց ձնեմարդու կողքին ու նայում մայրամուտին։ Հետո ամուր գրկում են նրան։",
       "season": "newyear",
       "not_before": "01-01"
+    },
+    {
+      "id": "hayk-lights",
+      "number": 116,
+      "title": "The tree lights",
+      "title_hy": "Տոնածառի լույսերը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "HAYK & LIA",
+      "en": "The family decorates the New Year tree. Dad turns on the lights, but nothing happens. ‘Oh no!’ says Lia. ‘The lights are broken!’ Hayk looks carefully. He finds one small bulb that is loose. He pushes it in, and the whole tree lights up! Red, gold and blue lights shine everywhere. ‘You are a clever boy!’ says Dad. Toto barks happily.",
+      "hy": "Ընտանիքը զարդարում է տոնածառը։ Հայրիկը միացնում է լույսերը, բայց ոչինչ չի լինում։ «Վա՜յ,— ասում է Լիան։— Լույսերը փչացել են»։ Հայկը ուշադիր նայում է։ Նա մի փոքրիկ լամպ է գտնում, որը թուլացել է։ Նա ամուր տեղադրում է այն, ու ամբողջ տոնածառը լուսավորվում է։ Կարմիր, ոսկեգույն ու կապույտ լույսերը փայլում են ամենուր։ «Դու խելացի տղա ես»,— ասում է հայրիկը։ Տոտոն ուրախ հաչում է։",
+      "season": "newyear"
+    },
+    {
+      "id": "hayk-whistle",
+      "number": 117,
+      "title": "A present for Grandma",
+      "title_hy": "Նվեր տատիկի համար",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "HAYK & LIA",
+      "en": "Hayk and Lia go to the New Year fair with Mum. There are many little wooden houses with toys, sweets and lights. They want a present for Grandma. Lia sees a small clay bird. ‘It’s a whistle!’ says the old man. Lia blows it, and it sings like a real bird. At home, Grandma laughs and blows the whistle too. ‘I love it!’",
+      "hy": "Հայկն ու Լիան մայրիկի հետ գնում են ամանորյա տոնավաճառ։ Այնտեղ շատ փոքրիկ փայտե տնակներ կան՝ խաղալիքներով, քաղցրավենիքով ու լույսերով։ Նրանք նվեր են ուզում տատիկի համար։ Լիան տեսնում է կավե փոքրիկ թռչուն։ «Սա սուլիչ է»,— ասում է ծեր վարպետը։ Լիան փչում է այն, ու այն երգում է իսկական թռչունի պես։ Տանը տատիկը ծիծաղում է ու ինքն էլ փչում սուլիչը. «Շատ եմ սիրում»։",
+      "season": "newyear"
+    },
+    {
+      "id": "hayk-cousin",
+      "number": 118,
+      "title": "The new baby",
+      "title_hy": "Նորածին զարմիկը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "HAYK & LIA",
+      "en": "Today, Hayk and Lia visit Aunt Narine. She has a new baby. His name is David, and he is very small. ‘Can I hold him?’ asks Lia. ‘Sit down first,’ says Aunt Narine. Lia holds the baby very carefully. Then David opens his eyes and holds Hayk’s finger. ‘He likes you!’ whispers Lia. Hayk smiles. ‘I am a big cousin now.’",
+      "hy": "Այսօր Հայկն ու Լիան այցելում են Նարինե մորաքրոջը։ Նա նորածին երեխա ունի։ Նրա անունը Դավիթ է, ու նա շատ փոքրիկ է։ «Կարո՞ղ եմ գրկել նրան»,— հարցնում է Լիան։ «Նախ նստիր»,— ասում է Նարինե մորաքույրը։ Լիան շատ զգուշորեն գրկում է երեխային։ Հետո Դավիթը բացում է աչքերը ու բռնում Հայկի մատը։ «Նա քեզ սիրում է»,— շշնջում է Լիան։ Հայկը ժպտում է. «Հիմա ես մեծ զարմիկ եմ»։"
+    },
+    {
+      "id": "hayk-tooth",
+      "number": 119,
+      "title": "Lia’s wobbly tooth",
+      "title_hy": "Լիայի երերացող ատամը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "HAYK & LIA",
+      "en": "Lia has a wobbly tooth. She can’t eat apples, and she can’t eat nuts. At dinner, she bites a piece of bread, and… the tooth falls out! Lia looks at it and laughs. There is a little gap in her smile now. ‘You look like a pirate!’ says Hayk. Lia puts the tooth in a small box. ‘I am a big girl now,’ she says proudly.",
+      "hy": "Լիայի ատամը երերում է։ Նա չի կարողանում խնձոր ուտել, չի կարողանում ընկույզ ուտել։ Ընթրիքին նա մի կտոր հաց է կծում, և… ատամն ընկնում է։ Լիան նայում է նրան ու ծիծաղում։ Հիմա նրա ժպիտում փոքրիկ բացվածք կա։ «Ծովահենի նման ես»,— ասում է Հայկը։ Լիան ատամը դնում է փոքրիկ տուփի մեջ։ «Հիմա ես մեծ աղջիկ եմ»,— հպարտ ասում է նա։"
+    },
+    {
+      "id": "hayk-table",
+      "number": 120,
+      "title": "Toto and the New Year table",
+      "title_hy": "Տոտոն ու ամանորյա սեղանը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "HAYK & LIA",
+      "en": "It is the last evening of the year. Hayk and Lia help Mum with the New Year table. They bring plates, salads, cakes and fruit. Everything looks beautiful. Then Mum looks at the table. ‘Where is the sausage?’ Everyone looks at Toto. He is under the table with something in his mouth! Hayk and Lia laugh. ‘Toto, that’s not for you!’",
+      "hy": "Տարվա վերջին երեկոն է։ Հայկն ու Լիան օգնում են մայրիկին ամանորյա սեղանը գցել։ Նրանք բերում են ափսեներ, աղցաններ, տորթեր ու մրգեր։ Ամեն ինչ շատ գեղեցիկ է։ Հետո մայրիկը նայում է սեղանին. «Որտե՞ղ է երշիկը»։ Բոլորը նայում են Տոտոյին։ Նա սեղանի տակ է՝ բերանում ինչ-որ բան։ Հայկն ու Լիան ծիծաղում են. «Տոտո, դա քեզ համար չէ»։",
+      "season": "newyear"
+    },
+    {
+      "id": "hayk-train",
+      "number": 121,
+      "title": "The toy train",
+      "title_hy": "Խաղալիք գնացքը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "HAYK & LIA",
+      "en": "Hayk has a new toy train. He builds a long track around the New Year tree. Lia puts her toy owl in the first carriage. ‘All aboard!’ says Hayk. The train goes round and round. Then Toto sees it. He runs after the train and jumps! The train falls off the track. Toto looks very sorry. Hayk and Lia laugh and build the track again.",
+      "hy": "Հայկը նոր խաղալիք գնացք ունի։ Նա տոնածառի շուրջը երկար ռելսուղի է կառուցում։ Լիան իր բու-խաղալիքը դնում է առաջին վագոնում։ «Բոլորը նստե՛ք»,— ասում է Հայկը։ Գնացքը պտտվում է շուրջ ու շուրջ։ Հետո Տոտոն տեսնում է այն։ Նա վազում է գնացքի հետևից ու ցատկում։ Գնացքը դուրս է թռչում ռելսերից։ Տոտոն շատ մեղավոր տեսք ունի։ Հայկն ու Լիան ծիծաղում են ու նորից կառուցում ռելսուղին։"
+    },
+    {
+      "id": "hayk-stars",
+      "number": 122,
+      "title": "A wish on a star",
+      "title_hy": "Երազանք աստղի վրա",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "HAYK & LIA",
+      "en": "Tonight, Grandpa takes Hayk and Lia to the roof. The sky is clear and full of stars. Grandpa has an old telescope. Hayk looks at the moon. ‘I can see big holes on it!’ he says. Lia looks at a very bright star. Then a shooting star flies across the sky. ‘Make a wish!’ says Grandpa. Hayk and Lia close their eyes and make a secret wish.",
+      "hy": "Այս երեկո պապիկը Հայկին ու Լիային տանում է տանիք։ Երկինքը պարզ է ու լիքն աստղերով։ Պապիկը հին աստղադիտակ ունի։ Հայկը նայում է լուսնին. «Նրա վրա մեծ փոսեր եմ տեսնում»,— ասում է նա։ Լիան նայում է մի շատ պայծառ աստղի։ Հետո երկնքով ընկնող աստղ է անցնում։ «Երազանք պահիր»,— ասում է պապիկը։ Հայկն ու Լիան փակում են աչքերն ու գաղտնի երազանք պահում։"
+    },
+    {
+      "id": "hayk-snowfight",
+      "number": 123,
+      "title": "The snowball fight",
+      "title_hy": "Ձնագնդի կռիվ",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "HAYK & LIA",
+      "en": "There is fresh snow in the yard. Hayk and Lia make lots of snowballs. ‘Dad, come and play!’ they shout. Dad comes out, and the snowball fight begins! Hayk throws, Lia throws, and Dad throws too. Toto jumps and tries to catch every snowball. Then Dad falls into the snow. Hayk and Lia jump on him. Everyone is white, wet and very happy.",
+      "hy": "Բակում թարմ ձյուն կա։ Հայկն ու Լիան շատ ձնագնդիներ են պատրաստում։ «Հայրի՛կ, արի խաղանք»,— բղավում են նրանք։ Հայրիկը դուրս է գալիս, ու ձնագնդի կռիվը սկսվում է։ Հայկը նետում է, Լիան նետում է, հայրիկն էլ է նետում։ Տոտոն ցատկում է ու փորձում բռնել ամեն ձնագնդի։ Հետո հայրիկն ընկնում է ձյան մեջ։ Հայկն ու Լիան ցատկում են նրա վրա։ Բոլորը սպիտակ են, թաց ու շատ երջանիկ։"
+    },
+    {
+      "id": "hayk-ill",
+      "number": 124,
+      "title": "Lia is ill",
+      "title_hy": "Լիան հիվանդ է",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "HAYK & LIA",
+      "en": "Lia has a cold. She is in bed, and she is sad. She can’t go out and play. Hayk wants to help. He makes her a cup of tea with honey and lemon. He reads her favourite book. Then he draws a funny picture of Toto with a big hat. Lia laughs and laughs. Two days later, she is better. ‘Thank you, Hayk. You are the best brother!’",
+      "hy": "Լիան մրսել է։ Նա անկողնում է ու տխուր է։ Նա չի կարող դուրս գալ ու խաղալ։ Հայկն ուզում է օգնել։ Նա նրա համար մեղրով ու կիտրոնով թեյ է պատրաստում։ Կարդում է նրա սիրելի գիրքը։ Հետո Տոտոյի ծիծաղելի նկար է անում՝ մեծ գլխարկով։ Լիան ծիծաղում է ու ծիծաղում։ Երկու օր անց նա ավելի լավ է։ «Շնորհակալություն, Հայկ։ Դու ամենալավ եղբայրն ես»։"
+    },
+    {
+      "id": "hayk-museum",
+      "number": 125,
+      "title": "The dinosaur",
+      "title_hy": "Դինոզավրը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "HAYK & LIA",
+      "en": "Hayk and Lia go to the museum with Dad. In the big hall, there is a giant dinosaur. It is very tall, and it has big teeth. Lia hides behind Dad. ‘Is it alive?’ she asks. ‘No,’ laughs Hayk. ‘It’s very, very old. There are only bones.’ Lia looks again. Now she is not scared. At the museum shop, she buys a small green toy dinosaur.",
+      "hy": "Հայկն ու Լիան հայրիկի հետ գնում են թանգարան։ Մեծ դահլիճում հսկայական դինոզավր կա։ Նա շատ բարձր է ու մեծ ատամներ ունի։ Լիան թաքնվում է հայրիկի հետևում։ «Նա կենդանի՞ է»,— հարցնում է նա։ «Ոչ,— ծիծաղում է Հայկը։— Նա շատ-շատ հին է։ Միայն ոսկորներն են մնացել»։ Լիան նորից է նայում։ Հիմա նա չի վախենում։ Թանգարանի խանութում նա փոքրիկ կանաչ դինոզավր-խաղալիք է գնում։"
+    },
+    {
+      "id": "hayk-lavash",
+      "number": 126,
+      "title": "Lavash with Grandma",
+      "title_hy": "Լավաշ տատիկի հետ",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "HAYK & LIA",
+      "en": "Hayk and Lia visit Grandma in the village. Today, the women bake lavash in the tonir. Grandma rolls the dough very thin. Then she puts it on the hot wall of the tonir. In one minute, the lavash is ready! It is warm and soft. Grandma gives a piece to Hayk and a piece to Lia. ‘This is the best bread in the world!’ says Lia.",
+      "hy": "Հայկն ու Լիան այցելում են գյուղում ապրող տատիկին։ Այսօր կանայք թոնրում լավաշ են թխում։ Տատիկը շատ բարակ է գրտնակում խմորը։ Հետո այն դնում է թոնրի տաք պատին։ Մեկ րոպեում լավաշը պատրաստ է։ Այն տաք է ու փափուկ։ Տատիկը մի կտոր տալիս է Հայկին, մի կտոր էլ՝ Լիային։ «Սա աշխարհի ամենալավ հացն է»,— ասում է Լիան։"
+    },
+    {
+      "id": "hayk-nursery",
+      "number": 127,
+      "title": "Lia’s first day",
+      "title_hy": "Լիայի առաջին օրը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "HAYK & LIA",
+      "en": "Today is Lia’s first day at the new nursery. She holds Hayk’s hand very tightly. ‘I don’t want to go,’ she says quietly. Hayk takes off his rainbow scarf and puts it around her neck. ‘Now I am with you all day,’ he says. Lia goes in. She sees a girl with a toy bear. They play together all morning. In the afternoon, Lia runs to Hayk. ‘I have a new friend!’",
+      "hy": "Այսօր Լիայի առաջին օրն է նոր մանկապարտեզում։ Նա շատ ամուր բռնել է Հայկի ձեռքը։ «Չեմ ուզում գնալ»,— կամացուկ ասում է նա։ Հայկը հանում է իր ծիածանագույն շարֆն ու փաթաթում նրա վզին։ «Հիմա ես ամբողջ օրը քեզ հետ եմ»,— ասում է նա։ Լիան ներս է մտնում։ Նա տեսնում է մի աղջկա՝ արջուկ-խաղալիքով։ Ամբողջ առավոտ նրանք միասին են խաղում։ Կեսօրից հետո Լիան վազում է Հայկի մոտ. «Ես նոր ընկեր ունեմ»։"
     }
   ]
 }
