@@ -29,7 +29,7 @@ def series_of(r):
     import re
     rid, en = r.get("id") or "", r.get("en") or ""
     if rid.startswith("mila") or re.search(r"\b(Mila|Leo)\b", en): return "mila"
-    if rid.startswith(("ani", "nare", "pip")) or re.search(r"\b(Ani|Nare|Pip)\b", en): return "ani"   # the 10:00 slot: Ani, then Nare & Bambak
+    if rid.startswith(("ani", "nare", "hayk")) or re.search(r"\b(Ani|Nare|Hayk)\b", en): return "ani"   # the 10:00 slot: Ani, then Nare & Bambak
     return "other"
 
 
