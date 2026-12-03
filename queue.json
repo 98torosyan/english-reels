@@ -5561,7 +5561,7 @@
       "content_id": "bedroom",
       "title": "In my bedroom story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "title": "In my bedroom",
@@ -5620,7 +5620,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-03-story-bedroom/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-03T17:36+04:00",
+      "ig_media_id": "18149131993594870"
     },
     {
       "id": "2026-12-03-reading-mila-toffee",
