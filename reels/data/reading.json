@@ -623,7 +623,7 @@
       "id": "st-radio",
       "title": "Grandpa's old radio",
       "title_hy": "Պապիկի հին ռադիոն",
-      "en": "In the attic, Narek found an old radio. It was dusty and quiet. 'It was my father's,' said Grandpa. 'It doesn't work any more.' Narek had an idea. He and Grandpa cleaned the radio and opened it carefully. Grandpa changed a small broken part. Then Narek turned the button. Suddenly, music filled the room! Grandpa closed his eyes and listened. 'This song is from my childhood,' he said softly.",
+      "en": "In the attic, Narek found an old radio. It was dusty and quiet. 'It was my father's,' said Grandpa. 'It doesn't work any more.' Narek had an idea. He and Grandpa cleaned the radio and opened it carefully. Grandpa changed a small broken part. Then Narek turned the knob. Suddenly, music filled the room! Grandpa closed his eyes and listened. 'This song is from my childhood,' he said softly.",
       "hy": "Ձեղնահարկում Նարեկը մի հին ռադիո գտավ։ Այն փոշոտ էր ու լուռ։ «Այն իմ հորն էր պատկանում,— ասաց պապիկը։— Այլևս չի աշխատում»։ Նարեկի մտքին մի գաղափար եկավ։ Նա պապիկի հետ մաքրեց ռադիոն ու զգուշորեն բացեց այն։ Պապիկը փոխեց մի փոքրիկ կոտրված մաս։ Հետո Նարեկը պտտեց կոճակը։ Հանկարծ երաժշտությունը լցրեց սենյակը։ Պապիկը փակեց աչքերն ու լսեց։ «Այս երգը իմ մանկությունից է»,— մեղմ ասաց նա։",
       "number": 38,
       "level": "A2",
@@ -642,8 +642,8 @@
       "id": "st-boot",
       "title": "The kitten in the boot",
       "title_hy": "Կատվիկը կոշիկի մեջ",
-      "en": "It was a cold morning, and Dad was late for work. He quickly put on his coat. Then he tried to put on his boot, but something was inside. 'Meow!' said the boot. Dad jumped. He looked inside and saw two big green eyes. It was Pumpkin, the little kitten! She was warm and sleepy. Everyone laughed, and Dad was late again.",
-      "hy": "Ցուրտ առավոտ էր, և հայրիկը ուշանում էր աշխատանքից։ Նա արագ հագավ վերարկուն։ Հետո փորձեց հագնել կոշիկը, բայց ներսում ինչ-որ բան կար։ «Մյաու»,— ասաց կոշիկը։ Հայրիկը ցատկեց։ Նա նայեց ներս ու տեսավ երկու մեծ կանաչ աչք։ Դա Դդմիկն էր՝ փոքրիկ կատվիկը։ Նա տաք էր ու քնկոտ։ Բոլորը ծիծաղեցին, և հայրիկը նորից ուշացավ։",
+      "en": "It was a cold morning, and Dad was late for work. He quickly put on his coat. Then he tried to put on his boot, but something was inside. ‘Meow!’ said the boot. Dad jumped. He looked inside and saw two big green eyes. It was Pumpkin, the little kitten! She was warm and sleepy. Everyone laughed, and Dad was late again.",
+      "hy": "Ցուրտ առավոտ էր, և հայրիկը ուշանում էր աշխատանքից։ Նա արագ հագավ վերարկուն։ Հետո փորձեց հագնել կոշիկը, բայց ներսում ինչ-որ բան կար։ «Մյաու»,— ասաց կոշիկը։ Հայրիկը վեր թռավ։ Նա նայեց ներս ու տեսավ երկու մեծ կանաչ աչք։ Դա Դդմիկն էր՝ փոքրիկ կատվիկը։ Նա տաք էր ու քնկոտ։ Բոլորը ծիծաղեցին, և հայրիկը նորից ուշացավ։",
       "number": 39,
       "level": "A2",
       "voice": "chatterbox:sonia",
@@ -794,7 +794,7 @@
       "title_hy": "Նվեր մայրիկի համար",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "en": "Ani wants to make a gift for Mum. She takes paper, glue and her colour pencils. She makes a card with a big red heart. Inside, she writes, 'I love you, Mum.' Ani hides the card under her bed. On New Year's Eve, she gives it to Mum. Mum reads it and hugs her. 'This is the best gift,' she says.",
+      "en": "Ani wants to make a gift for Mum. She takes paper, glue and her coloured pencils. She makes a card with a big red heart. Inside, she writes, ‘I love you, Mum.’ Ani hides the card under her bed. On New Year’s Eve, she gives it to Mum. Mum reads it and hugs her. ‘This is the best gift,’ she says.",
       "hy": "Անին ուզում է նվեր պատրաստել մայրիկի համար։ Նա վերցնում է թուղթ, սոսինձ ու գունավոր մատիտներ։ Նա մեծ կարմիր սրտով բացիկ է պատրաստում։ Ներսում գրում է. «Սիրում եմ քեզ, մայրիկ»։ Անին բացիկը թաքցնում է մահճակալի տակ։ Ամանորի գիշերը նա այն նվիրում է մայրիկին։ Մայրիկը կարդում է ու գրկում նրան։ «Սա ամենալավ նվերն է»,— ասում է նա։",
       "season": "newyear"
     },
@@ -878,7 +878,7 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "en": "It is Grandpa's birthday. Mila and Leo want to make a special gift for him. Mila draws Grandpa under his apricot tree. Then they go to Grandpa's house and give him the picture. 'This is the best gift!' he says. Together, they plant a little apricot tree in the garden. Then Leo gives Grandpa a box with a red ribbon. In the evening, everyone laughs with Toffee.",
-      "hy": "Պապիկի ծննդյան օրն է։ Միլան ու Լեոն ուզում են նրա համար հատուկ նվեր պատրաստել։ Միլան նկարում է պապիկին իր ծիրանենու տակ։ Հետո նրանք գնում են պապիկի տուն ու նվիրում նկարը։ «Սա ամենալավ նվերն է»,— ասում է նա։ Միասին նրանք այգում փոքրիկ ծիրանենի են տնկում։ Հետո Լեոն պապիկին կարմիր ժապավենով տուփ է տալիս։ Երեկոյան բոլորը ծիծաղում են Թոֆիի հետ։",
+      "hy": "Պապիկի ծննդյան օրն է։ Միլան ու Լեոն ուզում են նրա համար հատուկ նվեր պատրաստել։ Միլան նկարում է պապիկին՝ նրա ծիրանենու տակ։ Հետո նրանք գնում են պապիկի տուն ու նվիրում նկարը։ «Սա ամենալավ նվերն է»,— ասում է նա։ Միասին նրանք այգում փոքրիկ ծիրանենի են տնկում։ Հետո Լեոն պապիկին կարմիր ժապավենով տուփ է տալիս։ Երեկոյան բոլորը ծիծաղում են Թոֆիի հետ։",
       "pic_words": [
         0,
         15,
@@ -895,7 +895,7 @@
       "title_hy": "Գնացքով Դիլիջան",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "en": "Today, the family takes a train to Dilijan. Mila and Leo sit by the window. Outside, there are white hills and tall green trees. Leo counts the tunnels. 'One, two, three!' Mila draws the forest. In Dilijan, the air is fresh and cold. 'It's like a fairy tale,' says Mila.",
+      "en": "Today, the family takes a train to Dilijan. Mila and Leo sit by the window. Outside, there are white hills and tall green trees. Leo counts the tunnels. ‘One, two, three!’ Mila draws the forest. In Dilijan, the air is fresh and cold. ‘It’s like a fairy tale,’ says Mila.",
       "hy": "Այսօր ընտանիքը գնացքով գնում է Դիլիջան։ Միլան ու Լեոն նստում են պատուհանի մոտ։ Դրսում սպիտակ բլուրներ ու բարձր կանաչ ծառեր են։ Լեոն հաշվում է թունելները. «Մեկ, երկու, երեք»։ Միլան նկարում է անտառը։ Դիլիջանում օդը թարմ է ու ցուրտ։ «Կարծես հեքիաթ լինի»,— ասում է Միլան։"
     },
     {
@@ -995,7 +995,7 @@
       "title_hy": "Տոլմա տատիկի հետ",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "en": "On Sunday, Ani visits Grandma. 'Today we make dolma,' says Grandma. Ani washes her hands. Grandma shows her the green leaves. Ani puts rice and meat on a leaf and rolls it. Her first dolma is very big and funny. Grandma laughs. At dinner, everyone wants Ani's big dolma!",
+      "en": "On Sunday, Ani visits Grandma. 'Today we're making dolma,' says Grandma. Ani washes her hands. Grandma shows her the green leaves. Ani puts rice and meat on a leaf and rolls it. Her first dolma is very big and funny. Grandma laughs. At dinner, everyone wants Ani's big dolma!",
       "hy": "Կիրակի օրը Անին գնում է տատիկի մոտ։ «Այսօր տոլմա ենք պատրաստում»,— ասում է տատիկը։ Անին լվանում է ձեռքերը։ Տատիկը նրան ցույց է տալիս կանաչ տերևները։ Անին բրինձ ու միս է դնում տերևի վրա ու փաթաթում։ Նրա առաջին տոլման շատ մեծ ու ծիծաղելի է։ Տատիկը ծիծաղում է։ Ընթրիքին բոլորն ուզում են Անիի մեծ տոլման։",
       "pic_words": [
         0,
@@ -1124,7 +1124,7 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "en": "Mila opens her bag. Her sketchbook is not there! She looks under the bed. Leo looks behind the curtains. Dad helps too. They look everywhere. 'Is this it?' asks Leo. It is his toy dinosaur! 'No, Leo!' says Mila. Then she goes into the bathroom and smiles. Toffee is asleep in the basket, on her sketchbook! Mila hugs her sketchbook, and Toffee yawns.",
-      "hy": "Միլան բացում է պայուսակը։ Նրա ալբոմն այնտեղ չէ։ Նա նայում է մահճակալի տակ։ Լեոն նայում է վարագույրների հետևում։ Հայրիկն էլ է օգնում։ Նրանք ամենուր են փնտրում։ «Սա՞ է»,— հարցնում է Լեոն։ Դա իր խաղալիք դինոզավրն է։ «Ո՛չ, Լեո»,— ասում է Միլան։ Հետո նա մտնում է լոգարան ու ժպտում։ Թոֆին քնած է զամբյուղում՝ նրա ալբոմի վրա։ Միլան գրկում է ալբոմը, իսկ Թոֆին հորանջում է։",
+      "hy": "Միլան բացում է պայուսակը։ Նրա ալբոմն այնտեղ չէ։ Նա նայում է մահճակալի տակ։ Լեոն նայում է վարագույրների հետևում։ Հայրիկն էլ է օգնում։ Նրանք ամենուր են փնտրում։ «Սա՞ է»,— հարցնում է Լեոն։ Դա նրա խաղալիք դինոզավրն է։ «Ո՛չ, Լեո»,— ասում է Միլան։ Հետո նա մտնում է լոգարան ու ժպտում։ Թոֆին քնած է զամբյուղում՝ նրա ալբոմի վրա։ Միլան գրկում է ալբոմը, իսկ Թոֆին հորանջում է։",
       "pic_words": [
         0,
         9,
@@ -1141,7 +1141,7 @@
       "title_hy": "Անկուշտ այծիկը",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "en": "Siran is at Grandpa's house in the village. Grandpa has a little white goat, Daisy. Every morning, Siran gives Daisy a carrot. Daisy eats everything! After lunch, Grandpa sleeps in the garden under his straw hat. Daisy comes quietly. She eats the hat, bit by bit. Grandpa wakes up. Half of his hat is not there! ‘Daisy!’ he shouts. Everyone laughs.",
+      "en": "Siran is at Grandpa’s house in the village. Grandpa has a little white goat, Daisy. Every morning, Siran gives Daisy a carrot. Daisy eats everything! After lunch, Grandpa sleeps in the garden under his straw hat. Daisy comes quietly. She eats the hat, bit by bit. Grandpa wakes up. Half of his hat is gone! ‘Daisy!’ he shouts. Everyone laughs.",
       "hy": "Սիրանը գյուղում է՝ պապիկի տանը։ Պապիկը փոքրիկ սպիտակ այծ ունի՝ Դեյզին։ Ամեն առավոտ Սիրանը Դեյզիին գազար է տալիս։ Դեյզին ամեն ինչ ուտում է։ Ճաշից հետո պապիկը քնում է այգում՝ ծղոտե գլխարկը դեմքին։ Դեյզին կամացուկ մոտենում է։ Նա կտոր առ կտոր ուտում է գլխարկը։ Պապիկն արթնանում է։ Գլխարկի կեսը չկա։ «Դեյզի՛»,— բղավում է նա։ Բոլորը ծիծաղում են։",
       "pic_words": [
         0,
@@ -1149,7 +1149,7 @@
         25,
         36,
         46,
-        56
+        55
       ]
     },
     {
@@ -1177,7 +1177,7 @@
       "title_hy": "Երկու տորթ",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "en": "Today is Miss Anahit's birthday. The children bring a big chocolate cake and a card with flowers. They hide behind their desks and wait. The door opens, and Miss Anahit comes in. ‘Surprise!’ shout the children. Miss Anahit laughs. She has a big box in her hands. Inside, there is a cake for the children! Today, the class has two cakes.",
+      "en": "Today is Miss Anahit’s birthday. The children bring a big chocolate cake and a card with flowers. They hide behind their desks and wait. The door opens, and Miss Anahit comes in. ‘Surprise!’ shout the children. Miss Anahit laughs. She has a big box in her hands. Inside, there is a cake for the children! Today, the class has two cakes.",
       "hy": "Այսօր տիկին Անահիտի ծննդյան օրն է։ Երեխաները բերում են մեծ շոկոլադե տորթ ու ծաղիկներով բացիկ։ Նրանք թաքնվում են իրենց նստարանների ետևում ու սպասում։ Դուռը բացվում է, և ներս է մտնում տիկին Անահիտը։ «Անակնկա՜լ»,— բղավում են երեխաները։ Տիկին Անահիտը ծիծաղում է։ Նրա ձեռքին մեծ տուփ կա։ Իսկ տուփի մեջ տորթ է՝ երեխաների համար։ Այսօր դասարանը երկու տորթ ունի։",
       "pic_words": [
         0,
@@ -1227,11 +1227,11 @@
     {
       "id": "st-videocall",
       "number": 72,
-      "title": "Grandma's video call",
+      "title": "Grandma’s video call",
       "title_hy": "Տատիկի տեսազանգը",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "en": "Elen lives in Yerevan, and Grandma lives in a village. One Sunday, Elen gives Grandma a new tablet. She shows her the big green button. In the evening, the tablet rings. It is Grandma! But Elen can only see a big nose. Then she sees an ear and the ceiling. At last, Grandma's face is there. ‘Hello, my sun!’ she says.",
+      "en": "Elen lives in Yerevan, and Grandma lives in a village. One Sunday, Elen gives Grandma a new tablet. She shows her the big green button. In the evening, the tablet rings. It is Grandma! But Elen can only see a big nose. Then she sees an ear and the ceiling. At last, Grandma’s face is there. ‘Hello, my sun!’ she says.",
       "hy": "Էլենն ապրում է Երևանում, իսկ տատիկը՝ գյուղում։ Մի կիրակի Էլենը տատիկին նոր պլանշետ է նվիրում։ Նա տատիկին ցույց է տալիս մեծ կանաչ կոճակը։ Երեկոյան պլանշետը զանգում է։ Տատիկն է։ Բայց Էլենը միայն մի մեծ քիթ է տեսնում։ Հետո՝ մի ականջ ու առաստաղը։ Վերջապես երևում է տատիկի դեմքը։ «Բարև, արև՛ս»,— ասում է նա։",
       "pic_words": [
         0,
@@ -1267,7 +1267,7 @@
       "title_hy": "Առաջին անգամ հեծանիվով",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "en": "Mane has a new blue bike, but she cannot ride it. Every evening, Dad holds the bike and runs next to her. ‘Don't let go!’ says Mane. One evening, Mane rides and rides. She feels the wind on her face. She is happy and fast. Then she turns her head. Dad is far behind her, and he waves! Mane can ride all by herself.",
+      "en": "Mane has a new blue bike, but she cannot ride it. Every evening, Dad holds the bike and runs next to her. ‘Don’t let go!’ says Mane. One evening, Mane rides and rides. She feels the wind on her face. She is happy and fast. Then she turns her head. Dad is far behind her, and he waves! Mane can ride all by herself.",
       "hy": "Մանեն նոր կապույտ հեծանիվ ունի, բայց չի կարողանում քշել։ Ամեն երեկո հայրիկը բռնում է հեծանիվն ու վազում նրա կողքով։ «Բաց չթողնե՛ս»,— ասում է Մանեն։ Մի երեկո Մանեն քշում է ու քշում։ Նա դեմքին զգում է քամին։ Նա ուրախ է ու արագ է սլանում։ Հետո նա շրջում է գլուխը։ Հայրիկը շատ ետևում է մնացել ու ձեռքով է անում։ Մանեն ինքնուրույն է քշում։",
       "pic_words": [
         0,
@@ -1321,7 +1321,7 @@
       "title_hy": "Սառած դինոզավրը",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "en": "It is very cold, and Mila has an idea. She puts water, red berries and green leaves into small bowls. Leo puts his toy dinosaur into his bowl. They leave the bowls on the balcony at night. In the morning, Mila's ice is beautiful, like a little window. But Leo's dinosaur is inside the ice! ‘Help him!’ says Leo. Mum laughs and brings warm water.",
+      "en": "It is very cold, and Mila has an idea. She puts water, red berries and green leaves into small bowls. Leo puts his toy dinosaur into his bowl. They leave the bowls on the balcony at night. In the morning, Mila’s ice is beautiful, like a little window. But Leo’s dinosaur is inside the ice! ‘Help him!’ says Leo. Mum laughs and brings warm water.",
       "hy": "Շատ ցուրտ է, ու Միլան մի միտք ունի։ Նա փոքրիկ ամանների մեջ ջուր, կարմիր հատապտուղներ ու կանաչ տերևներ է լցնում։ Լեոն իր ամանի մեջ է դնում խաղալիք դինոզավրին։ Գիշերը նրանք ամանները թողնում են պատշգամբում։ Առավոտյան Միլայի սառույցը գեղեցիկ է, ինչպես փոքրիկ պատուհան։ Բայց Լեոյի դինոզավրը սառույցի մեջ է։ «Օգնե՛ք նրան»,— ասում է Լեոն։ Մայրիկը ծիծաղում է ու տաք ջուր բերում։",
       "pic_words": [
         0,
@@ -1339,7 +1339,7 @@
       "title_hy": "Երբ լույսը գնում է",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "en": "On a snowy evening, the lights go out! Leo holds Mila's hand. Dad finds a torch and some candles. ‘Let's play a game,’ he says. He makes a rabbit on the wall with his hands. Mila makes a bird, and Leo makes a dinosaur. Then a big shadow comes on the wall. Is it a lion? No, it is Toffee, in front of the torch!",
+      "en": "On a snowy evening, the lights go out! Leo holds Mila’s hand. Dad finds a torch and some candles. ‘Let’s play a game,’ he says. He makes a rabbit on the wall with his hands. Mila makes a bird, and Leo makes a dinosaur. Then a big shadow appears on the wall. Is it a lion? No, it is Toffee, in front of the torch!",
       "hy": "Ձյունոտ մի երեկո հանկարծ լույսը գնում է։ Լեոն բռնում է Միլայի ձեռքը։ Հայրիկը գտնում է լապտեր ու մի քանի մոմ։ «Եկեք մի խաղ խաղանք»,— ասում է նա։ Նա ձեռքերով պատին նապաստակ է սարքում։ Միլան թռչուն է սարքում, իսկ Լեոն՝ դինոզավր։ Հետո պատին մի մեծ ստվեր է հայտնվում։ Առյո՞ւծ է։ Ո՛չ, դա Թոֆին է՝ լապտերի առջև։",
       "pic_words": [
         0,
@@ -1357,7 +1357,7 @@
       "title_hy": "Գիշերային ձայնը",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "en": "It is late at night. Ani hears a noise. She takes her torch and her teddy bear and walks down the dark hall. There is a light under the kitchen door. Ani opens the door a little. It is Dad, with a big piece of chocolate cake! There is cream on his nose. Now Ani and Dad eat cake together. ‘Don't tell Mum!’ they laugh.",
+      "en": "It is late at night. Ani hears a noise. She takes her torch and her teddy bear and walks down the dark hall. There is a light under the kitchen door. Ani opens the door a little. It is Dad, with a big piece of chocolate cake! There is cream on his nose. Now Ani and Dad eat cake together. ‘Don’t tell Mum!’ they laugh.",
       "hy": "Ուշ գիշեր է։ Անին ինչ-որ ձայն է լսում։ Նա վերցնում է լապտերն ու արջուկին և քայլում մութ միջանցքով։ Խոհանոցի դռան տակից լույս է երևում։ Անին մի քիչ բացում է դուռը։ Հայրիկն է՝ շոկոլադե տորթի մի մեծ կտորով։ Նրա քթին կրեմ կա։ Հիմա Անին ու հայրիկը միասին տորթ են ուտում։ «Մայրիկին չասե՛նք»,— ծիծաղում են նրանք։",
       "pic_words": [
         0,
@@ -1375,15 +1375,15 @@
       "title_hy": "Գուլպա-տիկնիկների ներկայացումը",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "en": "Ani's baby cousin, Narek, is at her house. He cries and cries. Mum looks worried. Ani has an idea. She takes old socks, buttons and wool. She sews two button eyes on a sock. Now she has a green dragon and a pink bunny! Ani hides behind the sofa. The puppets dance. Narek stops crying and laughs. ‘Ani, a show every day, please!’ laughs Mum.",
-      "hy": "Անիի փոքրիկ զարմիկը՝ Նարեկը, նրանց տանն է։ Նա անընդհատ լաց է լինում։ Մայրիկը անհանգստացած է։ Անին մի միտք ունի։ Նա վերցնում է հին գուլպաներ, կոճակներ ու թել։ Նա գուլպային կոճակից երկու աչք է կարում։ Եվ ահա նա ունի կանաչ վիշապ ու վարդագույն նապաստակ։ Անին թաքնվում է բազմոցի ետևում։ Տիկնիկները պարում են։ Նարեկը դադարում է լաց լինել ու ծիծաղում է։ «Անի՛, խնդրում եմ, ամեն օր ներկայացում տուր»,— ծիծաղում է մայրիկը։",
+      "en": "Ani’s baby cousin, Narek, is at her house. He cries and cries. Mum looks worried. Ani has an idea. She takes old socks, buttons and wool. She sews button eyes on two socks. Now she has a green dragon and a pink bunny! Ani hides behind the sofa. The puppets dance. Narek stops crying and laughs. ‘Ani, a show every day, please!’ laughs Mum.",
+      "hy": "Անիի փոքրիկ զարմիկը՝ Նարեկը, նրանց տանն է։ Նա անընդհատ լաց է լինում։ Մայրիկը անհանգստացած է։ Անին մի միտք ունի։ Նա վերցնում է հին գուլպաներ, կոճակներ ու թել։ Նա երկու գուլպայի վրա կոճակե աչքեր է կարում։ Եվ ահա նա ունի կանաչ վիշապ ու վարդագույն նապաստակ։ Անին թաքնվում է բազմոցի ետևում։ Տիկնիկները պարում են։ Նարեկը դադարում է լաց լինել ու ծիծաղում է։ «Անի՛, խնդրում եմ, ամեն օր ներկայացում տուր»,— ծիծաղում է մայրիկը։",
       "pic_words": [
         0,
         15,
         26,
-        34,
-        44,
-        52
+        33,
+        43,
+        51
       ]
     },
     {
@@ -1411,8 +1411,8 @@
       "title_hy": "Լեոն սովորում է սահել",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "en": "Mila and Leo are at the ice rink with Dad. Mila skates well, but Leo holds the wall. Then, bump! Leo is on the ice. Dad brings a plastic penguin. He pushes the penguin slowly across the ice. Then Mila gives him her hand. Leo lets go of the penguin. Soon, he skates all by himself! ‘Look, I'm a real penguin!’ he laughs.",
-      "hy": "Միլան ու Լեոն հայրիկի հետ սահադաշտում են։ Միլան լավ է սահում, իսկ Լեոն պատից է բռնում։ Հետո՝ թրը՜խկ։ Լեոն ընկած է սառույցին։ Հայրիկը պլաստմասե պինգվին է բերում։ Նա դանդաղ հրում է պինգվինը սառույցի վրայով։ Հետո Միլան նրան ձեռք է մեկնում։ Լեոն բաց է թողնում պինգվինը։ Շուտով նա ինքնուրույն է սահում։ «Նայեք, ես իսկական պինգվին եմ»,— ծիծաղում է նա։",
+      "en": "Mila and Leo are at the ice rink with Dad. Mila skates well, but Leo holds the wall. Then, bump! Leo is on the ice. Dad brings a plastic penguin. Leo pushes the penguin slowly across the ice. Then Mila gives him her hand. Leo lets go of the penguin. Soon, he skates all by himself! ‘Look, I’m a real penguin!’ he laughs.",
+      "hy": "Միլան ու Լեոն հայրիկի հետ սահադաշտում են։ Միլան լավ է սահում, իսկ Լեոն պատից է բռնում։ Հետո՝ թրը՜խկ։ Լեոն ընկած է սառույցին։ Հայրիկը պլաստմասե պինգվին է բերում։ Լեոն դանդաղ հրում է պինգվինը սառույցի վրայով։ Հետո Միլան նրան ձեռք է մեկնում։ Լեոն բաց է թողնում պինգվինը։ Շուտով նա ինքնուրույն է սահում։ «Նայեք, ես իսկական պինգվին եմ»,— ծիծաղում է նա։",
       "pic_words": [
         0,
         18,
@@ -1428,7 +1428,7 @@
       "title_hy": "Թոֆին գալիս է տուն",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "en": "One cold morning, Mila and Leo find a little ginger kitten in the snow. It is cold and hungry. They take it to the vet. 'It is fine,' says the vet. 'It just needs a home.' At home, Mila wraps it in a soft blanket. Leo plays with it with a toy mouse. 'Can we keep it?' asks Leo. Mum smiles. 'Yes!' And that is how Toffee comes to their home.",
+      "en": "One cold morning, Mila and Leo find a little ginger kitten in the snow. It is cold and hungry. They take it to the vet. 'It is fine,' says the vet. 'It just needs a home.' At home, Mila wraps it in a soft blanket. Leo plays with it with a toy mouse. 'Can we keep it?' asks Leo. Mum smiles. 'Yes!' And that is how Toffee came to their home.",
       "hy": "Մի ցուրտ առավոտ Միլան ու Լեոն ձյան մեջ մի փոքրիկ կարմրավուն կատվիկ են գտնում։ Կատվիկը մրսում է ու սոված է։ Նրանք նրան տանում են անասնաբույժի մոտ։ «Ամեն ինչ լավ է,— ասում է բժիշկը։— Նրան պարզապես տուն է պետք»։ Տանը Միլան նրան փաթաթում է փափուկ վերմակի մեջ։ Լեոն խաղում է նրա հետ խաղալիք մկնիկով։ «Կարո՞ղ ենք նրան պահել»,— հարցնում է Լեոն։ Մայրիկը ժպտում է. «Այո՛»։ Ահա թե ինչպես Թոֆին եկավ նրանց տուն։",
       "number": 83,
       "pic_words": [
@@ -1485,7 +1485,7 @@
       "voice": "chatterbox:sonia",
       "series": "STORY TIME",
       "season": "newyear",
-      "en": "It is the last day of the year. Sona and Mum are making the New Year table. Mum gives Sona a big red pomegranate. Sona opens it, and red seeds jump everywhere! One seed lands on little Aram’s nose. Aram eats it and laughs. Mum helps them put the seeds in a glass bowl. Now the table looks beautiful.",
+      "en": "It is the last day of the year. Sona and Mum are getting the New Year table ready. Mum gives Sona a big red pomegranate. Sona opens it, and red seeds jump everywhere! One seed lands on little Aram’s nose. Aram eats it and laughs. Mum helps them put the seeds in a glass bowl. Now the table looks beautiful.",
       "hy": "Տարվա վերջին օրն է։ Սոնան ու մայրիկը ամանորյա սեղանն են պատրաստում։ Մայրիկը Սոնային մեծ կարմիր նուռ է տալիս։ Սոնան բացում է այն, և կարմիր հատիկները թռչում են ամեն կողմ։ Մի հատիկ ընկնում է փոքրիկ Արամի քթին։ Արամն ուտում է այն ու ծիծաղում։ Մայրիկն օգնում է նրանց հատիկները լցնել ապակե ամանի մեջ։ Հիմա սեղանը շատ գեղեցիկ է։"
     },
     {
@@ -1498,12 +1498,12 @@
       "series": "STORY TIME",
       "season": "newyear",
       "en": "Grandma brings a big bowl of tangerines. Arman takes one and peels it. The peel comes off in one long piece! Grandma puts the peels on the warm radiator. Soon, the whole flat smells sweet and fresh. Arman closes his eyes. ‘It smells like New Year!’ he says. They eat tangerines by the window and watch the snow.",
-      "hy": "Տատիկը մի մեծ աման մանդարին է բերում։ Արմանը մեկը վերցնում ու կլպում է։ Կեղևը պոկվում է մեկ երկար կտորով։ Տատիկը կեղևները դնում է տաք մարտկոցին։ Շուտով ամբողջ բնակարանում քաղցր ու թարմ բույր է տարածվում։ Արմանը փակում է աչքերը. «Նոր տարվա հոտ է գալիս»,— ասում է նա։ Նրանք պատուհանի մոտ մանդարին են ուտում ու նայում ձյանը։"
+      "hy": "Տատիկը մի մեծ աման մանդարին է բերում։ Արմանը մեկը վերցնում ու կլպում է։ Կեղևը պոկվում է մեկ երկար կտորով։ Տատիկը կեղևները դնում է տաք մարտկոցին։ Շուտով ամբողջ բնակարանում քաղցր ու թարմ բույր է տարածվում։ Արմանը փակում է աչքերը։ «Նոր տարվա հոտ է գալիս»,— ասում է նա։ Նրանք պատուհանի մոտ մանդարին են ուտում ու նայում ձյանը։"
     },
     {
       "id": "st-frost",
       "number": 89,
-      "title": "Grandpa Frost's shoes",
+      "title": "Grandpa Frost’s shoes",
       "title_hy": "Ձմեռ պապի կոշիկները",
       "level": "A1",
       "voice": "chatterbox:sonia",
@@ -1580,7 +1580,7 @@
       "voice": "chatterbox:sonia",
       "series": "NARE & BAMBAK",
       "en": "Tonight, Nare and Dad go to the city centre. There is a very tall New Year tree in the square. It is dark, and many people are waiting. Then, one, two, three… the lights come on! The tree is red, gold and blue. Everyone claps. Nare holds Dad’s hand. ‘It’s magic!’ she says. Bambak barks happily.",
-      "hy": "Այս երեկո Նարեն ու հայրիկը գնում են քաղաքի կենտրոն։ Հրապարակում շատ բարձր տոնածառ կա։ Մութ է, ու շատ մարդիկ սպասում են։ Հետո՝ մեկ, երկու, երեք… լույսերը վառվում են։ Տոնածառը կարմիր է, ոսկեգույն ու կապույտ։ Բոլորը ծափ են տալիս։ Նարեն բռնում է հայրիկի ձեռքը. «Կախարդանք է»,— ասում է նա։ Բամբակը ուրախ հաչում է։",
+      "hy": "Այս երեկո Նարեն ու հայրիկը գնում են քաղաքի կենտրոն։ Հրապարակում շատ բարձր տոնածառ կա։ Մութ է, ու շատ մարդիկ սպասում են։ Հետո՝ մեկ, երկու, երեք… լույսերը վառվում են։ Տոնածառը կարմիր է, ոսկեգույն ու կապույտ։ Բոլորը ծափ են տալիս։ Նարեն բռնում է հայրիկի ձեռքը։ «Կախարդանք է»,— ասում է նա։ Բամբակը ուրախ հաչում է։",
       "season": "newyear"
     },
     {
@@ -1626,7 +1626,7 @@
       "voice": "chatterbox:sonia",
       "series": "NARE & BAMBAK",
       "en": "Nare and Mum take the bus to the market. The bus is full. Nare has a seat by the window. Then an old woman gets on with heavy bags. Nare stands up at once. ‘Please, sit here,’ she says. The woman smiles and sits down. ‘What a kind girl!’ she says, and she gives Nare a sweet. Mum is very proud.",
-      "hy": "Նարեն ու մայրիկը ավտոբուսով գնում են շուկա։ Ավտոբուսը լիքն է։ Նարեն նստած է պատուհանի մոտ։ Հետո ավտոբուս է բարձրանում մի տարեց կին՝ ծանր պայուսակներով։ Նարեն անմիջապես վեր է կենում. «Խնդրում եմ, նստեք այստեղ»,— ասում է նա։ Կինը ժպտում է ու նստում։ «Ինչ բարի աղջիկ է»,— ասում է նա ու Նարեին մի կոնֆետ տալիս։ Մայրիկը շատ հպարտ է։"
+      "hy": "Նարեն ու մայրիկը ավտոբուսով գնում են շուկա։ Ավտոբուսը լիքն է։ Նարեն նստած է պատուհանի մոտ։ Հետո ավտոբուս է բարձրանում մի տարեց կին՝ ծանր պայուսակներով։ Նարեն անմիջապես վեր է կենում։ «Խնդրում եմ, նստեք այստեղ»,— ասում է նա։ Կինը ժպտում է ու նստում։ «Ինչ բարի աղջիկ է»,— ասում է նա ու Նարեին մի կոնֆետ տալիս։ Մայրիկը շատ հպարտ է։"
     },
     {
       "id": "nare-concert",
@@ -1659,8 +1659,8 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "NARE & BAMBAK",
-      "en": "Nare writes a letter to Grandpa Frost. She thinks for a long time. She doesn’t want a new toy. Dad works a lot, and he is always tired. Nare writes: ‘Please give my dad a free day. I want to play with him in the snow.’ Dad finds the letter and reads it. On Sunday, he stays at home, and they go sledging together.",
-      "hy": "Նարեն նամակ է գրում Ձմեռ պապին։ Նա երկար մտածում է։ Նա նոր խաղալիք չի ուզում։ Հայրիկը շատ է աշխատում ու միշտ հոգնած է։ Նարեն գրում է. «Խնդրում եմ, հայրիկիս մի ազատ օր նվիրիր։ Ուզում եմ նրա հետ ձյան մեջ խաղալ»։ Հայրիկը գտնում ու կարդում է նամակը։ Կիրակի օրը նա տանն է մնում, ու նրանք միասին սահնակով սահում են։",
+      "en": "Nare writes a letter to Grandpa Frost. She thinks for a long time. She doesn’t want a new toy. Dad works a lot, and he is always tired. Nare writes: ‘Please give my dad a day off. I want to play with him in the snow.’ Dad finds the letter and reads it. On Sunday, he stays at home, and they go sledging together.",
+      "hy": "Նարեն նամակ է գրում Ձմեռ պապին։ Նա երկար մտածում է։ Նա նոր խաղալիք չի ուզում։ Հայրիկը շատ է աշխատում ու միշտ հոգնած է։ Նարեն գրում է. «Խնդրում եմ, հայրիկիս մի հանգստյան օր նվիրիր։ Ուզում եմ նրա հետ ձյան մեջ խաղալ»։ Հայրիկը գտնում ու կարդում է նամակը։ Կիրակի օրը նա տանն է մնում, ու նրանք միասին սահնակով սահում են։",
       "season": "newyear"
     },
     {
@@ -1707,7 +1707,7 @@
       "voice": "chatterbox:sonia",
       "series": "HAYK & LIA",
       "en": "Every Saturday, Hayk takes Lia to the old library. It is warm and quiet. Lia can’t read yet, so Hayk reads to her. Today, they choose a big book about the sea. Hayk reads, and Lia looks at the pictures of whales and ships. ‘Again, again!’ she says. The kind librarian smiles. ‘You are a very good brother, Hayk.’",
-      "hy": "Ամեն շաբաթ Հայկը Լիային տանում է հին գրադարան։ Այնտեղ տաք է ու հանգիստ։ Լիան դեռ կարդալ չգիտի, դրա համար Հայկն է կարդում նրա համար։ Այսօր նրանք ծովի մասին մի մեծ գիրք են ընտրում։ Հայկը կարդում է, իսկ Լիան նայում է կետերի ու նավերի նկարներին։ «Էլի, էլի»,— ասում է նա։ Բարի գրադարանավարուհին ժպտում է. «Դու շատ լավ եղբայր ես, Հայկ»։"
+      "hy": "Ամեն շաբաթ օր Հայկը Լիային տանում է հին գրադարան։ Այնտեղ տաք է ու հանգիստ։ Լիան դեռ կարդալ չգիտի, այդ պատճառով Հայկն է նրա համար կարդում։ Այսօր նրանք ծովի մասին մի մեծ գիրք են ընտրում։ Հայկը կարդում է, իսկ Լիան նայում է կետերի ու նավերի նկարներին։ «Էլի, էլի»,— ասում է նա։ Բարի գրադարանավարուհին ժպտում է. «Դու շատ լավ եղբայր ես, Հայկ»։"
     },
     {
       "id": "hayk-skate",
@@ -1718,7 +1718,7 @@
       "voice": "chatterbox:sonia",
       "series": "HAYK & LIA",
       "en": "Lia wants to skate like Hayk. Hayk helps her put on her new red skates. At first, Lia goes very slowly. Then she slips and falls down! ‘Don’t worry,’ says Hayk, and he helps her up. They skate together, hand in hand. Mum, Dad and Grandma clap and cheer. Soon, Lia is skating and laughing. ‘Look at me, Hayk!’",
-      "hy": "Լիան ուզում է Հայկի պես սահել։ Հայկն օգնում է նրան հագնել իր նոր կարմիր չմուշկները։ Սկզբում Լիան շատ դանդաղ է սահում։ Հետո սայթաքում ու ընկնում է։ «Մի՛ անհանգստացիր»,— ասում է Հայկը ու օգնում նրան վեր կենալ։ Նրանք սահում են միասին՝ ձեռք ձեռքի տված։ Մայրիկը, հայրիկը և տատիկը ծափ են տալիս ու ուրախ բացականչում։ Շուտով Լիան սահում է ու ծիծաղում. «Նայիր ինձ, Հայկ»։"
+      "hy": "Լիան ուզում է Հայկի պես սահել։ Հայկն օգնում է նրան հագնել նոր կարմիր չմուշկները։ Սկզբում Լիան շատ դանդաղ է սահում։ Հետո սայթաքում ու ընկնում է։ «Մի՛ անհանգստացիր»,— ասում է Հայկն ու օգնում նրան վեր կենալ։ Նրանք սահում են միասին՝ ձեռք ձեռքի տված։ Մայրիկը, հայրիկը և տատիկը ծափ են տալիս ու ուրախ բացականչում։ Շուտով Լիան սահում է ու ծիծաղում. «Նայիր ինձ, Հայկ»։"
     },
     {
       "id": "hayk-cookies",
@@ -1833,8 +1833,8 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "HAYK & LIA",
-      "en": "Hayk and Lia go to the New Year fair with Mum. There are many little wooden houses with toys, sweets and lights. They want a present for Grandma. Lia sees a small clay bird. ‘It’s a whistle!’ says the old man. Lia blows it, and it sings like a real bird. At home, Grandma laughs and blows the whistle too. ‘I love it!’",
-      "hy": "Հայկն ու Լիան մայրիկի հետ գնում են ամանորյա տոնավաճառ։ Այնտեղ շատ փոքրիկ փայտե տնակներ կան՝ խաղալիքներով, քաղցրավենիքով ու լույսերով։ Նրանք նվեր են ուզում տատիկի համար։ Լիան տեսնում է կավե փոքրիկ թռչուն։ «Սա սուլիչ է»,— ասում է ծեր վարպետը։ Լիան փչում է այն, ու այն երգում է իսկական թռչունի պես։ Տանը տատիկը ծիծաղում է ու ինքն էլ փչում սուլիչը. «Շատ եմ սիրում»։",
+      "en": "Hayk and Lia go to the New Year fair with Mum. There are many little wooden houses with toys, sweets and lights. They want a present for Grandma. Lia sees a small clay bird. ‘It’s a whistle!’ says the man at the stall. Lia blows it, and it sings like a real bird. At home, Grandma laughs and blows the whistle too. ‘I love it!’",
+      "hy": "Հայկն ու Լիան մայրիկի հետ գնում են ամանորյա տոնավաճառ։ Այնտեղ շատ փոքրիկ փայտե տնակներ կան՝ խաղալիքներով, քաղցրավենիքով ու լույսերով։ Նրանք նվեր են ուզում տատիկի համար։ Լիան տեսնում է կավե փոքրիկ թռչուն։ «Սա սուլիչ է»,— ասում է վաճառողը։ Լիան փչում է այն, ու այն երգում է իսկական թռչունի պես։ Տանը տատիկը ծիծաղում է ու ինքն էլ փչում սուլիչը. «Շատ եմ սիրում»։",
       "season": "newyear"
     },
     {
@@ -1845,7 +1845,7 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "HAYK & LIA",
-      "en": "Today, Hayk and Lia visit Aunt Narine. She has a new baby. His name is David, and he is very small. ‘Can I hold him?’ asks Lia. ‘Sit down first,’ says Aunt Narine. Lia holds the baby very carefully. Then David opens his eyes and holds Hayk’s finger. ‘He likes you!’ whispers Lia. Hayk smiles. ‘I am a big cousin now.’",
+      "en": "Today, Hayk and Lia visit Aunt Narine. She has a new baby. His name is Davit, and he is very small. ‘Can I hold him?’ asks Lia. ‘Sit down first,’ says Aunt Narine. Lia holds the baby very carefully. Then David opens his eyes and holds Hayk’s finger. ‘He likes you!’ whispers Lia. Hayk smiles. ‘I am a big cousin now.’",
       "hy": "Այսօր Հայկն ու Լիան այցելում են Նարինե մորաքրոջը։ Նա նորածին երեխա ունի։ Նրա անունը Դավիթ է, ու նա շատ փոքրիկ է։ «Կարո՞ղ եմ գրկել նրան»,— հարցնում է Լիան։ «Նախ նստիր»,— ասում է Նարինե մորաքույրը։ Լիան շատ զգուշորեն գրկում է երեխային։ Հետո Դավիթը բացում է աչքերը ու բռնում Հայկի մատը։ «Նա քեզ սիրում է»,— շշնջում է Լիան։ Հայկը ժպտում է. «Հիմա ես մեծ զարմիկ եմ»։"
     },
     {
@@ -1891,7 +1891,7 @@
       "voice": "chatterbox:sonia",
       "series": "HAYK & LIA",
       "en": "Tonight, Grandpa takes Hayk and Lia to the roof. The sky is clear and full of stars. Grandpa has an old telescope. Hayk looks at the moon. ‘I can see big holes on it!’ he says. Lia looks at a very bright star. Then a shooting star flies across the sky. ‘Make a wish!’ says Grandpa. Hayk and Lia close their eyes and make a secret wish.",
-      "hy": "Այս երեկո պապիկը Հայկին ու Լիային տանում է տանիք։ Երկինքը պարզ է ու լիքն աստղերով։ Պապիկը հին աստղադիտակ ունի։ Հայկը նայում է լուսնին. «Նրա վրա մեծ փոսեր եմ տեսնում»,— ասում է նա։ Լիան նայում է մի շատ պայծառ աստղի։ Հետո երկնքով ընկնող աստղ է անցնում։ «Երազանք պահիր»,— ասում է պապիկը։ Հայկն ու Լիան փակում են աչքերն ու գաղտնի երազանք պահում։"
+      "hy": "Այս երեկո պապիկը Հայկին ու Լիային տանում է տանիք։ Երկինքը պարզ է ու լիքն աստղերով։ Պապիկը հին աստղադիտակ ունի։ Հայկը նայում է լուսնին։ «Նրա վրա մեծ փոսեր եմ տեսնում»,— ասում է նա։ Լիան նայում է մի շատ պայծառ աստղի։ Հետո երկնքով ընկնող աստղ է անցնում։ «Երազանք պահիր»,— ասում է պապիկը։ Հայկն ու Լիան փակում են աչքերն ու գաղտնի երազանք պահում։"
     },
     {
       "id": "hayk-snowfight",
@@ -1990,7 +1990,7 @@
       "voice": "chatterbox:sonia",
       "series": "AREV & EDGAR",
       "en": "It is a cold Saturday. Arev’s dad wants to make vegetable soup. Arev and Edgar go to the market with him. ‘How much are the carrots?’ asks Dad. ‘Two hundred drams,’ says the woman. They buy carrots, potatoes, onions and some green beans. At home, they wash and cut the vegetables. Dad cooks the soup in a big pot. ‘Mmm, it’s delicious!’ says Edgar. ‘Can I have some more?’",
-      "hy": "Ցուրտ շաբաթ օր է։ Արևի հայրիկն ուզում է բանջարեղենով ապուր եփել։ Արևն ու Էդգարը նրա հետ գնում են շուկա։ «Գազարը ինչ արժե՞»,— հարցնում է հայրիկը։ «Երկու հարյուր դրամ»,— ասում է կինը։ Նրանք գնում են գազար, կարտոֆիլ, սոխ ու մի քիչ կանաչ լոբի։ Տանը նրանք լվանում ու կտրատում են բանջարեղենը։ Հայրիկը ապուրը եփում է մեծ կաթսայում։ «Մմմ, շատ համեղ է,— ասում է Էդգարը։— Կարո՞ղ եմ էլի վերցնել»։"
+      "hy": "Ցուրտ շաբաթ օր է։ Արևի հայրիկն ուզում է բանջարեղենով ապուր եփել։ Արևն ու Էդգարը նրա հետ գնում են շուկա։ «Գազարն ինչ արժե՞»,— հարցնում է հայրիկը։ «Երկու հարյուր դրամ»,— ասում է կինը։ Նրանք գնում են գազար, կարտոֆիլ, սոխ ու մի քիչ կանաչ լոբի։ Տանը նրանք լվանում ու կտրատում են բանջարեղենը։ Հայրիկը ապուրը եփում է մեծ կաթսայում։ «Մմմ, շատ համեղ է,— ասում է Էդգարը։— Կարո՞ղ եմ էլի վերցնել»։"
     },
     {
       "id": "arev-snow",
@@ -2000,8 +2000,8 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "AREV & EDGAR",
-      "en": "Edgar looks out of the window. The sun is shining. ‘It’s hot today!’ he says, and he puts on his shorts and a T-shirt. Arev comes to his door. She is wearing a big coat, a hat, a scarf and gloves. ‘Edgar, it’s very cold. Look, it’s snowing!’ Edgar goes outside. Brrr! His legs are freezing. He runs back inside and puts on his warmest clothes. Arev laughs.",
-      "hy": "Էդգարը նայում է պատուհանից։ Արևը շողում է։ «Այսօր շոգ է»,— ասում է նա ու հագնում իր կարճ տաբատն ու շապիկը։ Արևը գալիս է նրա դռան մոտ։ Նա հագել է մեծ վերարկու, գլխարկ, շարֆ ու ձեռնոցներ։ «Էդգար, շատ ցուրտ է։ Նայիր, ձյուն է գալիս»։ Էդգարը դուրս է գալիս։ Բռռռ։ Ոտքերը սառչում են։ Նա վազում է ներս ու հագնում իր ամենատաք հագուստը։ Արևը ծիծաղում է։"
+      "en": "Edgar wakes up. The sun is on his bed. ‘It’s hot today!’ he says, and he puts on his shorts and a T-shirt. Arev comes to his door. She is wearing a big coat, a hat, a scarf and gloves. ‘Edgar, it’s very cold. Look, it’s snowing!’ Edgar goes outside. Brrr! His legs are freezing. He runs back inside and puts on his warmest clothes. Arev laughs.",
+      "hy": "Էդգարն արթնանում է։ Արևի շողերն ընկել են նրա անկողնուն։ «Այսօր շոգ է»,— ասում է նա ու հագնում իր կարճ տաբատն ու շապիկը։ Արևը գալիս է նրա դռան մոտ։ Նա հագել է մեծ վերարկու, գլխարկ, շարֆ ու ձեռնոցներ։ «Էդգար, շատ ցուրտ է։ Նայիր, ձյուն է գալիս»։ Էդգարը դուրս է գալիս։ Բռռռ։ Ոտքերը սառչում են։ Նա վազում է ներս ու հագնում իր ամենատաք հագուստը։ Արևը ծիծաղում է։"
     },
     {
       "id": "ruben-morning",
