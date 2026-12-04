@@ -85,7 +85,7 @@ HOOK = {"mistake": "Common English mistake: can you spot it?", "rule": "English 
         "countries": "Learn English and travel: {t}", "motion": "A beautiful story in easy English: {t}"}
 WORDS_HOOK = "{t} in English {e} 12 words with pictures"   # word reels: the topic first, for search and above "more"
 ARM = re.compile(r"[Ա-և]")
-HOOK_START = tuple(h.split("{t}")[0].split(":")[0] for h in HOOK.values())
+HOOK_START = tuple(h.split("{t}")[0].split(":")[0] for h in HOOK.values()) + ("Learn English: ",)   # also the default hook
 
 
 def strip_hooks(cap: str) -> str:
@@ -97,6 +97,7 @@ def strip_hooks(cap: str) -> str:
 
 def english_title(item):
     """The English name of the post, taken from its own caption (the part without Armenian letters), else from its id."""
+    if item.get("kind") == "say": return item.get("title") or "This or that?"   # its caption starts with Armenian and word lines
     if item.get("kind") == "words10": return str(item.get("content_id", "")).replace("-", " ")
     if item.get("kind") == "words":
         w = _set(item.get("content_id"))
@@ -120,8 +121,11 @@ def improve(item):
     body = strip_hooks(cap)
     if cap.startswith(hook + "\n") and body == cap[len(hook) + 1:]: return cap
     lines = body.rstrip().split("\n")
-    if lines and lines[-1].lstrip().startswith("#"): lines = lines[:-1]
-    return f"{hook}\n" + "\n".join(lines).rstrip() + "\n\n" + " ".join(tags(item))
+    own = lines[-1].split() if lines and lines[-1].lstrip().startswith("#") else []
+    if own: lines = lines[:-1]
+    # "This or that?" reels keep the hashtags written for them (at most five), like the word reels keep their fixed tag
+    keep = own if kind == "say" and 0 < len(own) <= 5 and all(t.startswith("#") for t in own) else tags(item)
+    return f"{hook}\n" + "\n".join(lines).rstrip() + "\n\n" + " ".join(keep)
 
 
 if __name__ == "__main__":   # preview: python publish/caption_reach.py

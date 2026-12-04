@@ -2,7 +2,7 @@ name: Make voices
 on:
   push:
     branches: [main]
-    paths: ["reels/data/reading.json", "voices/**"]
+    paths: ["reels/data/reading.json", "reels/data/pairs/**", "voices/**"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -41,6 +41,7 @@ jobs:
       - name: Save audio
         run: |
           git add assets/voice-ref assets/reading
+          if [ -d assets/pairs ]; then git add assets/pairs; fi
           if ! git diff --cached --quiet; then
             git config user.name 98torosyan
             git config user.email 98torosyan@gmail.com

@@ -21,6 +21,10 @@ clean = lambda s: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", s)).replace("___",
 def texts():
     for st in load("reels/data/reading.json")["stories"]:
         for k, sent in enumerate(re.split(r"(?<=[.!?'])\s+(?=[A-Z'])", st["en"])): yield f"reading:{st['id']}/{k}", sent
+    for sp in sorted((ROOT / "reels/data/pairs").glob("*.json")):   # "This or that?" sentences (they are spoken too)
+        for n, pr in enumerate(load(sp.relative_to(ROOT)).get("pairs") or [], 1):
+            for sd in ("a", "b"):
+                if (pr.get(sd) or {}).get("line"): yield f"pairs:{sp.stem}/{n}{sd}", pr[sd]["line"]
 
 def check(text):
     data = urllib.parse.urlencode({"text": text, "language": "en-GB", "level": "picky" if not PUBLIC else "default"}).encode()

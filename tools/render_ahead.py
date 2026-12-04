@@ -1,5 +1,5 @@
 """Just-in-time media: for staged posts due within --days days whose files are not in the media repo yet, render them
-and put them in place. Posts say how in item["render"]: {"reading": "<reading id>"} (reels/render_reading.js), {"words": "<set id>"} (reels/render_words.js) or
+and put them in place. Posts say how in item["render"]: {"reading": "<reading id>"} (reels/render_reading.js), {"words": "<set id>"} (reels/render_words.js), {"say": "<spec json>"} (reels/render_say.js) or
 {"story_card": {...}} (a still Story picture for a post, reels/story_still.js). Any other kind is reported, never skipped silently.
 This keeps the public media site small (only the next few days live there) and needs no computer: the daily
 "Render ahead" workflow runs it. Usage: python tools/render_ahead.py --media-repo ../english-reels-media [--days 3]"""
