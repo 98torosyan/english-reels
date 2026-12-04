@@ -145,7 +145,7 @@ def envelope(mp3, hop=0.05):
     return [round(100 * v / m) for v in vals]
 
 def main():
-    made = voice_reading()
+    made = voice_reading() + voice_pairs()
     print(f"{made} file(s) voiced.")
 
 
@@ -184,6 +184,50 @@ def voice_reading():
         except Exception as error:
             print(f"SKIPPED reading {st['id']}: {error}"); mp3.unlink(missing_ok=True); continue
         tj.write_text(json.dumps({"text": st["en"], "words": words, "tag": st["voice"], "pace": pace}), encoding="utf-8"); made += 1
+    return made
+
+
+PAIRS_VOICE, PAIRS_RATE = "en-GB-SoniaNeural", "+0%"
+
+
+def pairs_clips(spec):
+    """(mp3 path, text) for every clip of a "This or that?" spec: intro, q1..qN, a1..aN, b1..bN. A path given in the
+    spec wins; otherwise it is <dir>/voice/<name>.mp3, the same rule reels/render_say.js uses."""
+    d = spec.get("dir")
+    def where(v, name):
+        return v or (f"{d}/voice/{name}.mp3" if d else None)
+    out = [(where((spec.get("voice") or {}).get("intro"), "intro"), spec.get("intro") or "This or that?")]
+    for n, pr in enumerate(spec.get("pairs") or [], 1):
+        a, b = pr.get("a") or {}, pr.get("b") or {}
+        out.append((where((pr.get("voice") or {}).get("q"), f"q{n}"), pr.get("q") or f"{a.get('word', '').capitalize()} or {b.get('word', '')}?"))
+        for sd, it in (("a", a), ("b", b)):
+            out.append((where(it.get("voice"), f"{sd}{n}"), it.get("line") or re.sub(r"<[^>]+>", "", it.get("line_html") or "")))
+    return out
+
+
+def voice_pairs():
+    """Voices for the "This or that?" specs (reels/data/pairs/*.json). A clip is made when its file is missing, or again
+    when its text changed; voice/voices.json next to the clips records the text each was made from. Clips that exist
+    but are not recorded there (made by hand) are kept as they are."""
+    made = 0
+    root = LESSONS.parents[1]
+    for sp in sorted((root / "reels" / "data" / "pairs").glob("*.json")):
+        try: spec = json.loads(sp.read_text(encoding="utf-8"))
+        except ValueError as error: print(f"SKIPPED pairs {sp.name}: {error}"); continue
+        if spec.get("mode") != "pairs": continue
+        for rel, text in pairs_clips(spec):
+            if not rel or not text.strip() or ".." in Path(rel).parts or not rel.startswith("assets/pairs/"):
+                print(f"SKIPPED pairs {sp.name}: no place or text for a clip ({rel!r})"); continue
+            mp3 = root / rel; log = mp3.parent / "voices.json"
+            done = json.loads(log.read_text(encoding="utf-8")) if log.exists() else {}
+            want = {"text": text, "voice": PAIRS_VOICE, "rate": PAIRS_RATE}
+            if mp3.exists() and done.get(mp3.name, want) == want: continue
+            mp3.parent.mkdir(parents=True, exist_ok=True)
+            try: asyncio.run(synth(text, PAIRS_VOICE, PAIRS_RATE, mp3))
+            except Exception as error:
+                print(f"SKIPPED pairs {sp.name} {mp3.name}: {error}"); mp3.unlink(missing_ok=True); continue
+            done[mp3.name] = want; log.write_text(json.dumps(done, ensure_ascii=False, indent=1) + "\n", encoding="utf-8"); made += 1
+            print(f"pairs {sp.name}: {mp3.name} «{text}»")
     return made
 
 

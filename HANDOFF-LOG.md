@@ -313,3 +313,15 @@ Open:
   (prompts: docs/newyear-word-pictures-for-gpt.txt).
 - .gitignore: media checkout, queue-unsaved.json, analytics/report.md, voice part files, .card.
 - Not deleted (only listed): reels/story_card.js and tools/story_card.py are unused since 30.11.
+## 2026-12-04 — code audit (since 1 Dec)
+- caption_reach.py: the "This or that?" reel would have gone out with the first line "Learn English: ☕ cup — …" and its
+  own hashtags (#thisorthat …) replaced by random ones; now "Learn English: This or that? 5 pairs" and its own tags kept.
+- render_say.js: trimmed voice copies were cached by file name only (q1.mp3 of two sets shared one copy → wrong voice
+  in the second reel); pairs specs are checked (missing picture/voice stops the render), "dir" fills left-out paths,
+  fonts/pictures checked and the finished video verified like the other reels.
+- autoplan.py: "not_before" compared only inside one month ("12-24" would have blocked 1–10 January); now season order.
+- voices: make_voice.py also voices reels/data/pairs/*.json (intro, qN, aN, bN; Sonia) when a clip is missing or its
+  text changed (record in voice/voices.json; hand-made clips kept); voices.yml runs on pairs specs and saves assets/pairs.
+- check_english.py also checks the pairs sentences.
+- Checked: check_code, dry runs of autoplan / run_due, renders of reading, words, say and both Story kinds; last 50 runs green on main.
+- Open: edge-tts for pairs not run locally (no network here) — first CI run of "Make voices" should be watched.

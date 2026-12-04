@@ -35,7 +35,9 @@ def series_of(r):
 
 def newyear_ok(day, item):
     nb = item.get("not_before")   # "MM-DD": a January story waits for its own days
-    if nb and not (day.month == int(nb[:2]) and day.day >= int(nb[3:])): return False
+    # compared in season order (December first, then January ...), so "12-24" still allows 1-10 January
+    order = lambda m, d: ((m - 12) % 12, d)
+    if nb and order(day.month, day.day) < order(int(nb[:2]), int(nb[3:])): return False
     if item.get("season") != "newyear": return True
     last = dt.date(day.year if day.month == 12 else day.year - 1, 12, 31) + dt.timedelta(days=10)   # until 10 January
     return dt.date(day.year, 12, 1) <= day <= last if day.month == 12 else day <= last

@@ -2,9 +2,14 @@
 //   say  — "Say it right": one picture, the common wrong way crossed out, then the right word, its pronunciation and a
 //          one-line rule ("The K is silent."), said twice by the voice.
 //   pair — "This or that?": two pictures side by side (hat / cap); each lights up in turn with one clear sentence.
+//   pairs — the "This or that?" series (reels/data/pairs/*.json): an intro, then several pairs one after another, the two
+//          pictures stacked; the question is said, then each picture lights up with its sentence.
 // Usage: node reels/render_say.js <spec.json> <out-name>
 //   say:  {mode:"say", word, ipa, hy, wrong, rule, picture, voice:{q, word, rule}}
 //   pair: {mode:"pair", title, items:[{word, ipa, hy, line, picture, voice}, …2], voice:{q}}
+//   pairs: {mode:"pairs", dir:"assets/pairs/<id>", pairs:[{q?, a:{word, line, line_html?}, b:{…}}, …]}
+//          Files left out of the spec come from dir: pictures NN.jpg (01, 02 for the first pair, …), voices
+//          voice/intro.mp3, voice/qN.mp3, voice/aN.mp3, voice/bN.mp3 (made by voices/make_voice.py from the same spec).
 const fs = require('node:fs');
 const path = require('node:path');
 const { spawnSync } = require('node:child_process');
@@ -18,13 +23,41 @@ const abs = (f) => path.resolve(utils.ROOT, f);
 const rel = (f) => path.relative(utils.ROOT, abs(f)).split(path.sep).join('/');
 function seconds(file) {
   const r = spawnSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', abs(file)], { encoding: 'utf8' });
-  return Number(r.stdout.trim());
+  const s = Number((r.stdout || '').trim());
+  if (!(s > 0)) throw new Error(`Cannot read the length of ${file}: ${r.stderr || r.error || 'no duration'}`);
+  return s;
+}
+
+// The pairs series: fill the picture and voice paths the spec leaves out from its folder, then make sure every file is there,
+// so a missing picture or voice stops the render with a clear message instead of making a broken video.
+function complete(spec) {
+  if (spec.mode !== 'pairs') return spec;
+  if (!Array.isArray(spec.pairs) || !spec.pairs.length) throw new Error('pairs spec has no pairs');
+  const d = spec.dir; const need = [];
+  const get = (v, f) => { if (!v && !d) throw new Error(`pairs spec: no file and no "dir" for ${f}`); const x = v || `${d}/${f}`; need.push(x); return x; };
+  spec.voice = { ...(spec.voice || {}) }; spec.voice.intro = get(spec.voice.intro, 'voice/intro.mp3');
+  spec.pairs.forEach((pr, k) => {
+    const n = k + 1;
+    pr.voice = { ...(pr.voice || {}) }; pr.voice.q = get(pr.voice.q, `voice/q${n}.mp3`);
+    ['a', 'b'].forEach((sd, j) => {
+      const it = pr[sd];
+      if (!it || !it.word || !(it.line || it.line_html)) throw new Error(`pairs spec: pair ${n} side ${sd} needs word and line`);
+      it.picture = get(it.picture, `${String(2 * k + j + 1).padStart(2, '0')}.jpg`);
+      it.voice = get(it.voice, `voice/${sd}${n}.mp3`);
+    });
+  });
+  const gone = need.filter((f) => !fs.existsSync(abs(f)));
+  if (gone.length) throw new Error(`pairs spec: missing files: ${gone.join(', ')}`);
+  return spec;
 }
 
 // Speech clips come with silence at both ends; trim it so the reel keeps a brisk, even rhythm.
 function trimmed(file) {
   const work = path.join(utils.ROOT, '.render-work', 'trim'); fs.mkdirSync(work, { recursive: true });
-  const out = path.join(work, path.basename(file).replace(/\.\w+$/, '') + '-' + Buffer.from(abs(file)).toString('hex').slice(-12) + '.wav');
+  // keyed by the whole path and the file's size and time: q1.mp3 of two different sets must never share a trimmed copy
+  const st = fs.statSync(abs(file));
+  const key = require('node:crypto').createHash('sha1').update(`${abs(file)}|${st.size}|${st.mtimeMs}`).digest('hex').slice(0, 12);
+  const out = path.join(work, `${path.basename(file).replace(/\.\w+$/, '')}-${key}.wav`);
   if (!fs.existsSync(out)) {
     const f = 'silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08,areverse';
     const r = spawnSync(utils.FFmpeg, ['-y', '-hide_banner', '-loglevel', 'error', '-i', abs(file), '-af', f, '-ar', '48000', out], { encoding: 'utf8' });
@@ -205,7 +238,7 @@ window.seek(0);
 }
 
 async function main() {
-  const spec = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
+  const spec = complete(JSON.parse(fs.readFileSync(process.argv[2], 'utf8')));
   const name = process.argv[3] || 'say';
   const T = timeline(spec);
   const { server, baseUrl } = await utils.startStaticServer();
@@ -216,6 +249,11 @@ async function main() {
     fs.writeFileSync(htmlPath, spec.mode === 'say' ? pageSay(baseUrl, spec, T) : spec.mode === 'pairs' ? pagePairs(baseUrl, spec, T) : pagePair(baseUrl, spec, T));
     const pg = await browser.newPage({ deviceScaleFactor: Number(process.env.RENDER_SCALE || 26 / 15) });
     await utils.preparePage(pg, `${baseUrl}/${path.relative(utils.ROOT, htmlPath).split(path.sep).join('/')}`, 1080, 1920);
+    await pg.evaluate(() => Promise.all([document.fonts.load('600 80px L', 'Ab'), document.fonts.load('italic 600 80px L', 'Ab'), document.fonts.load('500 50px I', 'Abæʌ')]).then(() => document.fonts.ready));
+    await pg.evaluate(() => Promise.all([...document.images].map((i) => (i.complete ? 0 : new Promise((r) => { i.onload = r; i.onerror = r; })))));
+    const broken = await pg.evaluate(() => [...document.images].filter((i) => !i.naturalWidth).map((i) => i.src)
+      .concat(document.fonts.check('600 80px L', 'Ab') && document.fonts.check('500 50px I', 'Ab') ? [] : ['fonts']));
+    if (broken.length) throw new Error(`${name}: pictures or fonts missing: ${broken.join(', ')}`);
     const frames = path.join(utils.OUTPUT, `${name}-frames`); fs.rmSync(frames, { recursive: true, force: true });
     await utils.renderFrames(pg, T.m.total, frames, path.join(utils.OUTPUT, `${name}.png`), spec.mode === 'say' ? T.m.rule + 0.8 : spec.mode === 'pairs' ? T.m.pairs[0].b + 0.8 : T.m.both + 0.8, FPS);
     const voice = path.join(work, `${name}-voice.wav`); voiceTrack(T, voice);
@@ -223,6 +261,7 @@ async function main() {
     const videoPath = path.join(utils.OUTPUT, `${name}.mp4`);
     utils.encodeVideo(frames, voice, 0, T.m.total, videoPath, FPS, [{ file: 'sfx-pop.wav', at: 0.1, gain: 0.16 }]);
     fs.rmSync(frames, { recursive: true, force: true });
+    utils.verifyVideo(videoPath);   // size, audio, loudness, no black frames
     console.log(`Saved ${videoPath} (${T.m.total}s)`);
   } finally { await browser.close(); server.close(); }
 }
