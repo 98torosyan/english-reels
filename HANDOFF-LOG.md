@@ -325,3 +325,9 @@ Open:
 - check_english.py also checks the pairs sentences.
 - Checked: check_code, dry runs of autoplan / run_due, renders of reading, words, say and both Story kinds; last 50 runs green on main.
 - Open: edge-tts for pairs not run locally (no network here) — first CI run of "Make voices" should be watched.
+
+## 2026-12-04 — evening slot moved
+- Analytics: 20:30 reels fell to 12–17 likes (median 18.5) while 13:00–16:00 had a median of 74. From 6 Dec the
+  20:30 slot is gone: Mila / gap-filling stories post at 13:30 (Story 14:00); autoplan SERIES_AT mila = 13:30.
+- Day plan now: 10:00 story reel, 13:30 Mila or other story, 17:00 12-word reel (+ each Story 30 min later).
+- Open: insights permission (instagram_manage_insights) for the token; on-screen hooks; trial reels; carousels.
