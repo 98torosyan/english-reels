@@ -45,7 +45,7 @@ def main():
         if st in {"draft", "approved"} and when < now + dt.timedelta(days=2) and when > now: warn(f"{iid}: still {st}, due {i['date']} {i['time']}")
         if i["format"] != "STORIES": slots[(i["date"], i["time"], i["format"])].append(iid)
         cap = i.get("caption", "")
-        if EMOJI.search(cap) and i.get("kind") != "words": fail(f"{iid}: emoji in caption: {EMOJI.findall(cap)}")   # word reel captions use emoji by design
+        if EMOJI.search(cap) and i.get("kind") not in ("words", "say"): fail(f"{iid}: emoji in caption: {EMOJI.findall(cap)}")   # word reel captions use emoji by design
         if FORBIDDEN.search(cap): fail(f"{iid}: forbidden word in caption")
         if len(cap) > 2200: fail(f"{iid}: caption too long ({len(cap)})")
         if cap.count("#") > 30: fail(f"{iid}: too many hashtags")

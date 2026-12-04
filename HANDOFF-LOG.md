@@ -297,3 +297,8 @@ Open:
   lesson, Make voices, Word sets and Reading sheets (main branch only).
 - Voices, Voice check, Word sets and Analytics now fail loudly when their commit cannot be pushed (was silent).
 - Story pictures melt on all four sides (two nested masks; the single composite mask did not apply).
+
+## 2026-12-04 — "This or that?" test reel
+- New renderer reels/render_say.js (modes: say / pair / pairs) and render kind {"say": "<spec json>"} in render_ahead.
+- First test post 2026-12-05 13:00: 5 pairs (cup/mug, hat/cap, plate/bowl, pen/pencil, shoes/boots), pictures
+  assets/pairs/tt1, voices assets/pairs/tt1/voice (edge-tts Sonia, made once on a work branch).
