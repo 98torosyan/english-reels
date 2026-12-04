@@ -14,11 +14,9 @@ jobs:
       - run: |
           mkdir out
           say(){ edge-tts --voice en-GB-SoniaNeural --rate=-12% --text "$2" --write-media "out/$1.mp3"; }
-          say knife_silent "The K is silent."
-          say knife_q "How do you say this word?"
-          say hatcap_q "Hat or cap?"
-          say hat_line "A hat goes all the way round your head."
-          say cap_line "A cap has a peak at the front."
+          say cupmug_q "Cup or mug?"
+          say cup_line "A cup is small, with a saucer."
+          say mug_line "A mug is big and tall."
       - run: |
           mkdir -p samples && mv out/*.mp3 samples/
           git config user.name 98torosyan && git config user.email 98torosyan@gmail.com
