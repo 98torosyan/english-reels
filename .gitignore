@@ -16,3 +16,11 @@ watchdog.md
 voice_report.md
 panels_left.txt
 assets/motion/*/out-*.mp4
+# work files of the cloud runs, never part of this repo
+/media/
+.card/
+queue-unsaved.json
+analytics/report.md
+outputs/
+assets/reading/*/s[0-9]*.mp3
+.DS_Store
