@@ -5727,7 +5727,7 @@
       "content_id": "pyjamaday",
       "title": "Pyjama day story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/pyjamaday/1.jpg",
@@ -5738,7 +5738,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-04-story-pyjamaday/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-04T10:35+04:00",
+      "ig_media_id": "18118298695841241"
     },
     {
       "id": "2026-12-04-words-kitchen",
