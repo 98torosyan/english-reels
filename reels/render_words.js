@@ -82,12 +82,14 @@ body{background:radial-gradient(ellipse 90% 70% at 50% 45%,#FBF6EC 0%,#F3EADB 70
 .card .w{font:600 128px/1.0 L;color:#17183A;transform-origin:50% 60%}
 .card .ipa{margin-top:18px;font:500 50px I;color:#6A49E2;letter-spacing:.5px}
 .card .hy{margin-top:16px;font:500 56px A;color:#5A3B8C}
+.hook{position:absolute;left:40px;right:40px;top:322px;text-align:center;font:600 50px/1.15 L;white-space:nowrap;color:#17183A;z-index:2}.hook i{font-style:italic;color:#6A49E2}
 .end{position:absolute;left:0;right:0;top:222px;text-align:center;opacity:0}
 .end .en{font:600 80px/1.05 L}.end .en i{font-style:italic;color:#6A49E2}
 .end .hy{margin-top:14px;font:500 40px A;color:#5A3B8C}
 </style></head><body>
 <div class="head" id="head"><h1>${esc(set.title).replace(/(\S+)$/, '<i>$1</i>')}</h1><div class="hy">${esc(set.title_hy)}</div><div class="orn"><i></i><b></b><i></i></div></div>
 <div class="grid" id="grid">${tiles}</div>
+<div class="hook" id="hook">Can you name <i>all ${set.words.length}</i> in English?</div>
 <div class="dim" id="dim"></div>
 ${set.words.map((w,k)=>`<div class="card" id="card${k}"><img class="big" src="${pics[k]}"><div class="tx"><div class="w">${esc(curly(w[0]))}</div><div class="ipa">${esc(w[1])}</div><div class="hy">${esc(w[2])}</div></div></div>`).join('')}
 <div class="end" id="end"><div class="en">Say them <i>again!</i></div><div class="hy">Պահի՛ր ու կրկնի՛ր</div></div>
@@ -112,6 +114,7 @@ window.seek=(t)=>{
     el.style.left=p.x+'px'; el.style.top=p.y+'px'; el.style.opacity=cl((t-ap)/0.2)*(1-cl(vs[k]*4));
     el.style.transform='scale('+(0.6+0.4*s)+')'; el.querySelector('.lab').style.opacity=open; });
   document.getElementById('dim').style.opacity=dimv;
+  const hk=document.getElementById('hook'); const hin=back(t/0.5); hk.style.opacity=cl(t/0.2)*(1-ease((t-T.cards[0].at+0.2)/0.3)); hk.style.transform='scale('+(0.8+0.2*hin)+')'; const hyl=document.querySelector('#head .hy'); if(hyl) hyl.style.opacity=1-cl(parseFloat(hk.style.opacity)*1.5);   // the first-second hook, gone when the first word comes
   T.cards.forEach((c,i)=>{ const card=cardsEl[i]; const v=vs[i]; const u=t-c.at;
     if(v<=0){card.style.opacity=0; return;}
     const p=pos(i); const gx=78+p.x+125, gy=424+p.y+125; const cx=540, cy=250+390;
