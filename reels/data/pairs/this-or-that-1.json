@@ -29,8 +29,8 @@
    },
    "a": {
     "word": "hat",
-    "line": "A hat covers your whole head.",
-    "line_html": "A <i>hat</i> covers your whole head.",
+    "line": "A hat keeps your head warm.",
+    "line_html": "A <i>hat</i> keeps your head warm.",
     "picture": "assets/pairs/tt1/03.jpg",
     "voice": "assets/pairs/tt1/voice/a2.mp3"
    },
