@@ -41,8 +41,14 @@ def render(item, media):
         shutil.copy2(OUT / f"words-{i}.mp4", folder / f"words-{i}.mp4")
         from PIL import Image
         Image.open(OUT / f"words-{i}.png").convert("RGB").save(folder / "cover.jpg", "JPEG", quality=92)
+    elif "say" in spec:   # short word reels (reels/render_say.js): "This or that?" pairs and "Say it right"
+        name = item["id"]
+        subprocess.run(["node", "reels/render_say.js", str(ROOT / spec["say"]), name], cwd=ROOT, check=True, stdout=subprocess.DEVNULL, env={**os.environ})
+        shutil.copy2(OUT / f"{name}.mp4", folder / f"{name}.mp4")
+        from PIL import Image
+        Image.open(OUT / f"{name}.png").convert("RGB").save(folder / "cover.jpg", "JPEG", quality=92)
     else:
-        raise ValueError(f"unknown render kind {sorted(spec)}: only reading, words and story_card exist now")
+        raise ValueError(f"unknown render kind {sorted(spec)}: only reading, words, say and story_card exist now")
 
 
 def main():

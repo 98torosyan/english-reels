@@ -1,0 +1,103 @@
+{
+ "mode": "pairs",
+ "voice": {
+  "intro": "assets/pairs/tt1/voice/tt_intro.mp3"
+ },
+ "pairs": [
+  {
+   "voice": {
+    "q": "assets/pairs/tt1/voice/q1.mp3"
+   },
+   "a": {
+    "word": "cup",
+    "line": "A cup is small, with a saucer.",
+    "line_html": "A <i>cup</i> is small, with a saucer.",
+    "picture": "assets/pairs/tt1/01.jpg",
+    "voice": "assets/pairs/tt1/voice/a1.mp3"
+   },
+   "b": {
+    "word": "mug",
+    "line": "A mug is big and tall.",
+    "line_html": "A <i>mug</i> is big and tall.",
+    "picture": "assets/pairs/tt1/02.jpg",
+    "voice": "assets/pairs/tt1/voice/b1.mp3"
+   }
+  },
+  {
+   "voice": {
+    "q": "assets/pairs/tt1/voice/q2.mp3"
+   },
+   "a": {
+    "word": "hat",
+    "line": "A hat covers your whole head.",
+    "line_html": "A <i>hat</i> covers your whole head.",
+    "picture": "assets/pairs/tt1/03.jpg",
+    "voice": "assets/pairs/tt1/voice/a2.mp3"
+   },
+   "b": {
+    "word": "cap",
+    "line": "A cap has a peak at the front.",
+    "line_html": "A <i>cap</i> has a peak at the front.",
+    "picture": "assets/pairs/tt1/04.jpg",
+    "voice": "assets/pairs/tt1/voice/b2.mp3"
+   }
+  },
+  {
+   "voice": {
+    "q": "assets/pairs/tt1/voice/q3.mp3"
+   },
+   "a": {
+    "word": "plate",
+    "line": "A plate is flat.",
+    "line_html": "A <i>plate</i> is flat.",
+    "picture": "assets/pairs/tt1/05.jpg",
+    "voice": "assets/pairs/tt1/voice/a3.mp3"
+   },
+   "b": {
+    "word": "bowl",
+    "line": "A bowl is deep.",
+    "line_html": "A <i>bowl</i> is deep.",
+    "picture": "assets/pairs/tt1/06.jpg",
+    "voice": "assets/pairs/tt1/voice/b3.mp3"
+   }
+  },
+  {
+   "voice": {
+    "q": "assets/pairs/tt1/voice/q4.mp3"
+   },
+   "a": {
+    "word": "pen",
+    "line": "A pen has ink.",
+    "line_html": "A <i>pen</i> has ink.",
+    "picture": "assets/pairs/tt1/07.jpg",
+    "voice": "assets/pairs/tt1/voice/a4.mp3"
+   },
+   "b": {
+    "word": "pencil",
+    "line": "A pencil has lead.",
+    "line_html": "A <i>pencil</i> has lead.",
+    "picture": "assets/pairs/tt1/08.jpg",
+    "voice": "assets/pairs/tt1/voice/b4.mp3"
+   }
+  },
+  {
+   "voice": {
+    "q": "assets/pairs/tt1/voice/q5.mp3"
+   },
+   "a": {
+    "word": "shoes",
+    "line": "Shoes are low.",
+    "line_html": "<i>Shoes</i> are low.",
+    "picture": "assets/pairs/tt1/09.jpg",
+    "voice": "assets/pairs/tt1/voice/a5.mp3"
+   },
+   "b": {
+    "word": "boots",
+    "line": "Boots are high.",
+    "line_html": "<i>Boots</i> are high.",
+    "picture": "assets/pairs/tt1/10.jpg",
+    "voice": "assets/pairs/tt1/voice/b5.mp3"
+   }
+  }
+ ]
+}
