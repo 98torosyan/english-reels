@@ -1,0 +1,19 @@
+name: TTS samples
+on:
+  push:
+    branches: [tts-samples]
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    steps:
+      - run: pip install edge-tts
+      - run: |
+          mkdir out
+          say(){ edge-tts --voice en-GB-SoniaNeural --rate=-12% --text "$2" --write-media "out/$1.mp3"; }
+          say knife_silent "The K is silent."
+          say knife_q "How do you say this word?"
+          say hatcap_q "Hat or cap?"
+          say hat_line "A hat goes all the way round your head."
+          say cap_line "A cap has a peak at the front."
+      - uses: actions/upload-artifact@v4
+        with: { name: tts, path: out }
