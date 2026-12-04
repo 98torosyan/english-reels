@@ -6147,6 +6147,52 @@
       }
     },
     {
+      "id": "2026-12-06-reading-mila-fort",
+      "date": "2026-12-06",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "mila-fort",
+      "title": "Daily reading 65",
+      "caption": "Կարդանք միասին · Daily reading\nThe blanket fort · Վերմակե ամրոցը (A1)\n\nIt is snowing outside. Mila and Leo take blankets and pillows. They build a big fort in the living room. Inside, there are lights and books. 'Our fort is perfect!' says Mila. They go to the kitchen for hot chocolate and biscuits. When they come back, they stop. Toffee is asleep in the fort, on the best pillow! Mila and Leo just laugh.\n\nԹարգմանություն՝\nԴրսում ձյուն է գալիս։ Միլան ու Լեոն վերցնում են վերմակներ ու բարձեր։ Նրանք հյուրասենյակում մեծ ամրոց են կառուցում։ Ներսում լույսեր ու գրքեր կան։ «Մեր ամրոցը կատարյալ է»,— ասում է Միլան։ Նրանք խոհանոց են գնում տաք շոկոլադի ու թխվածքաբլիթների համար։ Երբ վերադառնում են, կանգ են առնում։ Թոֆին քնած է ամրոցում՝ ամենալավ բարձի վրա։ Միլան ու Լեոն պարզապես ծիծաղում են։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "mila-fort",
+        "music": "warm-tea.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-06-reading-mila-fort/reading-mila-fort.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-06-reading-mila-fort/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-06-story-mila-fort",
+      "date": "2026-12-06",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "mila-fort",
+      "title": "The blanket fort story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/mila-fort/1.jpg",
+          "title": "The blanket fort",
+          "hook": "It is snowing outside. Mila and\nLeo take blankets and pillows.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-06-story-mila-fort/story.jpg"
+      }
+    },
+    {
       "id": "2026-12-06-words-nuts-dried-fruit",
       "date": "2026-12-06",
       "time": "17:00",
@@ -6240,52 +6286,6 @@
       }
     },
     {
-      "id": "2026-12-06-reading-mila-fort",
-      "date": "2026-12-06",
-      "time": "20:30",
-      "timezone": "Asia/Yerevan",
-      "type": "REEL",
-      "format": "REELS",
-      "kind": "reading",
-      "content_id": "mila-fort",
-      "title": "Daily reading 65",
-      "caption": "Կարդանք միասին · Daily reading\nThe blanket fort · Վերմակե ամրոցը (A1)\n\nIt is snowing outside. Mila and Leo take blankets and pillows. They build a big fort in the living room. Inside, there are lights and books. 'Our fort is perfect!' says Mila. They go to the kitchen for hot chocolate and biscuits. When they come back, they stop. Toffee is asleep in the fort, on the best pillow! Mila and Leo just laugh.\n\nԹարգմանություն՝\nԴրսում ձյուն է գալիս։ Միլան ու Լեոն վերցնում են վերմակներ ու բարձեր։ Նրանք հյուրասենյակում մեծ ամրոց են կառուցում։ Ներսում լույսեր ու գրքեր կան։ «Մեր ամրոցը կատարյալ է»,— ասում է Միլան։ Նրանք խոհանոց են գնում տաք շոկոլադի ու թխվածքաբլիթների համար։ Երբ վերադառնում են, կանգ են առնում։ Թոֆին քնած է ամրոցում՝ ամենալավ բարձի վրա։ Միլան ու Լեոն պարզապես ծիծաղում են։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
-      "review_status": "staged",
-      "thumb_offset": 1400,
-      "render": {
-        "reading": "mila-fort",
-        "music": "warm-tea.m4a"
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-06-reading-mila-fort/reading-mila-fort.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-06-reading-mila-fort/cover.jpg"
-      }
-    },
-    {
-      "id": "2026-12-06-story-mila-fort",
-      "date": "2026-12-06",
-      "time": "21:00",
-      "timezone": "Asia/Yerevan",
-      "type": "STORY",
-      "format": "STORIES",
-      "kind": "story-video",
-      "content_id": "mila-fort",
-      "title": "The blanket fort story",
-      "caption": "",
-      "review_status": "staged",
-      "render": {
-        "story_card": {
-          "picture": "assets/reading/mila-fort/1.jpg",
-          "title": "The blanket fort",
-          "hook": "It is snowing outside. Mila and\nLeo take blankets and pillows.",
-          "style": "peach"
-        }
-      },
-      "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-06-story-mila-fort/story.jpg"
-      }
-    },
-    {
       "id": "2026-12-07-reading-ani-glasses",
       "date": "2026-12-07",
       "time": "10:00",
@@ -6329,6 +6329,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-07-story-ani-glasses/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-07-reading-mila-sketchbook",
+      "date": "2026-12-07",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "mila-sketchbook",
+      "title": "Daily reading 66",
+      "caption": "Կարդանք միասին · Daily reading\nWhere is my sketchbook? · Որտե՞ղ է իմ ալբոմը (A1)\n\nMila opens her bag. Her sketchbook is not there! She looks under the bed. Leo looks behind the curtains. Dad helps too. They look everywhere. 'Is this it?' asks Leo. It is his toy dinosaur! 'No, Leo!' says Mila. Then she goes into the bathroom and smiles. Toffee is asleep in the basket, on her sketchbook! Mila hugs her sketchbook, and Toffee yawns.\n\nԹարգմանություն՝\nՄիլան բացում է պայուսակը։ Նրա ալբոմն այնտեղ չէ։ Նա նայում է մահճակալի տակ։ Լեոն նայում է վարագույրների հետևում։ Հայրիկն էլ է օգնում։ Նրանք ամենուր են փնտրում։ «Սա՞ է»,— հարցնում է Լեոն։ Դա նրա խաղալիք դինոզավրն է։ «Ո՛չ, Լեո»,— ասում է Միլան։ Հետո նա մտնում է լոգարան ու ժպտում։ Թոֆին քնած է զամբյուղում՝ նրա ալբոմի վրա։ Միլան գրկում է ալբոմը, իսկ Թոֆին հորանջում է։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "mila-sketchbook",
+        "music": "library-rain.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-07-reading-mila-sketchbook/reading-mila-sketchbook.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-07-reading-mila-sketchbook/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-07-story-mila-sketchbook",
+      "date": "2026-12-07",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "mila-sketchbook",
+      "title": "Where is my sketchbook? story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/mila-sketchbook/1.jpg",
+          "title": "Where is my sketchbook?",
+          "hook": "Mila opens her bag. Her\nsketchbook is not there!",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-07-story-mila-sketchbook/story.jpg"
       }
     },
     {
@@ -6425,52 +6471,6 @@
       }
     },
     {
-      "id": "2026-12-07-reading-mila-sketchbook",
-      "date": "2026-12-07",
-      "time": "20:30",
-      "timezone": "Asia/Yerevan",
-      "type": "REEL",
-      "format": "REELS",
-      "kind": "reading",
-      "content_id": "mila-sketchbook",
-      "title": "Daily reading 66",
-      "caption": "Կարդանք միասին · Daily reading\nWhere is my sketchbook? · Որտե՞ղ է իմ ալբոմը (A1)\n\nMila opens her bag. Her sketchbook is not there! She looks under the bed. Leo looks behind the curtains. Dad helps too. They look everywhere. 'Is this it?' asks Leo. It is his toy dinosaur! 'No, Leo!' says Mila. Then she goes into the bathroom and smiles. Toffee is asleep in the basket, on her sketchbook! Mila hugs her sketchbook, and Toffee yawns.\n\nԹարգմանություն՝\nՄիլան բացում է պայուսակը։ Նրա ալբոմն այնտեղ չէ։ Նա նայում է մահճակալի տակ։ Լեոն նայում է վարագույրների հետևում։ Հայրիկն էլ է օգնում։ Նրանք ամենուր են փնտրում։ «Սա՞ է»,— հարցնում է Լեոն։ Դա նրա խաղալիք դինոզավրն է։ «Ո՛չ, Լեո»,— ասում է Միլան։ Հետո նա մտնում է լոգարան ու ժպտում։ Թոֆին քնած է զամբյուղում՝ նրա ալբոմի վրա։ Միլան գրկում է ալբոմը, իսկ Թոֆին հորանջում է։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
-      "review_status": "staged",
-      "thumb_offset": 1400,
-      "render": {
-        "reading": "mila-sketchbook",
-        "music": "library-rain.m4a"
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-07-reading-mila-sketchbook/reading-mila-sketchbook.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-07-reading-mila-sketchbook/cover.jpg"
-      }
-    },
-    {
-      "id": "2026-12-07-story-mila-sketchbook",
-      "date": "2026-12-07",
-      "time": "21:00",
-      "timezone": "Asia/Yerevan",
-      "type": "STORY",
-      "format": "STORIES",
-      "kind": "story-video",
-      "content_id": "mila-sketchbook",
-      "title": "Where is my sketchbook? story",
-      "caption": "",
-      "review_status": "staged",
-      "render": {
-        "story_card": {
-          "picture": "assets/reading/mila-sketchbook/1.jpg",
-          "title": "Where is my sketchbook?",
-          "hook": "Mila opens her bag. Her\nsketchbook is not there!",
-          "style": "peach"
-        }
-      },
-      "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-07-story-mila-sketchbook/story.jpg"
-      }
-    },
-    {
       "id": "2026-12-08-reading-birdfeeder",
       "date": "2026-12-08",
       "time": "10:00",
@@ -6514,6 +6514,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-08-story-birdfeeder/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-08-reading-mila-nightsky",
+      "date": "2026-12-08",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "mila-nightsky",
+      "title": "Daily reading 49",
+      "caption": "Կարդանք միասին · Daily reading\nThe night sky · Գիշերային երկինքը (A1)\n\nAfter dinner, Dad takes a telescope to the balcony. 'Look at the sky,' he says. There are hundreds of stars. Mila looks into the telescope. 'I can see the Moon!' she says. Leo looks too. 'Can I go to the Moon one day?' he asks. Dad smiles. 'If you study hard, maybe you can!'\n\nԹարգմանություն՝\nԸնթրիքից հետո հայրիկը աստղադիտակը տանում է պատշգամբ։ «Նայեք երկնքին»,— ասում է նա։ Երկնքում հարյուրավոր աստղեր կան։ Միլան նայում է աստղադիտակով։ «Ես Լուսինն եմ տեսնում»,— ասում է նա։ Լեոն էլ է նայում։ «Ես մի օր կարո՞ղ եմ Լուսին գնալ»,— հարցնում է նա։ Հայրիկը ժպտում է. «Եթե լավ սովորես, գուցե կարողանաս»։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "mila-nightsky",
+        "music": "calm-study.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-08-reading-mila-nightsky/reading-mila-nightsky.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-08-reading-mila-nightsky/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-08-story-mila-nightsky",
+      "date": "2026-12-08",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "mila-nightsky",
+      "title": "The night sky story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/mila-nightsky/1.jpg",
+          "title": "The night sky",
+          "hook": "After dinner, Dad takes a\ntelescope to the balcony.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-08-story-mila-nightsky/story.jpg"
       }
     },
     {
@@ -6610,52 +6656,6 @@
       }
     },
     {
-      "id": "2026-12-08-reading-mila-nightsky",
-      "date": "2026-12-08",
-      "time": "20:30",
-      "timezone": "Asia/Yerevan",
-      "type": "REEL",
-      "format": "REELS",
-      "kind": "reading",
-      "content_id": "mila-nightsky",
-      "title": "Daily reading 49",
-      "caption": "Կարդանք միասին · Daily reading\nThe night sky · Գիշերային երկինքը (A1)\n\nAfter dinner, Dad takes a telescope to the balcony. 'Look at the sky,' he says. There are hundreds of stars. Mila looks into the telescope. 'I can see the Moon!' she says. Leo looks too. 'Can I go to the Moon one day?' he asks. Dad smiles. 'If you study hard, maybe you can!'\n\nԹարգմանություն՝\nԸնթրիքից հետո հայրիկը աստղադիտակը տանում է պատշգամբ։ «Նայեք երկնքին»,— ասում է նա։ Երկնքում հարյուրավոր աստղեր կան։ Միլան նայում է աստղադիտակով։ «Ես Լուսինն եմ տեսնում»,— ասում է նա։ Լեոն էլ է նայում։ «Ես մի օր կարո՞ղ եմ Լուսին գնալ»,— հարցնում է նա։ Հայրիկը ժպտում է. «Եթե լավ սովորես, գուցե կարողանաս»։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
-      "review_status": "staged",
-      "thumb_offset": 1400,
-      "render": {
-        "reading": "mila-nightsky",
-        "music": "calm-study.m4a"
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-08-reading-mila-nightsky/reading-mila-nightsky.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-08-reading-mila-nightsky/cover.jpg"
-      }
-    },
-    {
-      "id": "2026-12-08-story-mila-nightsky",
-      "date": "2026-12-08",
-      "time": "21:00",
-      "timezone": "Asia/Yerevan",
-      "type": "STORY",
-      "format": "STORIES",
-      "kind": "story-video",
-      "content_id": "mila-nightsky",
-      "title": "The night sky story",
-      "caption": "",
-      "review_status": "staged",
-      "render": {
-        "story_card": {
-          "picture": "assets/reading/mila-nightsky/1.jpg",
-          "title": "The night sky",
-          "hook": "After dinner, Dad takes a\ntelescope to the balcony.",
-          "style": "peach"
-        }
-      },
-      "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-08-story-mila-nightsky/story.jpg"
-      }
-    },
-    {
       "id": "2026-12-09-reading-cookies",
       "date": "2026-12-09",
       "time": "10:00",
@@ -6699,6 +6699,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-09-story-cookies/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-09-reading-mila-snowcastle",
+      "date": "2026-12-09",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "mila-snowcastle",
+      "title": "Daily reading 50",
+      "caption": "Կարդանք միասին · Daily reading\nThe snow castle · Ձյունե դղյակը (A1)\n\nThe family goes to the mountains. There is snow everywhere. Mila and Leo want to build a snow castle. They roll big balls of snow for the walls. Leo makes a tower with a stick on top. The castle is ready, and it is beautiful! Then they ride a sledge down the hill. 'Faster!' shouts Leo. In the evening, they are tired, but very, very happy.\n\nԹարգմանություն՝\nԸնտանիքը գնում է լեռներ։ Ամենուր ձյուն է։ Միլան ու Լեոն ուզում են ձյունե դղյակ կառուցել։ Նրանք պատերի համար ձյան մեծ գնդեր են գլորում։ Լեոն աշտարակ է սարքում, իսկ գագաթին փայտ է դնում։ Դղյակը պատրաստ է, և այն գեղեցիկ է։ Հետո նրանք սահնակով սահում են բլրից ներքև։ «Ավելի արագ»,— գոռում է Լեոն։ Երեկոյան նրանք հոգնած են, բայց շատ ու շատ երջանիկ։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "mila-snowcastle",
+        "music": "calm-study.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-09-reading-mila-snowcastle/reading-mila-snowcastle.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-09-reading-mila-snowcastle/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-09-story-mila-snowcastle",
+      "date": "2026-12-09",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "mila-snowcastle",
+      "title": "The snow castle story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/mila-snowcastle/1.jpg",
+          "title": "The snow castle",
+          "hook": "The family goes\nto the mountains.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-09-story-mila-snowcastle/story.jpg"
       }
     },
     {
@@ -6795,52 +6841,6 @@
       }
     },
     {
-      "id": "2026-12-09-reading-mila-snowcastle",
-      "date": "2026-12-09",
-      "time": "20:30",
-      "timezone": "Asia/Yerevan",
-      "type": "REEL",
-      "format": "REELS",
-      "kind": "reading",
-      "content_id": "mila-snowcastle",
-      "title": "Daily reading 50",
-      "caption": "Կարդանք միասին · Daily reading\nThe snow castle · Ձյունե դղյակը (A1)\n\nThe family goes to the mountains. There is snow everywhere. Mila and Leo want to build a snow castle. They roll big balls of snow for the walls. Leo makes a tower with a stick on top. The castle is ready, and it is beautiful! Then they ride a sledge down the hill. 'Faster!' shouts Leo. In the evening, they are tired, but very, very happy.\n\nԹարգմանություն՝\nԸնտանիքը գնում է լեռներ։ Ամենուր ձյուն է։ Միլան ու Լեոն ուզում են ձյունե դղյակ կառուցել։ Նրանք պատերի համար ձյան մեծ գնդեր են գլորում։ Լեոն աշտարակ է սարքում, իսկ գագաթին փայտ է դնում։ Դղյակը պատրաստ է, և այն գեղեցիկ է։ Հետո նրանք սահնակով սահում են բլրից ներքև։ «Ավելի արագ»,— գոռում է Լեոն։ Երեկոյան նրանք հոգնած են, բայց շատ ու շատ երջանիկ։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
-      "review_status": "staged",
-      "thumb_offset": 1400,
-      "render": {
-        "reading": "mila-snowcastle",
-        "music": "calm-study.m4a"
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-09-reading-mila-snowcastle/reading-mila-snowcastle.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-09-reading-mila-snowcastle/cover.jpg"
-      }
-    },
-    {
-      "id": "2026-12-09-story-mila-snowcastle",
-      "date": "2026-12-09",
-      "time": "21:00",
-      "timezone": "Asia/Yerevan",
-      "type": "STORY",
-      "format": "STORIES",
-      "kind": "story-video",
-      "content_id": "mila-snowcastle",
-      "title": "The snow castle story",
-      "caption": "",
-      "review_status": "staged",
-      "render": {
-        "story_card": {
-          "picture": "assets/reading/mila-snowcastle/1.jpg",
-          "title": "The snow castle",
-          "hook": "The family goes\nto the mountains.",
-          "style": "peach"
-        }
-      },
-      "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-09-story-mila-snowcastle/story.jpg"
-      }
-    },
-    {
       "id": "2026-12-10-reading-toyshop",
       "date": "2026-12-10",
       "time": "10:00",
@@ -6884,6 +6884,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-10-story-toyshop/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-10-reading-mila-bakery",
+      "date": "2026-12-10",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "mila-bakery",
+      "title": "Daily reading 51",
+      "caption": "Կարդանք միասին · Daily reading\nAt the bakery · Հացատանը (A1)\n\nOn Saturday morning, Mila and Leo go to the bakery. It smells wonderful. 'Good morning! Can I have a loaf of bread, please?' asks Mila. 'And two cookies, please!' says Leo. The baker smiles and gives them the bread and the cookies. 'Thank you!' say Mila and Leo. They eat the cookies on the way home.\n\nԹարգմանություն՝\nՇաբաթ առավոտյան Միլան ու Լեոն գնում են հացատուն։ Այնտեղ հիանալի բույր է։ «Բարի լույս։ Կարելի՞ է մեկ բոքոն հաց»,— հարցնում է Միլան։ «Եվ երկու թխվածքաբլիթ, խնդրում եմ»,— ասում է Լեոն։ Հացթուխը ժպտում է ու տալիս նրանց հացն ու թխվածքաբլիթները։ «Շնորհակալություն»,— ասում են Միլան ու Լեոն։ Տուն գնալիս նրանք ուտում են թխվածքաբլիթները։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "mila-bakery",
+        "music": "calm-study.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-10-reading-mila-bakery/reading-mila-bakery.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-10-reading-mila-bakery/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-10-story-mila-bakery",
+      "date": "2026-12-10",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "mila-bakery",
+      "title": "At the bakery story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/mila-bakery/1.jpg",
+          "title": "At the bakery",
+          "hook": "On Saturday morning, Mila\nand Leo go to the bakery.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-10-story-mila-bakery/story.jpg"
       }
     },
     {
@@ -6980,52 +7026,6 @@
       }
     },
     {
-      "id": "2026-12-10-reading-mila-bakery",
-      "date": "2026-12-10",
-      "time": "20:30",
-      "timezone": "Asia/Yerevan",
-      "type": "REEL",
-      "format": "REELS",
-      "kind": "reading",
-      "content_id": "mila-bakery",
-      "title": "Daily reading 51",
-      "caption": "Կարդանք միասին · Daily reading\nAt the bakery · Հացատանը (A1)\n\nOn Saturday morning, Mila and Leo go to the bakery. It smells wonderful. 'Good morning! Can I have a loaf of bread, please?' asks Mila. 'And two cookies, please!' says Leo. The baker smiles and gives them the bread and the cookies. 'Thank you!' say Mila and Leo. They eat the cookies on the way home.\n\nԹարգմանություն՝\nՇաբաթ առավոտյան Միլան ու Լեոն գնում են հացատուն։ Այնտեղ հիանալի բույր է։ «Բարի լույս։ Կարելի՞ է մեկ բոքոն հաց»,— հարցնում է Միլան։ «Եվ երկու թխվածքաբլիթ, խնդրում եմ»,— ասում է Լեոն։ Հացթուխը ժպտում է ու տալիս նրանց հացն ու թխվածքաբլիթները։ «Շնորհակալություն»,— ասում են Միլան ու Լեոն։ Տուն գնալիս նրանք ուտում են թխվածքաբլիթները։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
-      "review_status": "staged",
-      "thumb_offset": 1400,
-      "render": {
-        "reading": "mila-bakery",
-        "music": "calm-study.m4a"
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-10-reading-mila-bakery/reading-mila-bakery.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-10-reading-mila-bakery/cover.jpg"
-      }
-    },
-    {
-      "id": "2026-12-10-story-mila-bakery",
-      "date": "2026-12-10",
-      "time": "21:00",
-      "timezone": "Asia/Yerevan",
-      "type": "STORY",
-      "format": "STORIES",
-      "kind": "story-video",
-      "content_id": "mila-bakery",
-      "title": "At the bakery story",
-      "caption": "",
-      "review_status": "staged",
-      "render": {
-        "story_card": {
-          "picture": "assets/reading/mila-bakery/1.jpg",
-          "title": "At the bakery",
-          "hook": "On Saturday morning, Mila\nand Leo go to the bakery.",
-          "style": "peach"
-        }
-      },
-      "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-10-story-mila-bakery/story.jpg"
-      }
-    },
-    {
       "id": "2026-12-11-reading-snowday",
       "date": "2026-12-11",
       "time": "10:00",
@@ -7069,6 +7069,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-story-snowday/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-11-reading-mila-kitten",
+      "date": "2026-12-11",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "mila-kitten",
+      "title": "Daily reading 83",
+      "caption": "Կարդանք միասին · Daily reading\nToffee comes home · Թոֆին գալիս է տուն (A1)\n\nOne cold morning, Mila and Leo find a little ginger kitten in the snow. It is cold and hungry. They take it to the vet. 'It is fine,' says the vet. 'It just needs a home.' At home, Mila wraps it in a soft blanket. Leo plays with it with a toy mouse. 'Can we keep it?' asks Leo. Mum smiles. 'Yes!' And that is how Toffee came to their home.\n\nԹարգմանություն՝\nՄի ցուրտ առավոտ Միլան ու Լեոն ձյան մեջ մի փոքրիկ կարմրավուն կատվիկ են գտնում։ Կատվիկը մրսում է ու սոված է։ Նրանք նրան տանում են անասնաբույժի մոտ։ «Ամեն ինչ լավ է,— ասում է բժիշկը։— Նրան պարզապես տուն է պետք»։ Տանը Միլան նրան փաթաթում է փափուկ վերմակի մեջ։ Լեոն խաղում է նրա հետ խաղալիք մկնիկով։ «Կարո՞ղ ենք նրան պահել»,— հարցնում է Լեոն։ Մայրիկը ժպտում է. «Այո՛»։ Ահա թե ինչպես Թոֆին եկավ նրանց տուն։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "mila-kitten",
+        "music": "calm-study.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-reading-mila-kitten/reading-mila-kitten.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-reading-mila-kitten/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-11-story-mila-kitten",
+      "date": "2026-12-11",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "mila-kitten",
+      "title": "Toffee comes home story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/mila-kitten/1.jpg",
+          "title": "Toffee comes home",
+          "hook": "One cold morning, Mila and Leo\nfind a little ginger kitten in...",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-story-mila-kitten/story.jpg"
       }
     },
     {
@@ -7165,52 +7211,6 @@
       }
     },
     {
-      "id": "2026-12-11-reading-mila-kitten",
-      "date": "2026-12-11",
-      "time": "20:30",
-      "timezone": "Asia/Yerevan",
-      "type": "REEL",
-      "format": "REELS",
-      "kind": "reading",
-      "content_id": "mila-kitten",
-      "title": "Daily reading 83",
-      "caption": "Կարդանք միասին · Daily reading\nToffee comes home · Թոֆին գալիս է տուն (A1)\n\nOne cold morning, Mila and Leo find a little ginger kitten in the snow. It is cold and hungry. They take it to the vet. 'It is fine,' says the vet. 'It just needs a home.' At home, Mila wraps it in a soft blanket. Leo plays with it with a toy mouse. 'Can we keep it?' asks Leo. Mum smiles. 'Yes!' And that is how Toffee came to their home.\n\nԹարգմանություն՝\nՄի ցուրտ առավոտ Միլան ու Լեոն ձյան մեջ մի փոքրիկ կարմրավուն կատվիկ են գտնում։ Կատվիկը մրսում է ու սոված է։ Նրանք նրան տանում են անասնաբույժի մոտ։ «Ամեն ինչ լավ է,— ասում է բժիշկը։— Նրան պարզապես տուն է պետք»։ Տանը Միլան նրան փաթաթում է փափուկ վերմակի մեջ։ Լեոն խաղում է նրա հետ խաղալիք մկնիկով։ «Կարո՞ղ ենք նրան պահել»,— հարցնում է Լեոն։ Մայրիկը ժպտում է. «Այո՛»։ Ահա թե ինչպես Թոֆին եկավ նրանց տուն։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
-      "review_status": "staged",
-      "thumb_offset": 1400,
-      "render": {
-        "reading": "mila-kitten",
-        "music": "calm-study.m4a"
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-reading-mila-kitten/reading-mila-kitten.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-reading-mila-kitten/cover.jpg"
-      }
-    },
-    {
-      "id": "2026-12-11-story-mila-kitten",
-      "date": "2026-12-11",
-      "time": "21:00",
-      "timezone": "Asia/Yerevan",
-      "type": "STORY",
-      "format": "STORIES",
-      "kind": "story-video",
-      "content_id": "mila-kitten",
-      "title": "Toffee comes home story",
-      "caption": "",
-      "review_status": "staged",
-      "render": {
-        "story_card": {
-          "picture": "assets/reading/mila-kitten/1.jpg",
-          "title": "Toffee comes home",
-          "hook": "One cold morning, Mila and Leo\nfind a little ginger kitten in...",
-          "style": "peach"
-        }
-      },
-      "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-story-mila-kitten/story.jpg"
-      }
-    },
-    {
       "id": "2026-12-12-reading-dolma",
       "date": "2026-12-12",
       "time": "10:00",
@@ -7254,6 +7254,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-12-story-dolma/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-12-reading-mila-giftgrandpa",
+      "date": "2026-12-12",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "mila-giftgrandpa",
+      "title": "Daily reading 52",
+      "caption": "Կարդանք միասին · Daily reading\nA gift for Grandpa · Նվեր պապիկի համար (A1)\n\nIt is Grandpa's birthday. Mila and Leo want to make a special gift for him. Mila draws Grandpa under his apricot tree. Then they go to Grandpa's house and give him the picture. 'This is the best gift!' he says. Together, they plant a little apricot tree in the garden. Then Leo gives Grandpa a box with a red ribbon. In the evening, everyone laughs with Toffee.\n\nԹարգմանություն՝\nՊապիկի ծննդյան օրն է։ Միլան ու Լեոն ուզում են նրա համար հատուկ նվեր պատրաստել։ Միլան նկարում է պապիկին՝ նրա ծիրանենու տակ։ Հետո նրանք գնում են պապիկի տուն ու նվիրում նկարը։ «Սա ամենալավ նվերն է»,— ասում է նա։ Միասին նրանք այգում փոքրիկ ծիրանենի են տնկում։ Հետո Լեոն պապիկին կարմիր ժապավենով տուփ է տալիս։ Երեկոյան բոլորը ծիծաղում են Թոֆիի հետ։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "mila-giftgrandpa",
+        "music": "calm-study.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-12-reading-mila-giftgrandpa/reading-mila-giftgrandpa.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-12-reading-mila-giftgrandpa/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-12-story-mila-giftgrandpa",
+      "date": "2026-12-12",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "mila-giftgrandpa",
+      "title": "A gift for Grandpa story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/mila-giftgrandpa/1.jpg",
+          "title": "A gift for Grandpa",
+          "hook": "It is Grandpa's\nbirthday.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-12-story-mila-giftgrandpa/story.jpg"
       }
     },
     {
@@ -7350,52 +7396,6 @@
       }
     },
     {
-      "id": "2026-12-12-reading-mila-giftgrandpa",
-      "date": "2026-12-12",
-      "time": "20:30",
-      "timezone": "Asia/Yerevan",
-      "type": "REEL",
-      "format": "REELS",
-      "kind": "reading",
-      "content_id": "mila-giftgrandpa",
-      "title": "Daily reading 52",
-      "caption": "Կարդանք միասին · Daily reading\nA gift for Grandpa · Նվեր պապիկի համար (A1)\n\nIt is Grandpa's birthday. Mila and Leo want to make a special gift for him. Mila draws Grandpa under his apricot tree. Then they go to Grandpa's house and give him the picture. 'This is the best gift!' he says. Together, they plant a little apricot tree in the garden. Then Leo gives Grandpa a box with a red ribbon. In the evening, everyone laughs with Toffee.\n\nԹարգմանություն՝\nՊապիկի ծննդյան օրն է։ Միլան ու Լեոն ուզում են նրա համար հատուկ նվեր պատրաստել։ Միլան նկարում է պապիկին՝ նրա ծիրանենու տակ։ Հետո նրանք գնում են պապիկի տուն ու նվիրում նկարը։ «Սա ամենալավ նվերն է»,— ասում է նա։ Միասին նրանք այգում փոքրիկ ծիրանենի են տնկում։ Հետո Լեոն պապիկին կարմիր ժապավենով տուփ է տալիս։ Երեկոյան բոլորը ծիծաղում են Թոֆիի հետ։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
-      "review_status": "staged",
-      "thumb_offset": 1400,
-      "render": {
-        "reading": "mila-giftgrandpa",
-        "music": "calm-study.m4a"
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-12-reading-mila-giftgrandpa/reading-mila-giftgrandpa.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-12-reading-mila-giftgrandpa/cover.jpg"
-      }
-    },
-    {
-      "id": "2026-12-12-story-mila-giftgrandpa",
-      "date": "2026-12-12",
-      "time": "21:00",
-      "timezone": "Asia/Yerevan",
-      "type": "STORY",
-      "format": "STORIES",
-      "kind": "story-video",
-      "content_id": "mila-giftgrandpa",
-      "title": "A gift for Grandpa story",
-      "caption": "",
-      "review_status": "staged",
-      "render": {
-        "story_card": {
-          "picture": "assets/reading/mila-giftgrandpa/1.jpg",
-          "title": "A gift for Grandpa",
-          "hook": "It is Grandpa's\nbirthday.",
-          "style": "peach"
-        }
-      },
-      "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-12-story-mila-giftgrandpa/story.jpg"
-      }
-    },
-    {
       "id": "2026-12-13-reading-ani-snowangel",
       "date": "2026-12-13",
       "time": "10:00",
@@ -7439,6 +7439,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-13-story-ani-snowangel/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-03-reading-st-radio",
+      "date": "2026-12-13",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "st-radio",
+      "title": "Story time 38",
+      "caption": "Պատմության ժամ · Story time\nGrandpa's old radio · Պապիկի հին ռադիոն (A2)\n\nIn the attic, Narek found an old radio. It was dusty and quiet. 'It was my father's,' said Grandpa. 'It doesn't work any more.' Narek had an idea. He and Grandpa cleaned the radio and opened it carefully. Grandpa changed a small broken part. Then Narek turned the knob. Suddenly, music filled the room! Grandpa closed his eyes and listened. 'This song is from my childhood,' he said softly.\n\nԹարգմանություն՝\nՁեղնահարկում Նարեկը մի հին ռադիո գտավ։ Այն փոշոտ էր ու լուռ։ «Այն իմ հորն էր պատկանում,— ասաց պապիկը։— Այլևս չի աշխատում»։ Նարեկի մտքին մի գաղափար եկավ։ Նա պապիկի հետ մաքրեց ռադիոն ու զգուշորեն բացեց այն։ Պապիկը փոխեց մի փոքրիկ կոտրված մաս։ Հետո Նարեկը պտտեց կոճակը։ Հանկարծ երաժշտությունը լցրեց սենյակը։ Պապիկը փակեց աչքերն ու լսեց։ «Այս երգը իմ մանկությունից է»,— մեղմ ասաց նա։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "st-radio",
+        "music": "quiet-page.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-03-reading-st-radio/reading-st-radio.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-03-reading-st-radio/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-03-story-st-radio",
+      "date": "2026-12-13",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "st-radio",
+      "title": "Grandpa's old radio story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/st-radio/1.jpg",
+          "title": "Grandpa's old radio",
+          "hook": "In the attic, Narek\nfound an old radio.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-03-story-st-radio/story.jpg"
       }
     },
     {
@@ -7535,52 +7581,6 @@
       }
     },
     {
-      "id": "2026-12-03-reading-st-radio",
-      "date": "2026-12-13",
-      "time": "20:30",
-      "timezone": "Asia/Yerevan",
-      "type": "REEL",
-      "format": "REELS",
-      "kind": "reading",
-      "content_id": "st-radio",
-      "title": "Story time 38",
-      "caption": "Պատմության ժամ · Story time\nGrandpa's old radio · Պապիկի հին ռադիոն (A2)\n\nIn the attic, Narek found an old radio. It was dusty and quiet. 'It was my father's,' said Grandpa. 'It doesn't work any more.' Narek had an idea. He and Grandpa cleaned the radio and opened it carefully. Grandpa changed a small broken part. Then Narek turned the knob. Suddenly, music filled the room! Grandpa closed his eyes and listened. 'This song is from my childhood,' he said softly.\n\nԹարգմանություն՝\nՁեղնահարկում Նարեկը մի հին ռադիո գտավ։ Այն փոշոտ էր ու լուռ։ «Այն իմ հորն էր պատկանում,— ասաց պապիկը։— Այլևս չի աշխատում»։ Նարեկի մտքին մի գաղափար եկավ։ Նա պապիկի հետ մաքրեց ռադիոն ու զգուշորեն բացեց այն։ Պապիկը փոխեց մի փոքրիկ կոտրված մաս։ Հետո Նարեկը պտտեց կոճակը։ Հանկարծ երաժշտությունը լցրեց սենյակը։ Պապիկը փակեց աչքերն ու լսեց։ «Այս երգը իմ մանկությունից է»,— մեղմ ասաց նա։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
-      "review_status": "staged",
-      "thumb_offset": 1400,
-      "render": {
-        "reading": "st-radio",
-        "music": "quiet-page.m4a"
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-03-reading-st-radio/reading-st-radio.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-03-reading-st-radio/cover.jpg"
-      }
-    },
-    {
-      "id": "2026-12-03-story-st-radio",
-      "date": "2026-12-13",
-      "time": "21:00",
-      "timezone": "Asia/Yerevan",
-      "type": "STORY",
-      "format": "STORIES",
-      "kind": "story-video",
-      "content_id": "st-radio",
-      "title": "Grandpa's old radio story",
-      "caption": "",
-      "review_status": "staged",
-      "render": {
-        "story_card": {
-          "picture": "assets/reading/st-radio/1.jpg",
-          "title": "Grandpa's old radio",
-          "hook": "In the attic, Narek\nfound an old radio.",
-          "style": "peach"
-        }
-      },
-      "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-03-story-st-radio/story.jpg"
-      }
-    },
-    {
       "id": "2026-12-04-reading-st-pancakes",
       "date": "2026-12-14",
       "time": "10:00",
@@ -7624,6 +7624,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-04-story-st-pancakes/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-05-reading-st-market",
+      "date": "2026-12-14",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "st-market",
+      "title": "Story time 37",
+      "caption": "Պատմության ժամ · Story time\nThe winter market · Ձմեռային տոնավաճառը (A2)\n\nBefore New Year, Anna and her mum went to the winter market in the city centre. There were lights everywhere, and music played in the square. They bought a small wooden star for their tree. Then Anna saw an old man selling hot chestnuts. 'Two bags, please,' she said. The chestnuts were warm in her cold hands. On the way home, it started to snow, and Anna laughed.\n\nԹարգմանություն՝\nՆոր տարուց առաջ Աննան ու մայրիկը գնացին քաղաքի կենտրոնի ձմեռային տոնավաճառ։ Ամենուր լույսեր էին, իսկ հրապարակում երաժշտություն էր հնչում։ Նրանք իրենց տոնածառի համար փոքրիկ փայտե աստղ գնեցին։ Հետո Աննան տեսավ մի ծեր մարդու, որը տաք շագանակ էր վաճառում։ «Երկու տոպրակ, խնդրում եմ»,— ասաց նա։ Շագանակները տաք էին նրա սառած ձեռքերում։ Տուն գնալիս ձյուն սկսեց գալ, և Աննան ծիծաղեց։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "st-market",
+        "music": "marimba-walk.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-05-reading-st-market/reading-st-market.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-05-reading-st-market/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-05-story-st-market",
+      "date": "2026-12-14",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "st-market",
+      "title": "The winter market story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/st-market/1.jpg",
+          "title": "The winter market",
+          "hook": "Before New Year, Anna and her mum\nwent to the winter market in...",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-05-story-st-market/story.jpg"
       }
     },
     {
@@ -7717,52 +7763,6 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-14-story-sweets/story.jpg"
-      }
-    },
-    {
-      "id": "2026-12-05-reading-st-market",
-      "date": "2026-12-14",
-      "time": "20:30",
-      "timezone": "Asia/Yerevan",
-      "type": "REEL",
-      "format": "REELS",
-      "kind": "reading",
-      "content_id": "st-market",
-      "title": "Story time 37",
-      "caption": "Պատմության ժամ · Story time\nThe winter market · Ձմեռային տոնավաճառը (A2)\n\nBefore New Year, Anna and her mum went to the winter market in the city centre. There were lights everywhere, and music played in the square. They bought a small wooden star for their tree. Then Anna saw an old man selling hot chestnuts. 'Two bags, please,' she said. The chestnuts were warm in her cold hands. On the way home, it started to snow, and Anna laughed.\n\nԹարգմանություն՝\nՆոր տարուց առաջ Աննան ու մայրիկը գնացին քաղաքի կենտրոնի ձմեռային տոնավաճառ։ Ամենուր լույսեր էին, իսկ հրապարակում երաժշտություն էր հնչում։ Նրանք իրենց տոնածառի համար փոքրիկ փայտե աստղ գնեցին։ Հետո Աննան տեսավ մի ծեր մարդու, որը տաք շագանակ էր վաճառում։ «Երկու տոպրակ, խնդրում եմ»,— ասաց նա։ Շագանակները տաք էին նրա սառած ձեռքերում։ Տուն գնալիս ձյուն սկսեց գալ, և Աննան ծիծաղեց։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
-      "review_status": "staged",
-      "thumb_offset": 1400,
-      "render": {
-        "reading": "st-market",
-        "music": "marimba-walk.m4a"
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-05-reading-st-market/reading-st-market.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-05-reading-st-market/cover.jpg"
-      }
-    },
-    {
-      "id": "2026-12-05-story-st-market",
-      "date": "2026-12-14",
-      "time": "21:00",
-      "timezone": "Asia/Yerevan",
-      "type": "STORY",
-      "format": "STORIES",
-      "kind": "story-video",
-      "content_id": "st-market",
-      "title": "The winter market story",
-      "caption": "",
-      "review_status": "staged",
-      "render": {
-        "story_card": {
-          "picture": "assets/reading/st-market/1.jpg",
-          "title": "The winter market",
-          "hook": "Before New Year, Anna and her mum\nwent to the winter market in...",
-          "style": "peach"
-        }
-      },
-      "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-05-story-st-market/story.jpg"
       }
     },
     {
@@ -9387,6 +9387,52 @@
       }
     },
     {
+      "id": "2026-12-30-reading-mila-market",
+      "date": "2026-12-30",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "mila-market",
+      "title": "Daily reading 54",
+      "caption": "Կարդանք միասին · Daily reading\nNew Year at home · Նոր տարին տանը (A1)\n\nIt is the last day of the year. Mila and Leo put red and gold balls on the tree. Mum and Dad help with the lights. Then someone knocks at the door. It is Grandpa Frost with a big box! Mila gets a soft teddy bear, and Leo gets a red car. The whole family sits together and laughs. At midnight, fireworks light up the sky. 'Happy New Year!'\n\nԹարգմանություն՝\nՏարվա վերջին օրն է։ Միլան ու Լեոն տոնածառին կարմիր ու ոսկեգույն խաղալիքներ են կախում։ Մայրիկն ու հայրիկը օգնում են լույսերը կախել։ Հետո ինչ-որ մեկը դուռը թակում է։ Ձմեռ պապն է՝ մեծ տուփով։ Միլան փափուկ արջուկ է ստանում, իսկ Լեոն՝ կարմիր մեքենա։ Ամբողջ ընտանիքը միասին նստում ու ծիծաղում է։ Կեսգիշերին հրավառությունը լուսավորում է երկինքը։ «Շնորհավոր Նոր տարի՛»։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "mila-market",
+        "music": "calm-study.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-reading-mila-market/reading-mila-market.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-reading-mila-market/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-30-story-mila-market",
+      "date": "2026-12-30",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "mila-market",
+      "title": "New Year at home story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/mila-market/1.jpg",
+          "title": "New Year at home",
+          "hook": "It is the last\nday of the year.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-story-mila-market/story.jpg"
+      }
+    },
+    {
       "id": "2026-12-30-words-music",
       "date": "2026-12-30",
       "time": "17:00",
@@ -9477,52 +9523,6 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-story-music/story.jpg"
-      }
-    },
-    {
-      "id": "2026-12-30-reading-mila-market",
-      "date": "2026-12-30",
-      "time": "20:30",
-      "timezone": "Asia/Yerevan",
-      "type": "REEL",
-      "format": "REELS",
-      "kind": "reading",
-      "content_id": "mila-market",
-      "title": "Daily reading 54",
-      "caption": "Կարդանք միասին · Daily reading\nNew Year at home · Նոր տարին տանը (A1)\n\nIt is the last day of the year. Mila and Leo put red and gold balls on the tree. Mum and Dad help with the lights. Then someone knocks at the door. It is Grandpa Frost with a big box! Mila gets a soft teddy bear, and Leo gets a red car. The whole family sits together and laughs. At midnight, fireworks light up the sky. 'Happy New Year!'\n\nԹարգմանություն՝\nՏարվա վերջին օրն է։ Միլան ու Լեոն տոնածառին կարմիր ու ոսկեգույն խաղալիքներ են կախում։ Մայրիկն ու հայրիկը օգնում են լույսերը կախել։ Հետո ինչ-որ մեկը դուռը թակում է։ Ձմեռ պապն է՝ մեծ տուփով։ Միլան փափուկ արջուկ է ստանում, իսկ Լեոն՝ կարմիր մեքենա։ Ամբողջ ընտանիքը միասին նստում ու ծիծաղում է։ Կեսգիշերին հրավառությունը լուսավորում է երկինքը։ «Շնորհավոր Նոր տարի՛»։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
-      "review_status": "staged",
-      "thumb_offset": 1400,
-      "render": {
-        "reading": "mila-market",
-        "music": "calm-study.m4a"
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-reading-mila-market/reading-mila-market.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-reading-mila-market/cover.jpg"
-      }
-    },
-    {
-      "id": "2026-12-30-story-mila-market",
-      "date": "2026-12-30",
-      "time": "21:00",
-      "timezone": "Asia/Yerevan",
-      "type": "STORY",
-      "format": "STORIES",
-      "kind": "story-video",
-      "content_id": "mila-market",
-      "title": "New Year at home story",
-      "caption": "",
-      "review_status": "staged",
-      "render": {
-        "story_card": {
-          "picture": "assets/reading/mila-market/1.jpg",
-          "title": "New Year at home",
-          "hook": "It is the last\nday of the year.",
-          "style": "peach"
-        }
-      },
-      "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-story-mila-market/story.jpg"
       }
     },
     {

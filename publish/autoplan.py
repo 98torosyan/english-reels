@@ -17,8 +17,8 @@ import plan_words  # noqa: E402
 QUEUE = ROOT / "queue.json"
 BASE = "https://98torosyan.github.io/english-reels-media"
 # One slot per series, Asia/Yerevan (the owner's plan, 1 Dec 2026): Ani in the morning, other stories at lunch,
-# words after school, Mila in the evening. Each Story follows its post half an hour later.
-SERIES_AT = {"ani": "10:00", "mila": "20:30"}   # other stories fill a day that misses Ani or Mila, at that slot
+# words after school; Mila at 13:30 (the 20:30 slot stopped working, Dec 2026). Each Story follows its post half an hour later.
+SERIES_AT = {"ani": "10:00", "mila": "13:30"}   # other stories fill a day that misses Ani or Mila, at that slot
 WORDS_AT = "17:00"
 QUIET_STORY_AT = "13:00"
 HORIZON = 75
