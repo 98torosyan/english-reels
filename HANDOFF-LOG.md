@@ -302,3 +302,14 @@ Open:
 - New renderer reels/render_say.js (modes: say / pair / pairs) and render kind {"say": "<spec json>"} in render_ahead.
 - First test post 2026-12-05 13:00: 5 pairs (cup/mug, hat/cap, plate/bowl, pen/pencil, shoes/boots), pictures
   assets/pairs/tt1, voices assets/pairs/tt1/voice (edge-tts Sonia, made once on a work branch).
+
+## 2026-12-04 — data check and tidy
+- queue.json: no duplicate ids, no two posts in one slot, every Story follows its post on the same day, no past
+  "staged" items, every staged post has its pictures/voices/spec; media for the next 3 days is on the media site.
+- Plan: 3–4 posts a day until 14.12; Mila (20:30) ends 14.12; from 28.12 days are thin and 2.1, 3.1, 5.1, 7.1 and
+  9.1–15.1 have no post — they fill as soon as pictures for the waiting stories and word sets arrive.
+- Waiting: 56 readings need their picture sheet; ruben-morning and ruben-school have pictures but no voice (the
+  Make voices run of 3.12 failed on a rebase: run "Make voices" again); 17 word sets need their picture sheet
+  (prompts: docs/newyear-word-pictures-for-gpt.txt).
+- .gitignore: media checkout, queue-unsaved.json, analytics/report.md, voice part files, .card.
+- Not deleted (only listed): reels/story_card.js and tools/story_card.py are unused since 30.11.
