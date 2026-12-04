@@ -14,22 +14,7 @@ jobs:
       - run: |
           mkdir out
           say(){ edge-tts --voice en-GB-SoniaNeural --rate=-12% --text "$2" --write-media "out/$1.mp3"; }
-          say tt_intro "This or that? Five pairs!"
-          say q1 "Cup or mug?"
-          say a1 "A cup is small, with a saucer."
-          say b1 "A mug is big and tall."
-          say q2 "Hat or cap?"
-          say a2 "A hat covers your whole head."
-          say b2 "A cap has a peak at the front."
-          say q3 "Plate or bowl?"
-          say a3 "A plate is flat."
-          say b3 "A bowl is deep."
-          say q4 "Pen or pencil?"
-          say a4 "A pen has ink."
-          say b4 "A pencil has lead."
-          say q5 "Shoes or boots?"
-          say a5 "Shoes are low."
-          say b5 "Boots are high."
+          say a2 "A hat keeps your head warm."
       - run: |
           mkdir -p samples && mv out/*.mp3 samples/
           git config user.name 98torosyan && git config user.email 98torosyan@gmail.com
