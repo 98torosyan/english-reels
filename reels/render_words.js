@@ -89,7 +89,7 @@ body{background:radial-gradient(ellipse 90% 70% at 50% 45%,#FBF6EC 0%,#F3EADB 70
 </style></head><body>
 <div class="head" id="head"><h1>${esc(set.title).replace(/(\S+)$/, '<i>$1</i>')}</h1><div class="hy">${esc(set.title_hy)}</div><div class="orn"><i></i><b></b><i></i></div></div>
 <div class="grid" id="grid">${tiles}</div>
-<div class="hook" id="hook">Can you name <i>all ${set.words.length}</i> in English?</div>
+<div class="hook" id="hook">Can you name <i>them all</i> in English?</div>
 <div class="dim" id="dim"></div>
 ${set.words.map((w,k)=>`<div class="card" id="card${k}"><img class="big" src="${pics[k]}"><div class="tx"><div class="w">${esc(curly(w[0]))}</div><div class="ipa">${esc(w[1])}</div><div class="hy">${esc(w[2])}</div></div></div>`).join('')}
 <div class="end" id="end"><div class="en">Say them <i>again!</i></div><div class="hy">Պահի՛ր ու կրկնի՛ր</div></div>
