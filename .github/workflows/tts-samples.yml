@@ -2,10 +2,14 @@ name: TTS samples
 on:
   push:
     branches: [tts-samples]
+    paths: ['.github/workflows/tts-samples.yml']
+permissions:
+  contents: write
 jobs:
   tts:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - run: pip install edge-tts
       - run: |
           mkdir out
@@ -15,5 +19,7 @@ jobs:
           say hatcap_q "Hat or cap?"
           say hat_line "A hat goes all the way round your head."
           say cap_line "A cap has a peak at the front."
-      - uses: actions/upload-artifact@v4
-        with: { name: tts, path: out }
+      - run: |
+          mkdir -p samples && mv out/*.mp3 samples/
+          git config user.name 98torosyan && git config user.email 98torosyan@gmail.com
+          git add samples && git commit -m "Ձայներ" && git push
