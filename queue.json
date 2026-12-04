@@ -5892,7 +5892,7 @@
       "content_id": "mila-gingerbread",
       "title": "The gingerbread house story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/mila-gingerbread/1.jpg",
@@ -5903,7 +5903,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-04-story-mila-gingerbread/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-04T21:06+04:00",
+      "ig_media_id": "18117359582614160"
     },
     {
       "id": "2026-12-05-reading-snowman",
