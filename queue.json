@@ -6038,7 +6038,7 @@
       "content_id": "winter-fun",
       "title": "Winter fun story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "title": "Winter fun",
@@ -6097,7 +6097,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-05-story-winter-fun/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-05T17:36+04:00",
+      "ig_media_id": "17987237066898315"
     },
     {
       "id": "2026-12-05-reading-mila-fox",
