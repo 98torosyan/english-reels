@@ -5951,7 +5951,7 @@
       "content_id": "snowman",
       "title": "Ani's snowman story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/snowman/1.jpg",
@@ -5962,7 +5962,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-05-story-snowman/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-05T10:36+04:00",
+      "ig_media_id": "17887800168526261"
     },
     {
       "id": "2026-12-05-this-or-that-1",
