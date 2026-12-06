@@ -6263,7 +6263,7 @@
       "content_id": "mila-fort",
       "title": "The blanket fort story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/mila-fort/1.jpg",
@@ -6274,7 +6274,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-06-story-mila-fort/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-06T14:06+04:00",
+      "ig_media_id": "18380775850244602"
     },
     {
       "id": "2026-12-06-words-nuts-dried-fruit",
