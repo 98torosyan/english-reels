@@ -6321,7 +6321,7 @@
       "content_id": "nuts-dried-fruit",
       "title": "Nuts and dried fruit story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "title": "Nuts and dried fruit",
@@ -6380,7 +6380,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-06-story-nuts-dried-fruit/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-06T17:36+04:00",
+      "ig_media_id": "17935488846166069"
     },
     {
       "id": "2026-12-07-reading-ani-glasses",
