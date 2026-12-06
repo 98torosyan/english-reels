@@ -20,6 +20,19 @@ TZ = ZoneInfo("Asia/Yerevan")
 MAX_LATE = timedelta(hours=float(os.environ.get("MAX_LATE_HOURS", "6")))
 
 
+# The first comment under each new post: one easy question, in English and Armenian, so people answer.
+FIRST_COMMENTS = {
+    "words": "Which word was new for you? 👇\nՈ՞ր բառն էր քեզ համար նոր։",
+    "reading": "Did you understand the story without the translation? 🙌\nՀասկացա՞ր պատմությունն առանց թարգմանության։",
+    "say": "Which pair was new for you? 👇\nՈ՞ր զույգն էր քեզ համար նոր։",
+}
+
+
+def first_comment(item):
+    if item.get("format") == "STORIES": return ""
+    return item.get("first_comment") or FIRST_COMMENTS.get(item.get("kind"), "")
+
+
 def due_items(queue: dict, now: datetime) -> list[dict]:
     out = []
     for item in queue["items"]:
@@ -66,7 +79,7 @@ def main() -> int:
     for item in items[:8]:
         item["caption"] = caption_reach.improve(item)   # English first line + five reach hashtags for the mixed audience
         item["hashtags"] = [w for w in item["caption"].split() if w.startswith("#")]   # kept, so analytics can tell which tags work
-        content = {"kind": item["format"], "caption": item.get("caption", ""), **item["media"], **({"thumb_offset": item["thumb_offset"]} if item.get("thumb_offset") else {}), **({"trial": True} if item.get("trial") else {}),
+        content = {"kind": item["format"], "caption": item.get("caption", ""), **item["media"], **({"thumb_offset": item["thumb_offset"]} if item.get("thumb_offset") else {}), **({"trial": True} if item.get("trial") else {}), **({"first_comment": first_comment(item)} if first_comment(item) else {}),
                    **({"_container": item["container_id"]} if item.get("container_id") else {})}
         with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
             json.dump(content, f, ensure_ascii=False)
