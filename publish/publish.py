@@ -250,6 +250,13 @@ def run(content_path: Path, dry_run: bool) -> int:
     media_id = response.get("id")
     LAST_MEDIA_ID = media_id
     print(f"Published successfully; Instagram media ID: {media_id}.")
+    comment = str(content.get("first_comment", "")).strip()
+    if comment and media_id:   # a first comment starts the conversation; it needs instagram_manage_comments and never blocks the post
+        try:
+            client.request("POST", f"{media_id}/comments", {"message": comment})
+            print("First comment added.")
+        except PublishError as error:
+            print(f"::warning::The post is live, but the first comment was not added ({error}).")
     return 0
 
 

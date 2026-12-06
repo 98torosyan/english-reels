@@ -338,3 +338,7 @@ Open:
 - First run: 7–12 Dec at 20:00, the six published word sets re-rendered with the new hook; captions start with
   "Can you name them all in English? 👀" so the duplicate-caption guard does not mistake them for the originals.
 - Check the first one (7 Dec 20:00): if the API refuses trial_params, the item fails and the watchdog alerts.
+
+## 2026-12-06 — first comment
+- After a fresh publish, publish.py posts one first comment (run_due.FIRST_COMMENTS by kind, or item "first_comment").
+  It needs the token permission instagram_manage_comments; without it the post still goes out and a warning is logged.
