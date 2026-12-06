@@ -331,3 +331,10 @@ Open:
   20:30 slot is gone: Mila / gap-filling stories post at 13:30 (Story 14:00); autoplan SERIES_AT mila = 13:30.
 - Day plan now: 10:00 story reel, 13:30 Mila or other story, 17:00 12-word reel (+ each Story 30 min later).
 - Open: insights permission (instagram_manage_insights) for the token; on-screen hooks; trial reels; carousels.
+
+## 2026-12-06 — trial reels
+- Queue items with "trial": true are posted as Instagram trial reels (trial_params graduation_strategy SS_PERFORMANCE,
+  no share_to_feed): shown to non-followers first. They get no Story; autoplan ignores them for the words slot.
+- First run: 7–12 Dec at 20:00, the six published word sets re-rendered with the new hook; captions start with
+  "Can you name them all in English? 👀" so the duplicate-caption guard does not mistake them for the originals.
+- Check the first one (7 Dec 20:00): if the API refuses trial_params, the item fails and the watchdog alerts.

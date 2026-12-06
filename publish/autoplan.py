@@ -56,7 +56,7 @@ def main():
     per_day = {}
     for i in live:
         if i.get("kind") == "reading": per_day[i["date"]] = per_day.get(i["date"], 0) + 1
-    words_days = {i["date"] for i in live if i.get("kind") == "words"}
+    words_days = {i["date"] for i in live if i.get("kind") == "words" and not i.get("trial")}
     rmap = {x["id"]: x for x in json.loads((ROOT / "reels/data/reading.json").read_text(encoding="utf-8"))["stories"]}
     series_days = {(i["date"], series_of(rmap.get(i.get("content_id"), {"id": i.get("content_id") or ""}))) for i in live if i.get("kind") == "reading"}
     runs = []
