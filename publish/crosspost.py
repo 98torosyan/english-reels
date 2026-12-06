@@ -2,7 +2,8 @@
 
 Each target is used only when its secrets are set, and a failure never blocks Instagram:
   YouTube:  YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN   (YouTube Data API v3, OAuth)
-  Facebook: FB_PAGE_ID, FB_PAGE_TOKEN                         (Graph API, page video by URL)"""
+  Facebook: FB_PAGE_ID and FB_PAGE_TOKEN, or FB_PAGE_ID alone when IG_TOKEN (the system user token) may manage the Page;
+            posted as a Facebook Reel by URL, with a plain page video as the fallback"""
 import json, os, re, urllib.parse, urllib.request
 from pathlib import Path
 
@@ -140,10 +141,32 @@ def youtube(item: dict) -> str | None:
     return out.get("id")
 
 
+def _page_token(page: str) -> str:
+    token = os.environ.get("FB_PAGE_TOKEN", "").strip()
+    if token: return token
+    system = os.environ.get("IG_TOKEN", "").strip()   # the system user token can hand out the Page token when the Page is assigned to it
+    if not system: return ""
+    url = f"{GRAPH}/{page}?" + urllib.parse.urlencode({"fields": "access_token", "access_token": system})
+    with urllib.request.urlopen(url, timeout=60) as r:
+        return json.load(r).get("access_token", "")
+
+
 def facebook(video_url: str, caption: str) -> str | None:
-    page, token = os.environ.get("FB_PAGE_ID", "").strip(), os.environ.get("FB_PAGE_TOKEN", "").strip()
-    if not (page and token): return None
-    return _post(f"{GRAPH}/{page}/videos", {"file_url": video_url, "description": caption, "access_token": token}).get("id")
+    page = os.environ.get("FB_PAGE_ID", "").strip()
+    if not page: return None
+    token = _page_token(page)
+    if not token: return None
+    try:   # a Facebook Reel reaches more people than a page video
+        vid = _post(f"{GRAPH}/{page}/video_reels", {"upload_phase": "start", "access_token": token})["video_id"]
+        _post(f"https://rupload.facebook.com/video-upload/{GRAPH.rsplit('/', 1)[1]}/{vid}", body=b"",
+              headers={"Authorization": f"OAuth {token}", "file_url": video_url})
+        done = _post(f"{GRAPH}/{page}/video_reels", {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
+                                                      "description": caption, "access_token": token})
+        if done.get("success") is False: raise RuntimeError(f"reel not published: {done}")
+        return vid
+    except Exception as error:
+        print(f"Facebook Reel failed ({error}); posting as a page video.")
+        return _post(f"{GRAPH}/{page}/videos", {"file_url": video_url, "description": caption, "access_token": token}).get("id")
 
 
 def run(item: dict) -> dict:
@@ -151,7 +174,7 @@ def run(item: dict) -> dict:
     out = {}
     if item.get("format") != "REELS" or not item.get("media", {}).get("video_url"): return out
     for name, fn in (("youtube_id", lambda i: youtube(i) if i.get("kind") in ("reading", "words") else None),
-                     ("facebook_id", lambda i: facebook(i["media"]["video_url"], i.get("caption", "")))):
+                     ("facebook_id", lambda i: None if i.get("trial") else facebook(i["media"]["video_url"], i.get("caption", "")))):
         if item.get(name): continue
         try:
             got = fn(item)

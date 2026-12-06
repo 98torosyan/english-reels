@@ -342,3 +342,8 @@ Open:
 ## 2026-12-06 — first comment
 - After a fresh publish, publish.py posts one first comment (run_due.FIRST_COMMENTS by kind, or item "first_comment").
   It needs the token permission instagram_manage_comments; without it the post still goes out and a warning is logged.
+
+## 2026-12-06 — Facebook Reels
+- crosspost.facebook() now posts a Facebook Reel (video_reels start → rupload file_url → finish PUBLISHED), falling
+  back to a page video. Needs secret FB_PAGE_ID; FB_PAGE_TOKEN is optional when IG_TOKEN (system user) may manage the
+  Page (the Page token is fetched from it). Trial reels are not cross-posted.
