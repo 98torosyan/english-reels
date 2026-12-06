@@ -74,7 +74,7 @@ def main():
     added = []
     for it in sorted(items, key=lambda x: (x["date"], x["time"])):
         if it["date"] < start or it["format"] not in ("REELS", "CAROUSEL") or it.get("review_status") not in ("staged", "draft"): continue
-        if it.get("kind") == "motion" or (it.get("content_id"), it["date"]) in have: continue
+        if it.get("kind") == "motion" or it.get("trial") or (it.get("content_id"), it["date"]) in have: continue   # trial reels go to non-followers: no Story
         card = card_for(it, src)
         if not card: print("no picture/text for", it["id"]); continue
         t = dt.datetime.strptime(it["time"], "%H:%M") + dt.timedelta(minutes=GAP)

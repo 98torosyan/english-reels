@@ -137,14 +137,18 @@ def create_container(client: GraphClient, user_id: str, content: dict) -> str:
     kind = str(content["kind"]).upper()
     caption = str(content["caption"])
     if kind == "REELS":
-        response = client.request("POST", f"{user_id}/media", {
+        params = {
             "media_type": "REELS",
             "video_url": content["video_url"],
             "caption": caption,
             "share_to_feed": "true",
             **({"cover_url": content["cover_url"]} if content.get("cover_url") else
                {"thumb_offset": str(int(content["thumb_offset"]))} if content.get("thumb_offset") else {}),
-        })
+        }
+        if content.get("trial"):   # a trial reel: shown to non-followers first, shared to followers only if it does well
+            params.pop("share_to_feed")
+            params["trial_params"] = json.dumps({"graduation_strategy": "SS_PERFORMANCE"})
+        response = client.request("POST", f"{user_id}/media", params)
         container_id = str(response.get("id", ""))
         if not container_id:
             raise PublishError("Reel container creation returned no ID.")
