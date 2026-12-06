@@ -6204,7 +6204,7 @@
       "content_id": "ani-movingbox",
       "title": "The moving box story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/ani-movingbox/1.jpg",
@@ -6215,7 +6215,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-06-story-ani-movingbox/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-06T10:36+04:00",
+      "ig_media_id": "17998258397847100"
     },
     {
       "id": "2026-12-06-reading-mila-fort",
