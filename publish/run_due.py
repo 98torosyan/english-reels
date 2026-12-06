@@ -20,17 +20,51 @@ TZ = ZoneInfo("Asia/Yerevan")
 MAX_LATE = timedelta(hours=float(os.environ.get("MAX_LATE_HOURS", "6")))
 
 
-# The first comment under each new post: one easy question, in English and Armenian, so people answer.
+# The first comment under each new post: one warm, easy question in English. Each kind has its own list and the
+# lines take turns (the n-th post of a kind gets line n), so the comments never repeat back to back.
 FIRST_COMMENTS = {
-    "words": "Which word was new for you? 👇\nՈ՞ր բառն էր քեզ համար նոր։",
-    "reading": "Did you understand the story without the translation? 🙌\nՀասկացա՞ր պատմությունն առանց թարգմանության։",
-    "say": "Which pair was new for you? 👇\nՈ՞ր զույգն էր քեզ համար նոր։",
+    "words": [
+        "Which word was new for you today? 👇",
+        "How many did you know before the end? Be honest 😄",
+        "Pick one word and use it in a sentence below ✍️",
+        "Which picture did you guess first? 👀",
+        "Your favourite word from this list? Tell us 💬",
+        "Did any word surprise you? Write it here 👇",
+        "Say them out loud with the video — it really helps 🗣️",
+        "Which word will you use this week? 🌟",
+        "Save this for later and test yourself tomorrow 📌",
+        "Who would you send this to? Tag a friend who is learning English 💛",
+    ],
+    "reading": [
+        "Did you understand the story without the translation? 🙌",
+        "What was your favourite moment in the story? 💬",
+        "Which new word did you learn today? 👇",
+        "Can you tell this story in one sentence? Try it below ✍️",
+        "How would you end this story? 🌙",
+        "Read it once more without the sound. Is it easier now? 📖",
+        "Who is your favourite character? 💛",
+        "Write one word from the story that you like 🌟",
+        "Did you read along with the voice? 🎧",
+        "What happens next? Tell us your idea 👇",
+    ],
+    "say": [
+        "Which pair was new for you? 👇",
+        "Did you know the difference before? Be honest 😄",
+        "Which pair should we explain next? 💬",
+        "Use one of these words in a sentence below ✍️",
+        "Tag a friend who mixes these up 😉",
+    ],
 }
 
 
-def first_comment(item):
+def first_comment(item, queue=None):
     if item.get("format") == "STORIES": return ""
-    return item.get("first_comment") or FIRST_COMMENTS.get(item.get("kind"), "")
+    if item.get("first_comment"): return item["first_comment"]
+    lines = FIRST_COMMENTS.get(item.get("kind"), [])
+    if not lines: return ""
+    done = sum(1 for i in (queue or {}).get("items", []) if i.get("kind") == item.get("kind") and i.get("review_status") == "published"
+               and i.get("format") != "STORIES")
+    return lines[done % len(lines)]
 
 
 def due_items(queue: dict, now: datetime) -> list[dict]:
@@ -79,7 +113,7 @@ def main() -> int:
     for item in items[:8]:
         item["caption"] = caption_reach.improve(item)   # English first line + five reach hashtags for the mixed audience
         item["hashtags"] = [w for w in item["caption"].split() if w.startswith("#")]   # kept, so analytics can tell which tags work
-        content = {"kind": item["format"], "caption": item.get("caption", ""), **item["media"], **({"thumb_offset": item["thumb_offset"]} if item.get("thumb_offset") else {}), **({"trial": True} if item.get("trial") else {}), **({"first_comment": first_comment(item)} if first_comment(item) else {}),
+        content = {"kind": item["format"], "caption": item.get("caption", ""), **item["media"], **({"thumb_offset": item["thumb_offset"]} if item.get("thumb_offset") else {}), **({"trial": True} if item.get("trial") else {}), **({"first_comment": first_comment(item, queue)} if first_comment(item, queue) else {}),
                    **({"_container": item["container_id"]} if item.get("container_id") else {})}
         with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
             json.dump(content, f, ensure_ascii=False)
