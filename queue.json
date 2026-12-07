@@ -6487,7 +6487,7 @@
       "content_id": "mila-sketchbook",
       "title": "Where is my sketchbook? story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/mila-sketchbook/1.jpg",
@@ -6498,7 +6498,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-07-story-mila-sketchbook/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-07T14:05+04:00",
+      "ig_media_id": "17879747163583896"
     },
     {
       "id": "2026-12-07-words-toys",
