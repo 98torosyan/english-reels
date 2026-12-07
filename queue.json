@@ -6545,7 +6545,7 @@
       "content_id": "toys",
       "title": "Toys story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "title": "Toys",
@@ -6604,7 +6604,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-07-story-toys/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-07T17:36+04:00",
+      "ig_media_id": "18080134037771786"
     },
     {
       "id": "2026-12-07-trial-words-winter-clothes",
