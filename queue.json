@@ -6428,7 +6428,7 @@
       "content_id": "ani-glasses",
       "title": "Grandpa's glasses story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/ani-glasses/1.jpg",
@@ -6439,7 +6439,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-07-story-ani-glasses/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-07T10:35+04:00",
+      "ig_media_id": "18163380106572422"
     },
     {
       "id": "2026-12-07-reading-mila-sketchbook",
