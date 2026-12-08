@@ -6801,7 +6801,7 @@
       "content_id": "body",
       "title": "My body story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "title": "My body",
@@ -6860,7 +6860,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-08-story-body/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-08T17:36+04:00",
+      "ig_media_id": "18120555533038689"
     },
     {
       "id": "2026-12-08-trial-words-breakfast",
