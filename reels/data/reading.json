@@ -2065,9 +2065,9 @@
       "title_hy": "Ձյունոտ օր",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "series": "SONA & TIGRAN",
-      "en": "It is snowing! Sona and Tigran put on their hats and mittens. They go outside. They ride on the sledge. Then they make a big snowman. Snowy jumps in the snow. The children are cold, but they are very happy.",
-      "hy": "Ձյուն է գալիս։ Սոնան ու Տիգրանը հագնում են գլխարկներն ու ձեռնոցները։ Նրանք դուրս են գալիս։ Սահնակ են քշում։ Հետո մեծ ձնեմարդ են սարքում։ Ձնիկը թռչկոտում է ձյան մեջ։ Երեխաները մրսում են, բայց շատ ուրախ են։"
+      "series": "SOPHIE & TOM",
+      "en": "It is snowing! Sophie and Tom put on their hats and mittens. They go outside. They ride on the sledge. Then they make a big snowman. Snowy jumps in the snow. The children are cold, but they are very happy.",
+      "hy": "Ձյուն է գալիս։ Սոֆին ու Թոմը հագնում են գլխարկներն ու ձեռնոցները։ Նրանք դուրս են գալիս։ Սահնակ են քշում։ Հետո մեծ ձնեմարդ են սարքում։ Սնոուին թռչկոտում է ձյան մեջ։ Երեխաները մրսում են, բայց շատ ուրախ են։"
     },
     {
       "id": "sona-skating",
@@ -2076,9 +2076,9 @@
       "title_hy": "Սառույցի վրա",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "series": "SONA & TIGRAN",
-      "en": "Sona and Tigran are at the ice rink. Tigran skates very fast. ‘Look at me!’ he says. Oh no! He falls down. Sona helps him. Now they skate together, slowly. ‘We are a good team!’ says Sona.",
-      "hy": "Սոնան ու Տիգրանը սահադաշտում են։ Տիգրանը շատ արագ է սահում։ «Նայի՛ր ինձ»,– ասում է նա։ Վա՜յ։ Նա ընկնում է։ Սոնան օգնում է նրան։ Հիմա նրանք միասին են սահում, դանդաղ։ «Մենք լավ թիմ ենք»,– ասում է Սոնան։"
+      "series": "SOPHIE & TOM",
+      "en": "Sophie and Tom are at the ice rink. Tom skates very fast. ‘Look at me!’ he says. Oh no! He falls down. Sophie helps him. Now they skate together, slowly. ‘We are a good team!’ says Sophie.",
+      "hy": "Սոֆին ու Թոմը սահադաշտում են։ Թոմը շատ արագ է սահում։ «Նայի՛ր ինձ»,– ասում է նա։ Վա՜յ։ Նա ընկնում է։ Սոֆին օգնում է նրան։ Հիմա նրանք միասին են սահում, դանդաղ։ «Մենք լավ թիմ ենք»,– ասում է Սոֆին։"
     },
     {
       "id": "sona-painting",
@@ -2087,9 +2087,9 @@
       "title_hy": "Մեծ նկարը",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "series": "SONA & TIGRAN",
-      "en": "Sona and Tigran paint a big picture. Sona paints a yellow sun. Tigran paints a little house. Then Snowy walks on the picture! Now there are paw prints everywhere. ‘Look, they are like flowers!’ says Tigran. They love their picture.",
-      "hy": "Սոնան ու Տիգրանը մեծ նկար են նկարում։ Սոնան դեղին արև է նկարում։ Տիգրանը փոքրիկ տուն է նկարում։ Հետո Ձնիկը քայլում է նկարի վրայով։ Հիմա ամենուր թաթիկների հետքեր կան։ «Նայի՛ր, ծաղիկների են նման»,– ասում է Տիգրանը։ Նրանք սիրում են իրենց նկարը։"
+      "series": "SOPHIE & TOM",
+      "en": "Sophie and Tom paint a big picture. Sophie paints a yellow sun. Tom paints a little house. Then Snowy walks on the picture! Now there are paw prints everywhere. ‘Look, they are like flowers!’ says Tom. They love their picture.",
+      "hy": "Սոֆին ու Թոմը մեծ նկար են նկարում։ Սոֆին դեղին արև է նկարում։ Թոմը փոքրիկ տուն է նկարում։ Հետո Սնոուին քայլում է նկարի վրայով։ Հիմա ամենուր թաթիկների հետքեր կան։ «Նայի՛ր, ծաղիկների են նման»,– ասում է Թոմը։ Նրանք սիրում են իրենց նկարը։"
     },
     {
       "id": "sona-mitten",
@@ -2098,20 +2098,20 @@
       "title_hy": "Կորած ձեռնոցը",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "series": "SONA & TIGRAN",
-      "en": "Sona and Tigran play in the park. Suddenly Sona stops. ‘Where is my red mitten?’ They look under the bench. They look behind the tree. It isn’t there. Then Snowy digs in the snow. He runs to Sona with the mitten! ‘Good boy, Snowy!’",
-      "hy": "Սոնան ու Տիգրանը խաղում են այգում։ Հանկարծ Սոնան կանգ է առնում։ «Ո՞ւր է իմ կարմիր ձեռնոցը»։ Նրանք նայում են նստարանի տակ։ Նայում են ծառի հետևում։ Այնտեղ չէ։ Հետո Ձնիկը փորում է ձյունը։ Նա ձեռնոցը բերանին վազում է Սոնայի մոտ։ «Ապրե՛ս, Ձնիկ»։"
+      "series": "SOPHIE & TOM",
+      "en": "Sophie and Tom play in the park. Suddenly Sophie stops. ‘Where is my red mitten?’ They look under the bench. They look behind the tree. It isn’t there. Then Snowy digs in the snow. He runs to Sophie with the mitten! ‘Good boy, Snowy!’",
+      "hy": "Սոֆին ու Թոմը խաղում են այգում։ Հանկարծ Սոֆին կանգ է առնում։ «Ո՞ւր է իմ կարմիր ձեռնոցը»։ Նրանք նայում են նստարանի տակ։ Նայում են ծառի հետևում։ Այնտեղ չէ։ Հետո Սնոուին փորում է ձյունը։ Նա ձեռնոցը բերանին վազում է Սոֆիի մոտ։ «Ապրե՛ս, Սնոուի»։"
     },
     {
       "id": "sona-bath",
       "number": 142,
       "title": "Snowy's bath",
-      "title_hy": "Ձնիկի լոգանքը",
+      "title_hy": "Սնոուիի լոգանքը",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "series": "SONA & TIGRAN",
-      "en": "Snowy is very dirty. ‘Bath time, Snowy!’ says Sona. They put him in the warm water. There are lots of bubbles. Then Snowy shakes. Now Sona and Tigran are wet too! They laugh and laugh. Snowy is clean and white again.",
-      "hy": "Ձնիկը շատ կեղտոտ է։ «Լողանալու ժամանակն է, Ձնիկ»,– ասում է Սոնան։ Նրանք նրան դնում են տաք ջրի մեջ։ Շատ փրփուր կա։ Հետո Ձնիկը թափ է տալիս իրեն։ Հիմա Սոնան ու Տիգրանն էլ են թրջված։ Նրանք ծիծաղում են ու ծիծաղում։ Ձնիկը նորից մաքուր ու սպիտակ է։"
+      "series": "SOPHIE & TOM",
+      "en": "Snowy is very dirty. ‘Bath time, Snowy!’ says Sophie. They put him in the warm water. There are lots of bubbles. Then Snowy shakes. Now Sophie and Tom are wet too! They laugh and laugh. Snowy is clean and white again.",
+      "hy": "Սնոուին շատ կեղտոտ է։ «Լողանալու ժամանակն է, Սնոուի»,– ասում է Սոֆին։ Նրանք նրան դնում են տաք ջրի մեջ։ Շատ փրփուր կա։ Հետո Սնոուին թափ է տալիս իրեն։ Հիմա Սոֆին ու Թոմն էլ են թրջված։ Նրանք ծիծաղում են ու ծիծաղում։ Սնոուին նորից մաքուր ու սպիտակ է։"
     },
     {
       "id": "nara-ball",
@@ -2120,9 +2120,9 @@
       "title_hy": "Կարմիր գնդակը",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "series": "NARA & BUBU",
-      "en": "Nara and Bubu play with a red ball. Oh! The ball is under the bed. Nara looks. She can’t see it. Bubu looks too. He finds the ball! ‘Well done, Bubu!’ says Nara.",
-      "hy": "Նարան ու Բուբուն խաղում են կարմիր գնդակով։ Օ՜։ Գնդակը մահճակալի տակ է։ Նարան նայում է։ Նա չի տեսնում այն։ Բուբուն էլ է նայում։ Նա գտնում է գնդակը։ «Ապրե՛ս, Բուբու»,– ասում է Նարան։"
+      "series": "ROSIE & BOBBY",
+      "en": "Rosie and Bobby play with a red ball. Oh! The ball is under the bed. Rosie looks. She can’t see it. Bobby looks too. He finds the ball! ‘Well done, Bobby!’ says Rosie.",
+      "hy": "Ռոզին ու Բոբին խաղում են կարմիր գնդակով։ Օ՜։ Գնդակը մահճակալի տակ է։ Ռոզին նայում է։ Նա չի տեսնում այն։ Բոբին էլ է նայում։ Նա գտնում է գնդակը։ «Ապրե՛ս, Բոբի»,– ասում է Ռոզին։"
     },
     {
       "id": "nara-bubbles",
@@ -2131,9 +2131,9 @@
       "title_hy": "Պղպջակներ",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "series": "NARA & BUBU",
-      "en": "Nara has bubbles. She blows. There are big bubbles and small bubbles. Bubu wants a bubble. He tries to catch it. Pop! Bubu laughs. ‘More bubbles, please!’",
-      "hy": "Նարան պղպջակներ ունի։ Նա փչում է։ Մեծ ու փոքր պղպջակներ են։ Բուբուն պղպջակ է ուզում։ Նա փորձում է բռնել այն։ Պո՛պ։ Բուբուն ծիծաղում է։ «Էլի պղպջակներ, խնդրում եմ»։"
+      "series": "ROSIE & BOBBY",
+      "en": "Rosie has bubbles. She blows. There are big bubbles and small bubbles. Bobby wants a bubble. He tries to catch it. Pop! Bobby laughs. ‘More bubbles, please!’",
+      "hy": "Ռոզին պղպջակներ ունի։ Նա փչում է։ Մեծ ու փոքր պղպջակներ են։ Բոբին պղպջակ է ուզում։ Նա փորձում է բռնել այն։ Պո՛պ։ Բոբին ծիծաղում է։ «Էլի պղպջակներ, խնդրում եմ»։"
     },
     {
       "id": "nara-tower",
@@ -2142,9 +2142,9 @@
       "title_hy": "Բարձր աշտարակը",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "series": "NARA & BUBU",
-      "en": "Nara has blocks. She makes a tower. Red, blue, yellow, green. The tower is very tall! Then Bubu comes. Crash! The tower falls down. ‘Let’s make a new tower,’ says Nara. They make it together.",
-      "hy": "Նարան խորանարդիկներ ունի։ Նա աշտարակ է սարքում։ Կարմիր, կապույտ, դեղին, կանաչ։ Աշտարակը շատ բարձր է։ Հետո Բուբուն է գալիս։ Թրը՛խկ։ Աշտարակը փլվում է։ «Եկ նոր աշտարակ սարքենք»,– ասում է Նարան։ Նրանք միասին են սարքում այն։"
+      "series": "ROSIE & BOBBY",
+      "en": "Rosie has blocks. She makes a tower. Red, blue, yellow, green. The tower is very tall! Then Bobby comes. Crash! The tower falls down. ‘Let’s make a new tower,’ says Rosie. They make it together.",
+      "hy": "Ռոզին խորանարդիկներ ունի։ Նա աշտարակ է սարքում։ Կարմիր, կապույտ, դեղին, կանաչ։ Աշտարակը շատ բարձր է։ Հետո Բոբին է գալիս։ Թրը՛խկ։ Աշտարակը փլվում է։ «Եկ նոր աշտարակ սարքենք»,– ասում է Ռոզին։ Նրանք միասին են սարքում այն։"
     },
     {
       "id": "nara-teddy",
@@ -2153,9 +2153,9 @@
       "title_hy": "Արջուկի քնելու ժամը",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "series": "NARA & BUBU",
-      "en": "It is evening. ‘Bedtime, Teddy!’ says Nara. She puts Teddy in his bed. She gives him a blanket. She sings a song. Bubu yawns. Now Teddy is asleep. Nara and Bubu are asleep too. Good night!",
-      "hy": "Երեկո է։ «Քնելու ժամն է, արջուկ»,– ասում է Նարան։ Նա արջուկին դնում է իր անկողնում։ Նրան ծածկոց է տալիս։ Երգ է երգում։ Բուբուն հորանջում է։ Հիմա արջուկը քնած է։ Նարան ու Բուբուն էլ են քնած։ Բարի գիշեր։"
+      "series": "ROSIE & BOBBY",
+      "en": "It is evening. ‘Bedtime, Teddy!’ says Rosie. She puts Teddy in his bed. She gives him a blanket. She sings a song. Bobby yawns. Now Teddy is asleep. Rosie and Bobby are asleep too. Good night!",
+      "hy": "Երեկո է։ «Քնելու ժամն է, արջուկ»,– ասում է Ռոզին։ Նա արջուկին դնում է իր անկողնում։ Նրան ծածկոց է տալիս։ Երգ է երգում։ Բոբին հորանջում է։ Հիմա արջուկը քնած է։ Ռոզին ու Բոբին էլ են քնած։ Բարի գիշեր։"
     },
     {
       "id": "nara-snow",
@@ -2164,9 +2164,9 @@
       "title_hy": "Բարև, ձյուն",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "series": "NARA & BUBU",
-      "en": "Look! It’s snowing! Nara and Bubu put on their boots. They go outside. They make footprints in the snow. Nara makes a snow angel. Bubu catches a snowflake on his tongue. ‘Hello, snow!’",
-      "hy": "Նայի՛ր։ Ձյուն է գալիս։ Նարան ու Բուբուն հագնում են իրենց կոշիկները։ Դուրս են գալիս։ Ձյան վրա ոտնահետքեր են թողնում։ Նարան ձյան հրեշտակ է սարքում։ Բուբուն լեզվով ձյան փաթիլ է բռնում։ «Բարև, ձյուն»։"
+      "series": "ROSIE & BOBBY",
+      "en": "Look! It’s snowing! Rosie and Bobby put on their boots. They go outside. They make footprints in the snow. Rosie makes a snow angel. Bobby catches a snowflake on his tongue. ‘Hello, snow!’",
+      "hy": "Նայի՛ր։ Ձյուն է գալիս։ Ռոզին ու Բոբին հագնում են իրենց կոշիկները։ Դուրս են գալիս։ Ձյան վրա ոտնահետքեր են թողնում։ Ռոզին ձյան հրեշտակ է սարքում։ Բոբին լեզվով ձյան փաթիլ է բռնում։ «Բարև, ձյուն»։"
     },
     {
       "id": "eva-wool",
@@ -2175,20 +2175,20 @@
       "title_hy": "Բրդե կծիկը",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "series": "EVA & PUPUSH",
-      "en": "Eva has a red ball of wool. Pupush sees it. He plays with the ball. It rolls away, and Pupush jumps after it! Oh no! Now Pupush is all red wool. Eva helps him. ‘Silly Pupush!’ she says, and she gives him a big hug.",
-      "hy": "Էվան կարմիր բրդե կծիկ ունի։ Պուպուշը տեսնում է այն։ Նա խաղում է կծիկի հետ։ Կծիկը գլորվում է, և Պուպուշը ցատկում է նրա հետևից։ Վա՜յ։ Հիմա Պուպուշը ամբողջովին կարմիր թելի մեջ է։ Էվան օգնում է նրան։ «Չարաճճի Պուպուշ»,– ասում է նա ու ամուր գրկում նրան։"
+      "series": "EVA & PIP",
+      "en": "Eva has a red ball of wool. Pip sees it. He plays with the ball. It rolls away, and Pip jumps after it! Oh no! Now Pip is all red wool. Eva helps him. ‘Silly Pip!’ she says, and she gives him a big hug.",
+      "hy": "Էվան կարմիր բրդե կծիկ ունի։ Փիփը տեսնում է այն։ Նա խաղում է կծիկի հետ։ Կծիկը գլորվում է, և Փիփը ցատկում է նրա հետևից։ Վա՜յ։ Հիմա Փիփը ամբողջովին կարմիր թելի մեջ է։ Էվան օգնում է նրան։ «Չարաճճի Փիփ»,– ասում է նա ու ամուր գրկում նրան։"
     },
     {
       "id": "eva-milk",
       "number": 149,
-      "title": "Pupush wants milk",
-      "title_hy": "Պուպուշն էլ կաթ է ուզում",
+      "title": "Pip wants milk",
+      "title_hy": "Փիփն էլ կաթ է ուզում",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "series": "EVA & PUPUSH",
-      "en": "It is breakfast time. Eva has a glass of milk. Pupush looks at the milk. He wants it too! He touches the glass with his paw. Oops! The milk falls on the table. Eva cleans Pupush, and then they both laugh.",
-      "hy": "Նախաճաշի ժամն է։ Էվան մի բաժակ կաթ ունի։ Պուպուշը նայում է կաթին։ Նա էլ է ուզում։ Նա թաթով դիպչում է բաժակին։ Վա՜յ։ Կաթը թափվում է սեղանին։ Էվան մաքրում է Պուպուշին, հետո երկուսն էլ ծիծաղում են։"
+      "series": "EVA & PIP",
+      "en": "It is breakfast time. Eva has a glass of milk. Pip looks at the milk. He wants it too! He touches the glass with his paw. Oops! The milk falls on the table. Eva cleans Pip, and then they both laugh.",
+      "hy": "Նախաճաշի ժամն է։ Էվան մի բաժակ կաթ ունի։ Փիփը նայում է կաթին։ Նա էլ է ուզում։ Նա թաթով դիպչում է բաժակին։ Վա՜յ։ Կաթը թափվում է սեղանին։ Էվան մաքրում է Փիփին, հետո երկուսն էլ ծիծաղում են։"
     },
     {
       "id": "eva-flower",
@@ -2197,9 +2197,9 @@
       "title_hy": "Փոքրիկ ծաղիկը",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "series": "EVA & PUPUSH",
-      "en": "Eva is in the garden. She makes a little hole. Then she plants a pink flower. Look! A butterfly comes. ‘Hello, butterfly!’ says Eva. The butterfly sits on Pupush’s nose. Eva and Pupush are very happy.",
-      "hy": "Էվան այգում է։ Նա փոքրիկ փոս է փորում։ Հետո վարդագույն ծաղիկ է տնկում։ Նայի՛ր։ Մի թիթեռ է գալիս։ «Բարև, թիթեռ»,– ասում է Էվան։ Թիթեռը նստում է Պուպուշի քթին։ Էվան ու Պուպուշը շատ ուրախ են։"
+      "series": "EVA & PIP",
+      "en": "Eva is in the garden. She makes a little hole. Then she plants a pink flower. Look! A butterfly comes. ‘Hello, butterfly!’ says Eva. The butterfly sits on Pip’s nose. Eva and Pip are very happy.",
+      "hy": "Էվան այգում է։ Նա փոքրիկ փոս է փորում։ Հետո վարդագույն ծաղիկ է տնկում։ Նայի՛ր։ Մի թիթեռ է գալիս։ «Բարև, թիթեռ»,– ասում է Էվան։ Թիթեռը նստում է Փիփի քթին։ Էվան ու Փիփը շատ ուրախ են։"
     },
     {
       "id": "eva-boots",
@@ -2208,9 +2208,9 @@
       "title_hy": "Կարմիր կոշիկները",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "series": "EVA & PUPUSH",
-      "en": "Eva puts on her new red boots. She sees a little puddle in the garden. ‘Splash!’ she says and jumps in. Pupush watches from a dry stone. One tiny drop lands on his nose. He shakes his head, and Eva giggles.",
-      "hy": "Էվան հագնում է իր նոր կարմիր կոշիկները։ Այգում նա մի փոքրիկ ջրափոս է տեսնում։ «Չըփլա՜շ»,– ասում է նա ու ցատկում ջրափոսի մեջ։ Պուպուշը չոր քարի վրայից նայում է նրան։ Մի փոքրիկ կաթիլ ընկնում է նրա քթին։ Նա թափ է տալիս գլուխը, իսկ Էվան քրքջում է։"
+      "series": "EVA & PIP",
+      "en": "Eva puts on her new red boots. She sees a little puddle in the garden. ‘Splash!’ she says and jumps in. Pip watches from a dry stone. One tiny drop lands on his nose. He shakes his head, and Eva giggles.",
+      "hy": "Էվան հագնում է իր նոր կարմիր կոշիկները։ Այգում նա մի փոքրիկ ջրափոս է տեսնում։ «Չըփլա՜շ»,– ասում է նա ու ցատկում ջրափոսի մեջ։ Փիփը չոր քարի վրայից նայում է նրան։ Մի փոքրիկ կաթիլ ընկնում է նրա քթին։ Նա թափ է տալիս գլուխը, իսկ Էվան քրքջում է։"
     },
     {
       "id": "eva-hide",
@@ -2219,9 +2219,9 @@
       "title_hy": "Պահմտոցի",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "series": "EVA & PUPUSH",
-      "en": "Eva plays hide and seek with Pupush. She hides behind the big sofa. Pupush looks under the table. Then he sees her red shoes. He follows them and finds Eva. ‘Here I am!’ she says, and Pupush gives a happy jump.",
-      "hy": "Էվան Պուպուշի հետ պահմտոցի է խաղում։ Նա թաքնվում է մեծ բազմոցի հետևում։ Պուպուշը նայում է սեղանի տակ։ Հետո նա նկատում է Էվայի կարմիր կոշիկները։ Նա հետևում է դրանց ու գտնում Էվային։ «Ահա՜ ես այստեղ եմ»,– ասում է Էվան, իսկ Պուպուշը ուրախ ցատկ է անում։"
+      "series": "EVA & PIP",
+      "en": "Eva plays hide and seek with Pip. She hides behind the big sofa. Pip looks under the table. Then he sees her red shoes. He follows them and finds Eva. ‘Here I am!’ she says, and Pip gives a happy jump.",
+      "hy": "Էվան Փիփի հետ պահմտոցի է խաղում։ Նա թաքնվում է մեծ բազմոցի հետևում։ Փիփը նայում է սեղանի տակ։ Հետո նա նկատում է Էվայի կարմիր կոշիկները։ Նա հետևում է դրանց ու գտնում Էվային։ «Ահա՜ ես այստեղ եմ»,– ասում է Էվան, իսկ Փիփը ուրախ ցատկ է անում։"
     },
     {
       "id": "eva-butterfly",
@@ -2230,9 +2230,9 @@
       "title_hy": "Կապույտ թիթեռը",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "series": "EVA & PUPUSH",
-      "en": "Eva sits in the garden with Pupush. A blue butterfly flies near a flower. Pupush watches it with wide eyes. The butterfly lands on Eva’s yellow bow. Eva stays very still. Pupush looks up, and the butterfly tickles his nose!",
-      "hy": "Էվան Պուպուշի հետ նստած է այգում։ Մի կապույտ թիթեռ թռչում է ծաղկի մոտով։ Պուպուշը լայն բացված աչքերով հետևում է նրան։ Թիթեռը նստում է Էվայի դեղին ժապավենի վրա։ Էվան շատ անշարժ է մնում։ Պուպուշը վեր է նայում, և թիթեռը թեթևակի դիպչում է նրա քթին։"
+      "series": "EVA & PIP",
+      "en": "Eva sits in the garden with Pip. A blue butterfly flies near a flower. Pip watches it with wide eyes. The butterfly lands on Eva’s yellow bow. Eva stays very still. Pip looks up, and the butterfly tickles his nose!",
+      "hy": "Էվան Փիփի հետ նստած է այգում։ Մի կապույտ թիթեռ թռչում է ծաղկի մոտով։ Փիփը լայն բացված աչքերով հետևում է նրան։ Թիթեռը նստում է Էվայի դեղին ժապավենի վրա։ Էվան շատ անշարժ է մնում։ Փիփը վեր է նայում, և թիթեռը թեթևակի դիպչում է նրա քթին։"
     },
     {
       "id": "eva-balloon",
@@ -2241,42 +2241,42 @@
       "title_hy": "Ծննդյան փուչիկը",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "series": "EVA & PUPUSH",
-      "en": "It is Eva’s birthday. She holds a big yellow balloon. Pupush plays with the ribbon. The balloon floats up to the ceiling. Eva looks up and laughs. Pupush sits below it like a little birthday guard!",
-      "hy": "Էվայի ծննդյան օրն է։ Նա բռնել է մեծ դեղին փուչիկը։ Պուպուշը թաթով խաղում է փուչիկի ժապավենի հետ։ Փուչիկը բարձրանում ու հասնում է առաստաղին։ Էվան վեր է նայում ու ծիծաղում։ Պուպուշը նստում է դրա տակ՝ ինչպես փոքրիկ ծննդյան պահակ։"
+      "series": "EVA & PIP",
+      "en": "It is Eva’s birthday. She holds a big yellow balloon. Pip plays with the ribbon. The balloon floats up to the ceiling. Eva looks up and laughs. Pip sits below it like a little birthday guard!",
+      "hy": "Էվայի ծննդյան օրն է։ Նա բռնել է մեծ դեղին փուչիկը։ Փիփը թաթով խաղում է փուչիկի ժապավենի հետ։ Փուչիկը բարձրանում ու հասնում է առաստաղին։ Էվան վեր է նայում ու ծիծաղում։ Փիփը նստում է դրա տակ՝ ինչպես փոքրիկ ծննդյան պահակ։"
     },
     {
       "id": "eva-drawing",
       "number": 155,
-      "title": "Eva draws Pupush",
-      "title_hy": "Էվան նկարում է Պուպուշին",
+      "title": "Eva draws Pip",
+      "title_hy": "Էվան նկարում է Փիփին",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "series": "EVA & PUPUSH",
-      "en": "Eva takes her crayons and some paper. She draws Pupush with a round face. She adds two blue eyes and a ginger tail. Pupush sits beside her and looks at the page. Eva shows him the picture. Pupush touches the nose in the picture with his paw!",
-      "hy": "Էվան վերցնում է մատիտներն ու թուղթը։ Նա նկարում է Պուպուշի կլորիկ դեմքը։ Ավելացնում է երկու կապույտ աչք ու նարնջագույն պոչ։ Պուպուշը նստում է նրա կողքին ու նայում թղթին։ Էվան ցույց է տալիս նրան նկարը։ Պուպուշը թաթով դիպչում է նկարի քթին։"
+      "series": "EVA & PIP",
+      "en": "Eva takes her crayons and some paper. She draws Pip with a round face. She adds two blue eyes and a ginger tail. Pip sits beside her and looks at the page. Eva shows him the picture. Pip touches the nose in the picture with his paw!",
+      "hy": "Էվան վերցնում է մատիտներն ու թուղթը։ Նա նկարում է Փիփի կլորիկ դեմքը։ Ավելացնում է երկու կապույտ աչք ու նարնջագույն պոչ։ Փիփը նստում է նրա կողքին ու նայում թղթին։ Էվան ցույց է տալիս նրան նկարը։ Փիփը թաթով դիպչում է նկարի քթին։"
     },
     {
       "id": "eva-umbrella",
       "number": 156,
-      "title": "An umbrella for Pupush",
-      "title_hy": "Հովանոց Պուպուշի համար",
+      "title": "An umbrella for Pip",
+      "title_hy": "Հովանոց Փիփի համար",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "series": "EVA & PUPUSH",
-      "en": "Rain falls softly in the garden. Eva opens her little yellow umbrella. Pupush sits under a green leaf. Eva holds the umbrella over him. Pupush walks close to her red shoes. They watch the rain together, warm and dry.",
-      "hy": "Այգում մեղմ անձրև է գալիս։ Էվան բացում է իր փոքրիկ դեղին հովանոցը։ Պուպուշը նստում է կանաչ տերևի տակ։ Էվան հովանոցը պահում է նրա վրա։ Պուպուշը քայլում է նրա կարմիր կոշիկների կողքով։ Նրանք միասին հետևում են անձրևին՝ տաք ու չոր մնալով։"
+      "series": "EVA & PIP",
+      "en": "Rain falls softly in the garden. Eva opens her little yellow umbrella. Pip sits under a green leaf. Eva holds the umbrella over him. Pip walks close to her red shoes. They watch the rain together, warm and dry.",
+      "hy": "Այգում մեղմ անձրև է գալիս։ Էվան բացում է իր փոքրիկ դեղին հովանոցը։ Փիփը նստում է կանաչ տերևի տակ։ Էվան հովանոցը պահում է նրա վրա։ Փիփը քայլում է նրա կարմիր կոշիկների կողքով։ Նրանք միասին հետևում են անձրևին՝ տաք ու չոր մնալով։"
     },
     {
       "id": "eva-goodnight",
       "number": 157,
-      "title": "Goodnight, Pupush",
-      "title_hy": "Բարի գիշեր, Պուպուշ",
+      "title": "Goodnight, Pip",
+      "title_hy": "Բարի գիշեր, Փիփ",
       "level": "A1",
       "voice": "chatterbox:sonia",
-      "series": "EVA & PUPUSH",
-      "en": "The moon shines outside Eva’s window. Eva puts on her pyjamas. Pupush curls up on her soft blanket. Eva gives him a gentle hug. ‘Goodnight, Pupush,’ she whispers. Pupush closes his blue eyes and dreams of warm milk.",
-      "hy": "Լուսինը փայլում է Էվայի պատուհանից այն կողմ։ Էվան հագնում է իր պիժաման։ Պուպուշը կծկվում է նրա փափուկ վերմակի վրա։ Էվան նրբորեն գրկում է նրան։ «Բարի գիշեր, Պուպուշ»,– շշնջում է նա։ Պուպուշը փակում է կապույտ աչքերն ու երազում տաք կաթի մասին։"
+      "series": "EVA & PIP",
+      "en": "The moon shines outside Eva’s window. Eva puts on her pyjamas. Pip curls up on her soft blanket. Eva gives him a gentle hug. ‘Goodnight, Pip,’ she whispers. Pip closes his blue eyes and dreams of warm milk.",
+      "hy": "Լուսինը փայլում է Էվայի պատուհանից այն կողմ։ Էվան հագնում է իր պիժաման։ Փիփը կծկվում է նրա փափուկ վերմակի վրա։ Էվան նրբորեն գրկում է նրան։ «Բարի գիշեր, Փիփ»,– շշնջում է նա։ Փիփը փակում է կապույտ աչքերն ու երազում տաք կաթի մասին։"
     }
   ]
 }

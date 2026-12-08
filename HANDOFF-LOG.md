@@ -366,3 +366,4 @@ Open:
 - assets/reading/{nara-ball,nara-bubbles,nara-tower,nara-teddy,nara-snow,eva-wool,eva-milk,eva-flower}/sheet.png (2x3, cut by reading-sheets.yml).
 - reading.json: EVA & PUPUSH (10). eva-wool/milk/flower texts written to match the pictures received; the other 7 come from the owner's GPT file (eva-stories.json), lightly simplified; Armenian names fixed (Էվա, Պուպուշ). Those 7 have no pictures yet.
 - docs/5-Eva-ev-enkerner-10-GPT.txt: next picture chat, a different main character each story (Aro, Mane, Bobik, Kiki, Pshik, Lusik, Eva, Pupush); "start" gives eva-friends.json.
+- Owner: English names only. Sona/Tigran → Sophie/Tom, Nara/Bubu → Rosie/Bobby, Pupush → Pip, Aro/Mane/Lusik/Bobik/Pshik → Oliver/Molly/Lucy/Buddy/Spike, Tiko → Toby (docs/1-Sophie-Tom.txt, 2-Rosie-Bobby.txt, 5-Eva-and-friends-10-GPT.txt, 6-Toby-10-GPT.txt). Series SOPHIE & TOM, ROSIE & BOBBY, EVA & PIP.
