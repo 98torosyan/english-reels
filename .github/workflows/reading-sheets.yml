@@ -1,6 +1,7 @@
 name: Reading sheets to pictures
 on:
   push:
+    branches: [main]   # a sheet pushed on a work branch is cut after the merge (8 Dec: voices went to a branch)
     paths: ["assets/reading/*/sheet.png", ".github/workflows/reading-sheets.yml"]
 permissions:
   contents: write
@@ -36,4 +37,4 @@ jobs:
       - name: Make the voices next
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run voices.yml --ref "${GITHUB_REF_NAME}"
+        run: gh workflow run voices.yml --ref main
