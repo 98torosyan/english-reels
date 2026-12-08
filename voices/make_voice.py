@@ -5,7 +5,7 @@ For every assets/lessons/<id>.lesson.json without <id>.mp3 it writes:
   <id>.json  {start, end, starts, tag, words:[[s,e],…], env, hop} — same format as the site.
 Words are matched to the whitespace-separated tokens of the lesson text, so karaoke highlighting works.
 """
-import asyncio, json, re, subprocess
+import asyncio, json, os, re, subprocess, time
 from pathlib import Path
 import edge_tts
 
@@ -13,6 +13,11 @@ ROOT = Path(__file__).resolve().parents[1]
 LESSONS = Path(__file__).resolve().parents[1] / "assets" / "lessons"
 CLEAN = re.compile(r"[^\w']+", re.UNICODE)
 GAP = 0.9  # seconds of silence after each sentence
+# The storyteller voice is slow on the runner's CPU (about two minutes a sentence with retakes): a long batch must stop
+# starting new stories in time for the workflow to save what is done (a job stopped by its time limit saves nothing).
+# VOICE_BUDGET_MIN sets the minutes; when stories are left, their count goes to the file named in VOICE_LEFT_FILE.
+T0 = time.monotonic()
+BUDGET = float(os.environ.get("VOICE_BUDGET_MIN") or 0) * 60
 
 def norm(s): return CLEAN.sub("", s.replace("’", "'")).lower().strip("'")
 
@@ -156,13 +161,24 @@ def voice_reading():
     root = LESSONS.parents[1]
     data = json.loads((root / "reels/data/reading.json").read_text(encoding="utf-8"))
     PAUSE = 0.65
-    for st in data["stories"]:
+    # the story that goes out first is voiced first, so a batch cut by the time budget never holds up a near post
+    try: queue = json.loads((root / "queue.json").read_text(encoding="utf-8"))["items"]
+    except (OSError, ValueError, KeyError): queue = []
+    due = {}
+    for i in queue:
+        if i.get("kind") == "reading" and not i.get("published_at") and i.get("date"):
+            due[i.get("content_id")] = min(due.get(i.get("content_id"), "9999"), i["date"])
+    stories = sorted(data["stories"], key=lambda st: due.get(st["id"], "9999"))
+    left = 0
+    for st in stories:
         out = root / "assets" / "reading" / st["id"]; out.mkdir(parents=True, exist_ok=True)
         mp3, tj = out / "p.mp3", out / "p.json"
         pace = "v2-slow"
         if mp3.exists() and tj.exists():
             old = json.loads(tj.read_text())
             if old.get("text") == st["en"] and old.get("tag") == st["voice"] and old.get("pace") == pace: continue
+        if BUDGET and time.monotonic() - T0 > BUDGET:
+            left += 1; continue
         sents = re.split(r"(?<=[.!?'])\s+(?=[A-Z'])", st["en"])
         try:
             parts, words, t = [], [], 0.0
@@ -184,6 +200,9 @@ def voice_reading():
         except Exception as error:
             print(f"SKIPPED reading {st['id']}: {error}"); mp3.unlink(missing_ok=True); continue
         tj.write_text(json.dumps({"text": st["en"], "words": words, "tag": st["voice"], "pace": pace}), encoding="utf-8"); made += 1
+    if left:
+        print(f"out of time: {left} reading(s) left for the next run")
+        if os.environ.get("VOICE_LEFT_FILE"): Path(os.environ["VOICE_LEFT_FILE"]).write_text(f"{left} {made}\n")
     return made
 
 

@@ -111,7 +111,8 @@ def main() -> int:
     code = 0
     wait_until = time.monotonic() + 240   # one waiting budget for the whole run: eight late links must not hit the job's time limit
     for item in items[:8]:
-        item["caption"] = caption_reach.improve(item)   # English first line + five reach hashtags for the mixed audience
+        try: item["caption"] = caption_reach.improve(item)   # English first line + five reach hashtags for the mixed audience
+        except Exception as error: print(f"caption kept as written for {item['id']} ({type(error).__name__}: {error})")
         item["hashtags"] = [w for w in item["caption"].split() if w.startswith("#")]   # kept, so analytics can tell which tags work
         content = {"kind": item["format"], "caption": item.get("caption", ""), **item["media"], **({"thumb_offset": item["thumb_offset"]} if item.get("thumb_offset") else {}), **({"trial": True} if item.get("trial") else {}), **({"first_comment": first_comment(item, queue)} if first_comment(item, queue) else {}),
                    **({"_container": item["container_id"]} if item.get("container_id") else {})}
@@ -134,6 +135,15 @@ def main() -> int:
             item["attempts"] = item.get("attempts", 0) + (0 if transient else 1); item["last_error"] = str(error)[:300]
             if publish.LAST_CONTAINER_ID: item["container_id"] = publish.LAST_CONTAINER_ID
             if item["attempts"] >= 3: item["review_status"] = "failed"
+            if not dry: QUEUE.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            continue
+        except Exception as error:   # an unexpected error (a dropped connection, a bad item) must not stop the other due posts
+            print(f"Unexpected error for {item['id']}: {type(error).__name__}: {error}"); code = 1
+            item["last_error"] = f"{type(error).__name__}: {error}"[:300]
+            # the saved container tells the next run whether this post already went live (Stories have no caption to check)
+            if publish.LAST_CONTAINER_ID: item["container_id"] = publish.LAST_CONTAINER_ID
+            if publish.LAST_MEDIA_ID and not dry:
+                item["published_at"] = now.isoformat(timespec="minutes"); item["review_status"] = "published"; item["ig_media_id"] = publish.LAST_MEDIA_ID
             if not dry: QUEUE.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
             continue
         if rc == 0 and not dry:

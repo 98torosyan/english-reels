@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write   # to start itself again when a long batch is cut by the time budget
 concurrency:
   group: voices
   cancel-in-progress: false
@@ -14,13 +15,18 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 170   # long batches of new stories took up to 90 minutes
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg >/dev/null && pip install "edge-tts>=7.0" soundfile
       - run: python voices/make_voice.py
       - name: Storyteller voice (Chatterbox) for the clips that use it
+        env:
+          # stop starting new stories after 90 minutes, so the audio made so far is saved (a job stopped by its
+          # 170-minute limit saved nothing: 4 Dec); the stories left are voiced by the next run, nearest post first
+          VOICE_BUDGET_MIN: "90"
+          VOICE_LEFT_FILE: ${{ runner.temp }}/voices-left.txt
         run: |
           if grep -rq '"chatterbox:' reels/data 2>/dev/null; then
             pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
@@ -29,7 +35,7 @@ jobs:
             python voices/make_voice.py
           fi
       - name: Cache alignment model
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: ~/.cache/huggingface
           key: hf-ctc-aligner-v1
@@ -37,7 +43,7 @@ jobs:
         run: |
           pip install -q pedalboard
           pip install -q "git+https://github.com/MahmoudAshraf97/ctc-forced-aligner.git"
-          python tools/voice_finish.py --budget 50 || echo "voice finishing skipped this time"
+          python tools/voice_finish.py --budget 35 || echo "voice finishing skipped this time"
       - name: Save audio
         run: |
           git add assets/voice-ref assets/reading
@@ -47,4 +53,15 @@ jobs:
             git config user.email 98torosyan@gmail.com
             git commit -m "Ավելացնել նոր պատմությունների ձայները"
             ok=0; for k in 1 2 3 4 5; do git pull --rebase && git push && ok=1 && break; git rebase --abort 2>/dev/null || true; sleep 7; done; [ "$ok" = 1 ]
+          fi
+      - name: Start again for the stories left (only when this run made progress)
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LEFT_FILE: ${{ runner.temp }}/voices-left.txt
+        run: |
+          if [ -f "$LEFT_FILE" ]; then
+            read -r left made < "$LEFT_FILE"
+            if [ "${made:-0}" -gt 0 ]; then echo "$left reading(s) left: starting the next batch"; gh workflow run voices.yml --ref main
+            else echo "::error::$left reading(s) left and none could be voiced in this run"; exit 1; fi
           fi
