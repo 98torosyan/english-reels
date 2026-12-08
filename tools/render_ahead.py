@@ -22,9 +22,9 @@ def reading_cover(i, folder):
     story = next((s for s in json.loads((ROOT / "reels" / "data" / "reading.json").read_text(encoding="utf-8"))["stories"] if s["id"] == i), None)
     if not pic.exists() or not story: return False
     work = folder / ".card"; work.mkdir(exist_ok=True)
-    (work / "cover.json").write_text(json.dumps({"picture": str(pic), "title": story["title"], "cover": True}), encoding="utf-8")
+    (work / "cover.json").write_text(json.dumps({"picture": str(pic), "title": story["title"], "cover": "poster"}), encoding="utf-8")
     subprocess.run(["node", str(ROOT / "reels" / "story_still.js"), str(work / "cover.json"), str(folder / "cover.jpg")], cwd=ROOT, check=True)
-    shutil.rmtree(work, ignore_errors=True); (folder / ".cover2").write_text("1"); return True
+    shutil.rmtree(work, ignore_errors=True); (folder / ".cover3").write_text("1"); return True
 
 
 def render(item, media):
@@ -76,7 +76,7 @@ def main():
         elif it["review_status"] != "staged" or not 0 <= (dt.date.fromisoformat(it["date"]) - today).days <= a.days: continue
         missing = [f for f in files_for(it) if not (media / f).exists()]
         folder = media / it["id"]
-        if not missing and "reading" in it["render"] and not (folder / ".cover2").exists():   # rendered before the new cover
+        if not missing and "reading" in it["render"] and not (folder / ".cover3").exists():   # rendered before the new cover
             try:
                 if reading_cover(it["render"]["reading"], folder): print("new cover", it["id"], flush=True)
             except Exception as e: failed.append(f"{it['id']} cover: {e}")
