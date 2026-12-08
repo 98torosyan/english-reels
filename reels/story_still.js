@@ -32,7 +32,7 @@ const s = styles[spec.style] || styles.peach;
 // cover: a reel cover. The profile grid shows only the middle 1080×1440 of it, so picture and title sit inside that
 // zone (240 px kept free top and bottom), the picture is as large as possible, and there is no button.
 const cover = !!spec.cover;
-const soft = spec.cover ? [9, 80, 7] : spec.style === 'night' ? [24, 70, 18] : [24, 78, 13];   // a dark page needs a wider melt around a light picture
+const soft = spec.cover ? [9, 80, 12] : spec.style === 'night' ? [24, 70, 18] : [24, 78, 13];   // a dark page needs a wider melt around a light picture
 // two nested masks (one per direction) melt the picture on all four sides; a single composite mask is not reliable
 const meltV = `linear-gradient(transparent 0,#000 ${soft[0]}%,#000 ${soft[1]}%,transparent 100%)`;
 const meltH = `linear-gradient(90deg,transparent 0,#000 ${soft[2]}%,#000 ${100 - soft[2]}%,transparent 100%)`;
