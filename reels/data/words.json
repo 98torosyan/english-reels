@@ -3908,6 +3908,381 @@
         "#housework",
         "#englishvocabulary"
       ]
+    },
+    {
+      "id": "feelings",
+      "title": "Feelings",
+      "title_hy": "Զգացմունքներ",
+      "music": "new/cafe-accordion.m4a",
+      "intro": "Let's learn some new words! Feelings.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "happy",
+          "/ˈhæpi/",
+          "ուրախ"
+        ],
+        [
+          "sad",
+          "/sæd/",
+          "տխուր"
+        ],
+        [
+          "angry",
+          "/ˈæŋɡri/",
+          "բարկացած"
+        ],
+        [
+          "tired",
+          "/ˈtaɪəd/",
+          "հոգնած"
+        ],
+        [
+          "scared",
+          "/skeəd/",
+          "վախեցած"
+        ],
+        [
+          "surprised",
+          "/səˈpraɪzd/",
+          "զարմացած"
+        ],
+        [
+          "bored",
+          "/bɔːd/",
+          "ձանձրացած"
+        ],
+        [
+          "excited",
+          "/ɪkˈsaɪtɪd/",
+          "ոգևորված"
+        ],
+        [
+          "hungry",
+          "/ˈhʌŋɡri/",
+          "սոված"
+        ],
+        [
+          "thirsty",
+          "/ˈθɜːsti/",
+          "ծարավ"
+        ],
+        [
+          "cold",
+          "/kəʊld/",
+          "մրսած"
+        ],
+        [
+          "hot",
+          "/hɒt/",
+          "շոգ"
+        ]
+      ],
+      "emoji": "😊",
+      "tags": [
+        "#feelings",
+        "#emotionsinenglish"
+      ]
+    },
+    {
+      "id": "daily-routine",
+      "title": "My day",
+      "title_hy": "Իմ օրը",
+      "music": "new/cafe-accordion.m4a",
+      "intro": "Let's learn some new words! My day.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "wake up",
+          "/weɪk ʌp/",
+          "արթնանալ"
+        ],
+        [
+          "brush your teeth",
+          "/brʌʃ jɔː tiːθ/",
+          "ատամները լվանալ"
+        ],
+        [
+          "have a shower",
+          "/hæv ə ˈʃaʊə/",
+          "լոգանք ընդունել"
+        ],
+        [
+          "get dressed",
+          "/ɡet drest/",
+          "հագնվել"
+        ],
+        [
+          "have breakfast",
+          "/hæv ˈbrekfəst/",
+          "նախաճաշել"
+        ],
+        [
+          "go to work",
+          "/ɡəʊ tə wɜːk/",
+          "գնալ աշխատանքի"
+        ],
+        [
+          "go to school",
+          "/ɡəʊ tə skuːl/",
+          "գնալ դպրոց"
+        ],
+        [
+          "cook",
+          "/kʊk/",
+          "ճաշ եփել"
+        ],
+        [
+          "wash the dishes",
+          "/wɒʃ ðə ˈdɪʃɪz/",
+          "աման լվանալ"
+        ],
+        [
+          "do homework",
+          "/duː ˈhəʊmwɜːk/",
+          "դասերը անել"
+        ],
+        [
+          "watch TV",
+          "/wɒtʃ ˌtiːˈviː/",
+          "հեռուստացույց դիտել"
+        ],
+        [
+          "go to bed",
+          "/ɡəʊ tə bed/",
+          "գնալ քնելու"
+        ]
+      ],
+      "emoji": "⏰",
+      "tags": [
+        "#dailyroutine",
+        "#everydayenglish"
+      ]
+    },
+    {
+      "id": "people",
+      "title": "People",
+      "title_hy": "Մարդիկ",
+      "music": "new/cafe-accordion.m4a",
+      "intro": "Let's learn some new words! People.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "baby",
+          "/ˈbeɪbi/",
+          "երեխա"
+        ],
+        [
+          "boy",
+          "/bɔɪ/",
+          "տղա"
+        ],
+        [
+          "girl",
+          "/ɡɜːl/",
+          "աղջիկ"
+        ],
+        [
+          "teenager",
+          "/ˈtiːneɪdʒə/",
+          "դեռահաս"
+        ],
+        [
+          "man",
+          "/mæn/",
+          "տղամարդ"
+        ],
+        [
+          "woman",
+          "/ˈwʊmən/",
+          "կին"
+        ],
+        [
+          "old man",
+          "/əʊld mæn/",
+          "ծեր տղամարդ"
+        ],
+        [
+          "old woman",
+          "/əʊld ˈwʊmən/",
+          "ծեր կին"
+        ],
+        [
+          "twins",
+          "/twɪnz/",
+          "երկվորյակներ"
+        ],
+        [
+          "friends",
+          "/frendz/",
+          "ընկերներ"
+        ],
+        [
+          "family",
+          "/ˈfæməli/",
+          "ընտանիք"
+        ],
+        [
+          "neighbour",
+          "/ˈneɪbə/",
+          "հարևան"
+        ]
+      ],
+      "emoji": "👨‍👩‍👧",
+      "tags": [
+        "#peopleinenglish",
+        "#englishwords"
+      ]
+    },
+    {
+      "id": "cafe",
+      "title": "At the café",
+      "title_hy": "Սրճարանում",
+      "music": "new/cafe-accordion.m4a",
+      "intro": "Let's learn some new words! At the café.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "coffee",
+          "/ˈkɒfi/",
+          "սուրճ"
+        ],
+        [
+          "cappuccino",
+          "/ˌkæpʊˈtʃiːnəʊ/",
+          "կապուչինո"
+        ],
+        [
+          "tea",
+          "/tiː/",
+          "թեյ"
+        ],
+        [
+          "hot chocolate",
+          "/ˌhɒt ˈtʃɒklət/",
+          "տաք շոկոլադ"
+        ],
+        [
+          "croissant",
+          "/ˈkwæsɒ̃/",
+          "կրուասան"
+        ],
+        [
+          "cake",
+          "/keɪk/",
+          "տորթ"
+        ],
+        [
+          "muffin",
+          "/ˈmʌfɪn/",
+          "մաֆին"
+        ],
+        [
+          "biscuit",
+          "/ˈbɪskɪt/",
+          "թխվածքաբլիթ"
+        ],
+        [
+          "menu",
+          "/ˈmenjuː/",
+          "ճաշացանկ"
+        ],
+        [
+          "waiter",
+          "/ˈweɪtə/",
+          "մատուցող"
+        ],
+        [
+          "table",
+          "/ˈteɪbl/",
+          "սեղան"
+        ],
+        [
+          "bill",
+          "/bɪl/",
+          "հաշիվ"
+        ]
+      ],
+      "emoji": "☕",
+      "tags": [
+        "#cafeenglish",
+        "#englishwords"
+      ]
+    },
+    {
+      "id": "supermarket",
+      "title": "At the supermarket",
+      "title_hy": "Սուպերմարկետում",
+      "music": "new/cafe-accordion.m4a",
+      "intro": "Let's learn some new words! At the supermarket.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "trolley",
+          "/ˈtrɒli/",
+          "սայլակ"
+        ],
+        [
+          "basket",
+          "/ˈbɑːskɪt/",
+          "զամբյուղ"
+        ],
+        [
+          "shelf",
+          "/ʃelf/",
+          "դարակ"
+        ],
+        [
+          "bag",
+          "/bæɡ/",
+          "տոպրակ"
+        ],
+        [
+          "checkout",
+          "/ˈtʃekaʊt/",
+          "դրամարկղ"
+        ],
+        [
+          "cashier",
+          "/kæˈʃɪə/",
+          "գանձապահ"
+        ],
+        [
+          "price",
+          "/praɪs/",
+          "գին"
+        ],
+        [
+          "receipt",
+          "/rɪˈsiːt/",
+          "կտրոն"
+        ],
+        [
+          "card",
+          "/kɑːd/",
+          "քարտ"
+        ],
+        [
+          "money",
+          "/ˈmʌni/",
+          "փող"
+        ],
+        [
+          "bottle",
+          "/ˈbɒtl/",
+          "շիշ"
+        ],
+        [
+          "box",
+          "/bɒks/",
+          "տուփ"
+        ]
+      ],
+      "emoji": "🛒",
+      "tags": [
+        "#shoppingenglish",
+        "#englishwords"
+      ]
     }
   ]
 }
