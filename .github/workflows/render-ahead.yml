@@ -26,22 +26,22 @@ jobs:
     env:
       CHROME_PATH: /usr/bin/google-chrome
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Check the media token
         env:
           MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
         run: if [ -z "$MEDIA_TOKEN" ]; then echo "::error::Secret MEDIA_TOKEN is missing (token with write access to english-reels-media)"; exit 1; fi
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           repository: 98torosyan/english-reels-media
           ref: media
           path: media
           token: ${{ secrets.MEDIA_TOKEN }}
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: "20"
           cache: npm
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg >/dev/null && npm ci --no-audit --no-fund && pip install -q pillow numpy opencv-python-headless

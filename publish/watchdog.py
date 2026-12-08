@@ -73,7 +73,7 @@ def media_missing(now=None, items=None, files=None, hours=48):
 def failed_runs(now=None, hours=24):
     """Watched workflows whose latest run in the last day failed (a later success clears it)."""
     now = now or dt.datetime.now(dt.timezone.utc)
-    try: runs = _gh(f"repos/{REPO}/actions/runs?per_page=60").get("workflow_runs", [])
+    try: runs = _gh(f"repos/{REPO}/actions/runs?per_page=100").get("workflow_runs", [])   # the ticker alone makes ~28 a day
     except Exception as e:
         print("run check skipped:", type(e).__name__); return []
     latest = {}
@@ -83,8 +83,27 @@ def failed_runs(now=None, hours=24):
     out = []
     for name, r in latest.items():
         at = dt.datetime.fromisoformat(r["created_at"].replace("Z", "+00:00"))
-        if r.get("conclusion") == "failure" and now - at < dt.timedelta(hours=hours): out.append((name, r.get("html_url", "")))
+        if now - at >= dt.timedelta(hours=hours): continue
+        if r.get("conclusion") in ("failure", "timed_out") or cut_by_time_limit(r): out.append((name, r.get("html_url", "")))
     return out
+
+
+def cut_by_time_limit(run, minutes=60):
+    """A run stopped by its job time limit ends as "cancelled", like a harmless one replaced while it waited in its
+    queue: only a cancelled run whose job had already worked for a long time is a real problem (Make voices lost three
+    hours of audio so on 4 Dec)."""
+    if run.get("conclusion") != "cancelled" or not run.get("jobs_url"): return False
+    try:
+        jobs = _gh(run["jobs_url"].split("api.github.com/", 1)[1]).get("jobs", [])
+    except Exception as e:
+        print("job check skipped:", type(e).__name__); return False
+    for j in jobs:
+        try:
+            a = dt.datetime.fromisoformat(j["started_at"].replace("Z", "+00:00"))
+            b = dt.datetime.fromisoformat(j["completed_at"].replace("Z", "+00:00"))
+        except (KeyError, AttributeError, TypeError, ValueError): continue
+        if b - a > dt.timedelta(minutes=minutes): return True
+    return False
 
 
 def stale_publisher(now=None):
