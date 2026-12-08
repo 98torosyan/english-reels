@@ -9208,8 +9208,8 @@
       "render": {
         "story_card": {
           "picture": "assets/reading/arev-morning/1.jpg",
-          "title": "Edgars busy morning",
-          "hook": "Edgars alarm clock rings at seven\noclock, but he doesnt get up.",
+          "title": "Edgar's busy morning",
+          "hook": "Edgar's alarm clock rings at seven\no'clock, but he doesn't get up.",
           "style": "peach"
         }
       },
@@ -9394,7 +9394,7 @@
         "story_card": {
           "picture": "assets/reading/arev-soup/1.jpg",
           "title": "Soup for a cold day",
-          "hook": "It is a cold Saturday. Arevs dad\nwants to make vegetable soup.",
+          "hook": "It is a cold Saturday. Arev's dad\nwants to make vegetable soup.",
           "style": "peach"
         }
       },
@@ -9625,7 +9625,7 @@
         "story_card": {
           "picture": "assets/reading/ruben-morning/1.jpg",
           "title": "My morning",
-          "hook": "Hello! Im Ruben, and\nIm ten years old.",
+          "hook": "Hello! I'm Ruben, and\nI'm ten years old.",
           "style": "peach"
         }
       },

@@ -67,7 +67,9 @@ ${cover ? '' : `<div class=btn>${play(s.icon)}Read and listen</div>`}</div></div
 const all=document.querySelector('.all'),img=document.querySelector('.pic img')||{style:{}},h1=document.querySelector('h1'),p=document.querySelector('p')||{style:{}};
 const over=()=>all.scrollHeight>all.clientHeight+1||h1.scrollWidth>h1.clientWidth+1;
 let mh=(img instanceof Element && parseInt(getComputedStyle(img).maxHeight))||1080;while(over()&&mh>700){mh-=20;img.style.maxHeight=mh+'px'}
-let t=140,q=62;while(over()&&q>46){t-=4;q-=2;h1.style.fontSize=t+'px';p.style.fontSize=q+'px'}
+// start from the sizes the page really uses (covers and word sets have a smaller title than 140), so shrinking never grows it first
+h1.style.fontSize='';p.style.fontSize='';   // the second run (fonts loaded) starts again from the CSS sizes
+let t=parseFloat(getComputedStyle(h1).fontSize),q=p instanceof Element?parseFloat(getComputedStyle(p).fontSize):62;const t0=t;while(over()&&t>t0-32){t-=4;q-=2;h1.style.fontSize=t+'px';p.style.fontSize=q+'px'}
 </script></body></html>`;
 
 (async () => {

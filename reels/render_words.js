@@ -101,7 +101,9 @@ const cl=(x)=>Math.max(0,Math.min(1,x)); const ease=(x)=>{x=cl(x);return x<.5?4*
 const tiles=[...document.querySelectorAll('.tile')];
 const pos=(k)=>({x:37+(k%3)*300,y:Math.floor(k/3)*292});
 // at the end every picture shows its word on a soft label
-tiles.forEach((el,k)=>{const n=W[k][0].length; el.querySelector('.lab').style.fontSize=Math.min(42,Math.floor(236/(n*0.52)))+'px';});
+// measured, not guessed: long words ("vacuum cleaner") must stay inside their label; run again once the fonts are in
+window.fitLabels=()=>tiles.forEach((el)=>{const l=el.querySelector('.lab');let f=42;l.style.fontSize=f+'px';while(l.scrollWidth>l.clientWidth&&f>22){f-=1;l.style.fontSize=f+'px';}});
+window.fitLabels();
 const cardsEl=T.cards.map((_,i)=>document.getElementById('card'+i));
 window.seek=(t)=>{
   const vs=T.cards.map((c,i)=>{const u=t-c.at; if(u<0||u>=c.len) return 0; return back(u/0.6)*(1-ease((u-(c.len-0.5))/0.5));});
@@ -145,7 +147,7 @@ async function main() {
     const pg = await browser.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: utils.DPR });
     const errors = await utils.preparePage(pg, `${baseUrl}${utils.renderHtmlPath(htmlPath)}`, 1080, 1920);
     await pg.evaluate(() => Promise.all([document.fonts.load('600 80px L', 'Ab'), document.fonts.load('italic 80px L', 'Ab'), document.fonts.load('40px A', 'Հայ'),
-      document.fonts.load('500 50px I', 'Abæʌ')]).then(() => document.fonts.ready));
+      document.fonts.load('500 50px I', 'Abæʌ')]).then(() => document.fonts.ready).then(() => window.fitLabels()));
     await pg.evaluate(() => Promise.all([...document.images].map((i) => (i.complete ? 0 : new Promise((r) => { i.onload = r; i.onerror = r; })))));
     const check = await pg.evaluate(() => ({ armenian: document.fonts.check('40px A', 'Հայ'), broken: [...document.images].filter((i) => i.src && !i.naturalWidth).length }));
     console.log(`${name}: ${JSON.stringify(check)} total ${T.total}s`);
