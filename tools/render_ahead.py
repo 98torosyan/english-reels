@@ -15,6 +15,18 @@ def files_for(item):
     return [u.split("english-reels-media/", 1)[1] for u in [m.get("video_url"), m.get("image_url"), m.get("cover_url"), *(m.get("slides") or [])] if u]
 
 
+def reading_cover(i, folder):
+    """Reel cover for a story: its first picture, large and whole, and the title, both inside the middle 1080×1440
+    that the profile grid shows (reels/story_still.js, cover mode). Falls back to the video's first frame."""
+    pic = ROOT / "assets" / "reading" / i / "1.jpg"
+    story = next((s for s in json.loads((ROOT / "reels" / "data" / "reading.json").read_text(encoding="utf-8"))["stories"] if s["id"] == i), None)
+    if not pic.exists() or not story: return False
+    work = folder / ".card"; work.mkdir(exist_ok=True)
+    (work / "cover.json").write_text(json.dumps({"picture": str(pic), "title": story["title"], "cover": True}), encoding="utf-8")
+    subprocess.run(["node", str(ROOT / "reels" / "story_still.js"), str(work / "cover.json"), str(folder / "cover.jpg")], cwd=ROOT, check=True)
+    shutil.rmtree(work, ignore_errors=True); (folder / ".cover2").write_text("1"); return True
+
+
 def render(item, media):
     spec = item["render"]; folder = media / item["id"]; folder.mkdir(parents=True, exist_ok=True)
     if "reading" in spec:
@@ -25,8 +37,9 @@ def render(item, media):
         if spec.get("music"): env["MUSIC_TRACK"] = str(ROOT / "music" / spec["music"])
         subprocess.run(["node", "reels/render_reading.js", i], cwd=ROOT, check=True, stdout=subprocess.DEVNULL, env=env)
         shutil.copy2(OUT / f"reading-{i}.mp4", folder / f"reading-{i}.mp4")
-        from PIL import Image
-        Image.open(OUT / f"reading-{i}.png").convert("RGB").save(folder / "cover.jpg", "JPEG", quality=92)
+        if not reading_cover(i, folder):
+            from PIL import Image
+            Image.open(OUT / f"reading-{i}.png").convert("RGB").save(folder / "cover.jpg", "JPEG", quality=92)
     elif "story_card" in spec:   # a still Story picture for a post (reels/story_still.js)
         c = dict(spec["story_card"]); work = folder / ".card"; work.mkdir(exist_ok=True)
         if c.get("picture"): c["picture"] = str(ROOT / c["picture"])
@@ -62,6 +75,11 @@ def main():
             if it["id"] not in a.only: continue
         elif it["review_status"] != "staged" or not 0 <= (dt.date.fromisoformat(it["date"]) - today).days <= a.days: continue
         missing = [f for f in files_for(it) if not (media / f).exists()]
+        folder = media / it["id"]
+        if not missing and "reading" in it["render"] and not (folder / ".cover2").exists():   # rendered before the new cover
+            try:
+                if reading_cover(it["render"]["reading"], folder): print("new cover", it["id"], flush=True)
+            except Exception as e: failed.append(f"{it['id']} cover: {e}")
         if not missing and a.only is None: continue   # --only renders again even when the files are there (design changes)
         print("render", it["id"], flush=True)
         try:
