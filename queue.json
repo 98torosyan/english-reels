@@ -8141,6 +8141,52 @@
       }
     },
     {
+      "id": "2026-12-15-reading-nara-ball",
+      "date": "2026-12-15",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "nara-ball",
+      "title": "Daily reading 143",
+      "caption": "Կարդանք միասին · Daily reading\nThe red ball · Կարմիր գնդակը (A1)\n\nRosie and Bobby play with a red ball. Oh! The ball is under the bed. Rosie looks. She can’t see it. Bobby looks too. He finds the ball! ‘Well done, Bobby!’ says Rosie.\n\nԹարգմանություն՝\nՌոզին ու Բոբին խաղում են կարմիր գնդակով։ Օ՜։ Գնդակը մահճակալի տակ է։ Ռոզին նայում է։ Նա չի տեսնում այն։ Բոբին էլ է նայում։ Նա գտնում է գնդակը։ «Ապրե՛ս, Բոբի»,– ասում է Ռոզին։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "nara-ball",
+        "music": "marimba-walk.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-15-reading-nara-ball/reading-nara-ball.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-15-reading-nara-ball/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-15-story-nara-ball",
+      "date": "2026-12-15",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "nara-ball",
+      "title": "The red ball story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/nara-ball/1.jpg",
+          "title": "The red ball",
+          "hook": "Rosie and Bobby play\nwith a red ball.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-15-story-nara-ball/story.jpg"
+      }
+    },
+    {
       "id": "2026-12-15-words-living-room",
       "date": "2026-12-15",
       "time": "17:00",
@@ -8277,6 +8323,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-16-story-hayk-owl/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-16-reading-nara-bubbles",
+      "date": "2026-12-16",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "nara-bubbles",
+      "title": "Daily reading 144",
+      "caption": "Կարդանք միասին · Daily reading\nBubbles · Պղպջակներ (A1)\n\nRosie has bubbles. She blows. There are big bubbles and small bubbles. Bobby wants a bubble. He tries to catch it. Pop! Bobby laughs. ‘More bubbles, please!’\n\nԹարգմանություն՝\nՌոզին պղպջակներ ունի։ Նա փչում է։ Մեծ ու փոքր պղպջակներ են։ Բոբին պղպջակ է ուզում։ Նա փորձում է բռնել այն։ Պո՛պ։ Բոբին ծիծաղում է։ «Էլի պղպջակներ, խնդրում եմ»։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "nara-bubbles",
+        "music": "little-steps.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-16-reading-nara-bubbles/reading-nara-bubbles.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-16-reading-nara-bubbles/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-16-story-nara-bubbles",
+      "date": "2026-12-16",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "nara-bubbles",
+      "title": "Bubbles story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/nara-bubbles/1.jpg",
+          "title": "Bubbles",
+          "hook": "Rosie has bubbles.\nShe blows.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-16-story-nara-bubbles/story.jpg"
       }
     },
     {
@@ -8419,6 +8511,52 @@
       }
     },
     {
+      "id": "2026-12-17-reading-nara-tower",
+      "date": "2026-12-17",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "nara-tower",
+      "title": "Daily reading 145",
+      "caption": "Կարդանք միասին · Daily reading\nThe tall tower · Բարձր աշտարակը (A1)\n\nRosie has blocks. She makes a tower. Red, blue, yellow, green. The tower is very tall! Then Bobby comes. Crash! The tower falls down. ‘Let’s make a new tower,’ says Rosie. They make it together.\n\nԹարգմանություն՝\nՌոզին խորանարդիկներ ունի։ Նա աշտարակ է սարքում։ Կարմիր, կապույտ, դեղին, կանաչ։ Աշտարակը շատ բարձր է։ Հետո Բոբին է գալիս։ Թրը՛խկ։ Աշտարակը փլվում է։ «Եկ նոր աշտարակ սարքենք»,– ասում է Ռոզին։ Նրանք միասին են սարքում այն։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "nara-tower",
+        "music": "garden-guitar.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-17-reading-nara-tower/reading-nara-tower.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-17-reading-nara-tower/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-17-story-nara-tower",
+      "date": "2026-12-17",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "nara-tower",
+      "title": "The tall tower story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/nara-tower/1.jpg",
+          "title": "The tall tower",
+          "hook": "Rosie has blocks.\nShe makes a tower.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-17-story-nara-tower/story.jpg"
+      }
+    },
+    {
       "id": "2026-12-17-words-insects",
       "date": "2026-12-17",
       "time": "17:00",
@@ -8555,6 +8693,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-18-story-hayk-skate/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-18-reading-nara-teddy",
+      "date": "2026-12-18",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "nara-teddy",
+      "title": "Daily reading 146",
+      "caption": "Կարդանք միասին · Daily reading\nBedtime for Teddy · Արջուկի քնելու ժամը (A1)\n\nIt is evening. ‘Bedtime, Teddy!’ says Rosie. She puts Teddy in his bed. She gives him a blanket. She sings a song. Bobby yawns. Now Teddy is asleep. Rosie and Bobby are asleep too. Good night!\n\nԹարգմանություն՝\nԵրեկո է։ «Քնելու ժամն է, արջուկ»,– ասում է Ռոզին։ Նա արջուկին դնում է իր անկողնում։ Նրան ծածկոց է տալիս։ Երգ է երգում։ Բոբին հորանջում է։ Հիմա արջուկը քնած է։ Ռոզին ու Բոբին էլ են քնած։ Բարի գիշեր։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "nara-teddy",
+        "music": "evening-strings.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-18-reading-nara-teddy/reading-nara-teddy.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-18-reading-nara-teddy/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-18-story-nara-teddy",
+      "date": "2026-12-18",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "nara-teddy",
+      "title": "Bedtime for Teddy story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/nara-teddy/1.jpg",
+          "title": "Bedtime for Teddy",
+          "hook": "It is evening.\nBedtime, Teddy!",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-18-story-nara-teddy/story.jpg"
       }
     },
     {
@@ -8697,6 +8881,52 @@
       }
     },
     {
+      "id": "2026-12-19-reading-nara-snow",
+      "date": "2026-12-19",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "nara-snow",
+      "title": "Daily reading 147",
+      "caption": "Կարդանք միասին · Daily reading\nHello, snow! · Բարև, ձյուն (A1)\n\nLook! It’s snowing! Rosie and Bobby put on their boots. They go outside. They make footprints in the snow. Rosie makes a snow angel. Bobby catches a snowflake on his tongue. ‘Hello, snow!’\n\nԹարգմանություն՝\nՆայի՛ր։ Ձյուն է գալիս։ Ռոզին ու Բոբին հագնում են իրենց կոշիկները։ Դուրս են գալիս։ Ձյան վրա ոտնահետքեր են թողնում։ Ռոզին ձյան հրեշտակ է սարքում։ Բոբին լեզվով ձյան փաթիլ է բռնում։ «Բարև, ձյուն»։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "nara-snow",
+        "music": "calm-study.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-19-reading-nara-snow/reading-nara-snow.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-19-reading-nara-snow/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-19-story-nara-snow",
+      "date": "2026-12-19",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "nara-snow",
+      "title": "Hello, snow! story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/nara-snow/1.jpg",
+          "title": "Hello, snow!",
+          "hook": "Look! Its\nsnowing!",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-19-story-nara-snow/story.jpg"
+      }
+    },
+    {
       "id": "2026-12-19-words-sea-animals",
       "date": "2026-12-19",
       "time": "17:00",
@@ -8833,6 +9063,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-20-story-frostletter/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-20-reading-eva-wool",
+      "date": "2026-12-20",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "eva-wool",
+      "title": "Daily reading 148",
+      "caption": "Կարդանք միասին · Daily reading\nThe ball of wool · Բրդե կծիկը (A1)\n\nEva has a red ball of wool. Pip sees it. He plays with the ball. It rolls away, and Pip jumps after it! Oh no! Now Pip is all red wool. Eva helps him. ‘Silly Pip!’ she says, and she gives him a big hug.\n\nԹարգմանություն՝\nԷվան կարմիր բրդե կծիկ ունի։ Փիփը տեսնում է այն։ Նա խաղում է կծիկի հետ։ Կծիկը գլորվում է, և Փիփը ցատկում է նրա հետևից։ Վա՜յ։ Հիմա Փիփը ամբողջովին կարմիր թելի մեջ է։ Էվան օգնում է նրան։ «Չարաճճի Փիփ»,– ասում է նա ու ամուր գրկում նրան։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "eva-wool",
+        "music": "warm-tea.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-20-reading-eva-wool/reading-eva-wool.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-20-reading-eva-wool/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-20-story-eva-wool",
+      "date": "2026-12-20",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "eva-wool",
+      "title": "The ball of wool story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/eva-wool/1.jpg",
+          "title": "The ball of wool",
+          "hook": "Eva has a red\nball of wool.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-20-story-eva-wool/story.jpg"
       }
     },
     {
@@ -8975,6 +9251,52 @@
       }
     },
     {
+      "id": "2026-12-21-reading-eva-milk",
+      "date": "2026-12-21",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "eva-milk",
+      "title": "Daily reading 149",
+      "caption": "Կարդանք միասին · Daily reading\nPip wants milk · Փիփն էլ կաթ է ուզում (A1)\n\nIt is breakfast time. Eva has a glass of milk. Pip looks at the milk. He wants it too! He touches the glass with his paw. Oops! The milk falls on the table. Eva cleans Pip, and then they both laugh.\n\nԹարգմանություն՝\nՆախաճաշի ժամն է։ Էվան մի բաժակ կաթ ունի։ Փիփը նայում է կաթին։ Նա էլ է ուզում։ Նա թաթով դիպչում է բաժակին։ Վա՜յ։ Կաթը թափվում է սեղանին։ Էվան մաքրում է Փիփին, հետո երկուսն էլ ծիծաղում են։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "eva-milk",
+        "music": "soft-evening.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-21-reading-eva-milk/reading-eva-milk.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-21-reading-eva-milk/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-21-story-eva-milk",
+      "date": "2026-12-21",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "eva-milk",
+      "title": "Pip wants milk story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/eva-milk/1.jpg",
+          "title": "Pip wants milk",
+          "hook": "It is breakfast time.\nEva has a glass of milk.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-21-story-eva-milk/story.jpg"
+      }
+    },
+    {
       "id": "2026-12-21-words-vegetables",
       "date": "2026-12-21",
       "time": "17:00",
@@ -9111,6 +9433,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-22-story-arev-school/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-22-reading-eva-flower",
+      "date": "2026-12-22",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "eva-flower",
+      "title": "Daily reading 150",
+      "caption": "Կարդանք միասին · Daily reading\nA little flower · Փոքրիկ ծաղիկը (A1)\n\nEva is in the garden. She makes a little hole. Then she plants a pink flower. Look! A butterfly comes. ‘Hello, butterfly!’ says Eva. The butterfly sits on Pip’s nose. Eva and Pip are very happy.\n\nԹարգմանություն՝\nԷվան այգում է։ Նա փոքրիկ փոս է փորում։ Հետո վարդագույն ծաղիկ է տնկում։ Նայի՛ր։ Մի թիթեռ է գալիս։ «Բարև, թիթեռ»,– ասում է Էվան։ Թիթեռը նստում է Փիփի քթին։ Էվան ու Փիփը շատ ուրախ են։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "eva-flower",
+        "music": "quiet-page.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-22-reading-eva-flower/reading-eva-flower.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-22-reading-eva-flower/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-22-story-eva-flower",
+      "date": "2026-12-22",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "eva-flower",
+      "title": "A little flower story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/eva-flower/1.jpg",
+          "title": "A little flower",
+          "hook": "Eva is in the garden.\nShe makes a little hole.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-22-story-eva-flower/story.jpg"
       }
     },
     {
@@ -9253,6 +9621,52 @@
       }
     },
     {
+      "id": "2026-12-23-reading-toby-apple",
+      "date": "2026-12-23",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "toby-apple",
+      "title": "Daily reading 158",
+      "caption": "Կարդանք միասին · Daily reading\nThe red apple · Կարմիր խնձորը (A1)\n\nToby sees a big red apple. He has the apple! Toby runs with his apple. Look! A squirrel sees it. Toby gives the apple to the squirrel. Toby and the squirrel are happy!\n\nԹարգմանություն՝\nԹոբին մեծ կարմիր խնձոր է տեսնում։ Խնձորը նրա ձեռքում է։ Թոբին վազում է իր խնձորով։ Նայի՛ր։ Սկյուռիկը տեսնում է այն։ Թոբին խնձորը տալիս է սկյուռիկին։ Թոբին ու սկյուռիկը ուրախ են։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "toby-apple",
+        "music": "marimba-walk.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-23-reading-toby-apple/reading-toby-apple.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-23-reading-toby-apple/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-23-story-toby-apple",
+      "date": "2026-12-23",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "toby-apple",
+      "title": "The red apple story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/toby-apple/1.jpg",
+          "title": "The red apple",
+          "hook": "Toby sees a\nbig red apple.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-23-story-toby-apple/story.jpg"
+      }
+    },
+    {
       "id": "2026-12-23-words-school",
       "date": "2026-12-23",
       "time": "17:00",
@@ -9392,6 +9806,52 @@
       }
     },
     {
+      "id": "2026-12-24-reading-toby-ducks",
+      "date": "2026-12-24",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "toby-ducks",
+      "title": "Daily reading 159",
+      "caption": "Կարդանք միասին · Daily reading\nOne, two, three ducks · Մեկ, երկու, երեք բադ (A1)\n\nToby sees one duck. Now he sees two ducks. Look! Three ducks! Toby has some bread. The ducks eat and eat. Toby loves the ducks!\n\nԹարգմանություն՝\nԹոբին մեկ բադ է տեսնում։ Հիմա նա երկու բադ է տեսնում։ Նայի՛ր։ Երեք բադ։ Թոբին մի քիչ հաց ունի։ Բադերը ուտում են ու ուտում։ Թոբին սիրում է բադերին։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "toby-ducks",
+        "music": "little-steps.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-24-reading-toby-ducks/reading-toby-ducks.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-24-reading-toby-ducks/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-24-story-toby-ducks",
+      "date": "2026-12-24",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "toby-ducks",
+      "title": "One, two, three ducks story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/toby-ducks/1.jpg",
+          "title": "One, two, three ducks",
+          "hook": "Toby sees one duck.\nNow he sees two ducks.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-24-story-toby-ducks/story.jpg"
+      }
+    },
+    {
       "id": "2026-12-25-reading-arev-soup",
       "date": "2026-12-25",
       "time": "10:00",
@@ -9435,6 +9895,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-25-story-arev-soup/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-25-reading-lucy-spike",
+      "date": "2026-12-25",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "lucy-spike",
+      "title": "Daily reading 164",
+      "caption": "Կարդանք միասին · Daily reading\nLucy and Spike · Լյուսին ու Սփայքը (A1)\n\nLucy plays in the leaves. Oh! What is this? It is a little hedgehog. His name is Spike. Lucy and Spike are friends. Now Lucy has leaves on her head! Lucy and Spike laugh and play.\n\nԹարգմանություն՝\nԼյուսին խաղում է տերևների մեջ։ Օ՜։ Սա ի՞նչ է։ Սա փոքրիկ ոզնի է։ Նրա անունը Սփայք է։ Լյուսին ու Սփայքը ընկերներ են։ Հիմա Լյուսիի գլխին տերևներ կան։ Լյուսին ու Սփայքը ծիծաղում ու խաղում են։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "lucy-spike",
+        "music": "garden-guitar.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-25-reading-lucy-spike/reading-lucy-spike.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-25-reading-lucy-spike/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-25-story-lucy-spike",
+      "date": "2026-12-25",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "lucy-spike",
+      "title": "Lucy and Spike story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/lucy-spike/1.jpg",
+          "title": "Lucy and Spike",
+          "hook": "Lucy plays in\nthe leaves. Oh!",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-25-story-lucy-spike/story.jpg"
       }
     },
     {
@@ -9577,6 +10083,52 @@
       }
     },
     {
+      "id": "2026-12-26-reading-kiki-hello",
+      "date": "2026-12-26",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "kiki-hello",
+      "title": "Daily reading 165",
+      "caption": "Կարդանք միասին · Daily reading\nHello, Kiki! · Բարև, Քիքի (A1)\n\n‘Hello!’ says Oliver. ‘Hello!’ says Kiki. ‘Wow!’ says Oliver. ‘Wow!’ says Kiki. Oliver hugs Kiki. Kiki is a funny bird!\n\nԹարգմանություն՝\n«Բարև»,– ասում է Օլիվերը։ «Բարև»,– ասում է Քիքին։ «Վա՜հ»,– ասում է Օլիվերը։ «Վա՜հ»,– ասում է Քիքին։ Օլիվերը գրկում է Քիքիին։ Քիքին զվարճալի թռչուն է։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "kiki-hello",
+        "music": "evening-strings.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-26-reading-kiki-hello/reading-kiki-hello.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-26-reading-kiki-hello/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-26-story-kiki-hello",
+      "date": "2026-12-26",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "kiki-hello",
+      "title": "Hello, Kiki! story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/kiki-hello/1.jpg",
+          "title": "Hello, Kiki!",
+          "hook": "Hello! says\nOliver.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-26-story-kiki-hello/story.jpg"
+      }
+    },
+    {
       "id": "2026-12-27-reading-tree",
       "date": "2026-12-27",
       "time": "10:00",
@@ -9623,6 +10175,52 @@
       }
     },
     {
+      "id": "2026-12-27-reading-molly-shoes",
+      "date": "2026-12-27",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "molly-shoes",
+      "title": "Daily reading 166",
+      "caption": "Կարդանք միասին · Daily reading\nBig red shoes · Մեծ կարմիր կոշիկներ (A1)\n\nEva has red shoes. Molly likes them. Molly puts on the shoes. They are very big! Molly runs. Oh no! The shoes fall off. Eva and Molly laugh and hug.\n\nԹարգմանություն՝\nԷվան կարմիր կոշիկներ ունի։ Մոլիին դրանք դուր են գալիս։ Մոլին հագնում է կոշիկները։ Դրանք շատ մեծ են։ Մոլին վազում է։ Վա՜յ։ Կոշիկները ընկնում են ոտքերից։ Էվան ու Մոլին ծիծաղում են ու գրկախառնվում։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "molly-shoes",
+        "music": "calm-study.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-27-reading-molly-shoes/reading-molly-shoes.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-27-reading-molly-shoes/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-27-story-molly-shoes",
+      "date": "2026-12-27",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "molly-shoes",
+      "title": "Big red shoes story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/molly-shoes/1.jpg",
+          "title": "Big red shoes",
+          "hook": "Eva has red shoes.\nMolly likes them.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-27-story-molly-shoes/story.jpg"
+      }
+    },
+    {
       "id": "2026-12-28-reading-ruben-morning",
       "date": "2026-12-28",
       "time": "10:00",
@@ -9666,6 +10264,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-28-story-ruben-morning/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-28-reading-oliver-sandwich",
+      "date": "2026-12-28",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "oliver-sandwich",
+      "title": "Daily reading 167",
+      "caption": "Կարդանք միասին · Daily reading\nBuddy and the sandwich · Բադդին ու սենդվիչը (A1)\n\nOliver has a big sandwich. Buddy takes it and runs! Splash! Buddy jumps in the water. The ducks look at the sandwich. ‘Oh, Buddy!’ says Oliver. He laughs and hugs Buddy.\n\nԹարգմանություն՝\nՕլիվերը մեծ սենդվիչ ունի։ Բադդին վերցնում է այն ու փախչում։ Շըլո՜փ։ Բադդին ցատկում է ջուրը։ Բադերը նայում են սենդվիչին։ «Օ՜, Բադդի»,– ասում է Օլիվերը։ Նա ծիծաղում է ու գրկում Բադդիին։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "oliver-sandwich",
+        "music": "warm-tea.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-28-reading-oliver-sandwich/reading-oliver-sandwich.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-28-reading-oliver-sandwich/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-28-story-oliver-sandwich",
+      "date": "2026-12-28",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "oliver-sandwich",
+      "title": "Buddy and the sandwich story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/oliver-sandwich/1.jpg",
+          "title": "Buddy and the sandwich",
+          "hook": "Oliver has a\nbig sandwich.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-28-story-oliver-sandwich/story.jpg"
       }
     },
     {
@@ -9805,6 +10449,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-29-story-ruben-school/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-29-reading-eva-snow",
+      "date": "2026-12-29",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "eva-snow",
+      "title": "Daily reading 168",
+      "caption": "Կարդանք միասին · Daily reading\nA happy snowman · Ուրախ ձնեմարդ (A1)\n\nIt is snowing! Eva and Pip make a snowball. The snowball is big. Now it is a snowman! Eva puts a hat on him. Eva and Pip hug the snowman. Hooray! It is a happy snowman!\n\nԹարգմանություն՝\nՁյուն է գալիս։ Էվան ու Փիփը ձնագնդի են սարքում։ Ձնագնդին մեծ է։ Հիմա սա ձնեմարդ է։ Էվան գլխարկ է դնում նրա գլխին։ Էվան ու Փիփը գրկում են ձնեմարդուն։ Ուռա՜։ Սա ուրախ ձնեմարդ է։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "eva-snow",
+        "music": "soft-evening.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-29-reading-eva-snow/reading-eva-snow.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-29-reading-eva-snow/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-29-story-eva-snow",
+      "date": "2026-12-29",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "eva-snow",
+      "title": "A happy snowman story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/eva-snow/1.jpg",
+          "title": "A happy snowman",
+          "hook": "It is snowing! Eva and\nPip make a snowball.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-29-story-eva-snow/story.jpg"
       }
     },
     {
