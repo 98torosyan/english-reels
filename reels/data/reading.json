@@ -2167,6 +2167,116 @@
       "series": "NARA & BUBU",
       "en": "Look! It’s snowing! Nara and Bubu put on their boots. They go outside. They make footprints in the snow. Nara makes a snow angel. Bubu catches a snowflake on his tongue. ‘Hello, snow!’",
       "hy": "Նայի՛ր։ Ձյուն է գալիս։ Նարան ու Բուբուն հագնում են իրենց կոշիկները։ Դուրս են գալիս։ Ձյան վրա ոտնահետքեր են թողնում։ Նարան ձյան հրեշտակ է սարքում։ Բուբուն լեզվով ձյան փաթիլ է բռնում։ «Բարև, ձյուն»։"
+    },
+    {
+      "id": "eva-wool",
+      "number": 148,
+      "title": "The ball of wool",
+      "title_hy": "Բրդե կծիկը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "EVA & PUPUSH",
+      "en": "Eva has a red ball of wool. Pupush sees it. He plays with the ball. It rolls away, and Pupush jumps after it! Oh no! Now Pupush is all red wool. Eva helps him. ‘Silly Pupush!’ she says, and she gives him a big hug.",
+      "hy": "Էվան կարմիր բրդե կծիկ ունի։ Պուպուշը տեսնում է այն։ Նա խաղում է կծիկի հետ։ Կծիկը գլորվում է, և Պուպուշը ցատկում է նրա հետևից։ Վա՜յ։ Հիմա Պուպուշը ամբողջովին կարմիր թելի մեջ է։ Էվան օգնում է նրան։ «Չարաճճի Պուպուշ»,– ասում է նա ու ամուր գրկում նրան։"
+    },
+    {
+      "id": "eva-milk",
+      "number": 149,
+      "title": "Pupush wants milk",
+      "title_hy": "Պուպուշն էլ կաթ է ուզում",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "EVA & PUPUSH",
+      "en": "It is breakfast time. Eva has a glass of milk. Pupush looks at the milk. He wants it too! He touches the glass with his paw. Oops! The milk falls on the table. Eva cleans Pupush, and then they both laugh.",
+      "hy": "Նախաճաշի ժամն է։ Էվան մի բաժակ կաթ ունի։ Պուպուշը նայում է կաթին։ Նա էլ է ուզում։ Նա թաթով դիպչում է բաժակին։ Վա՜յ։ Կաթը թափվում է սեղանին։ Էվան մաքրում է Պուպուշին, հետո երկուսն էլ ծիծաղում են։"
+    },
+    {
+      "id": "eva-flower",
+      "number": 150,
+      "title": "A little flower",
+      "title_hy": "Փոքրիկ ծաղիկը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "EVA & PUPUSH",
+      "en": "Eva is in the garden. She makes a little hole. Then she plants a pink flower. Look! A butterfly comes. ‘Hello, butterfly!’ says Eva. The butterfly sits on Pupush’s nose. Eva and Pupush are very happy.",
+      "hy": "Էվան այգում է։ Նա փոքրիկ փոս է փորում։ Հետո վարդագույն ծաղիկ է տնկում։ Նայի՛ր։ Մի թիթեռ է գալիս։ «Բարև, թիթեռ»,– ասում է Էվան։ Թիթեռը նստում է Պուպուշի քթին։ Էվան ու Պուպուշը շատ ուրախ են։"
+    },
+    {
+      "id": "eva-boots",
+      "number": 151,
+      "title": "Red boots",
+      "title_hy": "Կարմիր կոշիկները",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "EVA & PUPUSH",
+      "en": "Eva puts on her new red boots. She sees a little puddle in the garden. ‘Splash!’ she says and jumps in. Pupush watches from a dry stone. One tiny drop lands on his nose. He shakes his head, and Eva giggles.",
+      "hy": "Էվան հագնում է իր նոր կարմիր կոշիկները։ Այգում նա մի փոքրիկ ջրափոս է տեսնում։ «Չըփլա՜շ»,– ասում է նա ու ցատկում ջրափոսի մեջ։ Պուպուշը չոր քարի վրայից նայում է նրան։ Մի փոքրիկ կաթիլ ընկնում է նրա քթին։ Նա թափ է տալիս գլուխը, իսկ Էվան քրքջում է։"
+    },
+    {
+      "id": "eva-hide",
+      "number": 152,
+      "title": "Hide and seek",
+      "title_hy": "Պահմտոցի",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "EVA & PUPUSH",
+      "en": "Eva plays hide and seek with Pupush. She hides behind the big sofa. Pupush looks under the table. Then he sees her red shoes. He follows them and finds Eva. ‘Here I am!’ she says, and Pupush gives a happy jump.",
+      "hy": "Էվան Պուպուշի հետ պահմտոցի է խաղում։ Նա թաքնվում է մեծ բազմոցի հետևում։ Պուպուշը նայում է սեղանի տակ։ Հետո նա նկատում է Էվայի կարմիր կոշիկները։ Նա հետևում է դրանց ու գտնում Էվային։ «Ահա՜ ես այստեղ եմ»,– ասում է Էվան, իսկ Պուպուշը ուրախ ցատկ է անում։"
+    },
+    {
+      "id": "eva-butterfly",
+      "number": 153,
+      "title": "The blue butterfly",
+      "title_hy": "Կապույտ թիթեռը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "EVA & PUPUSH",
+      "en": "Eva sits in the garden with Pupush. A blue butterfly flies near a flower. Pupush watches it with wide eyes. The butterfly lands on Eva’s yellow bow. Eva stays very still. Pupush looks up, and the butterfly tickles his nose!",
+      "hy": "Էվան Պուպուշի հետ նստած է այգում։ Մի կապույտ թիթեռ թռչում է ծաղկի մոտով։ Պուպուշը լայն բացված աչքերով հետևում է նրան։ Թիթեռը նստում է Էվայի դեղին ժապավենի վրա։ Էվան շատ անշարժ է մնում։ Պուպուշը վեր է նայում, և թիթեռը թեթևակի դիպչում է նրա քթին։"
+    },
+    {
+      "id": "eva-balloon",
+      "number": 154,
+      "title": "The birthday balloon",
+      "title_hy": "Ծննդյան փուչիկը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "EVA & PUPUSH",
+      "en": "It is Eva’s birthday. She holds a big yellow balloon. Pupush plays with the ribbon. The balloon floats up to the ceiling. Eva looks up and laughs. Pupush sits below it like a little birthday guard!",
+      "hy": "Էվայի ծննդյան օրն է։ Նա բռնել է մեծ դեղին փուչիկը։ Պուպուշը թաթով խաղում է փուչիկի ժապավենի հետ։ Փուչիկը բարձրանում ու հասնում է առաստաղին։ Էվան վեր է նայում ու ծիծաղում։ Պուպուշը նստում է դրա տակ՝ ինչպես փոքրիկ ծննդյան պահակ։"
+    },
+    {
+      "id": "eva-drawing",
+      "number": 155,
+      "title": "Eva draws Pupush",
+      "title_hy": "Էվան նկարում է Պուպուշին",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "EVA & PUPUSH",
+      "en": "Eva takes her crayons and some paper. She draws Pupush with a round face. She adds two blue eyes and a ginger tail. Pupush sits beside her and looks at the page. Eva shows him the picture. Pupush touches the nose in the picture with his paw!",
+      "hy": "Էվան վերցնում է մատիտներն ու թուղթը։ Նա նկարում է Պուպուշի կլորիկ դեմքը։ Ավելացնում է երկու կապույտ աչք ու նարնջագույն պոչ։ Պուպուշը նստում է նրա կողքին ու նայում թղթին։ Էվան ցույց է տալիս նրան նկարը։ Պուպուշը թաթով դիպչում է նկարի քթին։"
+    },
+    {
+      "id": "eva-umbrella",
+      "number": 156,
+      "title": "An umbrella for Pupush",
+      "title_hy": "Հովանոց Պուպուշի համար",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "EVA & PUPUSH",
+      "en": "Rain falls softly in the garden. Eva opens her little yellow umbrella. Pupush sits under a green leaf. Eva holds the umbrella over him. Pupush walks close to her red shoes. They watch the rain together, warm and dry.",
+      "hy": "Այգում մեղմ անձրև է գալիս։ Էվան բացում է իր փոքրիկ դեղին հովանոցը։ Պուպուշը նստում է կանաչ տերևի տակ։ Էվան հովանոցը պահում է նրա վրա։ Պուպուշը քայլում է նրա կարմիր կոշիկների կողքով։ Նրանք միասին հետևում են անձրևին՝ տաք ու չոր մնալով։"
+    },
+    {
+      "id": "eva-goodnight",
+      "number": 157,
+      "title": "Goodnight, Pupush",
+      "title_hy": "Բարի գիշեր, Պուպուշ",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "EVA & PUPUSH",
+      "en": "The moon shines outside Eva’s window. Eva puts on her pyjamas. Pupush curls up on her soft blanket. Eva gives him a gentle hug. ‘Goodnight, Pupush,’ she whispers. Pupush closes his blue eyes and dreams of warm milk.",
+      "hy": "Լուսինը փայլում է Էվայի պատուհանից այն կողմ։ Էվան հագնում է իր պիժաման։ Պուպուշը կծկվում է նրա փափուկ վերմակի վրա։ Էվան նրբորեն գրկում է նրան։ «Բարի գիշեր, Պուպուշ»,– շշնջում է նա։ Պուպուշը փակում է կապույտ աչքերն ու երազում տաք կաթի մասին։"
     }
   ]
 }
