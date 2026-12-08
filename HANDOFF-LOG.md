@@ -373,3 +373,4 @@ Open:
 - pip-buddy, toby-boots, lucy-dance, oliver-dino came as one combined image (four sheets in one), split into four; their panels are small (~250 px) before upscaling.
 - molly-shoes and oliver-dino have cuts.json (gutters not straight). eva-snow is a 2 × 3 sheet of wide panels (cut automatically).
 - Buddy is Բադդի in Armenian (Բադի reads as "the duck").
+- Removed pip-buddy, toby-boots, lucy-dance, oliver-dino (low-resolution combined sheet); the owner will redo them.
