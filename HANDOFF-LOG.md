@@ -378,3 +378,4 @@ Open:
 ## 2026-12-08 — Reading covers: poster layout (owner's choice, 3 of 3)
 - reels/story_still.js cover layouts: 'top', 'wide', 'poster'. Reading covers now use 'poster': the first picture fills the whole tile, the title sits over a soft peach band at the bottom of the grid zone.
 - tools/render_ahead.py: marker .cover3, so every staged reading gets the new cover once.
+- 8 Dec: reading-sheets.yml ran on a work branch, so the 15 new voices were committed there; copied to main. reading-sheets now runs on main only and always starts voices on main.
