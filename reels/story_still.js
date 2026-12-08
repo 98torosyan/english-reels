@@ -32,7 +32,10 @@ const s = styles[spec.style] || styles.peach;
 // cover: a reel cover. The profile grid shows only the middle 1080×1440 of it, so picture and title sit inside that
 // zone (240 px kept free top and bottom), the picture is as large as possible, and there is no button.
 const cover = !!spec.cover;
-const soft = spec.cover ? [9, 80, 12] : spec.style === 'night' ? [24, 70, 18] : [24, 78, 13];   // a dark page needs a wider melt around a light picture
+// cover layouts (spec.cover): true = picture whole in the middle; 'top' = picture fills the top of the grid tile edge to edge,
+// title under it; 'wide' = the whole picture edge to edge from the top of the tile; 'poster' = picture fills the tile, title over a soft band
+const cv = typeof spec.cover === 'string' ? spec.cover : '';
+const soft = cv === 'top' ? [0, 84, 0] : cv === 'wide' ? [0, 80, 0] : cv === 'poster' ? [0, 100, 0] : spec.cover ? [9, 80, 12] : spec.style === 'night' ? [24, 70, 18] : [24, 78, 13];   // a dark page needs a wider melt around a light picture
 // two nested masks (one per direction) melt the picture on all four sides; a single composite mask is not reliable
 const meltV = `linear-gradient(transparent 0,#000 ${soft[0]}%,#000 ${soft[1]}%,transparent 100%)`;
 const meltH = `linear-gradient(90deg,transparent 0,#000 ${soft[2]}%,#000 ${100 - soft[2]}%,transparent 100%)`;
@@ -57,16 +60,21 @@ figure{display:flex;flex-direction:column;align-items:center}
 figure img{width:300px;height:212px;object-fit:cover;border-radius:28px;box-shadow:0 10px 26px rgba(122,46,18,.16)}
 figcaption{margin-top:8px;font:600 44px/1.05 ${s.font};${s.hook}}
 .cover{top:250px;bottom:250px}.cover .pic img{max-height:1040px}.cover h1{font-size:118px}.cover p{font-size:52px}
+.cv-top{top:0;bottom:250px;justify-content:flex-start}.cv-top .pic,.cv-wide .pic{width:1080px;margin:0}.cv-top .pic img{height:1290px;max-height:none!important;object-fit:cover;object-position:50% 45%}.cv-top .txt{margin-top:-60px}.cv-top h1{font-size:124px}
+.cv-wide{top:240px;bottom:250px;justify-content:flex-start}.cv-wide .pic img{max-height:1080px}.cv-wide .txt{margin-top:10px}.cv-wide h1{font-size:132px}
+.cv-poster{top:0;bottom:0}.cv-poster .pic{position:absolute;inset:0;width:1080px;margin:0;-webkit-mask-image:none;mask-image:none}.cv-poster .pic img{width:1080px;height:1920px;max-height:none!important;object-fit:cover;-webkit-mask-image:none;mask-image:none}
+.cv-poster .pic:after{content:'';position:absolute;left:0;right:0;bottom:0;height:900px;background:linear-gradient(transparent,rgba(249,228,204,.92) 45%,#F9E4CC 70%)}
+.cv-poster .txt{position:absolute;left:0;right:0;bottom:300px;margin:0}.cv-poster h1{font-size:132px}
 .words h1{font-size:120px}.words .btn{margin-top:34px}
 </style></head><body>
-${grid ? `<div class="all words${cover ? ' cover' : ''}"><div class=txt><h1>${esc(spec.title)}</h1><div class=grid>${grid}</div>` : `<div class="all${cover ? ' cover' : ''}"><div class=pic><img src="${pic}"></div>
+${grid ? `<div class="all words${cover ? ' cover' : ''}"><div class=txt><h1>${esc(spec.title)}</h1><div class=grid>${grid}</div>` : `<div class="all${cover ? ' cover' : ''}${cv ? ' cv-' + cv : ''}"><div class=pic><img src="${pic}"></div>
 <div class=txt><h1 data-fit>${esc(spec.title)}</h1><div class=rule></div>${spec.hook ? `<p data-fit>${esc(spec.hook).replace(/\n/g, ' ')}</p>` : ''}`}
 ${cover ? '' : `<div class=btn>${play(s.icon)}Read and listen</div>`}</div></div>
 <script>
 // Shrink the picture first, then the text, until everything fits above the reply bar.
 const all=document.querySelector('.all'),img=document.querySelector('.pic img')||{style:{}},h1=document.querySelector('h1'),p=document.querySelector('p')||{style:{}};
 const over=()=>all.scrollHeight>all.clientHeight+1||h1.scrollWidth>h1.clientWidth+1;
-let mh=(img instanceof Element && parseInt(getComputedStyle(img).maxHeight))||1080;while(over()&&mh>700){mh-=20;img.style.maxHeight=mh+'px'}
+if(!document.querySelector('.cv-top,.cv-poster')){let mh=(img instanceof Element && parseInt(getComputedStyle(img).maxHeight))||1080;while(over()&&mh>700){mh-=20;img.style.maxHeight=mh+'px'}}
 // start from the sizes the page really uses (covers and word sets have a smaller title than 140), so shrinking never grows it first
 h1.style.fontSize='';p.style.fontSize='';   // the second run (fonts loaded) starts again from the CSS sizes
 let t=parseFloat(getComputedStyle(h1).fontSize),q=p instanceof Element?parseFloat(getComputedStyle(p).fontSize):62;const t0=t;while(over()&&t>t0-32){t-=4;q-=2;h1.style.fontSize=t+'px';p.style.fontSize=q+'px'}

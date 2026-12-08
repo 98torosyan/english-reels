@@ -374,3 +374,7 @@ Open:
 - molly-shoes and oliver-dino have cuts.json (gutters not straight). eva-snow is a 2 × 3 sheet of wide panels (cut automatically).
 - Buddy is Բադդի in Armenian (Բադի reads as "the duck").
 - Removed pip-buddy, toby-boots, lucy-dance, oliver-dino (low-resolution combined sheet); the owner will redo them.
+
+## 2026-12-08 — Reading covers: poster layout (owner's choice, 3 of 3)
+- reels/story_still.js cover layouts: 'top', 'wide', 'poster'. Reading covers now use 'poster': the first picture fills the whole tile, the title sits over a soft peach band at the bottom of the grid zone.
+- tools/render_ahead.py: marker .cover3, so every staged reading gets the new cover once.
