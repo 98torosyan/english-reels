@@ -6743,7 +6743,7 @@
       "content_id": "mila-nightsky",
       "title": "The night sky story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/mila-nightsky/1.jpg",
@@ -6754,7 +6754,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-08-story-mila-nightsky/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-08T14:06+04:00",
+      "ig_media_id": "17980394280150641"
     },
     {
       "id": "2026-12-08-words-body",
