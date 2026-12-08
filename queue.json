@@ -6684,7 +6684,7 @@
       "content_id": "birdfeeder",
       "title": "The bird feeder story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/birdfeeder/1.jpg",
@@ -6695,7 +6695,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-08-story-birdfeeder/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-08T10:36+04:00",
+      "ig_media_id": "18009576039040695"
     },
     {
       "id": "2026-12-08-reading-mila-nightsky",
