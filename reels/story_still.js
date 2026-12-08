@@ -29,7 +29,10 @@ const styles = {
     btn: 'background:#D9572B;color:#FFF6E6', icon: '#FFF6E6' },
 };
 const s = styles[spec.style] || styles.peach;
-const soft = spec.style === 'night' ? [24, 70, 18] : [24, 78, 13];   // a dark page needs a wider melt around a light picture
+// cover: a reel cover. The profile grid shows only the middle 1080×1440 of it, so picture and title sit inside that
+// zone (240 px kept free top and bottom), the picture is as large as possible, and there is no button.
+const cover = !!spec.cover;
+const soft = spec.cover ? [9, 80, 7] : spec.style === 'night' ? [24, 70, 18] : [24, 78, 13];   // a dark page needs a wider melt around a light picture
 // two nested masks (one per direction) melt the picture on all four sides; a single composite mask is not reliable
 const meltV = `linear-gradient(transparent 0,#000 ${soft[0]}%,#000 ${soft[1]}%,transparent 100%)`;
 const meltH = `linear-gradient(90deg,transparent 0,#000 ${soft[2]}%,#000 ${100 - soft[2]}%,transparent 100%)`;
@@ -53,16 +56,17 @@ p{font-family:${s.font};${s.hook};font-size:62px;line-height:1.3;font-weight:450
 figure{display:flex;flex-direction:column;align-items:center}
 figure img{width:300px;height:212px;object-fit:cover;border-radius:28px;box-shadow:0 10px 26px rgba(122,46,18,.16)}
 figcaption{margin-top:8px;font:600 44px/1.05 ${s.font};${s.hook}}
+.cover{top:250px;bottom:250px}.cover .pic img{max-height:1040px}.cover h1{font-size:118px}.cover p{font-size:52px}
 .words h1{font-size:120px}.words .btn{margin-top:34px}
 </style></head><body>
-${grid ? `<div class="all words"><div class=txt><h1>${esc(spec.title)}</h1><div class=grid>${grid}</div>` : `<div class=all><div class=pic><img src="${pic}"></div>
-<div class=txt><h1 data-fit>${esc(spec.title)}</h1><div class=rule></div><p data-fit>${esc(spec.hook).replace(/\n/g, ' ')}</p>`}
-<div class=btn>${play(s.icon)}Read and listen</div></div></div>
+${grid ? `<div class="all words${cover ? ' cover' : ''}"><div class=txt><h1>${esc(spec.title)}</h1><div class=grid>${grid}</div>` : `<div class="all${cover ? ' cover' : ''}"><div class=pic><img src="${pic}"></div>
+<div class=txt><h1 data-fit>${esc(spec.title)}</h1><div class=rule></div>${spec.hook ? `<p data-fit>${esc(spec.hook).replace(/\n/g, ' ')}</p>` : ''}`}
+${cover ? '' : `<div class=btn>${play(s.icon)}Read and listen</div>`}</div></div>
 <script>
 // Shrink the picture first, then the text, until everything fits above the reply bar.
 const all=document.querySelector('.all'),img=document.querySelector('.pic img')||{style:{}},h1=document.querySelector('h1'),p=document.querySelector('p')||{style:{}};
 const over=()=>all.scrollHeight>all.clientHeight+1||h1.scrollWidth>h1.clientWidth+1;
-let mh=1080;while(over()&&mh>700){mh-=20;img.style.maxHeight=mh+'px'}
+let mh=parseInt(getComputedStyle(img).maxHeight)||1080;while(over()&&mh>700){mh-=20;img.style.maxHeight=mh+'px'}
 let t=140,q=62;while(over()&&q>46){t-=4;q-=2;h1.style.fontSize=t+'px';p.style.fontSize=q+'px'}
 </script></body></html>`;
 

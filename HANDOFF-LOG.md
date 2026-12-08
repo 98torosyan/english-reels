@@ -347,3 +347,9 @@ Open:
 - crosspost.facebook() now posts a Facebook Reel (video_reels start → rupload file_url → finish PUBLISHED), falling
   back to a page video. Needs secret FB_PAGE_ID; FB_PAGE_TOKEN is optional when IG_TOKEN (system user) may manage the
   Page (the Page token is fetched from it). Trial reels are not cross-posted.
+
+## 2026-12-08 — Reading reel covers fit the profile grid
+- Owner: reading covers looked cut in the profile grid (faces and pictures half hidden).
+- New cover for every reading reel: `reels/story_still.js` cover mode (`"cover": true`): first picture large and whole, title under it, both inside the middle 1080×1440 the grid shows; no button.
+- `tools/render_ahead.py`: `reading_cover()` makes it; staged posts rendered earlier get the new cover once (marker `.cover2` in the media folder).
+- Already published reels keep their old cover (Instagram does not allow changing it through the API).
