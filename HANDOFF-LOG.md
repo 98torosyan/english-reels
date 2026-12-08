@@ -361,3 +361,8 @@ Open:
 - Autoplan picks them up as "other" readings (13:30 gaps) once assets/reading/<id>/sheet.png arrives.
 
 - Owner: no adults, small cute children, very easy A1. Lilit series and people/cafe/supermarket sets replaced by NARA & BUBU (nara-ball, nara-bubbles, nara-tower, nara-teddy, nara-snow) and sets feelings, daily-routine, colours, baby-animals, party (children only). Picture chats: docs/1-Sona-Tigran-erexaner.txt, docs/2-Nara-Bubu-poqrikner.txt, docs/3-Barer-5-xumb.txt.
+
+## 2026-12-08 — Sheets: Nara & Bubu 1–5, Eva 3; Eva & Pupush series
+- assets/reading/{nara-ball,nara-bubbles,nara-tower,nara-teddy,nara-snow,eva-wool,eva-milk,eva-flower}/sheet.png (2x3, cut by reading-sheets.yml).
+- reading.json: EVA & PUPUSH (10). eva-wool/milk/flower texts written to match the pictures received; the other 7 come from the owner's GPT file (eva-stories.json), lightly simplified; Armenian names fixed (Էվա, Պուպուշ). Those 7 have no pictures yet.
+- docs/5-Eva-ev-enkerner-10-GPT.txt: next picture chat, a different main character each story (Aro, Mane, Bobik, Kiki, Pshik, Lusik, Eva, Pupush); "start" gives eva-friends.json.
