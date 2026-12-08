@@ -173,7 +173,7 @@ def run(item: dict) -> dict:
     """Returns the IDs it got, e.g. {"youtube_id": "...", "facebook_id": "..."}; prints and skips on errors."""
     out = {}
     if item.get("format") != "REELS" or not item.get("media", {}).get("video_url"): return out
-    for name, fn in (("youtube_id", lambda i: youtube(i) if i.get("kind") in ("reading", "words") else None),
+    for name, fn in (("youtube_id", lambda i: youtube(i) if i.get("kind") in ("reading", "words") and not i.get("trial") else None),   # a trial reel repeats a set already on YouTube
                      ("facebook_id", lambda i: None if i.get("trial") else facebook(i["media"]["video_url"], i.get("caption", "")))):
         if item.get(name): continue
         try:

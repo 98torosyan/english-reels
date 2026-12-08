@@ -37,7 +37,7 @@ def youtube_missing(now=None, items=None):
     if not os.environ.get("YT_REFRESH_TOKEN", "").strip(): return []   # YouTube not connected: nothing to report
     now = now or dt.datetime.now(dt.timezone.utc); out = []
     for i in items if items is not None else queue_items():
-        if i.get("kind") not in ("reading", "words") or i.get("format") != "REELS" or not i.get("published_at") or i.get("youtube_id"): continue
+        if i.get("kind") not in ("reading", "words") or i.get("format") != "REELS" or i.get("trial") or not i.get("published_at") or i.get("youtube_id"): continue
         try: at = dt.datetime.fromisoformat(i["published_at"])
         except ValueError: continue
         if at.tzinfo is None: at = at.replace(tzinfo=ZoneInfo("Asia/Yerevan"))

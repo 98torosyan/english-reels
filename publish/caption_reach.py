@@ -120,7 +120,7 @@ def improve(item):
     else: hook = HOOK.get(kind, "Learn English: {t}").format(t=english_title(item)).rstrip(": ")
     body = strip_hooks(cap)
     if cap.startswith(hook + "\n") and body == cap[len(hook) + 1:]: return cap
-    lines = body.rstrip().split("\n")
+    lines = [l for l in body.rstrip().split("\n") if l.strip() != hook]   # a caption that already names the hook lower down (trial reels) keeps it once
     own = lines[-1].split() if lines and lines[-1].lstrip().startswith("#") else []
     if own: lines = lines[:-1]
     # "This or that?" reels keep the hashtags written for them (at most five), like the word reels keep their fixed tag
