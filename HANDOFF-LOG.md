@@ -354,8 +354,10 @@ Open:
 - `tools/render_ahead.py`: `reading_cover()` makes it; staged posts rendered earlier get the new cover once (marker `.cover2` in the media folder).
 - Already published reels keep their old cover (Instagram does not allow changing it through the API).
 
-## 2026-12-08 — New series: Sona & Tigran (kids), Lilit (adults), 5 word sets
+## 2026-12-08 — New series: Sona & Tigran, Nara & Bubu (kids only), 5 word sets
 - reading.json: sona-snowday, sona-skating, sona-library, sona-pancakes, sona-mitten (series SONA & TIGRAN); lilit-morning, lilit-shop, lilit-cafe, lilit-dinner, lilit-dilijan (series LILIT, everyday English for adults). A1, voice chatterbox:sonia.
 - words.json: feelings, daily-routine, people, cafe, supermarket.
 - Picture chats for the owner: docs/1-Sona-Tigran-erexaner.txt, docs/2-Lilit-mecer.txt, docs/3-Barer-5-xumb.txt (number = one picture). Panels follow each story's sentences in order.
 - Autoplan picks them up as "other" readings (13:30 gaps) once assets/reading/<id>/sheet.png arrives.
+
+- Owner: no adults, small cute children, very easy A1. Lilit series and people/cafe/supermarket sets replaced by NARA & BUBU (nara-ball, nara-bubbles, nara-tower, nara-teddy, nara-snow) and sets feelings, daily-routine, colours, baby-animals, party (children only). Picture chats: docs/1-Sona-Tigran-erexaner.txt, docs/2-Nara-Bubu-poqrikner.txt, docs/3-Barer-5-xumb.txt.

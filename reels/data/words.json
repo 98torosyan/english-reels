@@ -4003,9 +4003,9 @@
           "ատամները լվանալ"
         ],
         [
-          "have a shower",
-          "/hæv ə ˈʃaʊə/",
-          "լոգանք ընդունել"
+          "wash your face",
+          "/wɒʃ jɔː feɪs/",
+          "լվանալ դեմքը"
         ],
         [
           "get dressed",
@@ -4018,34 +4018,34 @@
           "նախաճաշել"
         ],
         [
-          "go to work",
-          "/ɡəʊ tə wɜːk/",
-          "գնալ աշխատանքի"
-        ],
-        [
           "go to school",
           "/ɡəʊ tə skuːl/",
           "գնալ դպրոց"
         ],
         [
-          "cook",
-          "/kʊk/",
-          "ճաշ եփել"
+          "play",
+          "/pleɪ/",
+          "խաղալ"
         ],
         [
-          "wash the dishes",
-          "/wɒʃ ðə ˈdɪʃɪz/",
-          "աման լվանալ"
+          "read",
+          "/riːd/",
+          "կարդալ"
         ],
         [
-          "do homework",
-          "/duː ˈhəʊmwɜːk/",
-          "դասերը անել"
+          "draw",
+          "/drɔː/",
+          "նկարել"
         ],
         [
-          "watch TV",
-          "/wɒtʃ ˌtiːˈviː/",
-          "հեռուստացույց դիտել"
+          "have a bath",
+          "/hæv ə bɑːθ/",
+          "լողանալ"
+        ],
+        [
+          "put on pyjamas",
+          "/pʊt ɒn pəˈdʒɑːməz/",
+          "պիժամա հագնել"
         ],
         [
           "go to bed",
@@ -4060,228 +4060,228 @@
       ]
     },
     {
-      "id": "people",
-      "title": "People",
-      "title_hy": "Մարդիկ",
+      "id": "colours",
+      "title": "Colours",
+      "title_hy": "Գույներ",
       "music": "new/cafe-accordion.m4a",
-      "intro": "Let's learn some new words! People.",
+      "intro": "Let's learn some new words! Colours.",
       "outro": "Well done! Save this and say them again tomorrow.",
       "words": [
         [
-          "baby",
-          "/ˈbeɪbi/",
-          "երեխա"
+          "red",
+          "/red/",
+          "կարմիր"
         ],
         [
-          "boy",
-          "/bɔɪ/",
-          "տղա"
+          "orange",
+          "/ˈɒrɪndʒ/",
+          "նարնջագույն"
         ],
         [
-          "girl",
-          "/ɡɜːl/",
-          "աղջիկ"
+          "yellow",
+          "/ˈjeləʊ/",
+          "դեղին"
         ],
         [
-          "teenager",
-          "/ˈtiːneɪdʒə/",
-          "դեռահաս"
+          "green",
+          "/ɡriːn/",
+          "կանաչ"
         ],
         [
-          "man",
-          "/mæn/",
-          "տղամարդ"
+          "blue",
+          "/bluː/",
+          "կապույտ"
         ],
         [
-          "woman",
-          "/ˈwʊmən/",
-          "կին"
+          "purple",
+          "/ˈpɜːpl/",
+          "մանուշակագույն"
         ],
         [
-          "old man",
-          "/əʊld mæn/",
-          "ծեր տղամարդ"
+          "pink",
+          "/pɪŋk/",
+          "վարդագույն"
         ],
         [
-          "old woman",
-          "/əʊld ˈwʊmən/",
-          "ծեր կին"
+          "brown",
+          "/braʊn/",
+          "շագանակագույն"
         ],
         [
-          "twins",
-          "/twɪnz/",
-          "երկվորյակներ"
+          "black",
+          "/blæk/",
+          "սև"
+        ],
+        [
+          "white",
+          "/waɪt/",
+          "սպիտակ"
+        ],
+        [
+          "grey",
+          "/ɡreɪ/",
+          "մոխրագույն"
+        ],
+        [
+          "gold",
+          "/ɡəʊld/",
+          "ոսկեգույն"
+        ]
+      ],
+      "emoji": "🎨",
+      "tags": [
+        "#colours",
+        "#englishforkids"
+      ]
+    },
+    {
+      "id": "baby-animals",
+      "title": "Baby animals",
+      "title_hy": "Կենդանիների ձագեր",
+      "music": "new/cafe-accordion.m4a",
+      "intro": "Let's learn some new words! Baby animals.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "puppy",
+          "/ˈpʌpi/",
+          "շնիկ"
+        ],
+        [
+          "kitten",
+          "/ˈkɪtn/",
+          "կատվիկ"
+        ],
+        [
+          "chick",
+          "/tʃɪk/",
+          "ճուտ"
+        ],
+        [
+          "duckling",
+          "/ˈdʌklɪŋ/",
+          "բադիկ"
+        ],
+        [
+          "lamb",
+          "/læm/",
+          "գառնուկ"
+        ],
+        [
+          "calf",
+          "/kɑːf/",
+          "հորթ"
+        ],
+        [
+          "foal",
+          "/fəʊl/",
+          "քուռակ"
+        ],
+        [
+          "piglet",
+          "/ˈpɪɡlət/",
+          "խոճկոր"
+        ],
+        [
+          "bunny",
+          "/ˈbʌni/",
+          "ճագարիկ"
+        ],
+        [
+          "cub",
+          "/kʌb/",
+          "արջի ձագ"
+        ],
+        [
+          "fawn",
+          "/fɔːn/",
+          "եղնիկի ձագ"
+        ],
+        [
+          "owlet",
+          "/ˈaʊlət/",
+          "բվի ձագ"
+        ]
+      ],
+      "emoji": "🐣",
+      "tags": [
+        "#babyanimals",
+        "#englishforkids"
+      ]
+    },
+    {
+      "id": "party",
+      "title": "Party time",
+      "title_hy": "Տոնական խնջույք",
+      "music": "new/cafe-accordion.m4a",
+      "intro": "Let's learn some new words! Party time.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "balloon",
+          "/bəˈluːn/",
+          "փուչիկ"
+        ],
+        [
+          "birthday cake",
+          "/ˈbɜːθdeɪ keɪk/",
+          "ծննդյան տորթ"
+        ],
+        [
+          "candle",
+          "/ˈkændl/",
+          "մոմ"
+        ],
+        [
+          "present",
+          "/ˈpreznt/",
+          "նվեր"
+        ],
+        [
+          "party hat",
+          "/ˈpɑːti hæt/",
+          "տոնական գլխարկ"
+        ],
+        [
+          "card",
+          "/kɑːd/",
+          "բացիկ"
+        ],
+        [
+          "music",
+          "/ˈmjuːzɪk/",
+          "երաժշտություն"
+        ],
+        [
+          "dance",
+          "/dɑːns/",
+          "պարել"
+        ],
+        [
+          "games",
+          "/ɡeɪmz/",
+          "խաղեր"
+        ],
+        [
+          "sweets",
+          "/swiːts/",
+          "կոնֆետներ"
+        ],
+        [
+          "juice",
+          "/dʒuːs/",
+          "հյութ"
         ],
         [
           "friends",
           "/frendz/",
           "ընկերներ"
-        ],
-        [
-          "family",
-          "/ˈfæməli/",
-          "ընտանիք"
-        ],
-        [
-          "neighbour",
-          "/ˈneɪbə/",
-          "հարևան"
         ]
       ],
-      "emoji": "👨‍👩‍👧",
+      "emoji": "🎈",
       "tags": [
-        "#peopleinenglish",
-        "#englishwords"
-      ]
-    },
-    {
-      "id": "cafe",
-      "title": "At the café",
-      "title_hy": "Սրճարանում",
-      "music": "new/cafe-accordion.m4a",
-      "intro": "Let's learn some new words! At the café.",
-      "outro": "Well done! Save this and say them again tomorrow.",
-      "words": [
-        [
-          "coffee",
-          "/ˈkɒfi/",
-          "սուրճ"
-        ],
-        [
-          "cappuccino",
-          "/ˌkæpʊˈtʃiːnəʊ/",
-          "կապուչինո"
-        ],
-        [
-          "tea",
-          "/tiː/",
-          "թեյ"
-        ],
-        [
-          "hot chocolate",
-          "/ˌhɒt ˈtʃɒklət/",
-          "տաք շոկոլադ"
-        ],
-        [
-          "croissant",
-          "/ˈkwæsɒ̃/",
-          "կրուասան"
-        ],
-        [
-          "cake",
-          "/keɪk/",
-          "տորթ"
-        ],
-        [
-          "muffin",
-          "/ˈmʌfɪn/",
-          "մաֆին"
-        ],
-        [
-          "biscuit",
-          "/ˈbɪskɪt/",
-          "թխվածքաբլիթ"
-        ],
-        [
-          "menu",
-          "/ˈmenjuː/",
-          "ճաշացանկ"
-        ],
-        [
-          "waiter",
-          "/ˈweɪtə/",
-          "մատուցող"
-        ],
-        [
-          "table",
-          "/ˈteɪbl/",
-          "սեղան"
-        ],
-        [
-          "bill",
-          "/bɪl/",
-          "հաշիվ"
-        ]
-      ],
-      "emoji": "☕",
-      "tags": [
-        "#cafeenglish",
-        "#englishwords"
-      ]
-    },
-    {
-      "id": "supermarket",
-      "title": "At the supermarket",
-      "title_hy": "Սուպերմարկետում",
-      "music": "new/cafe-accordion.m4a",
-      "intro": "Let's learn some new words! At the supermarket.",
-      "outro": "Well done! Save this and say them again tomorrow.",
-      "words": [
-        [
-          "trolley",
-          "/ˈtrɒli/",
-          "սայլակ"
-        ],
-        [
-          "basket",
-          "/ˈbɑːskɪt/",
-          "զամբյուղ"
-        ],
-        [
-          "shelf",
-          "/ʃelf/",
-          "դարակ"
-        ],
-        [
-          "bag",
-          "/bæɡ/",
-          "տոպրակ"
-        ],
-        [
-          "checkout",
-          "/ˈtʃekaʊt/",
-          "դրամարկղ"
-        ],
-        [
-          "cashier",
-          "/kæˈʃɪə/",
-          "գանձապահ"
-        ],
-        [
-          "price",
-          "/praɪs/",
-          "գին"
-        ],
-        [
-          "receipt",
-          "/rɪˈsiːt/",
-          "կտրոն"
-        ],
-        [
-          "card",
-          "/kɑːd/",
-          "քարտ"
-        ],
-        [
-          "money",
-          "/ˈmʌni/",
-          "փող"
-        ],
-        [
-          "bottle",
-          "/ˈbɒtl/",
-          "շիշ"
-        ],
-        [
-          "box",
-          "/bɒks/",
-          "տուփ"
-        ]
-      ],
-      "emoji": "🛒",
-      "tags": [
-        "#shoppingenglish",
-        "#englishwords"
+        "#partyvocabulary",
+        "#englishforkids"
       ]
     }
   ]

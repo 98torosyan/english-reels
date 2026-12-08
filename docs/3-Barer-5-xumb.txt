@@ -5,79 +5,79 @@ I will send you only a number from 1 to 5. Each time, create exactly ONE image f
 
 RULES FOR EVERY IMAGE (always the same)
 - ONE image, portrait 3:4, a grid of 3 columns and 4 rows = 12 square panels, separated by thin white gutters of equal width.
-- Each panel shows ONE thing only, whole and not cut off, centred, filling about 70% of the panel, on a plain soft warm-cream background (#F7F1E6) with a soft shadow under it. People are shown from the waist up or full body, with clear, beautiful, expressive faces.
+- Each panel shows ONE thing only, whole and not cut off, centred, filling about 70% of the panel, on a plain soft warm-cream background (#F7F1E6) with a soft shadow under it. Children are shown from the waist up or full body, with clear, cute, expressive faces. No adults.
 - Style: warm, detailed picture-book illustration with the charm of a modern animated film, soft gouache and coloured-pencil texture, gentle warm light, rich cosy colours. The same style, light and background in all 12 panels, so they look like one set.
 - The things go in the exact order of the list: left to right, top to bottom (1-2-3 is the top row, 10-11-12 is the bottom row).
 - Absolutely NO text, letters, numbers, labels, logos or watermarks anywhere in the image.
 - Friendly and calm; nothing scary.
 
 NUMBER 1 — FEELINGS
-1. a smiling girl with a big happy grin
-2. a sad boy with a small tear on his cheek
-3. an angry man with red cheeks and crossed arms (funny, not scary)
-4. a tired woman yawning with sleepy eyes
-5. a scared boy hiding behind a pillow (cute, not scary)
-6. a surprised girl with wide eyes and an open mouth
-7. a bored teenager resting his chin on his hand
-8. an excited boy jumping with both arms up
-9. a hungry man holding his tummy and looking at a sandwich
-10. a thirsty girl drinking a big glass of water
-11. a cold woman shivering in a big scarf
-12. a hot man fanning his sweaty face with his hand
+1. a little girl with a big happy smile
+2. a little boy with a sad face and a small tear
+3. a little girl with an angry, funny frown and crossed arms
+4. a little boy yawning, holding a teddy
+5. a little girl peeking from behind a blanket (cute, not scary)
+6. a little boy with wide eyes and an open mouth
+7. a little girl with her chin on her hands, bored
+8. a little boy jumping with both arms up
+9. a little girl holding her tummy, looking at a sandwich
+10. a little boy drinking a big glass of water
+11. a little girl shivering in a big scarf
+12. a little boy in the sun fanning his red face
 
 NUMBER 2 — MY DAY
-1. a woman waking up in bed and stretching
-2. a boy brushing his teeth at a sink
-3. a man in a shower with water drops, shoulders and head only
-4. a girl putting on a jumper
-5. a family eating breakfast at a small table
-6. a woman with a bag walking to work
-7. a boy with a backpack walking to school
-8. a man cooking at a stove
-9. a woman washing plates at a sink
-10. a girl doing homework at a desk
-11. a family on a sofa watching a television (screen shows a simple landscape)
-12. a child climbing into bed with a teddy bear
+1. a little girl waking up in bed and stretching
+2. a little boy brushing his teeth
+3. a little girl washing her face at a sink
+4. a little boy putting on a jumper
+5. a little girl eating porridge
+6. a little boy with a backpack walking
+7. two little children playing with a ball
+8. a little girl reading a picture book
+9. a little boy drawing with crayons
+10. a little girl in a bath with bubbles and a rubber duck
+11. a little boy putting on star pyjamas
+12. a little girl in bed hugging a teddy
 
-NUMBER 3 — PEOPLE
-1. a smiling baby sitting
-2. a smiling young boy
-3. a smiling young girl
-4. a teenager with headphones around his neck
-5. a friendly adult man
-6. a friendly adult woman
-7. a kind old man with grey hair and a walking stick
-8. a kind old woman with grey hair and glasses
-9. two identical twin girls holding hands
-10. three children friends with arms around each other
-11. a family: mum, dad and two children
-12. a smiling woman waving over a garden fence
+NUMBER 3 — COLOURS
+1. a shiny red apple
+2. an orange pumpkin
+3. a yellow rubber duck
+4. a green frog
+5. a blue balloon
+6. a bunch of purple grapes
+7. a pink piglet
+8. a brown teddy bear
+9. a black cat
+10. a white fluffy sheep
+11. a grey elephant toy
+12. a shiny gold star
 
-NUMBER 4 — AT THE CAFÉ
-1. a cup of black coffee
-2. a cappuccino with a foam heart
-3. a glass cup of tea with a lemon slice
-4. a mug of hot chocolate with cream
-5. a golden croissant
-6. a slice of chocolate cake
-7. a blueberry muffin
-8. two round biscuits
-9. a closed menu folder with a cup drawn on it (no letters)
-10. a smiling waiter carrying a tray
-11. a small round café table with two chairs
-12. a small tray with a folded bill and a coin (no letters or numbers)
+NUMBER 4 — BABY ANIMALS
+1. a fluffy puppy
+2. a tiny kitten
+3. a yellow chick
+4. a small fluffy duckling
+5. a white lamb
+6. a brown-and-white calf
+7. a small foal with long legs
+8. a pink piglet
+9. a little grey bunny
+10. a little brown bear cub
+11. a little spotted fawn
+12. a fluffy baby owl
 
-NUMBER 5 — AT THE SUPERMARKET
-1. a shopping trolley
-2. a red shopping basket
-3. a shelf with jars and boxes (no labels)
-4. a paper shopping bag full of food
-5. a supermarket checkout counter with a belt
-6. a smiling cashier at a till
-7. a blank price tag on a string (no numbers)
-8. a long paper receipt with grey lines only
-9. a plain blue bank card with no numbers
-10. a few coins and two plain banknotes with no numbers
-11. a plastic bottle of water
-12. a cardboard box
+NUMBER 5 — PARTY TIME
+1. a red balloon
+2. a birthday cake with candles
+3. a small lit candle
+4. a present with a big bow
+5. a striped party hat
+6. a greeting card with a heart (no letters)
+7. musical notes coming out of a small speaker (notes only)
+8. a little girl dancing
+9. two children playing a party game with a blindfold
+10. a bowl of colourful sweets
+11. a glass of orange juice with a straw
+12. three little children in party hats, smiling
 
