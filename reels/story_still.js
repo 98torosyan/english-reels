@@ -66,7 +66,7 @@ ${cover ? '' : `<div class=btn>${play(s.icon)}Read and listen</div>`}</div></div
 // Shrink the picture first, then the text, until everything fits above the reply bar.
 const all=document.querySelector('.all'),img=document.querySelector('.pic img')||{style:{}},h1=document.querySelector('h1'),p=document.querySelector('p')||{style:{}};
 const over=()=>all.scrollHeight>all.clientHeight+1||h1.scrollWidth>h1.clientWidth+1;
-let mh=parseInt(getComputedStyle(img).maxHeight)||1080;while(over()&&mh>700){mh-=20;img.style.maxHeight=mh+'px'}
+let mh=(img instanceof Element && parseInt(getComputedStyle(img).maxHeight))||1080;while(over()&&mh>700){mh-=20;img.style.maxHeight=mh+'px'}
 let t=140,q=62;while(over()&&q>46){t-=4;q-=2;h1.style.fontSize=t+'px';p.style.fontSize=q+'px'}
 </script></body></html>`;
 
