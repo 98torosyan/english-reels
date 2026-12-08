@@ -353,3 +353,9 @@ Open:
 - New cover for every reading reel: `reels/story_still.js` cover mode (`"cover": true`): first picture large and whole, title under it, both inside the middle 1080×1440 the grid shows; no button.
 - `tools/render_ahead.py`: `reading_cover()` makes it; staged posts rendered earlier get the new cover once (marker `.cover2` in the media folder).
 - Already published reels keep their old cover (Instagram does not allow changing it through the API).
+
+## 2026-12-08 — New series: Sona & Tigran (kids), Lilit (adults), 5 word sets
+- reading.json: sona-snowday, sona-skating, sona-library, sona-pancakes, sona-mitten (series SONA & TIGRAN); lilit-morning, lilit-shop, lilit-cafe, lilit-dinner, lilit-dilijan (series LILIT, everyday English for adults). A1, voice chatterbox:sonia.
+- words.json: feelings, daily-routine, people, cafe, supermarket.
+- Picture chats for the owner: docs/1-Sona-Tigran-erexaner.txt, docs/2-Lilit-mecer.txt, docs/3-Barer-5-xumb.txt (number = one picture). Panels follow each story's sentences in order.
+- Autoplan picks them up as "other" readings (13:30 gaps) once assets/reading/<id>/sheet.png arrives.
