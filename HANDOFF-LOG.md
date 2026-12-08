@@ -367,3 +367,9 @@ Open:
 - reading.json: EVA & PUPUSH (10). eva-wool/milk/flower texts written to match the pictures received; the other 7 come from the owner's GPT file (eva-stories.json), lightly simplified; Armenian names fixed (Էվա, Պուպուշ). Those 7 have no pictures yet.
 - docs/5-Eva-ev-enkerner-10-GPT.txt: next picture chat, a different main character each story (Aro, Mane, Bobik, Kiki, Pshik, Lusik, Eva, Pupush); "start" gives eva-friends.json.
 - Owner: English names only. Sona/Tigran → Sophie/Tom, Nara/Bubu → Rosie/Bobby, Pupush → Pip, Aro/Mane/Lusik/Bobik/Pshik → Oliver/Molly/Lucy/Buddy/Spike, Tiko → Toby (docs/1-Sophie-Tom.txt, 2-Rosie-Bobby.txt, 5-Eva-and-friends-10-GPT.txt, 6-Toby-10-GPT.txt). Series SOPHIE & TOM, ROSIE & BOBBY, EVA & PIP.
+
+## 2026-12-08 — Maple Street: 11 stories with pictures
+- New series MAPLE STREET (Toby, Eva, Pip, Oliver, Molly, Lucy, Buddy, Kiki, Spike), Starter/A1: toby-apple, toby-ducks, toby-boots, pip-buddy, lucy-dance, oliver-dino, lucy-spike, kiki-hello, molly-shoes, oliver-sandwich, eva-snow. Texts written to match the received pictures and checked by a second reviewer against every panel (English and Armenian).
+- pip-buddy, toby-boots, lucy-dance, oliver-dino came as one combined image (four sheets in one), split into four; their panels are small (~250 px) before upscaling.
+- molly-shoes and oliver-dino have cuts.json (gutters not straight). eva-snow is a 2 × 3 sheet of wide panels (cut automatically).
+- Buddy is Բադդի in Armenian (Բադի reads as "the duck").

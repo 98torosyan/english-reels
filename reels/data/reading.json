@@ -2277,6 +2277,127 @@
       "series": "EVA & PIP",
       "en": "The moon shines outside Eva’s window. Eva puts on her pyjamas. Pip curls up on her soft blanket. Eva gives him a gentle hug. ‘Goodnight, Pip,’ she whispers. Pip closes his blue eyes and dreams of warm milk.",
       "hy": "Լուսինը փայլում է Էվայի պատուհանից այն կողմ։ Էվան հագնում է իր պիժաման։ Փիփը կծկվում է նրա փափուկ վերմակի վրա։ Էվան նրբորեն գրկում է նրան։ «Բարի գիշեր, Փիփ»,– շշնջում է նա։ Փիփը փակում է կապույտ աչքերն ու երազում տաք կաթի մասին։"
+    },
+    {
+      "id": "toby-apple",
+      "number": 158,
+      "title": "The red apple",
+      "title_hy": "Կարմիր խնձորը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAPLE STREET",
+      "en": "Toby sees a big red apple. He has the apple! Toby runs with his apple. Look! A squirrel sees it. Toby gives the apple to the squirrel. Toby and the squirrel are happy!",
+      "hy": "Թոբին մեծ կարմիր խնձոր է տեսնում։ Խնձորը նրա ձեռքում է։ Թոբին վազում է իր խնձորով։ Նայի՛ր։ Սկյուռիկը տեսնում է այն։ Թոբին խնձորը տալիս է սկյուռիկին։ Թոբին ու սկյուռիկը ուրախ են։"
+    },
+    {
+      "id": "toby-ducks",
+      "number": 159,
+      "title": "One, two, three ducks",
+      "title_hy": "Մեկ, երկու, երեք բադ",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAPLE STREET",
+      "en": "Toby sees one duck. Now he sees two ducks. Look! Three ducks! Toby has some bread. The ducks eat and eat. Toby loves the ducks!",
+      "hy": "Թոբին մեկ բադ է տեսնում։ Հիմա նա երկու բադ է տեսնում։ Նայի՛ր։ Երեք բադ։ Թոբին մի քիչ հաց ունի։ Բադերը ուտում են ու ուտում։ Թոբին սիրում է բադերին։"
+    },
+    {
+      "id": "toby-boots",
+      "number": 160,
+      "title": "Blue boots",
+      "title_hy": "Կապույտ երկարաճիտ կոշիկներ",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAPLE STREET",
+      "en": "Toby has new boots. The boots are blue! Toby sees a puddle. Splash! He jumps in. Oh no! Toby sits in the water. But he loves his blue boots!",
+      "hy": "Թոբին նոր երկարաճիտ կոշիկներ ունի։ Կոշիկները կապույտ են։ Թոբին ջրափոս է տեսնում։ Շըլո՜փ։ Նա ցատկում է ջրափոսի մեջ։ Վա՜յ։ Թոբին նստում է ջրի մեջ։ Բայց նա սիրում է իր կապույտ կոշիկները։"
+    },
+    {
+      "id": "pip-buddy",
+      "number": 161,
+      "title": "Pip and Buddy",
+      "title_hy": "Փիփն ու Բադդին",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAPLE STREET",
+      "en": "Pip sees Buddy, the little dog. Pip and Buddy say hello. They play with a ball. They sleep on a blue bed. They are good friends. Look! Pip is on Buddy’s head!",
+      "hy": "Փիփը տեսնում է փոքրիկ շնիկին՝ Բադդիին։ Փիփն ու Բադդին բարևում են իրար։ Նրանք գնդակով են խաղում։ Քնում են կապույտ անկողնու վրա։ Նրանք լավ ընկերներ են։ Նայի՛ր։ Փիփը Բադդիի գլխին է։"
+    },
+    {
+      "id": "lucy-dance",
+      "number": 162,
+      "title": "Let’s dance!",
+      "title_hy": "Արի՛ պարենք",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAPLE STREET",
+      "en": "Lucy can dance. ‘Look, Molly!’ says Lucy. Lucy and Molly hold hands. They dance and dance. They jump up high! They laugh and hug. Then Oliver gives Molly a big hug!",
+      "hy": "Լյուսին պարել գիտի։ «Նայի՛ր, Մոլի»,– ասում է Լյուսին։ Լյուսին ու Մոլին բռնում են իրար ձեռքից։ Նրանք պարում են ու պարում։ Բարձր ցատկում են։ Ծիծաղում ու գրկախառնվում են։ Հետո Օլիվերը ամուր գրկում է Մոլիին։"
+    },
+    {
+      "id": "oliver-dino",
+      "number": 163,
+      "title": "Where is my dinosaur?",
+      "title_hy": "Ո՞ւր է իմ դինոզավրը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAPLE STREET",
+      "en": "Oliver is sad. He can’t find his dinosaur. Buddy finds it on the rug! He runs to Oliver with it. ‘Thank you, Buddy!’ says Oliver. Buddy hugs the dinosaur too. Then Oliver hugs Buddy and his green dinosaur.",
+      "hy": "Օլիվերը տխուր է։ Նա չի կարողանում գտնել իր դինոզավրը։ Բադդին այն գտնում է գորգի վրա։ Նա դինոզավրը բերանն առած վազում է Օլիվերի մոտ։ «Շնորհակալություն, Բադդի»,– ասում է Օլիվերը։ Բադդին էլ է գրկում դինոզավրին։ Հետո Օլիվերը գրկում է Բադդիին ու իր կանաչ դինոզավրին։"
+    },
+    {
+      "id": "lucy-spike",
+      "number": 164,
+      "title": "Lucy and Spike",
+      "title_hy": "Լյուսին ու Սփայքը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAPLE STREET",
+      "en": "Lucy plays in the leaves. Oh! What is this? It is a little hedgehog. His name is Spike. Lucy and Spike are friends. Now Lucy has leaves on her head! Lucy and Spike laugh and play.",
+      "hy": "Լյուսին խաղում է տերևների մեջ։ Օ՜։ Սա ի՞նչ է։ Սա փոքրիկ ոզնի է։ Նրա անունը Սփայք է։ Լյուսին ու Սփայքը ընկերներ են։ Հիմա Լյուսիի գլխին տերևներ կան։ Լյուսին ու Սփայքը ծիծաղում ու խաղում են։"
+    },
+    {
+      "id": "kiki-hello",
+      "number": 165,
+      "title": "Hello, Kiki!",
+      "title_hy": "Բարև, Քիքի",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAPLE STREET",
+      "en": "‘Hello!’ says Oliver. ‘Hello!’ says Kiki. ‘Wow!’ says Oliver. ‘Wow!’ says Kiki. Oliver hugs Kiki. Kiki is a funny bird!",
+      "hy": "«Բարև»,– ասում է Օլիվերը։ «Բարև»,– ասում է Քիքին։ «Վա՜հ»,– ասում է Օլիվերը։ «Վա՜հ»,– ասում է Քիքին։ Օլիվերը գրկում է Քիքիին։ Քիքին զվարճալի թռչուն է։"
+    },
+    {
+      "id": "molly-shoes",
+      "number": 166,
+      "title": "Big red shoes",
+      "title_hy": "Մեծ կարմիր կոշիկներ",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAPLE STREET",
+      "en": "Eva has red shoes. Molly likes them. Molly puts on the shoes. They are very big! Molly runs. Oh no! The shoes fall off. Eva and Molly laugh and hug.",
+      "hy": "Էվան կարմիր կոշիկներ ունի։ Մոլիին դրանք դուր են գալիս։ Մոլին հագնում է կոշիկները։ Դրանք շատ մեծ են։ Մոլին վազում է։ Վա՜յ։ Կոշիկները ընկնում են ոտքերից։ Էվան ու Մոլին ծիծաղում են ու գրկախառնվում։"
+    },
+    {
+      "id": "oliver-sandwich",
+      "number": 167,
+      "title": "Buddy and the sandwich",
+      "title_hy": "Բադդին ու սենդվիչը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAPLE STREET",
+      "en": "Oliver has a big sandwich. Buddy takes it and runs! Splash! Buddy jumps in the water. The ducks look at the sandwich. ‘Oh, Buddy!’ says Oliver. He laughs and hugs Buddy.",
+      "hy": "Օլիվերը մեծ սենդվիչ ունի։ Բադդին վերցնում է այն ու փախչում։ Շըլո՜փ։ Բադդին ցատկում է ջուրը։ Բադերը նայում են սենդվիչին։ «Օ՜, Բադդի»,– ասում է Օլիվերը։ Նա ծիծաղում է ու գրկում Բադդիին։"
+    },
+    {
+      "id": "eva-snow",
+      "number": 168,
+      "title": "A happy snowman",
+      "title_hy": "Ուրախ ձնեմարդ",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAPLE STREET",
+      "en": "It is snowing! Eva and Pip make a snowball. The snowball is big. Now it is a snowman! Eva puts a hat on him. Eva and Pip hug the snowman. Hooray! It is a happy snowman!",
+      "hy": "Ձյուն է գալիս։ Էվան ու Փիփը ձնագնդի են սարքում։ Ձնագնդին մեծ է։ Հիմա սա ձնեմարդ է։ Էվան գլխարկ է դնում նրա գլխին։ Էվան ու Փիփը գրկում են ձնեմարդուն։ Ուռա՜։ Սա ուրախ ձնեմարդ է։"
     }
   ]
 }
