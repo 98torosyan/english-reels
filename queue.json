@@ -6940,7 +6940,7 @@
       "content_id": "cookies",
       "title": "Cookies with Grandma story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/cookies/1.jpg",
@@ -6951,7 +6951,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-09-story-cookies/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-09T10:36+04:00",
+      "ig_media_id": "18116734868173746"
     },
     {
       "id": "2026-12-09-reading-mila-snowcastle",
