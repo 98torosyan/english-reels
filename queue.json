@@ -7196,7 +7196,7 @@
       "content_id": "toyshop",
       "title": "The toy shop window story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/toyshop/1.jpg",
@@ -7207,7 +7207,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-10-story-toyshop/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-10T10:36+04:00",
+      "ig_media_id": "18003316458032675"
     },
     {
       "id": "2026-12-10-reading-mila-bakery",
