@@ -7313,7 +7313,7 @@
       "content_id": "jobs",
       "title": "Jobs story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "title": "Jobs",
@@ -7372,7 +7372,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-10-story-jobs/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-10T17:36+04:00",
+      "ig_media_id": "17914879461657035"
     },
     {
       "id": "2026-12-10-trial-words-bedroom",
