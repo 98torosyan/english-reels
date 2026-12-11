@@ -7451,7 +7451,7 @@
       "content_id": "snowday",
       "title": "Snow day story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/snowday/1.jpg",
@@ -7462,7 +7462,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-story-snowday/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-11T10:36+04:00",
+      "ig_media_id": "17998542936117307"
     },
     {
       "id": "2026-12-11-reading-mila-kitten",
