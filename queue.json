@@ -7744,7 +7744,7 @@
       "content_id": "mila-giftgrandpa",
       "title": "A gift for Grandpa story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/mila-giftgrandpa/1.jpg",
@@ -7755,7 +7755,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-12-story-mila-giftgrandpa/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-12T14:07+04:00",
+      "ig_media_id": "18040632689880667"
     },
     {
       "id": "2026-12-12-words-shapes",
