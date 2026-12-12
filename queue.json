@@ -7685,7 +7685,7 @@
       "content_id": "dolma",
       "title": "Dolma with Grandma story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/dolma/1.jpg",
@@ -7696,7 +7696,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-12-story-dolma/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-12T10:36+04:00",
+      "ig_media_id": "18137852851784663"
     },
     {
       "id": "2026-12-12-reading-mila-giftgrandpa",
