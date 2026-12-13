@@ -8005,7 +8005,7 @@
       "content_id": "st-radio",
       "title": "Grandpa's old radio story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/st-radio/1.jpg",
@@ -8016,7 +8016,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-03-story-st-radio/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-13T14:06+04:00",
+      "ig_media_id": "17932715343183458"
     },
     {
       "id": "2026-12-13-words-house",
