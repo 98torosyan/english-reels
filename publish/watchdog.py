@@ -2,7 +2,7 @@
 quietly stop the page: a reading missing on YouTube, media missing for a post due soon, a failed workflow run.
 Exit code 1 (and a short Armenian report in watchdog.md) when something needs attention, so the workflow can open
 an issue (GitHub then e-mails the owner) and send the same text to Telegram."""
-import datetime as dt, json, os, sys, urllib.error, urllib.parse, urllib.request
+import hashlib, datetime as dt, json, os, sys, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -123,6 +123,10 @@ def stale_publisher(now=None):
             "Ստուգե՛ք english-reels-media-ի ticker-ը և PUBLISH_TOKEN-ը։")
 
 
+# warnings that mean posts are not going out (the stale publisher, a dead token); the expiry notice is not urgent
+URGENT_MARKS = ("Publish due post", "այլևս չի աշխատում", "անվավեր է", "հրապարակելու իրավունք")
+
+
 def telegram(text):
     """Send `text` to the owner's Telegram; True when it was sent."""
     tok, chat = os.environ.get("TG_BOT_TOKEN", "").strip(), os.environ.get("TG_CHAT_ID", "").strip()
@@ -130,9 +134,21 @@ def telegram(text):
     try:
         data = urllib.parse.urlencode({"chat_id": chat, "text": text[:4000], "disable_web_page_preview": "true"}).encode()
         urllib.request.urlopen(f"https://api.telegram.org/bot{tok}/sendMessage", data, timeout=30)
-        return True
+        print("telegram sent"); return True
     except Exception as e:
         print("telegram failed:", type(e).__name__); return False
+
+
+def moved_recently(hours=24):
+    now = dt.datetime.now(ZoneInfo("Asia/Yerevan")); out = []
+    for i in queue_items():
+        try:
+            if not i.get("moved_at"): continue
+            t = dt.datetime.fromisoformat(str(i["moved_at"]))
+            if t.tzinfo is None: t = t.replace(tzinfo=ZoneInfo("Asia/Yerevan"))
+            if now - t < dt.timedelta(hours=hours): out.append(i)
+        except (ValueError, TypeError): pass
+    return out
 
 
 def late(now=None):
@@ -142,7 +158,7 @@ def late(now=None):
         if i.get("review_status") not in ("staged", "failed") or i.get("published_at") or not i.get("media"):
             continue
         due = dt.datetime.fromisoformat(f"{i['date']}T{i['time']}").replace(tzinfo=ZoneInfo(i.get("timezone", "Asia/Yerevan")))
-        if now - due > GRACE and now - due < dt.timedelta(days=2):
+        if now - due > GRACE and now - due < dt.timedelta(days=14):   # 2 days hid posts that were never sent (11 Dec 2026)
             out.append((due, i))
     return out
 
@@ -237,7 +253,8 @@ def main():
     items = late(); warn = (token_warning() + "\n" + stale_publisher()).strip(); dry = runway()
     if dry and dt.datetime.now(ZoneInfo("Asia/Yerevan")).hour < 13: warn = (warn + "\n" + dry).strip()   # once a day is enough
     yt, media, runs = youtube_missing(), media_missing(), failed_runs()
-    if not (items or warn or yt or media or runs):
+    moved = moved_recently()
+    if not (items or warn or yt or media or runs or moved):
         print("All due posts are published, YouTube is up to date, media and workflows are fine."); return 0
     body = ""
     if items:
@@ -257,9 +274,18 @@ def main():
         rows = "\n".join(f"- {n}: {u}" for n, u in runs)
         body += "\nՎերջին 24 ժամում ձախողված գործարկումներ.\n\n" + rows + "\n"
         print(rows)
+    if moved:
+        rows = "\n".join(f"- `{i['id']}`: {i.get('moved_from', '')} → " + ("բաց թողնված (առանձին Story-ն այլևս իմաստ չունի)" if i.get("review_status") == "skipped" else f"{i['date']} {i['time']}") for i in moved)
+        body += "\nԺամանակին չհրապարակված գրառումները ավտոմատ տեղափոխվել են (ոչինչ չի կորել).\n\n" + rows + "\n\nՍտուգե՛ք english-reels-media-ի ticker-ը։\n"
+        print(rows)
     if warn:
         body += "\n" + warn + "\n"
     (ROOT / "watchdog.md").write_text(body, encoding="utf-8")
+    # an urgent problem gets its own issue (and e-mail) once per problem and day, so the daily runway note can never hide it
+    urgent = bool(items or media or any(m in warn for m in URGENT_MARKS))
+    key = hashlib.sha1(" ".join(sorted([i["id"] for _, i in items] + [i["id"] for _, i, _ in media] + [m for m in URGENT_MARKS if m in warn])).encode()).hexdigest()[:6]
+    day = dt.datetime.now(ZoneInfo("Asia/Yerevan")).strftime("%Y-%m-%d")
+    (ROOT / "watchdog-title.txt").write_text(f"Էջի պահակ · ՇՏԱՊ · {day} · {key}" if urgent else f"Էջի պահակ · ուշադրություն · {day}", encoding="utf-8")
     telegram("English Reading Room · պահակ\n\n" + body.replace("**", "").replace("`", ""))
     return 1
 

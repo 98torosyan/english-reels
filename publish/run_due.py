@@ -78,6 +78,68 @@ def due_items(queue: dict, now: datetime) -> list[dict]:
     return sorted(out, key=lambda i: (i["date"], i["time"]))
 
 
+def _when(i):
+    return datetime.fromisoformat(f"{i['date']}T{i['time']}").replace(tzinfo=TZ)
+
+
+def _season_ok(item, day) -> bool:
+    """A New Year post never moves past its season (autoplan.newyear_ok, the same rule the planner uses)."""
+    try:
+        import autoplan
+        data = {"reading": ("reels/data/reading.json", "stories"), "words": ("reels/data/words.json", "sets")}.get(item.get("kind"))
+        if not data: return True
+        rows = json.loads((ROOT / data[0]).read_text(encoding="utf-8"))[data[1]]
+        row = next((r for r in rows if r.get("id") == item.get("content_id")), None)
+        return autoplan.newyear_ok(day, row) if row else True
+    except Exception:
+        return True
+
+
+def recover_missed(queue: dict, now: datetime, horizon: int = 60) -> list[str]:
+    """A post whose time passed more than MAX_LATE ago without being published (the clock that wakes this workflow
+    stopped, 11 Dec 2026) is never lost: it moves, together with its Story, to the first day on which both of their
+    times are free. Ids stay the same, so the media folders (named after the id) are used as they are.
+    A Story whose post already went out is not posted on its own any more: it is marked "skipped"."""
+    items = queue["items"]
+    live = lambda i: i.get("review_status") in ("staged", "published", "draft")
+    missed = lambda i: (i.get("review_status") == "staged" and not i.get("published_at") and i.get("media") and _when(i) + MAX_LATE <= now)
+    taken = {(i["date"], i["time"]) for i in items if live(i)}
+    notes, stamp = [], now.isoformat(timespec="minutes")
+
+    def story_of(post):   # its Story: same content, up to two hours later (normally +30 min; may be after midnight)
+        c = [i for i in items if i.get("format") == "STORIES" and i.get("content_id") == post.get("content_id") and i.get("review_status") == "staged"
+             and timedelta(0) < _when(i) - _when(post) <= timedelta(hours=2)]
+        return min(c, key=_when) if c else None
+
+    paired = set()
+    for post in sorted((i for i in items if i.get("format") != "STORIES" and missed(i)), key=_when):
+        story = story_of(post); paired.add(id(story)); gap = _when(story) - _when(post) if story else None
+        old_post = (post["date"], post["time"]); old_story = (story["date"], story["time"]) if story else None
+        taken.discard(old_post)
+        if old_story: taken.discard(old_story)
+        first = now.date() if datetime.fromisoformat(f"{now.date()}T{post['time']}").replace(tzinfo=TZ) > now else now.date() + timedelta(days=1)
+        for k in range(horizon):
+            day = first + timedelta(days=k); ds = day.isoformat()
+            if (ds, post["time"]) in taken or not _season_ok(post, day): continue
+            if story:
+                sw = datetime.fromisoformat(f"{ds}T{post['time']}").replace(tzinfo=TZ) + gap
+                if (sw.date().isoformat(), story["time"]) in taken: continue
+            post.update(date=ds, moved_from=f"{old_post[0]} {old_post[1]}", moved_at=stamp); taken.add((ds, post["time"]))
+            notes.append(f"{post['id']}: missed {old_post[0]} {old_post[1]}, moved to {ds} {post['time']}")
+            if story:
+                story.update(date=sw.date().isoformat(), moved_from=f"{old_story[0]} {old_story[1]}", moved_at=stamp); taken.add((story["date"], story["time"]))
+                notes.append(f"{story['id']}: moved with its post to {story['date']} {story['time']}")
+            break
+        else:   # no free day (or the season is over): it waits for a person, the watchdog reports it
+            taken.add(old_post)
+            if old_story: taken.add(old_story)
+            notes.append(f"{post['id']}: missed {old_post[0]} {old_post[1]}, no free day found")
+    for story in (i for i in items if i.get("format") == "STORIES" and missed(i) and id(i) not in paired):
+        story.update(review_status="skipped", skipped_reason="missed, and its post is not waiting for it", moved_at=stamp)
+        notes.append(f"{story['id']}: missed {story['date']} {story['time']}, no post waiting for it: skipped")
+    return notes
+
+
 def media_ready(media: dict, wait: float = 240) -> list[str]:
     """Instagram fetches the files itself: make sure every link already answers before asking it to.
     Returns the links that are still missing after waiting (empty list = all ready)."""
@@ -104,6 +166,9 @@ def main() -> int:
     if os.environ.get("FORCE_NOW"):
         now = datetime.fromisoformat(os.environ["FORCE_NOW"]).replace(tzinfo=TZ)
     queue = json.loads(QUEUE.read_text(encoding="utf-8"))
+    notes = recover_missed(queue, now)
+    for n in notes: print("Recovered:", n)
+    if notes and not dry: QUEUE.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     items = due_items(queue, now)
     if not items:
         print(f"{now:%Y-%m-%d %H:%M} Yerevan: nothing due.")

@@ -44,7 +44,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          title="Էջի պահակ · ուշադրություն · $(TZ=Asia/Yerevan date +%Y-%m-%d)"
-          if ! gh issue list --state open --search "$title in:title" --json number -q '.[0].number' | grep -q .; then
+          title="$(cat watchdog-title.txt 2>/dev/null || echo "Էջի պահակ · ուշադրություն · $(TZ=Asia/Yerevan date +%Y-%m-%d)")"
+          # exact title match (the fuzzy search matched other days and swallowed the alert of 12 Dec 2026)
+          if ! gh issue list --state open --limit 200 --json title -q '.[].title' | grep -Fxq "$title"; then
             gh issue create --title "$title" --body-file watchdog.md
           fi
