@@ -35,7 +35,7 @@ jobs:
           # a fine-grained token expires: the run turns red two weeks before, so the watchdog warns in time
           exp=$(curl -sI --max-time 30 -H "Authorization: Bearer $MEDIA_TOKEN" https://api.github.com/rate_limit | tr -d '\r' | awk -F': ' 'tolower($1)=="github-authentication-token-expiration"{print $2}') || exp=""
           echo "MEDIA_TOKEN expires: ${exp:-never}"
-          if [ -n "$exp" ] && [ $(( ($(date -d "$exp" +%s) - $(date +%s)) / 86400 )) -lt 14 ]; then echo "::error::MEDIA_TOKEN expires on $exp: make a new one and update the secret"; exit 1; fi
+          if [ -n "$exp" ] && [ $(( ($(date -d "$exp" +%s) - $(date +%s)) / 86400 )) -lt 14 ]; then echo "::error::MEDIA_TOKEN expires on $exp: make a new one and update the secret"; echo "TOKEN_SOON=1" >> "$GITHUB_ENV"; fi
       - uses: actions/checkout@v5
         with:
           repository: 98torosyan/english-reels-media
@@ -86,3 +86,6 @@ jobs:
       - name: Report posts that could not be rendered
         if: ${{ !cancelled() && env.rc != '0' && env.rc != '' }}
         run: echo "::error::Some posts were not rendered (see the render step above)"; exit 1
+      - name: Token expires soon (everything above still ran; the red run makes the watchdog warn)
+        if: ${{ !cancelled() && env.TOKEN_SOON == '1' }}
+        run: echo "::error::MEDIA_TOKEN expires soon"; exit 1

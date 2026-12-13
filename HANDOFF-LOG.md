@@ -392,8 +392,8 @@ Open:
 
 ## 2026-12-13 — Hardening for running alone to the end of January
 - YouTube backfill skips trial reels (they were uploaded again as duplicate Shorts: bedroom, breakfast, fruit); prune does not hold trial media for YouTube; prune keeps reels without YouTube 7 days (was 14, Pages 1 GB limit).
-- Render ahead checks MEDIA_TOKEN's expiry and turns red 14 days before (the watchdog then warns); the ticker prints PUBLISH_TOKEN's expiry and an error 14 days before.
+- Render ahead checks MEDIA_TOKEN's expiry and turns red 14 days before (the watchdog then warns); everything still renders, the extra red step is last. The ticker prints PUBLISH_TOKEN's expiry (an annotation in the media repo only: the owner must check that date himself).
 - reading-sheets: the push is checked (it could end green with the pictures unsaved); words: a failed voice step no longer loses the pictures.
 - watchdog: for posts due within 6 h it also asks the live site (a failed Pages deploy was invisible).
-- weekly clean-up (media repo) never runs during posting hours; YouTube lesson is woken by the ticker on Wednesday and Saturday 09:07 (its own schedule fired once in 7 days), the schedule removed so it cannot run twice.
+- weekly clean-up (media repo) never runs during posting hours; YouTube lesson is woken by the ticker on Wednesday and Saturday 09:07 with input next=true (its own schedule fired once in 7 days), the schedule removed so it cannot run twice; backfill retries 7 days.
 - Owner to check: expiry dates of PUBLISH_TOKEN and MEDIA_TOKEN (fine-grained, made 10 Nov); the content runway (pictures).

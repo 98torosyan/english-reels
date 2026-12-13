@@ -51,12 +51,14 @@ def media_files():
     return {t["path"] for t in tree.get("tree", []) if t.get("type") == "blob"}, bool(tree.get("truncated"))
 
 
-def _url_ok(u):
-    try:
-        with urllib.request.urlopen(urllib.request.Request(u, method="HEAD", headers={"User-Agent": "Mozilla/5.0"}), timeout=20) as r:
-            return r.status == 200
-    except Exception:
-        return False
+def _url_ok(u, tries=2):
+    for k in range(tries):   # one retry: a single slow answer is not a missing file
+        try:
+            with urllib.request.urlopen(urllib.request.Request(u, method="HEAD", headers={"User-Agent": "Mozilla/5.0"}), timeout=20) as r:
+                if r.status == 200: return True
+        except Exception:
+            pass
+    return False
 
 
 def media_missing(now=None, items=None, files=None, hours=48):

@@ -26,6 +26,7 @@ jobs:
           curl -sSLf -o weights/realesr-animevideov3.pth https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.5.0/realesr-animevideov3.pth
           python tools/words_assets.py pictures
       - name: Voice
+        id: voice
         continue-on-error: true   # the pictures are saved even when the voice step fails (the next run makes the voices)
         run: |
           pip install -q chatterbox-tts "setuptools<81" "faster-whisper>=1.1"
@@ -39,3 +40,6 @@ jobs:
             git commit -m "Բառերի նկարներ և ձայներ"
             ok=0; for k in 1 2 3 4 5; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin HEAD:"${GITHUB_REF_NAME}" && ok=1 && break; git rebase --abort 2>/dev/null || true; sleep 7; done; [ "$ok" = 1 ]
           fi
+      - name: Voices failed (the pictures above are saved)
+        if: ${{ steps.voice.outcome == 'failure' }}
+        run: echo "::error::Voices not made, run Word sets again"; exit 1

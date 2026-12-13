@@ -11,6 +11,11 @@ on:
     branches: [main]
     paths: ["publish/LESSONS"]
   workflow_dispatch:
+    inputs:
+      next:
+        description: "Make the next ready lesson (the ticker sends true on Wednesday and Saturday)"
+        required: false
+        default: "false"
 
 permissions:
   contents: write
@@ -44,7 +49,7 @@ jobs:
           RENDER_WORKERS: "4"
         run: |
           OUT="$(cd .. && pwd)/../outputs/english-reels-samples"
-          if [ "${{ github.event_name }}" = "schedule" ]; then IDS=$(python publish/youtube_lesson.py next); else IDS=$(grep -v '^#' publish/LESSONS | awk 'NF{print $1}'); fi
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.next }}" = "true" ]; then IDS=$(python publish/youtube_lesson.py next); else IDS=$(grep -v '^#' publish/LESSONS | awk 'NF{print $1}'); fi
           echo "lessons: ${IDS:-none}"
           for id in $IDS; do
             done_id=$(python -c "import json,sys; l=[x for x in json.load(open('reels/data/lessons.json'))['lessons'] if x['id']=='$id']; print(l[0].get('youtube_id','') if l else 'missing')")
