@@ -11047,6 +11047,28 @@
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-01-story-sports/story.jpg"
       }
+    },
+    {
+      "id": "2026-12-31-reading-st-pomegranate",
+      "date": "2026-12-31",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "st-pomegranate",
+      "title": "Story time 87",
+      "caption": "Պատմության ժամ · Story time\nThe pomegranate · Նուռը (A1)\n\nIt is the last day of the year. Sona and Mum are getting the New Year table ready. Mum gives Sona a big red pomegranate. Sona opens it, and red seeds jump everywhere! One seed lands on little Aram’s nose. Aram eats it and laughs. Mum helps them put the seeds in a glass bowl. Now the table looks beautiful.\n\nԹարգմանություն՝\nՏարվա վերջին օրն է։ Սոնան ու մայրիկը ամանորյա սեղանն են պատրաստում։ Մայրիկը Սոնային մեծ կարմիր նուռ է տալիս։ Սոնան բացում է այն, և կարմիր հատիկները թռչում են ամեն կողմ։ Մի հատիկ ընկնում է փոքրիկ Արամի քթին։ Արամն ուտում է այն ու ծիծաղում։ Մայրիկն օգնում է նրանց հատիկները լցնել ապակե ամանի մեջ։ Հիմա սեղանը շատ գեղեցիկ է։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "st-pomegranate",
+        "music": "marimba-walk.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-31-reading-st-pomegranate/reading-st-pomegranate.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-31-reading-st-pomegranate/cover.jpg"
+      }
     }
   ]
 }
