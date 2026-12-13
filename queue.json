@@ -7528,136 +7528,6 @@
       "ig_media_id": "18119319398613179"
     },
     {
-      "id": "2026-12-11-words-new-year",
-      "date": "2026-12-24",
-      "time": "17:00",
-      "timezone": "Asia/Yerevan",
-      "type": "REEL",
-      "format": "REELS",
-      "kind": "words",
-      "content_id": "new-year",
-      "title": "12 words: New Year",
-      "caption": "Նոր տարի · 12 անգլերեն բառ՝ նկարներով և բրիտանական արտասանությամբ 🇬🇧\n\n👂 Լսի՛ր  →  🗣️ կրկնի՛ր բարձրաձայն  →  📌 պահի՛ր\n\n1. tree /triː/ — տոնածառ\n2. star /stɑː/ — աստղ\n3. present /ˈpreznt/ — նվեր\n4. candle /ˈkændl/ — մոմ\n5. bell /bel/ — զանգակ\n6. snowflake /ˈsnəʊfleɪk/ — ձյան փաթիլ\n7. lights /laɪts/ — լույսեր\n8. ball /bɔːl/ — տոնածառի գունդ\n9. card /kɑːd/ — բացիկ\n10. sweets /swiːts/ — կոնֆետներ\n11. fireworks /ˈfaɪəwɜːks/ — հրավառություն\n12. snowman /ˈsnəʊmæn/ — ձնեմարդ\n\nHow many words did you know? Write a number from 1 to 12! 🇬🇧\nՔանի՞ բառ գիտեիր։ Գրի՛ր թիվը 1-ից 12 👇\n\nՈւղարկի՛ր նրան, ով անգլերեն է սովորում 📩\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#newyearvocabulary #englishvocabulary #learnenglish #britishenglish #անգլերեն",
-      "review_status": "staged",
-      "render": {
-        "words": "new-year",
-        "music": "new/jingle-lights.m4a"
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-words-new-year/words-new-year.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-words-new-year/cover.jpg"
-      },
-      "moved_from": "2026-12-11 17:00",
-      "moved_at": "2026-12-13T13:20+04:00"
-    },
-    {
-      "id": "2026-12-11-story-new-year",
-      "date": "2026-12-24",
-      "time": "17:30",
-      "timezone": "Asia/Yerevan",
-      "type": "STORY",
-      "format": "STORIES",
-      "kind": "story-video",
-      "content_id": "new-year",
-      "title": "New Year story",
-      "caption": "",
-      "review_status": "staged",
-      "render": {
-        "story_card": {
-          "title": "New Year",
-          "words": [
-            [
-              "tree",
-              "assets/words/new-year/01.jpg"
-            ],
-            [
-              "star",
-              "assets/words/new-year/02.jpg"
-            ],
-            [
-              "present",
-              "assets/words/new-year/03.jpg"
-            ],
-            [
-              "candle",
-              "assets/words/new-year/04.jpg"
-            ],
-            [
-              "bell",
-              "assets/words/new-year/05.jpg"
-            ],
-            [
-              "snowflake",
-              "assets/words/new-year/06.jpg"
-            ],
-            [
-              "lights",
-              "assets/words/new-year/07.jpg"
-            ],
-            [
-              "ball",
-              "assets/words/new-year/08.jpg"
-            ],
-            [
-              "card",
-              "assets/words/new-year/09.jpg"
-            ],
-            [
-              "sweets",
-              "assets/words/new-year/10.jpg"
-            ],
-            [
-              "fireworks",
-              "assets/words/new-year/11.jpg"
-            ],
-            [
-              "snowman",
-              "assets/words/new-year/12.jpg"
-            ]
-          ],
-          "style": "peach"
-        }
-      },
-      "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-story-new-year/story.jpg"
-      },
-      "moved_from": "2026-12-11 17:30",
-      "moved_at": "2026-12-13T13:20+04:00"
-    },
-    {
-      "id": "2026-12-11-trial-words-kitchen",
-      "date": "2026-12-13",
-      "time": "20:00",
-      "timezone": "Asia/Yerevan",
-      "type": "REEL",
-      "format": "REELS",
-      "kind": "words",
-      "content_id": "kitchen",
-      "trial": true,
-      "title": "12 words: In the kitchen (trial)",
-      "caption": "Kitchen in English 🍽️ 12 words with pictures\nCan you name them all in English? 👀\n\nԽոհանոցում · 12 անգլերեն բառ՝ նկարներով և բրիտանական արտասանությամբ 🇬🇧\n\n👂 Լսի՛ր  →  🗣️ կրկնի՛ր բարձրաձայն  →  📌 պահի՛ր\n\n1. mug /mʌɡ/ — գավաթ\n2. plate /pleɪt/ — ափսե\n3. bowl /bəʊl/ — աման\n4. spoon /spuːn/ — գդալ\n5. fork /fɔːk/ — պատառաքաղ\n6. knife /naɪf/ — դանակ\n7. glass /ɡlɑːs/ — ապակե բաժակ\n8. pan /pæn/ — տապակ\n9. kettle /ˈketl/ — թեյնիկ\n10. teapot /ˈtiːpɒt/ — թեյաման\n11. fridge /frɪdʒ/ — սառնարան\n12. oven /ˈʌvn/ — ջեռոց\n\nCan you write a sentence with one of these words? 🇬🇧\nԳրի՛ր մի նախադասություն այս բառերից մեկով 👇\n\nՈւղարկի՛ր նրան, ով անգլերեն է սովորում 📩\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#kitchenvocabulary #vocabulary #learningenglish #britishaccent #անգլերեն",
-      "review_status": "published",
-      "render": {
-        "words": "kitchen",
-        "music": "new/cafe-accordion.m4a"
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-trial-words-kitchen/words-kitchen.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-trial-words-kitchen/cover.jpg"
-      },
-      "moved_from": "2026-12-11 20:00",
-      "moved_at": "2026-12-13T13:20+04:00",
-      "hashtags": [
-        "#kitchenvocabulary",
-        "#vocabulary",
-        "#learningenglish",
-        "#britishaccent",
-        "#անգլերեն"
-      ],
-      "published_at": "2026-12-13T20:06+04:00",
-      "ig_media_id": "18080857247772531"
-    },
-    {
       "id": "2026-12-12-reading-dolma",
       "date": "2026-12-12",
       "time": "10:00",
@@ -8137,6 +8007,39 @@
       "ig_media_id": "18123627343777909"
     },
     {
+      "id": "2026-12-11-trial-words-kitchen",
+      "date": "2026-12-13",
+      "time": "20:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "kitchen",
+      "trial": true,
+      "title": "12 words: In the kitchen (trial)",
+      "caption": "Kitchen in English 🍽️ 12 words with pictures\nCan you name them all in English? 👀\n\nԽոհանոցում · 12 անգլերեն բառ՝ նկարներով և բրիտանական արտասանությամբ 🇬🇧\n\n👂 Լսի՛ր  →  🗣️ կրկնի՛ր բարձրաձայն  →  📌 պահի՛ր\n\n1. mug /mʌɡ/ — գավաթ\n2. plate /pleɪt/ — ափսե\n3. bowl /bəʊl/ — աման\n4. spoon /spuːn/ — գդալ\n5. fork /fɔːk/ — պատառաքաղ\n6. knife /naɪf/ — դանակ\n7. glass /ɡlɑːs/ — ապակե բաժակ\n8. pan /pæn/ — տապակ\n9. kettle /ˈketl/ — թեյնիկ\n10. teapot /ˈtiːpɒt/ — թեյաման\n11. fridge /frɪdʒ/ — սառնարան\n12. oven /ˈʌvn/ — ջեռոց\n\nCan you write a sentence with one of these words? 🇬🇧\nԳրի՛ր մի նախադասություն այս բառերից մեկով 👇\n\nՈւղարկի՛ր նրան, ով անգլերեն է սովորում 📩\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#kitchenvocabulary #vocabulary #learningenglish #britishaccent #անգլերեն",
+      "review_status": "published",
+      "render": {
+        "words": "kitchen",
+        "music": "new/cafe-accordion.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-trial-words-kitchen/words-kitchen.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-trial-words-kitchen/cover.jpg"
+      },
+      "moved_from": "2026-12-11 20:00",
+      "moved_at": "2026-12-13T13:20+04:00",
+      "hashtags": [
+        "#kitchenvocabulary",
+        "#vocabulary",
+        "#learningenglish",
+        "#britishaccent",
+        "#անգլերեն"
+      ],
+      "published_at": "2026-12-13T20:06+04:00",
+      "ig_media_id": "18080857247772531"
+    },
+    {
       "id": "2026-12-04-reading-st-pancakes",
       "date": "2026-12-14",
       "time": "10:00",
@@ -8322,52 +8225,6 @@
       }
     },
     {
-      "id": "2026-12-02-reading-st-paintbrush",
-      "date": "2026-12-15",
-      "time": "13:30",
-      "timezone": "Asia/Yerevan",
-      "type": "REEL",
-      "format": "REELS",
-      "kind": "reading",
-      "content_id": "st-paintbrush",
-      "title": "Story time 42",
-      "caption": "Պատմության ժամ · Story time\nThe bird on the page · Թռչունը էջի վրա (A2)\n\nOne evening, Lusine painted a little blue bird in her sketchbook. It looked almost real. Then she went to bed. In the middle of the night, she heard a sweet song. The blue bird was flying around her room! It sang at the window and looked at the moon. In the morning, the bird was back on the page. But there was a small blue feather on her desk.\n\nԹարգմանություն՝\nՄի երեկո Լուսինեն իր նկարչական ալբոմում փոքրիկ կապույտ թռչուն նկարեց։ Այն գրեթե իսկական էր թվում։ Հետո նա գնաց քնելու։ Կեսգիշերին նա մի քաղցր երգ լսեց։ Կապույտ թռչունը թռչում էր նրա սենյակում։ Այն երգում էր պատուհանի մոտ ու նայում լուսնին։ Առավոտյան թռչունը նորից էջի վրա էր։ Բայց նրա գրասեղանին մի փոքրիկ կապույտ փետուր կար։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
-      "review_status": "staged",
-      "thumb_offset": 1400,
-      "render": {
-        "reading": "st-paintbrush",
-        "music": "felt-piano.m4a"
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-reading-st-paintbrush/reading-st-paintbrush.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-reading-st-paintbrush/cover.jpg"
-      }
-    },
-    {
-      "id": "2026-12-02-story-st-paintbrush",
-      "date": "2026-12-15",
-      "time": "14:00",
-      "timezone": "Asia/Yerevan",
-      "type": "STORY",
-      "format": "STORIES",
-      "kind": "story-video",
-      "content_id": "st-paintbrush",
-      "title": "The bird on the page story",
-      "caption": "",
-      "review_status": "staged",
-      "render": {
-        "story_card": {
-          "picture": "assets/reading/st-paintbrush/1.jpg",
-          "title": "The bird on the page",
-          "hook": "One evening, Lusine painted\na little blue bird in her...",
-          "style": "peach"
-        }
-      },
-      "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-story-st-paintbrush/story.jpg"
-      }
-    },
-    {
       "id": "2026-12-15-reading-nara-ball",
       "date": "2026-12-15",
       "time": "10:00",
@@ -8411,6 +8268,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-15-story-nara-ball/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-02-reading-st-paintbrush",
+      "date": "2026-12-15",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "st-paintbrush",
+      "title": "Story time 42",
+      "caption": "Պատմության ժամ · Story time\nThe bird on the page · Թռչունը էջի վրա (A2)\n\nOne evening, Lusine painted a little blue bird in her sketchbook. It looked almost real. Then she went to bed. In the middle of the night, she heard a sweet song. The blue bird was flying around her room! It sang at the window and looked at the moon. In the morning, the bird was back on the page. But there was a small blue feather on her desk.\n\nԹարգմանություն՝\nՄի երեկո Լուսինեն իր նկարչական ալբոմում փոքրիկ կապույտ թռչուն նկարեց։ Այն գրեթե իսկական էր թվում։ Հետո նա գնաց քնելու։ Կեսգիշերին նա մի քաղցր երգ լսեց։ Կապույտ թռչունը թռչում էր նրա սենյակում։ Այն երգում էր պատուհանի մոտ ու նայում լուսնին։ Առավոտյան թռչունը նորից էջի վրա էր։ Բայց նրա գրասեղանին մի փոքրիկ կապույտ փետուր կար։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "st-paintbrush",
+        "music": "felt-piano.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-reading-st-paintbrush/reading-st-paintbrush.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-reading-st-paintbrush/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-02-story-st-paintbrush",
+      "date": "2026-12-15",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "st-paintbrush",
+      "title": "The bird on the page story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/st-paintbrush/1.jpg",
+          "title": "The bird on the page",
+          "hook": "One evening, Lusine painted\na little blue bird in her...",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-02-story-st-paintbrush/story.jpg"
       }
     },
     {
@@ -8507,52 +8410,6 @@
       }
     },
     {
-      "id": "2026-12-16-reading-hayk-owl",
-      "date": "2026-12-16",
-      "time": "13:30",
-      "timezone": "Asia/Yerevan",
-      "type": "REEL",
-      "format": "REELS",
-      "kind": "reading",
-      "content_id": "hayk-owl",
-      "title": "Daily reading 104",
-      "caption": "Կարդանք միասին · Daily reading\nThe little owl · Փոքրիկ բուն (A1)\n\nOne snowy morning, Hayk and Lia find a baby owl under the apricot tree. It is cold and it can’t fly. Hayk carries it home in his scarf. Lia makes a warm box with a soft towel. ‘Let’s call it Koko,’ she says. The next morning, the owl is strong again. It flies up to the tree and looks at them. ‘Goodbye, Koko!’\n\nԹարգմանություն՝\nՄի ձյունոտ առավոտ Հայկն ու Լիան ծիրանենու տակ բվի ձագ են գտնում։ Այն մրսում է ու չի կարողանում թռչել։ Հայկը նրան տուն է տանում իր շարֆի մեջ։ Լիան փափուկ սրբիչով տաք տուփ է պատրաստում։ «Արի՛ նրան Կոկո անվանենք»,— ասում է նա։ Հաջորդ առավոտ բուն արդեն ուժեղ է։ Նա թռչում է ծառի վրա ու նայում նրանց։ «Ցտեսություն, Կոկո»։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
-      "review_status": "staged",
-      "thumb_offset": 1400,
-      "render": {
-        "reading": "hayk-owl",
-        "music": "little-steps.m4a"
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-16-reading-hayk-owl/reading-hayk-owl.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-16-reading-hayk-owl/cover.jpg"
-      }
-    },
-    {
-      "id": "2026-12-16-story-hayk-owl",
-      "date": "2026-12-16",
-      "time": "14:00",
-      "timezone": "Asia/Yerevan",
-      "type": "STORY",
-      "format": "STORIES",
-      "kind": "story-video",
-      "content_id": "hayk-owl",
-      "title": "The little owl story",
-      "caption": "",
-      "review_status": "staged",
-      "render": {
-        "story_card": {
-          "picture": "assets/reading/hayk-owl/1.jpg",
-          "title": "The little owl",
-          "hook": "One snowy morning, Hayk and Lia\nfind a baby owl under the...",
-          "style": "peach"
-        }
-      },
-      "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-16-story-hayk-owl/story.jpg"
-      }
-    },
-    {
       "id": "2026-12-16-reading-nara-bubbles",
       "date": "2026-12-16",
       "time": "10:00",
@@ -8596,6 +8453,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-16-story-nara-bubbles/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-16-reading-hayk-owl",
+      "date": "2026-12-16",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "hayk-owl",
+      "title": "Daily reading 104",
+      "caption": "Կարդանք միասին · Daily reading\nThe little owl · Փոքրիկ բուն (A1)\n\nOne snowy morning, Hayk and Lia find a baby owl under the apricot tree. It is cold and it can’t fly. Hayk carries it home in his scarf. Lia makes a warm box with a soft towel. ‘Let’s call it Koko,’ she says. The next morning, the owl is strong again. It flies up to the tree and looks at them. ‘Goodbye, Koko!’\n\nԹարգմանություն՝\nՄի ձյունոտ առավոտ Հայկն ու Լիան ծիրանենու տակ բվի ձագ են գտնում։ Այն մրսում է ու չի կարողանում թռչել։ Հայկը նրան տուն է տանում իր շարֆի մեջ։ Լիան փափուկ սրբիչով տաք տուփ է պատրաստում։ «Արի՛ նրան Կոկո անվանենք»,— ասում է նա։ Հաջորդ առավոտ բուն արդեն ուժեղ է։ Նա թռչում է ծառի վրա ու նայում նրանց։ «Ցտեսություն, Կոկո»։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "hayk-owl",
+        "music": "little-steps.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-16-reading-hayk-owl/reading-hayk-owl.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-16-reading-hayk-owl/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-16-story-hayk-owl",
+      "date": "2026-12-16",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "hayk-owl",
+      "title": "The little owl story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/hayk-owl/1.jpg",
+          "title": "The little owl",
+          "hook": "One snowy morning, Hayk and Lia\nfind a baby owl under the...",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-16-story-hayk-owl/story.jpg"
       }
     },
     {
@@ -8692,52 +8595,6 @@
       }
     },
     {
-      "id": "2026-12-17-reading-hayk-puppy",
-      "date": "2026-12-17",
-      "time": "13:30",
-      "timezone": "Asia/Yerevan",
-      "type": "REEL",
-      "format": "REELS",
-      "kind": "reading",
-      "content_id": "hayk-puppy",
-      "title": "Daily reading 114",
-      "caption": "Կարդանք միասին · Daily reading\nA home for Toto · Տուն Տոտոյի համար (A1)\n\nOne cold morning, Hayk and Lia find a little puppy in the snow. He has no home. They wrap him in a warm blanket and take him inside. Mum, Dad and Grandma smile. ‘Can he stay with us?’ asks Lia. ‘Yes, he can,’ says Dad. They call him Toto. Now Toto plays with them every day. In the evening, they sit together and look at Mount Ararat.\n\nԹարգմանություն՝\nՄի ցուրտ առավոտ Հայկն ու Լիան ձյան մեջ փոքրիկ շնիկ են գտնում։ Նա տուն չունի։ Նրանք նրան փաթաթում են տաք վերմակի մեջ ու ներս տանում։ Մայրիկը, հայրիկը և տատիկը ժպտում են։ «Կարո՞ղ է մեզ մոտ մնալ»,— հարցնում է Լիան։ «Այո, կարող է»,— ասում է հայրիկը։ Նրանք նրան Տոտո են անվանում։ Հիմա Տոտոն ամեն օր խաղում է նրանց հետ։ Երեկոյան նրանք միասին նստում են ու նայում Արարատին։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
-      "review_status": "staged",
-      "thumb_offset": 1400,
-      "render": {
-        "reading": "hayk-puppy",
-        "music": "garden-guitar.m4a"
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-17-reading-hayk-puppy/reading-hayk-puppy.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-17-reading-hayk-puppy/cover.jpg"
-      }
-    },
-    {
-      "id": "2026-12-17-story-hayk-puppy",
-      "date": "2026-12-17",
-      "time": "14:00",
-      "timezone": "Asia/Yerevan",
-      "type": "STORY",
-      "format": "STORIES",
-      "kind": "story-video",
-      "content_id": "hayk-puppy",
-      "title": "A home for Toto story",
-      "caption": "",
-      "review_status": "staged",
-      "render": {
-        "story_card": {
-          "picture": "assets/reading/hayk-puppy/1.jpg",
-          "title": "A home for Toto",
-          "hook": "One cold morning, Hayk and Lia\nfind a little puppy in the snow.",
-          "style": "peach"
-        }
-      },
-      "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-17-story-hayk-puppy/story.jpg"
-      }
-    },
-    {
       "id": "2026-12-17-reading-nara-tower",
       "date": "2026-12-17",
       "time": "10:00",
@@ -8781,6 +8638,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-17-story-nara-tower/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-17-reading-hayk-puppy",
+      "date": "2026-12-17",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "hayk-puppy",
+      "title": "Daily reading 114",
+      "caption": "Կարդանք միասին · Daily reading\nA home for Toto · Տուն Տոտոյի համար (A1)\n\nOne cold morning, Hayk and Lia find a little puppy in the snow. He has no home. They wrap him in a warm blanket and take him inside. Mum, Dad and Grandma smile. ‘Can he stay with us?’ asks Lia. ‘Yes, he can,’ says Dad. They call him Toto. Now Toto plays with them every day. In the evening, they sit together and look at Mount Ararat.\n\nԹարգմանություն՝\nՄի ցուրտ առավոտ Հայկն ու Լիան ձյան մեջ փոքրիկ շնիկ են գտնում։ Նա տուն չունի։ Նրանք նրան փաթաթում են տաք վերմակի մեջ ու ներս տանում։ Մայրիկը, հայրիկը և տատիկը ժպտում են։ «Կարո՞ղ է մեզ մոտ մնալ»,— հարցնում է Լիան։ «Այո, կարող է»,— ասում է հայրիկը։ Նրանք նրան Տոտո են անվանում։ Հիմա Տոտոն ամեն օր խաղում է նրանց հետ։ Երեկոյան նրանք միասին նստում են ու նայում Արարատին։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "hayk-puppy",
+        "music": "garden-guitar.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-17-reading-hayk-puppy/reading-hayk-puppy.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-17-reading-hayk-puppy/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-17-story-hayk-puppy",
+      "date": "2026-12-17",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "hayk-puppy",
+      "title": "A home for Toto story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/hayk-puppy/1.jpg",
+          "title": "A home for Toto",
+          "hook": "One cold morning, Hayk and Lia\nfind a little puppy in the snow.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-17-story-hayk-puppy/story.jpg"
       }
     },
     {
@@ -8877,52 +8780,6 @@
       }
     },
     {
-      "id": "2026-12-18-reading-hayk-skate",
-      "date": "2026-12-18",
-      "time": "13:30",
-      "timezone": "Asia/Yerevan",
-      "type": "REEL",
-      "format": "REELS",
-      "kind": "reading",
-      "content_id": "hayk-skate",
-      "title": "Daily reading 106",
-      "caption": "Կարդանք միասին · Daily reading\nLia on the ice · Լիան սառույցի վրա (A1)\n\nLia wants to skate like Hayk. Hayk helps her put on her new red skates. At first, Lia goes very slowly. Then she slips and falls down! ‘Don’t worry,’ says Hayk, and he helps her up. They skate together, hand in hand. Mum, Dad and Grandma clap and cheer. Soon, Lia is skating and laughing. ‘Look at me, Hayk!’\n\nԹարգմանություն՝\nԼիան ուզում է Հայկի պես սահել։ Հայկն օգնում է նրան հագնել նոր կարմիր չմուշկները։ Սկզբում Լիան շատ դանդաղ է սահում։ Հետո սայթաքում ու ընկնում է։ «Մի՛ անհանգստացիր»,— ասում է Հայկն ու օգնում նրան վեր կենալ։ Նրանք սահում են միասին՝ ձեռք ձեռքի տված։ Մայրիկը, հայրիկը և տատիկը ծափ են տալիս ու ուրախ բացականչում։ Շուտով Լիան սահում է ու ծիծաղում. «Նայի՛ր ինձ, Հայկ»։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
-      "review_status": "staged",
-      "thumb_offset": 1400,
-      "render": {
-        "reading": "hayk-skate",
-        "music": "evening-strings.m4a"
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-18-reading-hayk-skate/reading-hayk-skate.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-18-reading-hayk-skate/cover.jpg"
-      }
-    },
-    {
-      "id": "2026-12-18-story-hayk-skate",
-      "date": "2026-12-18",
-      "time": "14:00",
-      "timezone": "Asia/Yerevan",
-      "type": "STORY",
-      "format": "STORIES",
-      "kind": "story-video",
-      "content_id": "hayk-skate",
-      "title": "Lia on the ice story",
-      "caption": "",
-      "review_status": "staged",
-      "render": {
-        "story_card": {
-          "picture": "assets/reading/hayk-skate/1.jpg",
-          "title": "Lia on the ice",
-          "hook": "Lia wants to\nskate like Hayk.",
-          "style": "peach"
-        }
-      },
-      "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-18-story-hayk-skate/story.jpg"
-      }
-    },
-    {
       "id": "2026-12-18-reading-nara-teddy",
       "date": "2026-12-18",
       "time": "10:00",
@@ -8966,6 +8823,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-18-story-nara-teddy/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-18-reading-hayk-skate",
+      "date": "2026-12-18",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "hayk-skate",
+      "title": "Daily reading 106",
+      "caption": "Կարդանք միասին · Daily reading\nLia on the ice · Լիան սառույցի վրա (A1)\n\nLia wants to skate like Hayk. Hayk helps her put on her new red skates. At first, Lia goes very slowly. Then she slips and falls down! ‘Don’t worry,’ says Hayk, and he helps her up. They skate together, hand in hand. Mum, Dad and Grandma clap and cheer. Soon, Lia is skating and laughing. ‘Look at me, Hayk!’\n\nԹարգմանություն՝\nԼիան ուզում է Հայկի պես սահել։ Հայկն օգնում է նրան հագնել նոր կարմիր չմուշկները։ Սկզբում Լիան շատ դանդաղ է սահում։ Հետո սայթաքում ու ընկնում է։ «Մի՛ անհանգստացիր»,— ասում է Հայկն ու օգնում նրան վեր կենալ։ Նրանք սահում են միասին՝ ձեռք ձեռքի տված։ Մայրիկը, հայրիկը և տատիկը ծափ են տալիս ու ուրախ բացականչում։ Շուտով Լիան սահում է ու ծիծաղում. «Նայի՛ր ինձ, Հայկ»։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "hayk-skate",
+        "music": "evening-strings.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-18-reading-hayk-skate/reading-hayk-skate.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-18-reading-hayk-skate/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-18-story-hayk-skate",
+      "date": "2026-12-18",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "hayk-skate",
+      "title": "Lia on the ice story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/hayk-skate/1.jpg",
+          "title": "Lia on the ice",
+          "hook": "Lia wants to\nskate like Hayk.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-18-story-hayk-skate/story.jpg"
       }
     },
     {
@@ -9062,52 +8965,6 @@
       }
     },
     {
-      "id": "2026-12-19-reading-hayk-kitten",
-      "date": "2026-12-19",
-      "time": "13:30",
-      "timezone": "Asia/Yerevan",
-      "type": "REEL",
-      "format": "REELS",
-      "kind": "reading",
-      "content_id": "hayk-kitten",
-      "title": "Daily reading 110",
-      "caption": "Կարդանք միասին · Daily reading\nThe little kitten · Փոքրիկ կատվիկը (A1)\n\nHayk and Lia find a tiny kitten in the snow. It is cold and hungry. They take it home and put it by the warm fire. Hayk gives it milk from a little bottle. Soon, the kitten is warm and sleepy. The next day, it plays with Grandma’s ball of wool. The whole family loves it. ‘Welcome home, little kitten!’ says Lia.\n\nԹարգմանություն՝\nՀայկն ու Լիան ձյան մեջ մի փոքրիկ կատվի ձագ են գտնում։ Այն մրսած է ու սոված։ Նրանք նրան տուն են տանում ու դնում տաք բուխարու մոտ։ Հայկը նրան փոքրիկ շշով կաթ է տալիս։ Շուտով կատվի ձագը տաքանում է ու քնկոտ դառնում։ Հաջորդ օրը այն խաղում է տատիկի բրդե կծիկի հետ։ Ամբողջ ընտանիքը սիրում է նրան։ «Բարի գալուստ տուն, փոքրիկ ձագուկ»,— ասում է Լիան։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
-      "review_status": "staged",
-      "thumb_offset": 1400,
-      "render": {
-        "reading": "hayk-kitten",
-        "music": "calm-study.m4a"
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-19-reading-hayk-kitten/reading-hayk-kitten.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-19-reading-hayk-kitten/cover.jpg"
-      }
-    },
-    {
-      "id": "2026-12-19-story-hayk-kitten",
-      "date": "2026-12-19",
-      "time": "14:00",
-      "timezone": "Asia/Yerevan",
-      "type": "STORY",
-      "format": "STORIES",
-      "kind": "story-video",
-      "content_id": "hayk-kitten",
-      "title": "The little kitten story",
-      "caption": "",
-      "review_status": "staged",
-      "render": {
-        "story_card": {
-          "picture": "assets/reading/hayk-kitten/1.jpg",
-          "title": "The little kitten",
-          "hook": "Hayk and Lia find a tiny\nkitten in the snow.",
-          "style": "peach"
-        }
-      },
-      "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-19-story-hayk-kitten/story.jpg"
-      }
-    },
-    {
       "id": "2026-12-19-reading-nara-snow",
       "date": "2026-12-19",
       "time": "10:00",
@@ -9151,6 +9008,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-19-story-nara-snow/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-19-reading-hayk-kitten",
+      "date": "2026-12-19",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "hayk-kitten",
+      "title": "Daily reading 110",
+      "caption": "Կարդանք միասին · Daily reading\nThe little kitten · Փոքրիկ կատվիկը (A1)\n\nHayk and Lia find a tiny kitten in the snow. It is cold and hungry. They take it home and put it by the warm fire. Hayk gives it milk from a little bottle. Soon, the kitten is warm and sleepy. The next day, it plays with Grandma’s ball of wool. The whole family loves it. ‘Welcome home, little kitten!’ says Lia.\n\nԹարգմանություն՝\nՀայկն ու Լիան ձյան մեջ մի փոքրիկ կատվի ձագ են գտնում։ Այն մրսած է ու սոված։ Նրանք նրան տուն են տանում ու դնում տաք բուխարու մոտ։ Հայկը նրան փոքրիկ շշով կաթ է տալիս։ Շուտով կատվի ձագը տաքանում է ու քնկոտ դառնում։ Հաջորդ օրը այն խաղում է տատիկի բրդե կծիկի հետ։ Ամբողջ ընտանիքը սիրում է նրան։ «Բարի գալուստ տուն, փոքրիկ ձագուկ»,— ասում է Լիան։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "hayk-kitten",
+        "music": "calm-study.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-19-reading-hayk-kitten/reading-hayk-kitten.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-19-reading-hayk-kitten/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-19-story-hayk-kitten",
+      "date": "2026-12-19",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "hayk-kitten",
+      "title": "The little kitten story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/hayk-kitten/1.jpg",
+          "title": "The little kitten",
+          "hook": "Hayk and Lia find a tiny\nkitten in the snow.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-19-story-hayk-kitten/story.jpg"
       }
     },
     {
@@ -9247,52 +9150,6 @@
       }
     },
     {
-      "id": "2026-12-20-reading-frostletter",
-      "date": "2026-12-20",
-      "time": "13:30",
-      "timezone": "Asia/Yerevan",
-      "type": "REEL",
-      "format": "REELS",
-      "kind": "reading",
-      "content_id": "frostletter",
-      "title": "Daily reading 46",
-      "caption": "Կարդանք միասին · Daily reading\nA letter to Grandpa Frost · Նամակ Ձմեռ պապին (A1)\n\nAni sits at her desk with a pencil and paper. She writes a letter to Grandpa Frost: 'Can I have a new book, please?' She draws a little tree on the letter. Then she puts it in a red envelope. Ani takes it to the post box. On New Year's Eve, someone knocks at the door. It is Grandpa Frost! He hugs Ani and gives her a new book.\n\nԹարգմանություն՝\nԱնին նստած է իր գրասեղանի մոտ՝ մատիտով ու թղթով։ Նա նամակ է գրում Ձմեռ պապին. «Խնդրում եմ, կարո՞ղ եմ նոր գիրք ստանալ»։ Նա նամակի վրա փոքրիկ տոնածառ է նկարում։ Հետո նամակը դնում է կարմիր ծրարի մեջ։ Անին նամակը տանում է փոստարկղ։ Ամանորի գիշերը ինչ-որ մեկը դուռը թակում է։ Ձմեռ պապն է։ Նա գրկում է Անիին ու նոր գիրք նվիրում։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
-      "review_status": "staged",
-      "thumb_offset": 1400,
-      "render": {
-        "reading": "frostletter",
-        "music": "calm-study.m4a"
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-20-reading-frostletter/reading-frostletter.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-20-reading-frostletter/cover.jpg"
-      }
-    },
-    {
-      "id": "2026-12-20-story-frostletter",
-      "date": "2026-12-20",
-      "time": "14:00",
-      "timezone": "Asia/Yerevan",
-      "type": "STORY",
-      "format": "STORIES",
-      "kind": "story-video",
-      "content_id": "frostletter",
-      "title": "A letter to Grandpa Frost story",
-      "caption": "",
-      "review_status": "staged",
-      "render": {
-        "story_card": {
-          "picture": "assets/reading/frostletter/1.jpg",
-          "title": "A letter to Grandpa Frost",
-          "hook": "Ani sits at her desk\nwith a pencil and paper.",
-          "style": "peach"
-        }
-      },
-      "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-20-story-frostletter/story.jpg"
-      }
-    },
-    {
       "id": "2026-12-20-reading-eva-wool",
       "date": "2026-12-20",
       "time": "10:00",
@@ -9336,6 +9193,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-20-story-eva-wool/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-20-reading-frostletter",
+      "date": "2026-12-20",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "frostletter",
+      "title": "Daily reading 46",
+      "caption": "Կարդանք միասին · Daily reading\nA letter to Grandpa Frost · Նամակ Ձմեռ պապին (A1)\n\nAni sits at her desk with a pencil and paper. She writes a letter to Grandpa Frost: 'Can I have a new book, please?' She draws a little tree on the letter. Then she puts it in a red envelope. Ani takes it to the post box. On New Year's Eve, someone knocks at the door. It is Grandpa Frost! He hugs Ani and gives her a new book.\n\nԹարգմանություն՝\nԱնին նստած է իր գրասեղանի մոտ՝ մատիտով ու թղթով։ Նա նամակ է գրում Ձմեռ պապին. «Խնդրում եմ, կարո՞ղ եմ նոր գիրք ստանալ»։ Նա նամակի վրա փոքրիկ տոնածառ է նկարում։ Հետո նամակը դնում է կարմիր ծրարի մեջ։ Անին նամակը տանում է փոստարկղ։ Ամանորի գիշերը ինչ-որ մեկը դուռը թակում է։ Ձմեռ պապն է։ Նա գրկում է Անիին ու նոր գիրք նվիրում։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "frostletter",
+        "music": "calm-study.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-20-reading-frostletter/reading-frostletter.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-20-reading-frostletter/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-20-story-frostletter",
+      "date": "2026-12-20",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "frostletter",
+      "title": "A letter to Grandpa Frost story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/frostletter/1.jpg",
+          "title": "A letter to Grandpa Frost",
+          "hook": "Ani sits at her desk\nwith a pencil and paper.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-20-story-frostletter/story.jpg"
       }
     },
     {
@@ -9432,52 +9335,6 @@
       }
     },
     {
-      "id": "2026-12-21-reading-hayk-hedgehog",
-      "date": "2026-12-21",
-      "time": "13:30",
-      "timezone": "Asia/Yerevan",
-      "type": "REEL",
-      "format": "REELS",
-      "kind": "reading",
-      "content_id": "hayk-hedgehog",
-      "title": "Daily reading 115",
-      "caption": "Կարդանք միասին · Daily reading\nThe sleepy hedgehog · Քնկոտ ոզնին (A1)\n\nIn the yard, Hayk and Lia see a little hedgehog in the snow. ‘Hedgehogs sleep in winter,’ says Hayk. ‘It needs a warm place.’ They carry it gently in a blanket. They give it water and some apple. Then they make a cosy bed of leaves under the bushes in the garden. The hedgehog walks to its new home. ‘Sleep well, little friend!’ says Lia.\n\nԹարգմանություն՝\nԲակում Հայկն ու Լիան ձյան մեջ փոքրիկ ոզնի են տեսնում։ «Ոզնիները ձմռանը քնում են,— ասում է Հայկը։— Նրան տաք տեղ է պետք»։ Նրանք զգուշորեն տանում են նրան վերմակի մեջ։ Նրան ջուր ու մի քիչ խնձոր են տալիս։ Հետո այգում՝ թփերի տակ, տերևներից հարմարավետ անկողին են պատրաստում։ Ոզնին գնում է դեպի իր նոր տունը։ «Լավ քնիր, փոքրիկ ընկեր»,— ասում է Լիան։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
-      "review_status": "staged",
-      "thumb_offset": 1400,
-      "render": {
-        "reading": "hayk-hedgehog",
-        "music": "soft-evening.m4a"
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-21-reading-hayk-hedgehog/reading-hayk-hedgehog.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-21-reading-hayk-hedgehog/cover.jpg"
-      }
-    },
-    {
-      "id": "2026-12-21-story-hayk-hedgehog",
-      "date": "2026-12-21",
-      "time": "14:00",
-      "timezone": "Asia/Yerevan",
-      "type": "STORY",
-      "format": "STORIES",
-      "kind": "story-video",
-      "content_id": "hayk-hedgehog",
-      "title": "The sleepy hedgehog story",
-      "caption": "",
-      "review_status": "staged",
-      "render": {
-        "story_card": {
-          "picture": "assets/reading/hayk-hedgehog/1.jpg",
-          "title": "The sleepy hedgehog",
-          "hook": "In the yard, Hayk and Lia see\na little hedgehog in the snow.",
-          "style": "peach"
-        }
-      },
-      "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-21-story-hayk-hedgehog/story.jpg"
-      }
-    },
-    {
       "id": "2026-12-21-reading-eva-milk",
       "date": "2026-12-21",
       "time": "10:00",
@@ -9521,6 +9378,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-21-story-eva-milk/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-21-reading-hayk-hedgehog",
+      "date": "2026-12-21",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "hayk-hedgehog",
+      "title": "Daily reading 115",
+      "caption": "Կարդանք միասին · Daily reading\nThe sleepy hedgehog · Քնկոտ ոզնին (A1)\n\nIn the yard, Hayk and Lia see a little hedgehog in the snow. ‘Hedgehogs sleep in winter,’ says Hayk. ‘It needs a warm place.’ They carry it gently in a blanket. They give it water and some apple. Then they make a cosy bed of leaves under the bushes in the garden. The hedgehog walks to its new home. ‘Sleep well, little friend!’ says Lia.\n\nԹարգմանություն՝\nԲակում Հայկն ու Լիան ձյան մեջ փոքրիկ ոզնի են տեսնում։ «Ոզնիները ձմռանը քնում են,— ասում է Հայկը։— Նրան տաք տեղ է պետք»։ Նրանք զգուշորեն տանում են նրան վերմակի մեջ։ Նրան ջուր ու մի քիչ խնձոր են տալիս։ Հետո այգում՝ թփերի տակ, տերևներից հարմարավետ անկողին են պատրաստում։ Ոզնին գնում է դեպի իր նոր տունը։ «Լավ քնիր, փոքրիկ ընկեր»,— ասում է Լիան։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "hayk-hedgehog",
+        "music": "soft-evening.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-21-reading-hayk-hedgehog/reading-hayk-hedgehog.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-21-reading-hayk-hedgehog/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-21-story-hayk-hedgehog",
+      "date": "2026-12-21",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "hayk-hedgehog",
+      "title": "The sleepy hedgehog story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/hayk-hedgehog/1.jpg",
+          "title": "The sleepy hedgehog",
+          "hook": "In the yard, Hayk and Lia see\na little hedgehog in the snow.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-21-story-hayk-hedgehog/story.jpg"
       }
     },
     {
@@ -9617,52 +9520,6 @@
       }
     },
     {
-      "id": "2026-12-22-reading-arev-school",
-      "date": "2026-12-22",
-      "time": "13:30",
-      "timezone": "Asia/Yerevan",
-      "type": "REEL",
-      "format": "REELS",
-      "kind": "reading",
-      "content_id": "arev-school",
-      "title": "Daily reading 128",
-      "caption": "Կարդանք միասին · Daily reading\nThe new girl · Նոր աղջիկը (A1)\n\nIt is Monday morning. There is a new girl in Class 3. Her name is Arev. She is shy, and she sits alone. Edgar sits next to her. ‘Hello! I’m Edgar. Have you got a pencil?’ Arev smiles. ‘Yes, I have. Here you are.’ At break time, they eat their sandwiches together. ‘Can you play football?’ asks Edgar. ‘Yes, I can!’ says Arev. Now they are best friends.\n\nԹարգմանություն՝\nԵրկուշաբթի առավոտ է։ Երրորդ դասարանում նոր աղջիկ կա։ Նրա անունը Արև է։ Նա ամաչկոտ է ու մենակ է նստած։ Էդգարը նստում է նրա կողքին. «Բարև։ Ես Էդգարն եմ։ Մատիտ ունե՞ս»։ Արևը ժպտում է. «Այո, ունեմ։ Ահա»։ Դասամիջոցին նրանք միասին են ուտում իրենց սենդվիչները։ «Ֆուտբոլ խաղալ գիտե՞ս»,— հարցնում է Էդգարը։ «Այո, գիտեմ»,— ասում է Արևը։ Հիմա նրանք լավագույն ընկերներ են։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
-      "review_status": "staged",
-      "thumb_offset": 1400,
-      "render": {
-        "reading": "arev-school",
-        "music": "quiet-page.m4a"
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-22-reading-arev-school/reading-arev-school.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-22-reading-arev-school/cover.jpg"
-      }
-    },
-    {
-      "id": "2026-12-22-story-arev-school",
-      "date": "2026-12-22",
-      "time": "14:00",
-      "timezone": "Asia/Yerevan",
-      "type": "STORY",
-      "format": "STORIES",
-      "kind": "story-video",
-      "content_id": "arev-school",
-      "title": "The new girl story",
-      "caption": "",
-      "review_status": "staged",
-      "render": {
-        "story_card": {
-          "picture": "assets/reading/arev-school/1.jpg",
-          "title": "The new girl",
-          "hook": "It is Monday morning. There\nis a new girl in Class 3.",
-          "style": "peach"
-        }
-      },
-      "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-22-story-arev-school/story.jpg"
-      }
-    },
-    {
       "id": "2026-12-22-reading-eva-flower",
       "date": "2026-12-22",
       "time": "10:00",
@@ -9706,6 +9563,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-22-story-eva-flower/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-22-reading-arev-school",
+      "date": "2026-12-22",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "arev-school",
+      "title": "Daily reading 128",
+      "caption": "Կարդանք միասին · Daily reading\nThe new girl · Նոր աղջիկը (A1)\n\nIt is Monday morning. There is a new girl in Class 3. Her name is Arev. She is shy, and she sits alone. Edgar sits next to her. ‘Hello! I’m Edgar. Have you got a pencil?’ Arev smiles. ‘Yes, I have. Here you are.’ At break time, they eat their sandwiches together. ‘Can you play football?’ asks Edgar. ‘Yes, I can!’ says Arev. Now they are best friends.\n\nԹարգմանություն՝\nԵրկուշաբթի առավոտ է։ Երրորդ դասարանում նոր աղջիկ կա։ Նրա անունը Արև է։ Նա ամաչկոտ է ու մենակ է նստած։ Էդգարը նստում է նրա կողքին. «Բարև։ Ես Էդգարն եմ։ Մատիտ ունե՞ս»։ Արևը ժպտում է. «Այո, ունեմ։ Ահա»։ Դասամիջոցին նրանք միասին են ուտում իրենց սենդվիչները։ «Ֆուտբոլ խաղալ գիտե՞ս»,— հարցնում է Էդգարը։ «Այո, գիտեմ»,— ասում է Արևը։ Հիմա նրանք լավագույն ընկերներ են։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "arev-school",
+        "music": "quiet-page.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-22-reading-arev-school/reading-arev-school.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-22-reading-arev-school/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-22-story-arev-school",
+      "date": "2026-12-22",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "arev-school",
+      "title": "The new girl story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/arev-school/1.jpg",
+          "title": "The new girl",
+          "hook": "It is Monday morning. There\nis a new girl in Class 3.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-22-story-arev-school/story.jpg"
       }
     },
     {
@@ -9802,52 +9705,6 @@
       }
     },
     {
-      "id": "2026-12-23-reading-arev-morning",
-      "date": "2026-12-23",
-      "time": "13:30",
-      "timezone": "Asia/Yerevan",
-      "type": "REEL",
-      "format": "REELS",
-      "kind": "reading",
-      "content_id": "arev-morning",
-      "title": "Daily reading 129",
-      "caption": "Կարդանք միասին · Daily reading\nEdgar’s busy morning · Էդգարի իրարանցումով լի առավոտը (A1)\n\nEdgar’s alarm clock rings at seven o’clock, but he doesn’t get up. At half past seven, Mum calls him. ‘Edgar, you’re late!’ He jumps out of bed. He washes his face and brushes his teeth very fast. He puts on his jumper the wrong way round! He eats his breakfast in one minute. Then he runs to the bus stop. Arev is there. ‘Edgar, look at your jumper!’\n\nԹարգմանություն՝\nԷդգարի զարթուցիչը զնգում է ժամը յոթին, բայց նա վեր չի կենում։ Յոթն անց կեսին մայրիկը կանչում է նրան. «Էդգար, ուշանում ես»։ Նա ցատկում է անկողնուց։ Շատ արագ լվանում է դեմքը ու մաքրում ատամները։ Ջեմփերը հագնում է հակառակ կողմով։ Նախաճաշը ուտում է մեկ րոպեում։ Հետո վազում է դեպի ավտոբուսի կանգառ։ Արևն այնտեղ է. «Էդգար, նայի՛ր ջեմփերիդ»։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
-      "review_status": "staged",
-      "thumb_offset": 1400,
-      "render": {
-        "reading": "arev-morning",
-        "music": "marimba-walk.m4a"
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-23-reading-arev-morning/reading-arev-morning.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-23-reading-arev-morning/cover.jpg"
-      }
-    },
-    {
-      "id": "2026-12-23-story-arev-morning",
-      "date": "2026-12-23",
-      "time": "14:00",
-      "timezone": "Asia/Yerevan",
-      "type": "STORY",
-      "format": "STORIES",
-      "kind": "story-video",
-      "content_id": "arev-morning",
-      "title": "Edgars busy morning story",
-      "caption": "",
-      "review_status": "staged",
-      "render": {
-        "story_card": {
-          "picture": "assets/reading/arev-morning/1.jpg",
-          "title": "Edgar's busy morning",
-          "hook": "Edgar's alarm clock rings at seven\no'clock, but he doesn't get up.",
-          "style": "peach"
-        }
-      },
-      "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-23-story-arev-morning/story.jpg"
-      }
-    },
-    {
       "id": "2026-12-23-reading-toby-apple",
       "date": "2026-12-23",
       "time": "10:00",
@@ -9891,6 +9748,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-23-story-toby-apple/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-23-reading-arev-morning",
+      "date": "2026-12-23",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "arev-morning",
+      "title": "Daily reading 129",
+      "caption": "Կարդանք միասին · Daily reading\nEdgar’s busy morning · Էդգարի իրարանցումով լի առավոտը (A1)\n\nEdgar’s alarm clock rings at seven o’clock, but he doesn’t get up. At half past seven, Mum calls him. ‘Edgar, you’re late!’ He jumps out of bed. He washes his face and brushes his teeth very fast. He puts on his jumper the wrong way round! He eats his breakfast in one minute. Then he runs to the bus stop. Arev is there. ‘Edgar, look at your jumper!’\n\nԹարգմանություն՝\nԷդգարի զարթուցիչը զնգում է ժամը յոթին, բայց նա վեր չի կենում։ Յոթն անց կեսին մայրիկը կանչում է նրան. «Էդգար, ուշանում ես»։ Նա ցատկում է անկողնուց։ Շատ արագ լվանում է դեմքը ու մաքրում ատամները։ Ջեմփերը հագնում է հակառակ կողմով։ Նախաճաշը ուտում է մեկ րոպեում։ Հետո վազում է դեպի ավտոբուսի կանգառ։ Արևն այնտեղ է. «Էդգար, նայի՛ր ջեմփերիդ»։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "arev-morning",
+        "music": "marimba-walk.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-23-reading-arev-morning/reading-arev-morning.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-23-reading-arev-morning/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-23-story-arev-morning",
+      "date": "2026-12-23",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "arev-morning",
+      "title": "Edgars busy morning story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/arev-morning/1.jpg",
+          "title": "Edgar's busy morning",
+          "hook": "Edgar's alarm clock rings at seven\no'clock, but he doesn't get up.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-23-story-arev-morning/story.jpg"
       }
     },
     {
@@ -9987,52 +9890,6 @@
       }
     },
     {
-      "id": "2026-12-24-reading-arev-zoo",
-      "date": "2026-12-24",
-      "time": "13:30",
-      "timezone": "Asia/Yerevan",
-      "type": "REEL",
-      "format": "REELS",
-      "kind": "reading",
-      "content_id": "arev-zoo",
-      "title": "Daily reading 130",
-      "caption": "Կարդանք միասին · Daily reading\nA day at the zoo · Մի օր կենդանաբանական այգում (A1)\n\nToday, Class 3 goes to the zoo. Arev and Edgar walk together. First, they see the elephants. ‘Elephants can’t jump, but they can swim!’ says the guide. Next, they see the monkeys. A little monkey takes Edgar’s hat! Everyone laughs. Then they see a big brown bear. It is sleeping. ‘What is your favourite animal?’ asks Arev. ‘The monkey!’ laughs Edgar.\n\nԹարգմանություն՝\nԱյսօր երրորդ դասարանը գնում է կենդանաբանական այգի։ Արևն ու Էդգարը միասին են քայլում։ Նախ նրանք տեսնում են փղերին։ «Փղերը ցատկել չեն կարող, բայց լողալ կարող են»,— ասում է էքսկուրսավարը։ Հետո նրանք տեսնում են կապիկներին։ Մի փոքրիկ կապիկ վերցնում է Էդգարի գլխարկը։ Բոլորը ծիծաղում են։ Հետո նրանք տեսնում են մի մեծ գորշ արջ։ Նա քնած է։ «Ո՞րն է քո սիրելի կենդանին»,— հարցնում է Արևը։ «Կապիկը»,— ծիծաղում է Էդգարը։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
-      "review_status": "staged",
-      "thumb_offset": 1400,
-      "render": {
-        "reading": "arev-zoo",
-        "music": "little-steps.m4a"
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-24-reading-arev-zoo/reading-arev-zoo.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-24-reading-arev-zoo/cover.jpg"
-      }
-    },
-    {
-      "id": "2026-12-24-story-arev-zoo",
-      "date": "2026-12-24",
-      "time": "14:00",
-      "timezone": "Asia/Yerevan",
-      "type": "STORY",
-      "format": "STORIES",
-      "kind": "story-video",
-      "content_id": "arev-zoo",
-      "title": "A day at the zoo story",
-      "caption": "",
-      "review_status": "staged",
-      "render": {
-        "story_card": {
-          "picture": "assets/reading/arev-zoo/1.jpg",
-          "title": "A day at the zoo",
-          "hook": "Today, Class 3\ngoes to the zoo.",
-          "style": "peach"
-        }
-      },
-      "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-24-story-arev-zoo/story.jpg"
-      }
-    },
-    {
       "id": "2026-12-24-reading-toby-ducks",
       "date": "2026-12-24",
       "time": "10:00",
@@ -10079,50 +9936,147 @@
       }
     },
     {
-      "id": "2026-12-25-reading-arev-soup",
-      "date": "2026-12-25",
+      "id": "2026-12-24-reading-arev-zoo",
+      "date": "2026-12-24",
       "time": "13:30",
       "timezone": "Asia/Yerevan",
       "type": "REEL",
       "format": "REELS",
       "kind": "reading",
-      "content_id": "arev-soup",
-      "title": "Daily reading 131",
-      "caption": "Կարդանք միասին · Daily reading\nSoup for a cold day · Ապուր ցուրտ օրվա համար (A1)\n\nIt is a cold Saturday. Arev’s dad wants to make vegetable soup. Arev and Edgar go to the market with him. ‘How much are the carrots?’ asks Dad. ‘Two hundred drams,’ says the woman. They buy carrots, potatoes, onions and some green beans. At home, they wash and cut the vegetables. Dad cooks the soup in a big pot. ‘Mmm, it’s delicious!’ says Edgar. ‘Can I have some more?’\n\nԹարգմանություն՝\nՑուրտ շաբաթ օր է։ Արևի հայրիկն ուզում է բանջարեղենով ապուր եփել։ Արևն ու Էդգարը նրա հետ գնում են շուկա։ «Գազարն ի՞նչ արժե»,— հարցնում է հայրիկը։ «Երկու հարյուր դրամ»,— ասում է կինը։ Նրանք գնում են գազար, կարտոֆիլ, սոխ ու մի քիչ կանաչ լոբի։ Տանը նրանք լվանում ու կտրատում են բանջարեղենը։ Հայրիկը ապուրը եփում է մեծ կաթսայում։ «Մմմ, շատ համեղ է,— ասում է Էդգարը։— Կարո՞ղ եմ էլի վերցնել»։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "content_id": "arev-zoo",
+      "title": "Daily reading 130",
+      "caption": "Կարդանք միասին · Daily reading\nA day at the zoo · Մի օր կենդանաբանական այգում (A1)\n\nToday, Class 3 goes to the zoo. Arev and Edgar walk together. First, they see the elephants. ‘Elephants can’t jump, but they can swim!’ says the guide. Next, they see the monkeys. A little monkey takes Edgar’s hat! Everyone laughs. Then they see a big brown bear. It is sleeping. ‘What is your favourite animal?’ asks Arev. ‘The monkey!’ laughs Edgar.\n\nԹարգմանություն՝\nԱյսօր երրորդ դասարանը գնում է կենդանաբանական այգի։ Արևն ու Էդգարը միասին են քայլում։ Նախ նրանք տեսնում են փղերին։ «Փղերը ցատկել չեն կարող, բայց լողալ կարող են»,— ասում է էքսկուրսավարը։ Հետո նրանք տեսնում են կապիկներին։ Մի փոքրիկ կապիկ վերցնում է Էդգարի գլխարկը։ Բոլորը ծիծաղում են։ Հետո նրանք տեսնում են մի մեծ գորշ արջ։ Նա քնած է։ «Ո՞րն է քո սիրելի կենդանին»,— հարցնում է Արևը։ «Կապիկը»,— ծիծաղում է Էդգարը։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
       "review_status": "staged",
       "thumb_offset": 1400,
       "render": {
-        "reading": "arev-soup",
-        "music": "garden-guitar.m4a"
+        "reading": "arev-zoo",
+        "music": "little-steps.m4a"
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-25-reading-arev-soup/reading-arev-soup.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-25-reading-arev-soup/cover.jpg"
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-24-reading-arev-zoo/reading-arev-zoo.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-24-reading-arev-zoo/cover.jpg"
       }
     },
     {
-      "id": "2026-12-25-story-arev-soup",
-      "date": "2026-12-25",
+      "id": "2026-12-24-story-arev-zoo",
+      "date": "2026-12-24",
       "time": "14:00",
       "timezone": "Asia/Yerevan",
       "type": "STORY",
       "format": "STORIES",
       "kind": "story-video",
-      "content_id": "arev-soup",
-      "title": "Soup for a cold day story",
+      "content_id": "arev-zoo",
+      "title": "A day at the zoo story",
       "caption": "",
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/reading/arev-soup/1.jpg",
-          "title": "Soup for a cold day",
-          "hook": "It is a cold Saturday. Arev's dad\nwants to make vegetable soup.",
+          "picture": "assets/reading/arev-zoo/1.jpg",
+          "title": "A day at the zoo",
+          "hook": "Today, Class 3\ngoes to the zoo.",
           "style": "peach"
         }
       },
       "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-25-story-arev-soup/story.jpg"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-24-story-arev-zoo/story.jpg"
       }
+    },
+    {
+      "id": "2026-12-11-words-new-year",
+      "date": "2026-12-24",
+      "time": "17:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "new-year",
+      "title": "12 words: New Year",
+      "caption": "Նոր տարի · 12 անգլերեն բառ՝ նկարներով և բրիտանական արտասանությամբ 🇬🇧\n\n👂 Լսի՛ր  →  🗣️ կրկնի՛ր բարձրաձայն  →  📌 պահի՛ր\n\n1. tree /triː/ — տոնածառ\n2. star /stɑː/ — աստղ\n3. present /ˈpreznt/ — նվեր\n4. candle /ˈkændl/ — մոմ\n5. bell /bel/ — զանգակ\n6. snowflake /ˈsnəʊfleɪk/ — ձյան փաթիլ\n7. lights /laɪts/ — լույսեր\n8. ball /bɔːl/ — տոնածառի գունդ\n9. card /kɑːd/ — բացիկ\n10. sweets /swiːts/ — կոնֆետներ\n11. fireworks /ˈfaɪəwɜːks/ — հրավառություն\n12. snowman /ˈsnəʊmæn/ — ձնեմարդ\n\nHow many words did you know? Write a number from 1 to 12! 🇬🇧\nՔանի՞ բառ գիտեիր։ Գրի՛ր թիվը 1-ից 12 👇\n\nՈւղարկի՛ր նրան, ով անգլերեն է սովորում 📩\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#newyearvocabulary #englishvocabulary #learnenglish #britishenglish #անգլերեն",
+      "review_status": "staged",
+      "render": {
+        "words": "new-year",
+        "music": "new/jingle-lights.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-words-new-year/words-new-year.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-words-new-year/cover.jpg"
+      },
+      "moved_from": "2026-12-11 17:00",
+      "moved_at": "2026-12-13T13:20+04:00"
+    },
+    {
+      "id": "2026-12-11-story-new-year",
+      "date": "2026-12-24",
+      "time": "17:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "new-year",
+      "title": "New Year story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "title": "New Year",
+          "words": [
+            [
+              "tree",
+              "assets/words/new-year/01.jpg"
+            ],
+            [
+              "star",
+              "assets/words/new-year/02.jpg"
+            ],
+            [
+              "present",
+              "assets/words/new-year/03.jpg"
+            ],
+            [
+              "candle",
+              "assets/words/new-year/04.jpg"
+            ],
+            [
+              "bell",
+              "assets/words/new-year/05.jpg"
+            ],
+            [
+              "snowflake",
+              "assets/words/new-year/06.jpg"
+            ],
+            [
+              "lights",
+              "assets/words/new-year/07.jpg"
+            ],
+            [
+              "ball",
+              "assets/words/new-year/08.jpg"
+            ],
+            [
+              "card",
+              "assets/words/new-year/09.jpg"
+            ],
+            [
+              "sweets",
+              "assets/words/new-year/10.jpg"
+            ],
+            [
+              "fireworks",
+              "assets/words/new-year/11.jpg"
+            ],
+            [
+              "snowman",
+              "assets/words/new-year/12.jpg"
+            ]
+          ],
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-11-story-new-year/story.jpg"
+      },
+      "moved_from": "2026-12-11 17:30",
+      "moved_at": "2026-12-13T13:20+04:00"
     },
     {
       "id": "2026-12-25-reading-lucy-spike",
@@ -10168,6 +10122,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-25-story-lucy-spike/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-25-reading-arev-soup",
+      "date": "2026-12-25",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "arev-soup",
+      "title": "Daily reading 131",
+      "caption": "Կարդանք միասին · Daily reading\nSoup for a cold day · Ապուր ցուրտ օրվա համար (A1)\n\nIt is a cold Saturday. Arev’s dad wants to make vegetable soup. Arev and Edgar go to the market with him. ‘How much are the carrots?’ asks Dad. ‘Two hundred drams,’ says the woman. They buy carrots, potatoes, onions and some green beans. At home, they wash and cut the vegetables. Dad cooks the soup in a big pot. ‘Mmm, it’s delicious!’ says Edgar. ‘Can I have some more?’\n\nԹարգմանություն՝\nՑուրտ շաբաթ օր է։ Արևի հայրիկն ուզում է բանջարեղենով ապուր եփել։ Արևն ու Էդգարը նրա հետ գնում են շուկա։ «Գազարն ի՞նչ արժե»,— հարցնում է հայրիկը։ «Երկու հարյուր դրամ»,— ասում է կինը։ Նրանք գնում են գազար, կարտոֆիլ, սոխ ու մի քիչ կանաչ լոբի։ Տանը նրանք լվանում ու կտրատում են բանջարեղենը։ Հայրիկը ապուրը եփում է մեծ կաթսայում։ «Մմմ, շատ համեղ է,— ասում է Էդգարը։— Կարո՞ղ եմ էլի վերցնել»։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "arev-soup",
+        "music": "garden-guitar.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-25-reading-arev-soup/reading-arev-soup.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-25-reading-arev-soup/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-25-story-arev-soup",
+      "date": "2026-12-25",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "arev-soup",
+      "title": "Soup for a cold day story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/arev-soup/1.jpg",
+          "title": "Soup for a cold day",
+          "hook": "It is a cold Saturday. Arev's dad\nwants to make vegetable soup.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-25-story-arev-soup/story.jpg"
       }
     },
     {
@@ -10264,52 +10264,6 @@
       }
     },
     {
-      "id": "2026-12-26-reading-arev-snow",
-      "date": "2026-12-26",
-      "time": "13:30",
-      "timezone": "Asia/Yerevan",
-      "type": "REEL",
-      "format": "REELS",
-      "kind": "reading",
-      "content_id": "arev-snow",
-      "title": "Daily reading 132",
-      "caption": "Կարդանք միասին · Daily reading\nThe wrong clothes · Սխալ հագուստը (A1)\n\nEdgar wakes up. The sun is on his bed. ‘It’s hot today!’ he says, and he puts on his shorts and a T-shirt. Arev comes to his door. She is wearing a big coat, a hat, a scarf and gloves. ‘Edgar, it’s very cold. Look, it’s snowing!’ Edgar goes outside. Brrr! His legs are freezing. He runs back inside and puts on his warmest clothes. Arev laughs.\n\nԹարգմանություն՝\nԷդգարն արթնանում է։ Նրա անկողնուն արևի շողեր են ընկել։ «Այսօր շոգ է»,— ասում է նա ու հագնում իր կարճ տաբատն ու շապիկը։ Արևը գալիս է նրա դռան մոտ։ Նա հագել է մեծ վերարկու, գլխարկ, շարֆ ու ձեռնոցներ։ «Էդգար, շատ ցուրտ է։ Նայի՛ր, ձյուն է գալիս»։ Էդգարը դուրս է գալիս։ Բռռռ։ Ոտքերը սառչում են։ Նա վազում է ներս ու հագնում իր ամենատաք հագուստը։ Արևը ծիծաղում է։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
-      "review_status": "staged",
-      "thumb_offset": 1400,
-      "render": {
-        "reading": "arev-snow",
-        "music": "evening-strings.m4a"
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-26-reading-arev-snow/reading-arev-snow.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-26-reading-arev-snow/cover.jpg"
-      }
-    },
-    {
-      "id": "2026-12-26-story-arev-snow",
-      "date": "2026-12-26",
-      "time": "14:00",
-      "timezone": "Asia/Yerevan",
-      "type": "STORY",
-      "format": "STORIES",
-      "kind": "story-video",
-      "content_id": "arev-snow",
-      "title": "The wrong clothes story",
-      "caption": "",
-      "review_status": "staged",
-      "render": {
-        "story_card": {
-          "picture": "assets/reading/arev-snow/1.jpg",
-          "title": "The wrong clothes",
-          "hook": "Edgar looks out\nof the window.",
-          "style": "peach"
-        }
-      },
-      "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-26-story-arev-snow/story.jpg"
-      }
-    },
-    {
       "id": "2026-12-26-reading-kiki-hello",
       "date": "2026-12-26",
       "time": "10:00",
@@ -10356,49 +10310,49 @@
       }
     },
     {
-      "id": "2026-12-27-reading-tree",
-      "date": "2026-12-27",
+      "id": "2026-12-26-reading-arev-snow",
+      "date": "2026-12-26",
       "time": "13:30",
       "timezone": "Asia/Yerevan",
       "type": "REEL",
       "format": "REELS",
       "kind": "reading",
-      "content_id": "tree",
-      "title": "Daily reading 22",
-      "caption": "Read and listen in English: The New Year tree\nԿարդանք միասին · Daily reading\nThe New Year tree · Ամանորյա տոնածառը (A1)\n\nIt is December, and the New Year is coming. Ani and her family buy a big green tree. At home, they put it in the living room. Ani puts red and gold decorations on the branches. Dad puts the lights on the tree. Then Ani puts a big star at the top. The tree shines. 'It's beautiful!' says Ani.\n\nQuestion: How do you decorate your New Year tree? Answer in English in the comments!\n\nԹարգմանություն՝\nԴեկտեմբեր է, և Նոր տարին մոտենում է։ Անին և իր ընտանիքը մի մեծ կանաչ տոնածառ են գնում։ Տանը նրանք այն դնում են հյուրասենյակում։ Անին ճյուղերից կարմիր և ոսկեգույն խաղալիքներ է կախում։ Հայրիկը տոնածառի վրա լույսեր է փաթաթում։ Հետո Անին գագաթին մի մեծ աստղ է դնում։ Տոնածառը փայլում է։ «Ի՜նչ գեղեցիկ է»,— ասում է Անին։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishlearners #listeningpractice #readingpractice #a2english #անգլերենիդասեր",
+      "content_id": "arev-snow",
+      "title": "Daily reading 132",
+      "caption": "Կարդանք միասին · Daily reading\nThe wrong clothes · Սխալ հագուստը (A1)\n\nEdgar wakes up. The sun is on his bed. ‘It’s hot today!’ he says, and he puts on his shorts and a T-shirt. Arev comes to his door. She is wearing a big coat, a hat, a scarf and gloves. ‘Edgar, it’s very cold. Look, it’s snowing!’ Edgar goes outside. Brrr! His legs are freezing. He runs back inside and puts on his warmest clothes. Arev laughs.\n\nԹարգմանություն՝\nԷդգարն արթնանում է։ Նրա անկողնուն արևի շողեր են ընկել։ «Այսօր շոգ է»,— ասում է նա ու հագնում իր կարճ տաբատն ու շապիկը։ Արևը գալիս է նրա դռան մոտ։ Նա հագել է մեծ վերարկու, գլխարկ, շարֆ ու ձեռնոցներ։ «Էդգար, շատ ցուրտ է։ Նայի՛ր, ձյուն է գալիս»։ Էդգարը դուրս է գալիս։ Բռռռ։ Ոտքերը սառչում են։ Նա վազում է ներս ու հագնում իր ամենատաք հագուստը։ Արևը ծիծաղում է։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
       "review_status": "staged",
       "thumb_offset": 1400,
       "render": {
-        "reading": "tree",
-        "music": "new/jingle-lights.m4a"
+        "reading": "arev-snow",
+        "music": "evening-strings.m4a"
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-27-reading-tree/reading-tree.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-27-reading-tree/cover.jpg"
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-26-reading-arev-snow/reading-arev-snow.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-26-reading-arev-snow/cover.jpg"
       }
     },
     {
-      "id": "2026-12-27-story-tree",
-      "date": "2026-12-27",
+      "id": "2026-12-26-story-arev-snow",
+      "date": "2026-12-26",
       "time": "14:00",
       "timezone": "Asia/Yerevan",
       "type": "STORY",
       "format": "STORIES",
       "kind": "story-video",
-      "content_id": "tree",
-      "title": "The New Year tree story",
+      "content_id": "arev-snow",
+      "title": "The wrong clothes story",
       "caption": "",
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/reading/tree/1.jpg",
-          "title": "The New Year tree",
-          "hook": "It is December, and the\nNew Year is coming.",
+          "picture": "assets/reading/arev-snow/1.jpg",
+          "title": "The wrong clothes",
+          "hook": "Edgar looks out\nof the window.",
           "style": "peach"
         }
       },
       "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-27-story-tree/story.jpg"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-26-story-arev-snow/story.jpg"
       }
     },
     {
@@ -10448,49 +10402,49 @@
       }
     },
     {
-      "id": "2026-12-28-reading-ruben-morning",
-      "date": "2026-12-28",
+      "id": "2026-12-27-reading-tree",
+      "date": "2026-12-27",
       "time": "13:30",
       "timezone": "Asia/Yerevan",
       "type": "REEL",
       "format": "REELS",
       "kind": "reading",
-      "content_id": "ruben-morning",
-      "title": "Daily reading 133",
-      "caption": "Կարդանք միասին · Daily reading\nMy morning · Իմ առավոտը (A1)\n\nHello! I’m Ruben, and I’m ten years old. Every day, I get up at seven o’clock. I wash my face and brush my teeth. Then I get dressed. I have breakfast with my family. I eat bread with cheese and drink tea. Our fat grey cat, Pasha, always sits on my chair! At eight o’clock, I take my bag and walk to school. I’m never late.\n\nԹարգմանություն՝\nԲարև։ Ես Ռուբենն եմ, տասը տարեկան եմ։ Ամեն օր ես արթնանում եմ ժամը յոթին։ Լվանում եմ դեմքս ու մաքրում ատամներս։ Հետո հագնվում եմ։ Նախաճաշում եմ ընտանիքիս հետ։ Հաց եմ ուտում պանրով ու թեյ խմում։ Մեր գեր մոխրագույն կատուն՝ Պաշան, միշտ նստում է իմ աթոռին։ Ժամը ութին վերցնում եմ պայուսակս ու քայլելով գնում դպրոց։ Ես երբեք չեմ ուշանում։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "content_id": "tree",
+      "title": "Daily reading 22",
+      "caption": "Read and listen in English: The New Year tree\nԿարդանք միասին · Daily reading\nThe New Year tree · Ամանորյա տոնածառը (A1)\n\nIt is December, and the New Year is coming. Ani and her family buy a big green tree. At home, they put it in the living room. Ani puts red and gold decorations on the branches. Dad puts the lights on the tree. Then Ani puts a big star at the top. The tree shines. 'It's beautiful!' says Ani.\n\nQuestion: How do you decorate your New Year tree? Answer in English in the comments!\n\nԹարգմանություն՝\nԴեկտեմբեր է, և Նոր տարին մոտենում է։ Անին և իր ընտանիքը մի մեծ կանաչ տոնածառ են գնում։ Տանը նրանք այն դնում են հյուրասենյակում։ Անին ճյուղերից կարմիր և ոսկեգույն խաղալիքներ է կախում։ Հայրիկը տոնածառի վրա լույսեր է փաթաթում։ Հետո Անին գագաթին մի մեծ աստղ է դնում։ Տոնածառը փայլում է։ «Ի՜նչ գեղեցիկ է»,— ասում է Անին։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#englishlearners #listeningpractice #readingpractice #a2english #անգլերենիդասեր",
       "review_status": "staged",
       "thumb_offset": 1400,
       "render": {
-        "reading": "ruben-morning",
-        "music": "warm-tea.m4a"
+        "reading": "tree",
+        "music": "new/jingle-lights.m4a"
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-28-reading-ruben-morning/reading-ruben-morning.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-28-reading-ruben-morning/cover.jpg"
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-27-reading-tree/reading-tree.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-27-reading-tree/cover.jpg"
       }
     },
     {
-      "id": "2026-12-28-story-ruben-morning",
-      "date": "2026-12-28",
+      "id": "2026-12-27-story-tree",
+      "date": "2026-12-27",
       "time": "14:00",
       "timezone": "Asia/Yerevan",
       "type": "STORY",
       "format": "STORIES",
       "kind": "story-video",
-      "content_id": "ruben-morning",
-      "title": "My morning story",
+      "content_id": "tree",
+      "title": "The New Year tree story",
       "caption": "",
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/reading/ruben-morning/1.jpg",
-          "title": "My morning",
-          "hook": "Hello! I'm Ruben, and\nI'm ten years old.",
+          "picture": "assets/reading/tree/1.jpg",
+          "title": "The New Year tree",
+          "hook": "It is December, and the\nNew Year is coming.",
           "style": "peach"
         }
       },
       "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-28-story-ruben-morning/story.jpg"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-27-story-tree/story.jpg"
       }
     },
     {
@@ -10537,6 +10491,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-28-story-oliver-sandwich/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-28-reading-ruben-morning",
+      "date": "2026-12-28",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "ruben-morning",
+      "title": "Daily reading 133",
+      "caption": "Կարդանք միասին · Daily reading\nMy morning · Իմ առավոտը (A1)\n\nHello! I’m Ruben, and I’m ten years old. Every day, I get up at seven o’clock. I wash my face and brush my teeth. Then I get dressed. I have breakfast with my family. I eat bread with cheese and drink tea. Our fat grey cat, Pasha, always sits on my chair! At eight o’clock, I take my bag and walk to school. I’m never late.\n\nԹարգմանություն՝\nԲարև։ Ես Ռուբենն եմ, տասը տարեկան եմ։ Ամեն օր ես արթնանում եմ ժամը յոթին։ Լվանում եմ դեմքս ու մաքրում ատամներս։ Հետո հագնվում եմ։ Նախաճաշում եմ ընտանիքիս հետ։ Հաց եմ ուտում պանրով ու թեյ խմում։ Մեր գեր մոխրագույն կատուն՝ Պաշան, միշտ նստում է իմ աթոռին։ Ժամը ութին վերցնում եմ պայուսակս ու քայլելով գնում դպրոց։ Ես երբեք չեմ ուշանում։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "ruben-morning",
+        "music": "warm-tea.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-28-reading-ruben-morning/reading-ruben-morning.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-28-reading-ruben-morning/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-28-story-ruben-morning",
+      "date": "2026-12-28",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "ruben-morning",
+      "title": "My morning story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/ruben-morning/1.jpg",
+          "title": "My morning",
+          "hook": "Hello! I'm Ruben, and\nI'm ten years old.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-28-story-ruben-morning/story.jpg"
       }
     },
     {
@@ -10633,6 +10633,52 @@
       }
     },
     {
+      "id": "2026-12-29-reading-eva-snow",
+      "date": "2026-12-29",
+      "time": "10:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "eva-snow",
+      "title": "Daily reading 168",
+      "caption": "Կարդանք միասին · Daily reading\nA happy snowman · Ուրախ ձնեմարդ (A1)\n\nIt is snowing! Eva and Pip make a snowball. The snowball is big. Now it is a snowman! Eva puts a hat on him. Eva and Pip hug the snowman. Hooray! It is a happy snowman!\n\nԹարգմանություն՝\nՁյուն է գալիս։ Էվան ու Փիփը ձնագնդի են սարքում։ Ձնագնդին մեծ է։ Հիմա սա ձնեմարդ է։ Էվան գլխարկ է դնում նրա գլխին։ Էվան ու Փիփը գրկում են ձնեմարդուն։ Ուռա՜։ Սա ուրախ ձնեմարդ է։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "eva-snow",
+        "music": "soft-evening.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-29-reading-eva-snow/reading-eva-snow.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-29-reading-eva-snow/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-29-story-eva-snow",
+      "date": "2026-12-29",
+      "time": "10:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "eva-snow",
+      "title": "A happy snowman story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/eva-snow/1.jpg",
+          "title": "A happy snowman",
+          "hook": "It is snowing! Eva and\nPip make a snowball.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-29-story-eva-snow/story.jpg"
+      }
+    },
+    {
       "id": "2026-12-29-reading-ruben-school",
       "date": "2026-12-29",
       "time": "13:30",
@@ -10679,49 +10725,49 @@
       }
     },
     {
-      "id": "2026-12-29-reading-eva-snow",
-      "date": "2026-12-29",
+      "id": "2026-12-30-reading-giftmum",
+      "date": "2026-12-30",
       "time": "10:00",
       "timezone": "Asia/Yerevan",
       "type": "REEL",
       "format": "REELS",
       "kind": "reading",
-      "content_id": "eva-snow",
-      "title": "Daily reading 168",
-      "caption": "Կարդանք միասին · Daily reading\nA happy snowman · Ուրախ ձնեմարդ (A1)\n\nIt is snowing! Eva and Pip make a snowball. The snowball is big. Now it is a snowman! Eva puts a hat on him. Eva and Pip hug the snowman. Hooray! It is a happy snowman!\n\nԹարգմանություն՝\nՁյուն է գալիս։ Էվան ու Փիփը ձնագնդի են սարքում։ Ձնագնդին մեծ է։ Հիմա սա ձնեմարդ է։ Էվան գլխարկ է դնում նրա գլխին։ Էվան ու Փիփը գրկում են ձնեմարդուն։ Ուռա՜։ Սա ուրախ ձնեմարդ է։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "content_id": "giftmum",
+      "title": "Daily reading 47",
+      "caption": "Կարդանք միասին · Daily reading\nA gift for Mum · Նվեր մայրիկի համար (A1)\n\nAni wants to make a gift for Mum. She takes paper, glue and her coloured pencils. She makes a card with a big red heart. Inside, she writes, ‘I love you, Mum.’ Ani hides the card under her bed. On New Year’s Eve, she gives it to Mum. Mum reads it and hugs her. ‘This is the best gift,’ she says.\n\nԹարգմանություն՝\nԱնին ուզում է նվեր պատրաստել մայրիկի համար։ Նա վերցնում է թուղթ, սոսինձ ու գունավոր մատիտներ։ Նա մեծ կարմիր սրտով բացիկ է պատրաստում։ Ներսում գրում է. «Սիրում եմ քեզ, մայրիկ»։ Անին բացիկը թաքցնում է մահճակալի տակ։ Ամանորի գիշերը նա այն նվիրում է մայրիկին։ Մայրիկը կարդում է ու գրկում նրան։ «Սա ամենալավ նվերն է»,— ասում է նա։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
       "review_status": "staged",
       "thumb_offset": 1400,
       "render": {
-        "reading": "eva-snow",
-        "music": "soft-evening.m4a"
+        "reading": "giftmum",
+        "music": "quiet-page.m4a"
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-29-reading-eva-snow/reading-eva-snow.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-29-reading-eva-snow/cover.jpg"
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-reading-giftmum/reading-giftmum.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-reading-giftmum/cover.jpg"
       }
     },
     {
-      "id": "2026-12-29-story-eva-snow",
-      "date": "2026-12-29",
+      "id": "2026-12-30-story-giftmum",
+      "date": "2026-12-30",
       "time": "10:30",
       "timezone": "Asia/Yerevan",
       "type": "STORY",
       "format": "STORIES",
       "kind": "story-video",
-      "content_id": "eva-snow",
-      "title": "A happy snowman story",
+      "content_id": "giftmum",
+      "title": "A gift for Mum story",
       "caption": "",
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/reading/eva-snow/1.jpg",
-          "title": "A happy snowman",
-          "hook": "It is snowing! Eva and\nPip make a snowball.",
+          "picture": "assets/reading/giftmum/1.jpg",
+          "title": "A gift for Mum",
+          "hook": "Ani wants to make\na gift for Mum.",
           "style": "peach"
         }
       },
       "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-29-story-eva-snow/story.jpg"
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-story-giftmum/story.jpg"
       }
     },
     {
@@ -10910,6 +10956,52 @@
       }
     },
     {
+      "id": "2026-12-31-reading-st-pomegranate",
+      "date": "2026-12-31",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "st-pomegranate",
+      "title": "Story time 87",
+      "caption": "Պատմության ժամ · Story time\nThe pomegranate · Նուռը (A1)\n\nIt is the last day of the year. Sona and Mum are getting the New Year table ready. Mum gives Sona a big red pomegranate. Sona opens it, and red seeds jump everywhere! One seed lands on little Aram’s nose. Aram eats it and laughs. Mum helps them put the seeds in a glass bowl. Now the table looks beautiful.\n\nԹարգմանություն՝\nՏարվա վերջին օրն է։ Սոնան ու մայրիկը ամանորյա սեղանն են պատրաստում։ Մայրիկը Սոնային մեծ կարմիր նուռ է տալիս։ Սոնան բացում է այն, և կարմիր հատիկները թռչում են ամեն կողմ։ Մի հատիկ ընկնում է փոքրիկ Արամի քթին։ Արամն ուտում է այն ու ծիծաղում։ Մայրիկն օգնում է նրանց հատիկները լցնել ապակե ամանի մեջ։ Հիմա սեղանը շատ գեղեցիկ է։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "st-pomegranate",
+        "music": "marimba-walk.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-31-reading-st-pomegranate/reading-st-pomegranate.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-31-reading-st-pomegranate/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-31-story-st-pomegranate",
+      "date": "2026-12-31",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "st-pomegranate",
+      "title": "The pomegranate story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/st-pomegranate/1.jpg",
+          "title": "The pomegranate",
+          "hook": "It is the last\nday of the year.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-31-story-st-pomegranate/story.jpg"
+      }
+    },
+    {
       "id": "2027-01-01-reading-hayk-snowboy",
       "date": "2027-01-01",
       "time": "10:00",
@@ -11049,25 +11141,49 @@
       }
     },
     {
-      "id": "2026-12-31-reading-st-pomegranate",
-      "date": "2026-12-31",
+      "id": "2027-01-02-reading-nare-anushapur",
+      "date": "2027-01-02",
       "time": "13:30",
       "timezone": "Asia/Yerevan",
       "type": "REEL",
       "format": "REELS",
       "kind": "reading",
-      "content_id": "st-pomegranate",
-      "title": "Story time 87",
-      "caption": "Պատմության ժամ · Story time\nThe pomegranate · Նուռը (A1)\n\nIt is the last day of the year. Sona and Mum are getting the New Year table ready. Mum gives Sona a big red pomegranate. Sona opens it, and red seeds jump everywhere! One seed lands on little Aram’s nose. Aram eats it and laughs. Mum helps them put the seeds in a glass bowl. Now the table looks beautiful.\n\nԹարգմանություն՝\nՏարվա վերջին օրն է։ Սոնան ու մայրիկը ամանորյա սեղանն են պատրաստում։ Մայրիկը Սոնային մեծ կարմիր նուռ է տալիս։ Սոնան բացում է այն, և կարմիր հատիկները թռչում են ամեն կողմ։ Մի հատիկ ընկնում է փոքրիկ Արամի քթին։ Արամն ուտում է այն ու ծիծաղում։ Մայրիկն օգնում է նրանց հատիկները լցնել ապակե ամանի մեջ։ Հիմա սեղանը շատ գեղեցիկ է։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "content_id": "nare-anushapur",
+      "title": "Daily reading 96",
+      "caption": "Կարդանք միասին · Daily reading\nGrandma’s anushapur · Տատիկի անուշապուրը (A1)\n\nGrandma Arpi is making anushapur, a sweet New Year pudding. Nare helps her. First, they cook the wheat in a big pot. Then Nare adds dried apricots, raisins and walnuts. Grandma adds honey and stirs. The kitchen smells wonderful. Bambak sits and waits with big eyes. ‘Not for dogs!’ laughs Nare, and she gives him a little biscuit.\n\nԹարգմանություն՝\nԱրփի տատիկը անուշապուր է եփում՝ քաղցր ամանորյա ճաշատեսակ։ Նարեն օգնում է նրան։ Նախ նրանք մեծ կաթսայում ցորենն են եփում։ Հետո Նարեն ավելացնում է ծիրանաչիր, չամիչ ու ընկույզ։ Տատիկը մեղր է ավելացնում ու խառնում։ Խոհանոցում հրաշալի բույր է։ Բամբակը նստած սպասում է՝ մեծ-մեծ աչքերով։ «Շների համար չէ»,— ծիծաղում է Նարեն ու նրան մի փոքրիկ թխվածքաբլիթ տալիս։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
       "review_status": "staged",
       "thumb_offset": 1400,
       "render": {
-        "reading": "st-pomegranate",
-        "music": "marimba-walk.m4a"
+        "reading": "nare-anushapur",
+        "music": "garden-guitar.m4a"
       },
       "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-31-reading-st-pomegranate/reading-st-pomegranate.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-31-reading-st-pomegranate/cover.jpg"
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-02-reading-nare-anushapur/reading-nare-anushapur.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-02-reading-nare-anushapur/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-02-story-nare-anushapur",
+      "date": "2027-01-02",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "nare-anushapur",
+      "title": "Grandmas anushapur story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/nare-anushapur/1.jpg",
+          "title": "Grandmas anushapur",
+          "hook": "Grandma Arpi is making anushapur,\na sweet New Year pudding.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-02-story-nare-anushapur/story.jpg"
       }
     }
   ]
