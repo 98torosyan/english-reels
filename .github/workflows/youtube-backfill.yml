@@ -46,10 +46,10 @@ jobs:
           # for 14 days (their files stay on the media site until they are on YouTube)
           now = dt.datetime.now(dt.timezone.utc); retry = []
           for i in q["items"]:
-              if i.get("kind") not in ("reading", "words") or i.get("format") != "REELS" or i.get("youtube_id") or not i.get("published_at"): continue
+              if i.get("kind") not in ("reading", "words") or i.get("format") != "REELS" or i.get("youtube_id") or not i.get("published_at") or i.get("trial"): continue   # a trial reel is a copy of a set already on YouTube
               try: at = dt.datetime.fromisoformat(i["published_at"])
               except ValueError: continue
-              if at.tzinfo and dt.timedelta(hours=3) < now - at < dt.timedelta(days=14) and at >= dt.datetime(2026, 11, 26, 7, tzinfo=dt.timezone.utc) and i["id"] not in ids:
+              if at.tzinfo and dt.timedelta(hours=3) < now - at < dt.timedelta(days=7) and at >= dt.datetime(2026, 11, 26, 7, tzinfo=dt.timezone.utc) and i["id"] not in ids:
                   retry.append(i["id"])
           ids = retry + ids
           left = int(os.environ["PER_RUN"])

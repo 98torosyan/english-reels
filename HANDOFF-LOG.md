@@ -389,3 +389,11 @@ Open:
 - Owner: mornings belong to the new heroes. 15–29 Dec: Rosie & Bobby / Eva & Pip / Maple Street moved to 10:00, the older series to 13:30 (Stories with them). autoplan: NEW_SERIES at 10:00, older Ani-slot series and Mila take turns at 13:30, never two stories of one series a day; a morning gets an older story only when no new one is ready.
 - Summer word sets (garden, seaside, summer-clothes) taken out of January; `not_before: 04-01` brings them back in spring.
 - Open: the token lacks instagram_manage_comments and instagram_manage_insights; Facebook crosspost never ran (FB_PAGE_ID); runway: full 2 readings + 1 words a day only to 23 Dec, pictures needed.
+
+## 2026-12-13 — Hardening for running alone to the end of January
+- YouTube backfill skips trial reels (they were uploaded again as duplicate Shorts: bedroom, breakfast, fruit); prune does not hold trial media for YouTube; prune keeps reels without YouTube 7 days (was 14, Pages 1 GB limit).
+- Render ahead checks MEDIA_TOKEN's expiry and turns red 14 days before (the watchdog then warns); everything still renders, the extra red step is last. The ticker prints PUBLISH_TOKEN's expiry (an annotation in the media repo only: the owner must check that date himself).
+- reading-sheets: the push is checked (it could end green with the pictures unsaved); words: a failed voice step no longer loses the pictures.
+- watchdog: for posts due within 6 h it also asks the live site (a failed Pages deploy was invisible).
+- weekly clean-up (media repo) never runs during posting hours; YouTube lesson is woken by the ticker on Wednesday and Saturday 09:07 with input next=true (its own schedule fired once in 7 days), the schedule removed so it cannot run twice; backfill retries 7 days.
+- Owner to check: expiry dates of PUBLISH_TOKEN and MEDIA_TOKEN (fine-grained, made 10 Nov); the content runway (pictures).
