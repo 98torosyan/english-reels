@@ -51,6 +51,14 @@ def media_files():
     return {t["path"] for t in tree.get("tree", []) if t.get("type") == "blob"}, bool(tree.get("truncated"))
 
 
+def _url_ok(u):
+    try:
+        with urllib.request.urlopen(urllib.request.Request(u, method="HEAD", headers={"User-Agent": "Mozilla/5.0"}), timeout=20) as r:
+            return r.status == 200
+    except Exception:
+        return False
+
+
 def media_missing(now=None, items=None, files=None, hours=48):
     """Staged posts due within `hours` whose media files are not on the media site yet."""
     now = now or dt.datetime.now(dt.timezone.utc)
@@ -66,6 +74,8 @@ def media_missing(now=None, items=None, files=None, hours=48):
         if not dt.timedelta(0) <= due - now <= dt.timedelta(hours=hours): continue
         urls = [u for k, u in i["media"].items() if isinstance(u, str)] + list(i["media"].get("slides") or [])
         gone = [u.split("english-reels-media/", 1)[1] for u in urls if "english-reels-media/" in u and u.split("english-reels-media/", 1)[1] not in files]
+        if not gone and due - now <= dt.timedelta(hours=6):   # in the repo, but is the site really serving it (a failed Pages deploy)?
+            gone = [u.rsplit("english-reels-media/", 1)[-1] + " (site)" for u in urls if "english-reels-media/" in u and not _url_ok(u)]
         if gone: out.append((due, i, gone))
     return out
 

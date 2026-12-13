@@ -32,7 +32,8 @@ jobs:
           if ! git diff --cached --quiet; then
             git config user.name "$(git log -1 --format=%an)"; git config user.email "$(git log -1 --format=%ae)"
             git commit -qm "Ընթերցանության նկարներ"
-            for k in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 7; done
+            ok=0; for k in 1 2 3 4 5; do git pull -q --rebase && git push -q && ok=1 && break; git rebase --abort 2>/dev/null || true; sleep 7; done
+            [ "$ok" = 1 ] || { echo "::error::The pictures could not be saved"; exit 1; }
           fi
       - name: Make the voices next
         env:

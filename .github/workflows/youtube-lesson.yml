@@ -5,8 +5,8 @@ name: YouTube listening lesson
 # not on YouTube yet and whose stories are all already published on Instagram. Lesson ids written in publish/LESSONS
 # go out at once. Each lesson is made once (its video id is then saved in reels/data/lessons.json).
 on:
-  schedule:
-    - cron: "7 5 * * 3,6"   # 09:07 Yerevan, ready before noon
+  # Wednesday and Saturday 09:07 Yerevan: woken by the ticker in english-reels-media (GitHub's own schedule here started
+  # it once in 7 days; keeping both could make two lessons on one day)
   push:
     branches: [main]
     paths: ["publish/LESSONS"]

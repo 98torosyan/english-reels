@@ -19,7 +19,7 @@ def main():
         if i.get("review_status") != "published": return True   # failed or taken off the plan long ago
         # reading and word reels stay until they are on YouTube (the backfill retries them for 14 days), never longer,
         # so a YouTube outage can not fill the site up
-        return not (i.get("kind") in ("reading", "words") and i.get("format") == "REELS" and not i.get("youtube_id") and age <= a.youtube_days)
+        return not (i.get("kind") in ("reading", "words") and i.get("format") == "REELS" and not i.get("trial") and not i.get("youtube_id") and age <= a.youtube_days)
     users = {}   # media folder -> the plan items whose files are in it (one folder can hold several posts' files)
     for i in items:
         for f in {i["id"]} | {u.split("english-reels-media/", 1)[1].split("/", 1)[0] for u in json.dumps(i.get("media") or {}).split('"') if "english-reels-media/" in u}:

@@ -30,7 +30,12 @@ jobs:
       - name: Check the media token
         env:
           MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
-        run: if [ -z "$MEDIA_TOKEN" ]; then echo "::error::Secret MEDIA_TOKEN is missing (token with write access to english-reels-media)"; exit 1; fi
+        run: |
+          if [ -z "$MEDIA_TOKEN" ]; then echo "::error::Secret MEDIA_TOKEN is missing (token with write access to english-reels-media)"; exit 1; fi
+          # a fine-grained token expires: the run turns red two weeks before, so the watchdog warns in time
+          exp=$(curl -sI --max-time 30 -H "Authorization: Bearer $MEDIA_TOKEN" https://api.github.com/rate_limit | tr -d '\r' | awk -F': ' 'tolower($1)=="github-authentication-token-expiration"{print $2}') || exp=""
+          echo "MEDIA_TOKEN expires: ${exp:-never}"
+          if [ -n "$exp" ] && [ $(( ($(date -d "$exp" +%s) - $(date +%s)) / 86400 )) -lt 14 ]; then echo "::error::MEDIA_TOKEN expires on $exp: make a new one and update the secret"; exit 1; fi
       - uses: actions/checkout@v5
         with:
           repository: 98torosyan/english-reels-media
@@ -62,7 +67,7 @@ jobs:
           # one broken post must not stop the others: render, prune and save always; the run turns red at the end
           rc=0
           if [ -n "$ONLY" ]; then python tools/render_ahead.py --media-repo media --only $ONLY || rc=$?; else python tools/render_ahead.py --media-repo media --days 3 || rc=$?; fi
-          python tools/prune_media.py --media-repo media --days 3 || rc=1
+          python tools/prune_media.py --media-repo media --days 3 --youtube-days 7 || rc=1
           echo "rc=$rc" >> "$GITHUB_ENV"
       - name: Save media
         if: ${{ !cancelled() }}
