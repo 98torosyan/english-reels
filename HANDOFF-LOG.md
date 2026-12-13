@@ -379,3 +379,13 @@ Open:
 - reels/story_still.js cover layouts: 'top', 'wide', 'poster'. Reading covers now use 'poster': the first picture fills the whole tile, the title sits over a soft peach band at the bottom of the grid zone.
 - tools/render_ahead.py: marker .cover3, so every staged reading gets the new cover once.
 - 8 Dec: reading-sheets.yml ran on a work branch, so the 15 new voices were committed there; copied to main. reading-sheets now runs on main only and always starts voices on main.
+
+## 2026-12-13 — Nothing is lost when the clock stops
+- 11 Dec: the media repo's ticker stopped for 19 hours (one failed curl ended the step, the next run was never started); the 17:00 New Year words, its Story and the 20:00 trial reel were never posted, and the watchdog (woken by the same ticker) stayed silent.
+- ticker.yml (english-reels-media): a network error no longer ends the loop; "Start the next run" also runs after a failed step (not after a run that failed within 30 min, to avoid a restart loop); backup cron hourly.
+- run_due.py `recover_missed`: a staged post more than MAX_LATE late moves with its Story (same offset) to the first day where both times are free, never out of its New Year season; a Story whose post already went out is marked "skipped". Items get `moved_from` / `moved_at`; the watchdog lists moves of the last 24 h.
+- The 3 lost posts: New Year words → 24 Dec 17:00 (+ Story 17:30), trial kitchen → 13 Dec 20:00.
+- watchdog: late posts reported for 14 days (was 2); urgent problems (late posts, missing media, stale publisher, dead token) get their own issue per problem and day, matched exactly; "telegram sent" logged.
+- Owner: mornings belong to the new heroes. 15–29 Dec: Rosie & Bobby / Eva & Pip / Maple Street moved to 10:00, the older series to 13:30 (Stories with them). autoplan: NEW_SERIES at 10:00, older Ani-slot series and Mila take turns at 13:30, never two stories of one series a day; a morning gets an older story only when no new one is ready.
+- Summer word sets (garden, seaside, summer-clothes) taken out of January; `not_before: 04-01` brings them back in spring.
+- Open: the token lacks instagram_manage_comments and instagram_manage_insights; Facebook crosspost never ran (FB_PAGE_ID); runway: full 2 readings + 1 words a day only to 23 Dec, pictures needed.

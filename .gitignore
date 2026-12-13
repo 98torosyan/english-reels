@@ -24,3 +24,4 @@ analytics/report.md
 outputs/
 assets/reading/*/s[0-9]*.mp3
 .DS_Store
+watchdog-title.txt

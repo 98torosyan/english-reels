@@ -436,7 +436,8 @@
         "#newyearvocabulary",
         "#christmasvocabulary",
         "#newyearwords"
-      ]
+      ],
+      "season": "newyear"
     },
     {
       "id": "school",
@@ -1159,7 +1160,8 @@
         "#gardenwords",
         "#naturevocabulary"
       ],
-      "seo": "Garden"
+      "seo": "Garden",
+      "not_before": "04-01"
     },
     {
       "id": "pets",
@@ -1430,7 +1432,8 @@
         "#summervocabulary",
         "#seasidewords"
       ],
-      "seo": "Seaside"
+      "seo": "Seaside",
+      "not_before": "04-01"
     },
     {
       "id": "music",
@@ -1791,7 +1794,8 @@
       "tags": [
         "#clothesinenglish",
         "#clothesvocabulary"
-      ]
+      ],
+      "not_before": "04-01"
     },
     {
       "id": "sweets",
