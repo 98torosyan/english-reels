@@ -8063,7 +8063,7 @@
       "content_id": "house",
       "title": "My house story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "title": "My house",
@@ -8122,7 +8122,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-13-story-house/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-13T17:36+04:00",
+      "ig_media_id": "18123627343777909"
     },
     {
       "id": "2026-12-04-reading-st-pancakes",
