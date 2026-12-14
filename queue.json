@@ -8143,7 +8143,7 @@
       "content_id": "st-market",
       "title": "The winter market story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/st-market/1.jpg",
@@ -8154,7 +8154,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-05-story-st-market/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-14T14:06+04:00",
+      "ig_media_id": "18136299844697389"
     },
     {
       "id": "2026-12-14-words-sweets",
