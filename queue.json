@@ -8201,7 +8201,7 @@
       "content_id": "sweets",
       "title": "Sweet things story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "title": "Sweet things",
@@ -8260,7 +8260,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-14-story-sweets/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-14T17:36+04:00",
+      "ig_media_id": "18395695927230849"
     },
     {
       "id": "2026-12-15-reading-nara-ball",
