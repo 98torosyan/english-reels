@@ -8050,7 +8050,7 @@
       "content_id": "st-pancakes",
       "title": "Story time 43",
       "caption": "Read and listen in English: Pancakes for Mum\nՊատմության ժամ · Story time\nPancakes for Mum · Նրբաբլիթներ մայրիկի համար (A2)\n\nIt was Mum's birthday, and Arsen wanted to make pancakes. He got up very early. He mixed the eggs, the milk and the flour in a big bowl. Then he tried to flip a pancake like a real chef. Up it went, and down it fell onto the dog's head! The dog was very happy. Arsen made more pancakes, and Mum loved her birthday breakfast.\n\nԹարգմանություն՝\nՄայրիկի ծննդյան օրն էր, և Արսենը ուզում էր նրբաբլիթներ պատրաստել։ Նա շատ վաղ արթնացավ։ Մեծ ամանի մեջ խառնեց ձվերը, կաթն ու ալյուրը։ Հետո փորձեց իսկական խոհարարի պես շրջել նրբաբլիթը։ Այն թռավ վեր ու ընկավ շան գլխին։ Շունը շատ ուրախ էր։ Արսենն էլի նրբաբլիթներ պատրաստեց, և մայրիկին շատ դուր եկավ իր ծննդյան նախաճաշը։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#learningenglish #englishlistening #englishreading #englishlesson #հայաստան",
-      "review_status": "staged",
+      "review_status": "published",
       "thumb_offset": 1400,
       "render": {
         "reading": "st-pancakes",
@@ -8068,7 +8068,10 @@
         "#հայաստան"
       ],
       "attempts": 0,
-      "last_error": "Graph API request failed (HTTP 500, code 1)."
+      "last_error": "Graph API request failed (HTTP 500, code 1).",
+      "published_at": "2026-12-14T10:36+04:00",
+      "ig_media_id": "18103978736662212",
+      "youtube_id": "jzkQr4Uzi_c"
     },
     {
       "id": "2026-12-04-story-st-pancakes",
@@ -8081,7 +8084,7 @@
       "content_id": "st-pancakes",
       "title": "Pancakes for Mum story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/st-pancakes/1.jpg",
@@ -8092,7 +8095,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-04-story-st-pancakes/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-14T10:36+04:00",
+      "ig_media_id": "18103363640556268"
     },
     {
       "id": "2026-12-05-reading-st-market",
