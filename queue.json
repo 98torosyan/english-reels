@@ -8308,7 +8308,7 @@
       "content_id": "nara-ball",
       "title": "The red ball story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/nara-ball/1.jpg",
@@ -8319,7 +8319,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-15-story-nara-ball/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-15T10:36+04:00",
+      "ig_media_id": "17917990242592307"
     },
     {
       "id": "2026-12-02-reading-st-paintbrush",
