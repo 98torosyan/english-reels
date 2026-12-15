@@ -11182,6 +11182,52 @@
       }
     },
     {
+      "id": "2027-01-02-reading-st-star",
+      "date": "2027-01-02",
+      "time": "10:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "st-star",
+      "title": "Story time 84",
+      "caption": "Պատմության ժամ · Story time\nThe lost star · Կորած աստղը (A1)\n\nGor and Grandpa decorate the New Year tree. They hang shiny red balls on it. But where is the big gold star? It is not in the box. Gor looks under the sofa. Grandpa looks behind the curtains. Then Gor laughs. Snowball, the white cat, is asleep in her basket, with the star! Grandpa lifts Gor up, and Gor puts the star on top.\n\nԹարգմանություն՝\nԳոռն ու պապիկը զարդարում են տոնածառը։ Նրանք դրա վրա փայլուն կարմիր գնդեր են կախում։ Բայց որտե՞ղ է մեծ ոսկե աստղը։ Տուփի մեջ չէ։ Գոռը նայում է բազմոցի տակ։ Պապիկը նայում է վարագույրների հետևում։ Հետո Գոռը ծիծաղում է։ Ձնագնդին՝ սպիտակ կատուն, քնած է իր զամբյուղում՝ աստղի հետ։ Պապիկը բարձրացնում է Գոռին, և Գոռը աստղը դնում է ամենավերևում։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "st-star",
+        "music": "garden-guitar.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-02-reading-st-star/reading-st-star.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-02-reading-st-star/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-02-story-st-star",
+      "date": "2027-01-02",
+      "time": "10:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "st-star",
+      "title": "The lost star story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/st-star/1.jpg",
+          "title": "The lost star",
+          "hook": "Gor and Grandpa decorate\nthe New Year tree.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-02-story-st-star/story.jpg"
+      }
+    },
+    {
       "id": "2027-01-02-reading-nare-anushapur",
       "date": "2027-01-02",
       "time": "13:30",
