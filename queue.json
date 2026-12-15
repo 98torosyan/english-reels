@@ -8425,7 +8425,7 @@
       "content_id": "living-room",
       "title": "The living room story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "title": "The living room",
@@ -8484,7 +8484,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-15-story-living-room/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-15T17:36+04:00",
+      "ig_media_id": "18224810677351748"
     },
     {
       "id": "2026-12-16-reading-nara-bubbles",
