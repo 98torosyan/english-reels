@@ -45,11 +45,18 @@
   "sona-mitten",
   "sona-bath"
  ],
- "8-Hayk-Lia.txt": [
-  "hayk-library",
-  "hayk-sledge",
-  "hayk-snowfight",
-  "hayk-lavash",
-  "hayk-ill"
+ "8-Finn-Hazel.txt": [
+  "finn-library",
+  "finn-sled",
+  "finn-snowball",
+  "finn-pizza",
+  "finn-sick"
+ ],
+ "9-Luna-Maple.txt": [
+  "luna-cocoa",
+  "luna-pancakes",
+  "luna-snowman",
+  "luna-bus",
+  "luna-gift"
  ]
 }

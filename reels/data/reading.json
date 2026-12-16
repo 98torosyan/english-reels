@@ -2354,6 +2354,126 @@
       "series": "MAPLE STREET",
       "en": "It is snowing! Eva and Pip make a snowball. The snowball is big. Now it is a snowman! Eva puts a hat on him. Eva and Pip hug the snowman. Hooray! It is a happy snowman!",
       "hy": "Ձյուն է գալիս։ Էվան ու Փիփը ձնագնդի են սարքում։ Ձնագնդին մեծ է։ Հիմա սա ձնեմարդ է։ Էվան գլխարկ է դնում նրա գլխին։ Էվան ու Փիփը գրկում են ձնեմարդուն։ Ուռա՜։ Սա ուրախ ձնեմարդ է։"
+    },
+    {
+      "id": "luna-cocoa",
+      "number": 169,
+      "title": "Hot cocoa",
+      "title_hy": "Տաք կակաո",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "LUNA & MAPLE",
+      "lang": "en-US",
+      "en": "It is cold and snowy outside. Luna comes in with red cheeks. She has a big cup of hot cocoa. She puts in three marshmallows. Yum! Maple comes to look. He puts his nose in the cream. Now he has a white nose! Luna laughs and laughs.",
+      "hy": "Դրսում ցուրտ է ու ձյունոտ։ Լունան ներս է գալիս կարմրած այտերով։ Նա մի մեծ բաժակ տաք կակաո ունի։ Նա մեջը երեք մարշմելոու է գցում։ Համո՜վ է։ Մեյփլը գալիս է նայելու։ Նա քիթը մտցնում է սերուցքի մեջ։ Հիմա նրա քիթը սպիտակ է։ Լունան ծիծաղում է ու ծիծաղում։"
+    },
+    {
+      "id": "luna-pancakes",
+      "number": 170,
+      "title": "Sunday pancakes",
+      "title_hy": "Կիրակնօրյա նրբաբլիթներ",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "LUNA & MAPLE",
+      "lang": "en-US",
+      "en": "It is Sunday morning. Luna and Dad make pancakes. Luna mixes the batter in a big bowl. Dad flips a pancake high in the air. Oops! It falls on the floor. Maple runs to it. ‘That one is for you, Maple,’ says Luna. Maple is very happy.",
+      "hy": "Կիրակի առավոտ է։ Լունան ու հայրիկը նրբաբլիթներ են պատրաստում։ Լունան մեծ ամանի մեջ խառնում է խմորը։ Հայրիկը նրբաբլիթը բարձր օդ է նետում ու շուռ տալիս։ Վա՜յ։ Այն ընկնում է հատակին։ Մեյփլը վազում է դեպի այն։ «Դա քեզ համար է, Մեյփլ»,– ասում է Լունան։ Մեյփլը շատ ուրախ է։"
+    },
+    {
+      "id": "luna-snowman",
+      "number": 171,
+      "title": "The snowman’s nose",
+      "title_hy": "Ձնեմարդու քիթը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "LUNA & MAPLE",
+      "lang": "en-US",
+      "en": "Luna makes a snowman in the yard. He has two black eyes and a long orange carrot nose. Then Maple jumps up and takes the carrot! He runs and runs. ‘Come back, Maple!’ says Luna. Now the snowman has no nose. So Luna gives him a red apple nose.",
+      "hy": "Լունան բակում ձնեմարդ է սարքում։ Նա երկու սև աչք ունի ու երկար նարնջագույն գազարե քիթ։ Հետո Մեյփլը ցատկում է ու վերցնում գազարը։ Նա վազում է ու վազում։ «Ետ արի, Մեյփլ»,– ասում է Լունան։ Հիմա ձնեմարդը քիթ չունի։ Եվ Լունան նրան կարմիր խնձորից քիթ է դնում։"
+    },
+    {
+      "id": "luna-bus",
+      "number": 172,
+      "title": "The yellow school bus",
+      "title_hy": "Դեղին դպրոցական ավտոբուսը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "LUNA & MAPLE",
+      "lang": "en-US",
+      "en": "Luna waits for the big yellow school bus. Maple waits with her. The bus comes, and Luna gets on. She waves to Maple. Maple sits by the window all day. In the afternoon, the bus comes back. Maple runs to Luna and jumps up. ‘I missed you too!’ says Luna.",
+      "hy": "Լունան սպասում է մեծ դեղին դպրոցական ավտոբուսին։ Մեյփլը սպասում է նրա հետ։ Ավտոբուսը գալիս է, և Լունան նստում է։ Նա ձեռքով անում է Մեյփլին։ Մեյփլը ամբողջ օրը նստած է պատուհանի մոտ։ Կեսօրից հետո ավտոբուսը վերադառնում է։ Մեյփլը վազում է դեպի Լունան ու ցատկում նրա վրա։ «Ես էլ էի քեզ կարոտել»,– ասում է Լունան։"
+    },
+    {
+      "id": "luna-gift",
+      "number": 173,
+      "title": "A gift for Mom",
+      "title_hy": "Նվեր մայրիկի համար",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "LUNA & MAPLE",
+      "lang": "en-US",
+      "en": "Luna wraps a gift for Mom. She has red paper and a long gold ribbon. Maple wants to play with the ribbon. He runs around and around. Now Maple is in the ribbon too! ‘Look, Mom! Two gifts!’ says Luna. Mom laughs and hugs them both.",
+      "hy": "Լունան նվեր է փաթեթավորում մայրիկի համար։ Նա կարմիր թուղթ ունի ու երկար ոսկեգույն ժապավեն։ Մեյփլը ուզում է խաղալ ժապավենի հետ։ Նա պտտվում է ու պտտվում։ Հիմա Մեյփլն էլ է ժապավենի մեջ։ «Նայի՛ր, մայրիկ։ Երկու նվեր»,– ասում է Լունան։ Մայրիկը ծիծաղում է ու գրկում երկուսին էլ։"
+    },
+    {
+      "id": "finn-library",
+      "number": 174,
+      "title": "Saturday at the library",
+      "title_hy": "Շաբաթ օրը գրադարանում",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "FINN & HAZEL",
+      "lang": "en-US",
+      "en": "Every Saturday, Finn takes Hazel to the library. Hazel can’t read yet, so Finn reads to her. Today they pick a big book about the ocean. Hazel loves the pictures of whales. ‘Read it again!’ she says. The librarian smiles. ‘You are a great big brother, Finn.’",
+      "hy": "Ամեն շաբաթ օր Ֆիննը Հեյզելին տանում է գրադարան։ Հեյզելը դեռ կարդալ չգիտի, այդ պատճառով Ֆիննն է նրա համար կարդում։ Այսօր նրանք օվկիանոսի մասին մի մեծ գիրք են ընտրում։ Հեյզելին շատ են դուր գալիս կետերի նկարները։ «Նորից կարդա»,– ասում է նա։ Գրադարանավարուհին ժպտում է. «Դու հիանալի ավագ եղբայր ես, Ֆինն»։"
+    },
+    {
+      "id": "finn-sled",
+      "number": 175,
+      "title": "The fast sled",
+      "title_hy": "Արագ սահնակը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "FINN & HAZEL",
+      "lang": "en-US",
+      "en": "Finn and Hazel pull their red sled up the big hill. They sit on it together. Ready, set, go! The sled goes very fast. Whoosh! At the bottom, it turns, and they fall in the soft snow. They are white from head to toe. ‘Again!’ says Hazel.",
+      "hy": "Ֆիննն ու Հեյզելը իրենց կարմիր սահնակը քաշում են մեծ բլրի վրա։ Նրանք միասին նստում են դրա վրա։ Պատրաստվե՛լ, սկսե՛լ։ Սահնակը շատ արագ է գնում։ Ֆշշշ։ Ներքևում այն շրջվում է, և նրանք ընկնում են փափուկ ձյան մեջ։ Նրանք գլխից ոտք սպիտակ են։ «Էլի»,– ասում է Հեյզելը։"
+    },
+    {
+      "id": "finn-snowball",
+      "number": 176,
+      "title": "The snowball fight",
+      "title_hy": "Ձնագնդի խաղ",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "FINN & HAZEL",
+      "lang": "en-US",
+      "en": "Finn and Hazel make lots of snowballs. Dad comes out of the house. Splat! A snowball hits his coat. Now everyone throws snowballs. Pepper jumps and tries to catch them. Then Dad falls in the deep snow, and the kids jump on him. Everyone laughs.",
+      "hy": "Ֆիննն ու Հեյզելը շատ ձնագնդիներ են սարքում։ Հայրիկը դուրս է գալիս տնից։ Թը՛խկ։ Ձնագնդին դիպչում է նրա վերարկուին։ Հիմա բոլորն են ձնագնդի նետում։ Փեփերը ցատկում է ու փորձում բռնել դրանք։ Հետո հայրիկը ընկնում է խորը ձյան մեջ, իսկ երեխաները ցատկում են նրա վրա։ Բոլորը ծիծաղում են։"
+    },
+    {
+      "id": "finn-pizza",
+      "number": 177,
+      "title": "Pizza with Grandma",
+      "title_hy": "Պիցցա տատիկի հետ",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "FINN & HAZEL",
+      "lang": "en-US",
+      "en": "Finn and Hazel visit Grandma. Today they make pizza! Grandma rolls out the dough. Hazel puts on the tomato sauce. Finn adds cheese and lots of mushrooms. Then the pizza goes in the hot oven. It smells so good! ‘This is the best pizza in the world,’ says Finn.",
+      "hy": "Ֆիննն ու Հեյզելը տատիկի մոտ են գնում։ Այսօր նրանք պիցցա են պատրաստում։ Տատիկը գրտնակով բացում է խմորը։ Հեյզելը վրան լցնում է լոլիկի սոուսը։ Ֆիննն ավելացնում է պանիր ու շատ սունկ։ Հետո պիցցան դնում են տաք ջեռոցի մեջ։ Այնքա՜ն լավ է բուրում։ «Սա աշխարհի ամենալավ պիցցան է»,– ասում է Ֆիննը։"
+    },
+    {
+      "id": "finn-sick",
+      "number": 178,
+      "title": "Hazel is sick",
+      "title_hy": "Հեյզելը հիվանդ է",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "FINN & HAZEL",
+      "lang": "en-US",
+      "en": "Hazel is sick in bed. She has a red nose and a cough. Finn makes her warm tea with honey. He reads her a funny book. Then he draws Pepper in a big silly hat. Hazel laughs and laughs. Two days later, she feels much better. She gives Finn a big hug.",
+      "hy": "Հեյզելը հիվանդ պառկած է անկողնում։ Նրա քիթը կարմիր է, ու նա հազում է։ Ֆիննը նրա համար մեղրով տաք թեյ է պատրաստում։ Նա Հեյզելի համար ծիծաղելի գիրք է կարդում։ Հետո նա նկարում է Փեփերին մի մեծ ու զավեշտալի գլխարկով։ Հեյզելը ծիծաղում է ու ծիծաղում։ Երկու օր անց նա շատ ավելի լավ է զգում։ Նա ամուր գրկում է Ֆիննին։"
     }
   ]
 }
