@@ -198,11 +198,12 @@ def _mask(token):
 
 def _page(page: str, token: str, clock) -> tuple[str, str]:
     """The Page id and its own token. A Page token answers /me with the Page itself; a system user or user token that
-    may manage the Page hands out the Page token, found among its own Pages by id (or the only one it has)."""
+    may manage the Page hands out the Page token, found among its own Pages by id (or by the brand name, if the Page's id
+    differs from the one known here). Any other Page is never used: the owner runs other brands too."""
     me = _get(f"{GRAPH}/me?" + urllib.parse.urlencode({"fields": "id,name", "access_token": token}), clock)
     if me.get("id") == page: return page, token   # already the Page's own token
     pages = _get(f"{GRAPH}/me/accounts?" + urllib.parse.urlencode({"fields": "id,name,access_token", "limit": 100, "access_token": token}), clock).get("data", [])
-    match = [x for x in pages if x.get("id") == page] or (pages if len(pages) == 1 and not os.environ.get("FB_PAGE_ID", "").strip() else [])
+    match = [x for x in pages if x.get("id") == page] or [x for x in pages if "english reading room" in (x.get("name") or "").lower()][:1]
     if not match or not match[0].get("access_token"):
         raise RuntimeError(f"the Page is not among this token's Pages ({len(pages)} found)")
     print(f"Facebook Page: {match[0].get('name', '')} ({match[0]['id']})")
@@ -250,6 +251,9 @@ def facebook(video_url: str, caption: str) -> str | None:
         while clock.left(FB_BUDGET) > 100:   # Meta fetches the hosted file; publish once it has it (keep time for finish)
             try:
                 st = _get(f"{GRAPH}/{vid}?" + urllib.parse.urlencode({"fields": "status", "access_token": token}), clock, 15).get("status", {})
+            except urllib.error.HTTPError as error:
+                if 400 <= error.code < 500: break   # the status cannot be read: go on to finish
+                st = {}
             except Exception:
                 st = {}
             phase = (st.get("uploading_phase") or {}).get("status")
@@ -257,6 +261,7 @@ def facebook(video_url: str, caption: str) -> str | None:
                 raise RuntimeError(f"upload failed: {st.get('video_status') or phase}")
             if phase in ("complete", "completed") or st.get("video_status") in ("upload_complete", "processing", "ready"): break
             time.sleep(5)
+        if clock.left(FB_BUDGET) < 30: raise TimeoutError("too little time left to finish safely")   # finish not sent yet: fallback
         finish_sent = True
         done = _fb_post(f"{GRAPH}/{page}/video_reels", clock, {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
                                                                 "description": caption, "access_token": token})
