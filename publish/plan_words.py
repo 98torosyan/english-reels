@@ -10,7 +10,11 @@ QUEUE = ROOT / "queue.json"
 BASE = "https://98torosyan.github.io/english-reels-media"
 # the season decides the order: winter and New Year first, garden, seaside and summer last
 ORDER = ["winter-clothes", "breakfast", "fruit", "kitchen", "toys", "weather", "new-year", "sweets", "farm-animals", "pets", "vegetables",
-         "school", "wild-animals", "bathroom", "transport", "bedroom", "music", "sports", "garden", "seaside", "summer-clothes"]
+         "school", "wild-animals", "bathroom", "transport", "bedroom", "music", "sports",
+         # the December sets: indoor and winter-friendly ones first, outdoor ones nearer spring
+         "feelings", "city", "baking", "space", "technology", "birds", "party", "daily-routine", "dinner", "street", "accessories",
+         "colours", "more-vegetables", "actions", "nature", "baby-animals", "more-fruit", "playground", "camping",
+         "garden", "seaside", "summer-clothes"]
 
 
 def ready(s):
