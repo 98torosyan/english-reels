@@ -400,7 +400,7 @@ Open:
 
 ## 2026-12-16 — No look-alikes on neighbouring days; picture files to 15 January
 - Owner's rule: no similar-looking posts (same children) on consecutive days. The plan had Rosie & Bobby 15–19 Dec in a row, Hayk & Lia 16–19 Dec, Arev 22–26 Dec, Eva 20–22, Toby 23–24, animal word sets four days running.
-- queue.json: staged posts 17–30 Dec reordered (each Story moves with its post, same slot times); seasonal dates kept (new-year words 24 Dec, nye and pomegranate 31 Dec, 1–2 Jan posts).
+- queue.json: staged posts 17–31 Dec reordered (each Story moves with its post, same slot times); mila-market ("the last day of the year") moved to 31 Dec 17:00, Story 17:30 (that day has three readings, no word set); seasonal dates kept (new-year words 24 Dec, nye and pomegranate 31 Dec, 1–2 Jan posts).
 - autoplan.py: `look_of()` (main hero of a story, "animals" for animal word sets); when the earliest free day has the same look on a neighbouring day, a post may go up to LOOK_WINDOW (4) days later to a day with no such neighbour (or fewer of them); without a conflict the earliest day is used, as before. A slot skipped this way can stay empty if nothing else fits it.
 - Runway: everything that has pictures is planned up to 2 Jan. Missing word posts on 26, 27, 29, 31 Dec and 2 Jan; nothing after 2 Jan. All texts and voices are ready, only pictures are missing.
 - docs/pictures-dec/: 8 picture chats for the owner (he types 1–5): 1–4 word sets (20 sets), 5–6 Eva & Pip (7), 7 Sophie & Tom (5), 8 Hayk & Lia (5). manifest.json maps each file and number to its content id.
