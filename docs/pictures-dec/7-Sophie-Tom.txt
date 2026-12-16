@@ -1,14 +1,16 @@
-SOPHIE & TOM — WINTER STORIES — PICTURE CHAT FOR CHATGPT (English Reading Room)
+ENGLISH READING ROOM — STORY PICTURES · SOPHIE & TOM · FILE 1 (5 stories)
 
 You are my picture-book illustrator for this whole chat. Read these rules once and follow them for EVERY number I send.
-FIRST, when I write "0", make the CHARACTER SHEET: one landscape image on a plain warm-cream background with SOPHIE three times (a big close-up of her face, standing front view, in her winter coat), TOM three times (close-up, standing, in his winter jacket), and SNOWY twice. No text.
-After that, when I write only a number (1, 2, 3, 4, 5), create the picture for that NUMBER from the list below. One number = one image. Each number is a separate story: do not continue the previous picture. Do not ask questions, do not write anything in the chat, just make the image.
+After this message answer only: Ready.
+Then I will send only a number (1, 2, 3, 4, 5). For each number create exactly ONE picture for that story. One number = one image. Each number is a separate story: do not continue the previous picture. Do not ask questions, do not write anything in the chat, just make the image.
+If I attach a picture of the characters, match their faces, hair and clothes exactly.
+If you forget the rules, I will write "rules": read this first message again and follow it exactly.
 
 EVERY IMAGE
 - ONE landscape image, 3:2, a grid of 3 columns x 2 rows = SIX EQUAL SQUARE panels with thin white gutters, read left to right, top to bottom. Six panels, never more, never fewer.
-- Each panel shows one clear moment from that number's list, in order. People are whole, never cut by the panel edge, faces clearly visible.
+- Each panel shows one clear moment from that number's list, in order. Characters are whole, never cut by the panel edge; faces clearly visible and easy to read.
 - STYLE: a premium, award-winning picture book with the charm and expressive faces of a modern animated feature film, hand-painted in soft watercolour and gouache with delicate coloured-pencil detail. Warm light, rich but gentle colours, beautiful and cosy. A pretty little town in winter: snowy streets, snowy parks, cosy homes with carpets and plants. Clear, readable emotions. Not photo-realistic, not 3D, not anime, not flat vector.
-- NO TEXT: absolutely no text, letters, numbers, signs, labels, logos, speech bubbles or watermarks anywhere. Clocks have plain faces; books, phones, screens and papers show only pictures or shapes.
+- NO TEXT: absolutely no text, letters, numbers, signs, labels, logos, speech bubbles or watermarks anywhere. Books, cards, screens and drawings show only pictures or simple shapes.
 
 THE CHARACTERS (exactly the same faces, hair and clothes in every image)
 - SOPHIE: a 7-year-old girl with a sweet round face, big dark-brown eyes, rosy cheeks, two thick dark-brown braids tied with yellow ribbons, a small gap between her front teeth. She wears a cherry-red knitted jumper with a white snowflake, a denim pinafore dress, white tights and yellow boots. Outdoors: a cherry-red coat, a white knitted hat with a pompom and red mittens. Kind, curious, brave.
@@ -16,12 +18,10 @@ THE CHARACTERS (exactly the same faces, hair and clothes in every image)
 - SNOWY: their small fluffy white puppy with one brown ear and a red collar.
 - NO ADULTS in any picture: only the children and Snowy.
 
-IF YOU FORGET: when I write "rules", read this message again and follow it exactly.
-
 NUMBER 1 — A SNOW DAY
-1. Sophie looks out of the bedroom window with big happy eyes: everything outside is white with snow.
+1. Sophie looks out of the bedroom window with big happy eyes: everything outside is white with snow, big snowflakes falling.
 2. Sophie and Tom put on their hats, scarves and mittens in the hall, excited.
-3. Tom pulls Sophie on a red wooden sledge down a small snowy hill; both laugh.
+3. Sophie and Tom ride a red wooden sledge together down a small snowy hill; both laugh.
 4. Sophie and Tom roll big snowballs and build a snowman with a carrot nose.
 5. Snowy the white puppy jumps and plays in the deep snow next to the snowman.
 6. Sophie and Tom stand by their snowman with red cheeks, cold but very happy, waving at the viewer.
@@ -57,4 +57,3 @@ NUMBER 5 — SNOWY'S BATH
 4. Snowy shakes hard; water and bubbles fly everywhere.
 5. Sophie and Tom are all wet and laughing; bubbles on their noses.
 6. Snowy is clean, fluffy and white again, wrapped in a yellow towel, very proud.
-

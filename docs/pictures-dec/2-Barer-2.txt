@@ -23,7 +23,7 @@ NUMBER 1 — TRANSPORT
 6. a small wooden rowing boat
 7. a big white ship
 8. a yellow taxi car with a plain roof light
-9. a big blue lorry
+9. a big lorry with a long box trailer
 10. a red helicopter
 11. a child's kick scooter
 12. a red-and-cream city tram
@@ -37,10 +37,10 @@ NUMBER 2 — DINNER TIME
 6. a sandwich
 7. roast chicken
 8. sausages
-9. chips
+9. a paper cone of thick golden chips (fried potato sticks)
 10. a burger
 11. meatballs
-12. an omelette
+12. a folded yellow omelette on a plate
 
 NUMBER 3 — ACTIONS
 1. a child running
@@ -62,12 +62,12 @@ NUMBER 4 — THE PLAYGROUND
 3. a seesaw
 4. a sandpit
 5. a climbing frame
-6. a playground roundabout
+6. a small round spinning playground roundabout, a flat disc with handrails
 7. a trampoline
 8. monkey bars
 9. a play tunnel
 10. a hopscotch drawn on the ground, squares only, no numbers
-11. a climbing rope
+11. a thick knotted climbing rope hanging from a wooden beam
 12. a paddling pool
 
 NUMBER 5 — MORE FRUIT
@@ -75,11 +75,11 @@ NUMBER 5 — MORE FRUIT
 2. a pineapple
 3. a kiwi, one half cut
 4. plums
-5. a melon
+5. a yellow oval melon with one slice cut, not a watermelon
 6. a coconut
 7. raspberries
 8. blueberries
 9. an avocado, one half cut
 10. a lime
-11. a quince
-12. mulberries
+11. a large yellow, lumpy, slightly fuzzy quince with a leaf
+12. long dark-purple mulberries on a twig with heart-shaped leaves

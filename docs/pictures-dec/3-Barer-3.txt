@@ -25,7 +25,7 @@ NUMBER 1 — NATURE
 8. a desert with dunes
 9. a volcano with a little smoke
 10. a cave
-11. a green valley
+11. a green valley between two mountains with a little river
 12. a wheat field
 
 NUMBER 2 — IN THE CITY
@@ -33,9 +33,9 @@ NUMBER 2 — IN THE CITY
 2. a school building with a bell
 3. a library building with books in the window
 4. a museum with columns
-5. a bank building
+5. a small modern bank building with a big gold coin symbol over the door and a cash machine in the wall
 6. a post office with a postbox in front
-7. a cinema with lights
+7. a cinema building with a big film-reel shape and a popcorn box above the door
 8. a theatre with red curtains in the door
 9. a small café with tables outside
 10. a bakery with bread in the window
@@ -60,7 +60,7 @@ NUMBER 4 — ON THE STREET
 1. traffic lights
 2. a zebra crossing
 3. a bus stop shelter with no words
-4. a pavement
+4. a stone pavement beside a road, with a kerb, seen at an angle
 5. a street lamp
 6. a round road sign with an arrow and no words
 7. a stone bridge
@@ -71,8 +71,8 @@ NUMBER 4 — ON THE STREET
 12. a red postbox
 
 NUMBER 5 — BAKING
-1. a bag of flour
-2. a bowl of sugar
+1. an open paper sack of white flour with a small scoop, no words
+2. a bowl of sugar cubes
 3. a salt shaker
 4. a ball of dough
 5. a wooden rolling pin

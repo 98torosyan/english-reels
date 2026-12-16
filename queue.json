@@ -10864,52 +10864,6 @@
       }
     },
     {
-      "id": "2026-12-30-reading-mila-market",
-      "date": "2026-12-30",
-      "time": "13:30",
-      "timezone": "Asia/Yerevan",
-      "type": "REEL",
-      "format": "REELS",
-      "kind": "reading",
-      "content_id": "mila-market",
-      "title": "Daily reading 54",
-      "caption": "Կարդանք միասին · Daily reading\nNew Year at home · Նոր տարին տանը (A1)\n\nIt is the last day of the year. Mila and Leo put red and gold balls on the tree. Mum and Dad help with the lights. Then someone knocks at the door. It is Grandpa Frost with a big box! Mila gets a soft teddy bear, and Leo gets a red car. The whole family sits together and laughs. At midnight, fireworks light up the sky. 'Happy New Year!'\n\nԹարգմանություն՝\nՏարվա վերջին օրն է։ Միլան ու Լեոն տոնածառին կարմիր ու ոսկեգույն խաղալիքներ են կախում։ Մայրիկն ու հայրիկը օգնում են լույսերը կախել։ Հետո ինչ-որ մեկը դուռը թակում է։ Ձմեռ պապն է՝ մեծ տուփով։ Միլան փափուկ արջուկ է ստանում, իսկ Լեոն՝ կարմիր մեքենա։ Ամբողջ ընտանիքը միասին նստում ու ծիծաղում է։ Կեսգիշերին հրավառությունը լուսավորում է երկինքը։ «Շնորհավոր Նոր տարի՛»։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
-      "review_status": "staged",
-      "thumb_offset": 1400,
-      "render": {
-        "reading": "mila-market",
-        "music": "calm-study.m4a"
-      },
-      "media": {
-        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-reading-mila-market/reading-mila-market.mp4",
-        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-reading-mila-market/cover.jpg"
-      }
-    },
-    {
-      "id": "2026-12-30-story-mila-market",
-      "date": "2026-12-30",
-      "time": "14:00",
-      "timezone": "Asia/Yerevan",
-      "type": "STORY",
-      "format": "STORIES",
-      "kind": "story-video",
-      "content_id": "mila-market",
-      "title": "New Year at home story",
-      "caption": "",
-      "review_status": "staged",
-      "render": {
-        "story_card": {
-          "picture": "assets/reading/mila-market/1.jpg",
-          "title": "New Year at home",
-          "hook": "It is the last\nday of the year.",
-          "style": "peach"
-        }
-      },
-      "media": {
-        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-story-mila-market/story.jpg"
-      }
-    },
-    {
       "id": "2026-12-30-words-music",
       "date": "2026-12-30",
       "time": "17:00",
@@ -11092,6 +11046,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-31-story-st-pomegranate/story.jpg"
+      }
+    },
+    {
+      "id": "2026-12-30-reading-mila-market",
+      "date": "2026-12-31",
+      "time": "17:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "mila-market",
+      "title": "Daily reading 54",
+      "caption": "Կարդանք միասին · Daily reading\nNew Year at home · Նոր տարին տանը (A1)\n\nIt is the last day of the year. Mila and Leo put red and gold balls on the tree. Mum and Dad help with the lights. Then someone knocks at the door. It is Grandpa Frost with a big box! Mila gets a soft teddy bear, and Leo gets a red car. The whole family sits together and laughs. At midnight, fireworks light up the sky. 'Happy New Year!'\n\nԹարգմանություն՝\nՏարվա վերջին օրն է։ Միլան ու Լեոն տոնածառին կարմիր ու ոսկեգույն խաղալիքներ են կախում։ Մայրիկն ու հայրիկը օգնում են լույսերը կախել։ Հետո ինչ-որ մեկը դուռը թակում է։ Ձմեռ պապն է՝ մեծ տուփով։ Միլան փափուկ արջուկ է ստանում, իսկ Լեոն՝ կարմիր մեքենա։ Ամբողջ ընտանիքը միասին նստում ու ծիծաղում է։ Կեսգիշերին հրավառությունը լուսավորում է երկինքը։ «Շնորհավոր Նոր տարի՛»։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "mila-market",
+        "music": "calm-study.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-reading-mila-market/reading-mila-market.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-reading-mila-market/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-30-story-mila-market",
+      "date": "2026-12-31",
+      "time": "17:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "mila-market",
+      "title": "New Year at home story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/mila-market/1.jpg",
+          "title": "New Year at home",
+          "hook": "It is the last\nday of the year.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-story-mila-market/story.jpg"
       }
     },
     {

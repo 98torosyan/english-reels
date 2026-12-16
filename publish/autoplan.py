@@ -36,24 +36,42 @@ def series_of(r):
     return "other"
 
 
-LOOK_NAMES = r"\b(Ani|Mila|Hayk|Nare|Arev|Ruben|Eva|Toby|Oliver|Molly|Lucy|Kiki|Rosie|Sophie|Sona|Gor)\b"
+LOOK_NAMES = r"\b(Ani|Mila|Leo|Hayk|Lia|Nare|Arev|Ruben|Eva|Toby|Oliver|Molly|Lucy|Kiki|Rosie|Sophie|Sona|Gor)\b"
+SAME_LOOK = {"Leo": "Mila", "Lia": "Hayk"}   # brother and sister always shown together
 ANIMAL_SETS = {"farm-animals", "pets", "wild-animals", "wild-animals-2", "sea-animals", "insects", "birds", "baby-animals"}
 LOOK_WINDOW = 4   # how many days later a post may go to keep look-alikes off neighbouring days
 
 
-def look_of(r):
-    """What a post looks like in the grid: its main character (a series by its first hero) or, for words, its theme.
-    The owner does not want look-alike posts (the same children, the same kind of pictures) on neighbouring days."""
+def look_of(r, words=False):
+    """What a post looks like in the grid: its main character (a series by its first hero, otherwise the name the text
+    uses most) or, for words, its theme. The owner does not want look-alike posts (the same children, the same kind of
+    pictures) on neighbouring days."""
     import re
-    if "words" in r: return "animals" if r["id"] in ANIMAL_SETS else r["id"]
+    if words: return "animals" if r.get("id") in ANIMAL_SETS else r.get("id")
     s = r.get("series") or ""
-    if s and s not in ("MAPLE STREET", "STORY TIME"): return s.split()[0].title()
-    m = re.search(LOOK_NAMES, r.get("en") or "")
-    return m.group(1) if m else r.get("id")
+    if s and s not in ("MAPLE STREET", "STORY TIME", "DID YOU KNOW?"): return s.split()[0].title()
+    names = [SAME_LOOK.get(n, n) for n in re.findall(LOOK_NAMES, r.get("en") or "")]
+    return max(names, key=lambda n: (names.count(n), -names.index(n))) if names else r.get("id")
 
 
 def near(looks, day, key):
-    return any(((day + dt.timedelta(days=k)).isoformat(), key) in looks for k in (-1, 1))
+    """How many of the two neighbouring days already have this look."""
+    return sum(((day + dt.timedelta(days=k)).isoformat(), key) in looks for k in (-1, 1))
+
+
+def first_free(r, orig, days, per_day, taken, series_days, apart=None):
+    """The first day and slot a reading can take; with apart=(looks, key, until, most), only days up to `until` with
+    at most `most` neighbouring days of the same look."""
+    for day in days:
+        if apart and day > apart[2]: return None
+        ds = day.isoformat()
+        if per_day.get(ds, 0) >= MAX_READINGS_A_DAY or not newyear_ok(day, r): continue
+        if apart and near(apart[0], day, apart[1]) > apart[3]: continue
+        for own in ([orig] if orig == "new" else [orig, "new"] if orig != "other" else ["ani", "new"]):   # never leave a morning empty
+            slot = SERIES_AT[own]
+            if (ds, slot) not in taken and (ds, own) not in series_days and (ds, orig) not in series_days:   # one story of a series a day
+                return day, slot, own
+    return None
 
 
 def newyear_ok(day, item):
@@ -82,8 +100,8 @@ def main():
     words_days = {i["date"] for i in live if i.get("kind") == "words" and not i.get("trial")}
     rmap = {x["id"]: x for x in json.loads((ROOT / "reels/data/reading.json").read_text(encoding="utf-8"))["stories"]}
     series_days = {(i["date"], series_of(rmap.get(i.get("content_id"), {"id": i.get("content_id") or ""}))) for i in live if i.get("kind") == "reading"}
-    sets_by_id = {x["id"]: dict(x, words=True) for x in json.loads((ROOT / "reels/data/words.json").read_text(encoding="utf-8"))["sets"]}
-    looks = {(i["date"], look_of(sets_by_id.get(i.get("content_id")) or rmap.get(i.get("content_id")) or {"id": i.get("content_id") or ""}))
+    looks = {(i["date"], look_of({"id": i.get("content_id")}, words=True) if i.get("kind") == "words"
+              else look_of(rmap.get(i.get("content_id")) or {"id": i.get("content_id") or ""}))
              for i in live if i.get("kind") in ("reading", "words") and i["format"] != "STORIES"}
     runs = []
 
@@ -96,23 +114,13 @@ def main():
         d = ROOT / "assets" / "reading" / r["id"]
         if ("reading", r["id"]) in planned or r.get("hold") or not all((d / f).exists() for f in ("1.jpg", "p.json", "p.mp3")): continue
         orig = series_of(r); key = look_of(r)
-
-        def first_free(apart, until=None):
-            for day in days:
-                if until and day > until: return None
-                ds = day.isoformat()
-                if per_day.get(ds, 0) >= MAX_READINGS_A_DAY or not newyear_ok(day, r): continue
-                if apart and near(looks, day, key): continue
-                for own in ([orig] if orig == "new" else [orig, "new"] if orig != "other" else ["ani", "new"]):   # never leave a morning empty
-                    slot = SERIES_AT[own]
-                    if (ds, slot) not in taken and (ds, own) not in series_days and (ds, orig) not in series_days:   # one story of a series a day
-                        return day, slot, own
-            return None
-
-        # the earliest free day, unless the same hero was on a neighbouring day: then a few days later, if one is free
-        best = first_free(False)
+        # the earliest free day, unless the same hero is on a neighbouring day: then a few days later, if one is free
+        best = first_free(r, orig, days, per_day, taken, series_days)
         if not best: continue
-        if near(looks, best[0], key): best = first_free(True, best[0] + dt.timedelta(days=LOOK_WINDOW)) or best
+        until = best[0] + dt.timedelta(days=LOOK_WINDOW)
+        for most in range(near(looks, best[0], key)):   # no look-alike neighbour if possible, else fewer of them
+            better = first_free(r, orig, days, per_day, taken, series_days, (looks, key, until, most))
+            if better: best = better; break
         day, slot, ser = best; ds = day.isoformat()
         taken.add((ds, slot)); per_day[ds] = per_day.get(ds, 0) + 1; series_days.add((ds, ser)); series_days.add((ds, orig)); looks.add((ds, key))
         runs.append(["python", "publish/plan_reading.py", "--media-repo", a.media_repo, "--start", ds, "--only", r["id"], "--ahead", "--time", slot])
@@ -123,7 +131,7 @@ def main():
     for sid in order:
         s = by_id.get(sid)
         if not s or ("words", sid) in planned or s.get("hold") or not plan_words.ready(s): continue
-        key = look_of(dict(s, words=True))
+        key = look_of(s, words=True)
         free = [day for day in days if day.isoformat() not in words_days and (day.isoformat(), WORDS_AT) not in taken and newyear_ok(day, s)]
         if not free: continue
         # the earliest free day, unless a look-alike set (animals after animals) is on a neighbouring day
