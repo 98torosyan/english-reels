@@ -30,6 +30,7 @@ jobs:
         run: |
           pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q -U chatterbox-tts "setuptools<81"
+          pip uninstall -y -q kernels || true   # pulled in by another engine; it breaks the transformers import
           python tools/voice_samples.py turbo
       - name: Hear every sample
         continue-on-error: true

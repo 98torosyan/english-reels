@@ -103,7 +103,9 @@ def check():
     norm = lambda t: re.sub(r"[^a-z ]", "", t.lower().replace("’", "'").replace("'", "")).split()
     want = norm(TEXT); rows = []
     for f in sorted(OUT.glob("*.mp3")):
-        heard = norm(" ".join(x.text for x in model.transcribe(str(f), language="en", beam_size=5)[0]))
+        import numpy as np   # decoded with ffmpeg: faster-whisper's own decoder breaks with some PyAV versions
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-f", "f32le", "-ac", "1", "-ar", "16000", "-"], check=True, capture_output=True).stdout
+        heard = norm(" ".join(x.text for x in model.transcribe(np.frombuffer(raw, np.float32), language="en", beam_size=5)[0]))
         got = sum(1 for w in set(want) if w in heard)
         rows.append(f"{f.stem}\t{got}/{len(set(want))} words heard\t{' '.join(heard)}")
     (OUT / "check.txt").write_text("\n".join(rows) + "\n", encoding="utf-8"); print("\n".join(rows))
