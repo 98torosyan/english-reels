@@ -31,6 +31,9 @@ jobs:
           pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q -U chatterbox-tts "setuptools<81"
           python tools/voice_samples.py turbo
+      - name: Hear every sample
+        continue-on-error: true
+        run: pip install -q faster-whisper && python tools/voice_samples.py check
       - name: Save samples
         if: always()
         run: |

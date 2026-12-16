@@ -81,7 +81,11 @@ def turbo():
     import numpy as np, soundfile as sf, torch
     from chatterbox.tts_turbo import ChatterboxTurboTTS
     torch.set_num_threads(4)
-    model = ChatterboxTurboTTS.from_pretrained(device="cpu")
+    try:
+        model = ChatterboxTurboTTS.from_pretrained(device="cpu")
+    except ValueError:   # newer huggingface_hub wants a revision: fetch the files first, then load them
+        from huggingface_hub import snapshot_download
+        model = ChatterboxTurboTTS.from_local(snapshot_download("ResembleAI/chatterbox-turbo", revision="main"), device="cpu")
     ref = ROOT / "assets/voice-ref/sonia.mp3"
     with tempfile.TemporaryDirectory() as d:
         wavs = []
@@ -91,6 +95,20 @@ def turbo():
         finish("chatterbox-turbo-sonia", wavs, tempo=0.91)
 
 
+def check():
+    """Hears every sample (faster-whisper) and lists how many of the story's words it caught, so a voice that slurs or
+    drops words shows up before anyone listens."""
+    from faster_whisper import WhisperModel
+    model = WhisperModel("small.en", device="cpu", compute_type="int8")
+    norm = lambda t: re.sub(r"[^a-z ]", "", t.lower().replace("’", "'").replace("'", "")).split()
+    want = norm(TEXT); rows = []
+    for f in sorted(OUT.glob("*.mp3")):
+        heard = norm(" ".join(x.text for x in model.transcribe(str(f), language="en", beam_size=5)[0]))
+        got = sum(1 for w in set(want) if w in heard)
+        rows.append(f"{f.stem}\t{got}/{len(set(want))} words heard\t{' '.join(heard)}")
+    (OUT / "check.txt").write_text("\n".join(rows) + "\n", encoding="utf-8"); print("\n".join(rows))
+
+
 def current():
     OUT.mkdir(exist_ok=True)
     shutil.copy(ROOT / f"assets/reading/{STORY}/p.mp3", OUT / "00-current-chatterbox-sonia.mp3")
@@ -98,4 +116,4 @@ def current():
 
 
 if __name__ == "__main__":
-    {"edge": edge, "kokoro": kokoro, "piper": piper, "turbo": turbo, "current": current}[sys.argv[1]]()
+    {"edge": edge, "kokoro": kokoro, "piper": piper, "turbo": turbo, "current": current, "check": check}[sys.argv[1]]()
