@@ -5,7 +5,7 @@ Each target is used only when its secrets are set, and a failure never blocks In
   Facebook: FB_PAGE_TOKEN (a Page token, or a system user token with the Page assigned and pages_manage_posts),
             or FB_PAGE_ID alone when IG_TOKEN may manage the Page; FB_PAGE_ID defaults to the brand Page;
             posted as a Facebook Reel by URL, with a plain page video as the fallback"""
-import json, os, re, time, urllib.parse, urllib.request
+import json, os, re, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 GRAPH = f"https://graph.facebook.com/{os.environ.get('META_GRAPH_API_VERSION', 'v27.0')}"
@@ -129,7 +129,9 @@ def youtube_meta(item: dict) -> dict:
 def youtube(item: dict) -> str | None:
     cid, secret, refresh = (os.environ.get(k, "").strip() for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))
     if not (cid and secret and refresh): return None
+    _remember(secret, refresh)
     token = _post("https://oauth2.googleapis.com/token", {"client_id": cid, "client_secret": secret, "refresh_token": refresh, "grant_type": "refresh_token"})["access_token"]
+    _remember(token)
     with urllib.request.urlopen(item["media"]["video_url"], timeout=300) as r:
         video = r.read()
     meta = youtube_meta(item)
@@ -143,27 +145,39 @@ def youtube(item: dict) -> str | None:
 
 
 PAGE_ID = "61596277800318"   # English Reading Room · Gayane Torosyan; FB_PAGE_ID overrides it
-FB_TIMEOUT = 90   # seconds per Facebook call: a slow Graph API must not hold the Instagram posts due after this one
+FB_BUDGET = 240   # seconds for the whole Facebook cross-post: a slow Graph API must not hold the Instagram posts due next
 
 
-def _get(url):
-    with urllib.request.urlopen(url, timeout=FB_TIMEOUT) as r:
+class Clock:
+    def __init__(self, budget=FB_BUDGET): self.end = time.monotonic() + budget
+    def left(self, most=60) -> float:
+        left = self.end - time.monotonic()
+        if left <= 1: raise TimeoutError("Facebook time budget used up")
+        return min(most, left)
+
+
+def _get(url, clock, most=30):
+    with urllib.request.urlopen(url, timeout=clock.left(most)) as r:
         return json.load(r)
 
 
-def _fb_post(url, data=None, headers=None, body=None):
+def _fb_post(url, clock, data=None, headers=None, body=None):
     req = urllib.request.Request(url, data=body if body is not None else urllib.parse.urlencode(data or {}).encode(), headers=headers or {}, method="POST")
-    with urllib.request.urlopen(req, timeout=FB_TIMEOUT) as r:
+    with urllib.request.urlopen(req, timeout=clock.left(90)) as r:
         return json.load(r)
 
 
-SECRETS = []   # every token seen here, so no error text can carry one into the log or the public queue.json
+SECRETS = set()   # every token seen here, so no error text can carry one into the log or the public queue.json
+
+
+def _remember(*tokens):
+    SECRETS.update(t for t in tokens if t)
 
 
 def _clean(text) -> str:
     text = str(text)
-    for secret in SECRETS:
-        if secret: text = text.replace(secret, "***")
+    for secret in sorted(SECRETS, key=len, reverse=True):
+        text = text.replace(secret, "***")
     return text
 
 
@@ -177,42 +191,45 @@ def _why(error) -> str:
     return _clean(f"{type(error).__name__}: {error}" + (f" ({detail})" if detail else ""))
 
 
-def _page(page: str, token: str) -> tuple[str, str]:
-    """A system user or user token that may manage the Page hands out the Page's own token. When the given id is not
-    one of its Pages, its first Page is used (the brand has one Page)."""
-    try:
-        got = _get(f"{GRAPH}/{page}?" + urllib.parse.urlencode({"fields": "id,access_token", "access_token": token}))
-        if got.get("access_token"): return got["id"], got["access_token"]
-    except Exception as error:
-        first = _why(error)
-    else:
-        first = "no access_token"
-    pages = _get(f"{GRAPH}/me/accounts?" + urllib.parse.urlencode({"fields": "id,name,access_token", "access_token": token})).get("data", [])
-    if pages and pages[0].get("access_token"): return pages[0]["id"], pages[0]["access_token"]
-    raise RuntimeError(f"no Page token ({first})")
+def _mask(token):
+    _remember(token)
+    if os.environ.get("GITHUB_ACTIONS") == "true": print(f"::add-mask::{token}")
 
 
-def _page_token(page: str) -> tuple[str, str]:
-    """FB_PAGE_TOKEN may be a Page token or a system user token with the Page assigned (pages_manage_posts);
-    IG_TOKEN is asked too. Instagram publishing never depends on this."""
+def _page(page: str, token: str, clock) -> tuple[str, str]:
+    """The Page id and its own token. A Page token answers /me with the Page itself; a system user or user token that
+    may manage the Page hands out the Page token, found among its own Pages by id (or the only one it has)."""
+    me = _get(f"{GRAPH}/me?" + urllib.parse.urlencode({"fields": "id,name", "access_token": token}), clock)
+    if me.get("id") == page: return page, token   # already the Page's own token
+    pages = _get(f"{GRAPH}/me/accounts?" + urllib.parse.urlencode({"fields": "id,name,access_token", "limit": 100, "access_token": token}), clock).get("data", [])
+    match = [x for x in pages if x.get("id") == page] or (pages if len(pages) == 1 and not os.environ.get("FB_PAGE_ID", "").strip() else [])
+    if not match or not match[0].get("access_token"):
+        raise RuntimeError(f"the Page is not among this token's Pages ({len(pages)} found)")
+    print(f"Facebook Page: {match[0].get('name', '')} ({match[0]['id']})")
+    _mask(match[0]["access_token"])
+    return match[0]["id"], match[0]["access_token"]
+
+
+def _page_token(page: str, clock) -> tuple[str, str]:
+    """FB_PAGE_TOKEN (a Page token or a system user token with the Page assigned and pages_manage_posts) decides when
+    it is set; IG_TOKEN is asked only without it. Instagram publishing never depends on this."""
     own = os.environ.get("FB_PAGE_TOKEN", "").strip()
-    for label, token in (("FB_PAGE_TOKEN", own), ("IG_TOKEN", os.environ.get("IG_TOKEN", "").strip())):
-        if not token or (label == "IG_TOKEN" and token == own): continue
-        try:
-            pid, got = _page(page, token)
-            SECRETS.append(got)
-            print(f"::add-mask::{got}")
-            return pid, got
-        except Exception as error:
-            print(f"Facebook: no Page token from {label} ({_why(error)})")
-    return page, own   # a plain Page token cannot hand out itself, so it is used as it is
+    label, token = ("FB_PAGE_TOKEN", own) if own else ("IG_TOKEN", os.environ.get("IG_TOKEN", "").strip())
+    if not token: raise RuntimeError("no token for the Page")
+    try:
+        return _page(page, token, clock)
+    except Exception as error:
+        raise RuntimeError(f"no Page token from {label}: {_why(error)}")
 
 
 def fb_caption(caption: str) -> str:
     """Facebook shows links, so the Instagram line about the bio link becomes the lessons link itself."""
     out = []
     for line in caption.split("\n"):
-        if "bio" in line.lower() and ("հղում" in line or "link in bio" in line.lower()):
+        low = line.lower()
+        if "link in bio" in low:
+            line = f"{line[:low.index('link in bio')]}{LESSONS}"
+        elif "bio" in low and "հղում" in line:
             lead = line[:line.index("Ամբողջական")] if "Ամբողջական" in line else ""
             line = f"{lead}Ամբողջական դասերը ձայնով՝ {LESSONS}"
         out.append(line)
@@ -221,31 +238,36 @@ def fb_caption(caption: str) -> str:
 
 def facebook(video_url: str, caption: str) -> str | None:
     if not (os.environ.get("FB_PAGE_ID", "").strip() or os.environ.get("FB_PAGE_TOKEN", "").strip()): return None   # not set up
-    SECRETS.extend(os.environ.get(k, "").strip() for k in ("FB_PAGE_TOKEN", "IG_TOKEN"))
-    page, token = _page_token(os.environ.get("FB_PAGE_ID", "").strip() or PAGE_ID)
-    if not token: raise RuntimeError("no Page token (the token needs the Page assigned and pages_manage_posts)")
+    _remember(*(os.environ.get(k, "").strip() for k in ("FB_PAGE_TOKEN", "IG_TOKEN")))
+    clock = Clock()
+    page, token = _page_token(os.environ.get("FB_PAGE_ID", "").strip() or PAGE_ID, clock)
     caption = fb_caption(caption)
     finish_sent = False
     try:   # a Facebook Reel reaches more people than a page video
-        vid = _fb_post(f"{GRAPH}/{page}/video_reels", {"upload_phase": "start", "access_token": token})["video_id"]
-        _fb_post(f"https://rupload.facebook.com/video-upload/{GRAPH.rsplit('/', 1)[1]}/{vid}", body=b"",
+        vid = _fb_post(f"{GRAPH}/{page}/video_reels", clock, {"upload_phase": "start", "access_token": token})["video_id"]
+        _fb_post(f"https://rupload.facebook.com/video-upload/{GRAPH.rsplit('/', 1)[1]}/{vid}", clock, body=b"",
                  headers={"Authorization": f"OAuth {token}", "file_url": video_url})
-        for _ in range(12):   # the hosted file is fetched by Meta; publish once its upload is complete
+        while clock.left(FB_BUDGET) > 100:   # Meta fetches the hosted file; publish once it has it (keep time for finish)
             try:
-                st = _get(f"{GRAPH}/{vid}?" + urllib.parse.urlencode({"fields": "status", "access_token": token})).get("status", {})
-                if (st.get("uploading_phase") or {}).get("status") == "complete" or st.get("video_status") in ("ready", "upload_complete"): break
+                st = _get(f"{GRAPH}/{vid}?" + urllib.parse.urlencode({"fields": "status", "access_token": token}), clock, 15).get("status", {})
             except Exception:
-                pass
+                st = {}
+            phase = (st.get("uploading_phase") or {}).get("status")
+            if st.get("video_status") in ("upload_failed", "error", "expired") or phase == "error":
+                raise RuntimeError(f"upload failed: {st.get('video_status') or phase}")
+            if phase in ("complete", "completed") or st.get("video_status") in ("upload_complete", "processing", "ready"): break
             time.sleep(5)
         finish_sent = True
-        done = _fb_post(f"{GRAPH}/{page}/video_reels", {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
-                                                         "description": caption, "access_token": token})
-        if done.get("success") is False: raise RuntimeError(f"reel not published: {done}")
+        done = _fb_post(f"{GRAPH}/{page}/video_reels", clock, {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
+                                                                "description": caption, "access_token": token})
+        if done.get("success") is False: raise RuntimeError(f"reel not published: {_clean(done)}")
         return vid
     except Exception as error:
-        if finish_sent: raise RuntimeError(f"Reel finish failed, no fallback so it is never posted twice: {_why(error)}")
+        refused = isinstance(error, urllib.error.HTTPError) and 400 <= error.code < 500
+        if finish_sent and not refused:   # a timeout after finish may still have published it: never post twice
+            raise RuntimeError(f"Reel finish unclear, no fallback so it is never posted twice: {_why(error)}")
         print(f"Facebook Reel failed ({_why(error)}); posting as a page video.")
-        return _fb_post(f"{GRAPH}/{page}/videos", {"file_url": video_url, "description": caption, "access_token": token}).get("id")
+        return _fb_post(f"{GRAPH}/{page}/videos", Clock(90), {"file_url": video_url, "description": caption, "access_token": token}).get("id")
 
 
 def run(item: dict) -> dict:
