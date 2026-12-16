@@ -5,7 +5,7 @@ Each target is used only when its secrets are set, and a failure never blocks In
   Facebook: FB_PAGE_TOKEN (a Page token, or a system user token with the Page assigned and pages_manage_posts),
             or FB_PAGE_ID alone when IG_TOKEN may manage the Page; FB_PAGE_ID defaults to the brand Page;
             posted as a Facebook Reel by URL, with a plain page video as the fallback"""
-import json, os, re, urllib.parse, urllib.request
+import json, os, re, time, urllib.parse, urllib.request
 from pathlib import Path
 
 GRAPH = f"https://graph.facebook.com/{os.environ.get('META_GRAPH_API_VERSION', 'v27.0')}"
@@ -142,52 +142,110 @@ def youtube(item: dict) -> str | None:
     return out.get("id")
 
 
-PAGE_ID = "61596277800318"   # English Reading Room · Gayane Torosyan (public Page id); FB_PAGE_ID overrides it
+PAGE_ID = "61596277800318"   # English Reading Room · Gayane Torosyan; FB_PAGE_ID overrides it
+FB_TIMEOUT = 90   # seconds per Facebook call: a slow Graph API must not hold the Instagram posts due after this one
 
 
-def _fetch_page_token(page: str, token: str) -> str:
-    """A system user or user token that may manage the Page hands out the Page's own token."""
-    url = f"{GRAPH}/{page}?" + urllib.parse.urlencode({"fields": "access_token", "access_token": token})
-    with urllib.request.urlopen(url, timeout=60) as r:
-        return json.load(r).get("access_token", "")
+def _get(url):
+    with urllib.request.urlopen(url, timeout=FB_TIMEOUT) as r:
+        return json.load(r)
 
 
-def _page_token(page: str) -> str:
+def _fb_post(url, data=None, headers=None, body=None):
+    req = urllib.request.Request(url, data=body if body is not None else urllib.parse.urlencode(data or {}).encode(), headers=headers or {}, method="POST")
+    with urllib.request.urlopen(req, timeout=FB_TIMEOUT) as r:
+        return json.load(r)
+
+
+SECRETS = []   # every token seen here, so no error text can carry one into the log or the public queue.json
+
+
+def _clean(text) -> str:
+    text = str(text)
+    for secret in SECRETS:
+        if secret: text = text.replace(secret, "***")
+    return text
+
+
+def _why(error) -> str:
+    """The Graph API's own reason (a missing permission, a Page not assigned) instead of a bare "HTTP Error 400"."""
+    detail = ""
+    try:
+        detail = json.loads(error.read().decode("utf-8", "replace")).get("error", {}).get("message", "")
+    except Exception:
+        pass
+    return _clean(f"{type(error).__name__}: {error}" + (f" ({detail})" if detail else ""))
+
+
+def _page(page: str, token: str) -> tuple[str, str]:
+    """A system user or user token that may manage the Page hands out the Page's own token. When the given id is not
+    one of its Pages, its first Page is used (the brand has one Page)."""
+    try:
+        got = _get(f"{GRAPH}/{page}?" + urllib.parse.urlencode({"fields": "id,access_token", "access_token": token}))
+        if got.get("access_token"): return got["id"], got["access_token"]
+    except Exception as error:
+        first = _why(error)
+    else:
+        first = "no access_token"
+    pages = _get(f"{GRAPH}/me/accounts?" + urllib.parse.urlencode({"fields": "id,name,access_token", "access_token": token})).get("data", [])
+    if pages and pages[0].get("access_token"): return pages[0]["id"], pages[0]["access_token"]
+    raise RuntimeError(f"no Page token ({first})")
+
+
+def _page_token(page: str) -> tuple[str, str]:
     """FB_PAGE_TOKEN may be a Page token or a system user token with the Page assigned (pages_manage_posts);
-    without it, IG_TOKEN is asked for the Page token. Instagram publishing never depends on this."""
+    IG_TOKEN is asked too. Instagram publishing never depends on this."""
     own = os.environ.get("FB_PAGE_TOKEN", "").strip()
-    for token in (own, os.environ.get("IG_TOKEN", "").strip()):
-        if not token: continue
+    for label, token in (("FB_PAGE_TOKEN", own), ("IG_TOKEN", os.environ.get("IG_TOKEN", "").strip())):
+        if not token or (label == "IG_TOKEN" and token == own): continue
         try:
-            got = _fetch_page_token(page, token)
-            if got: return got
+            pid, got = _page(page, token)
+            SECRETS.append(got)
+            print(f"::add-mask::{got}")
+            return pid, got
         except Exception as error:
-            print(f"Facebook: no Page token from {'FB_PAGE_TOKEN' if token == own else 'IG_TOKEN'} ({error})")
-    return own   # a plain Page token cannot hand out itself, so it is used as it is
+            print(f"Facebook: no Page token from {label} ({_why(error)})")
+    return page, own   # a plain Page token cannot hand out itself, so it is used as it is
 
 
 def fb_caption(caption: str) -> str:
     """Facebook shows links, so the Instagram line about the bio link becomes the lessons link itself."""
-    return "\n".join(f"Ամբողջական դասերը ձայնով՝ {LESSONS}" if "bio" in line and "հղում" in line else line for line in caption.split("\n"))
+    out = []
+    for line in caption.split("\n"):
+        if "bio" in line.lower() and ("հղում" in line or "link in bio" in line.lower()):
+            lead = line[:line.index("Ամբողջական")] if "Ամբողջական" in line else ""
+            line = f"{lead}Ամբողջական դասերը ձայնով՝ {LESSONS}"
+        out.append(line)
+    return "\n".join(out)
 
 
 def facebook(video_url: str, caption: str) -> str | None:
     if not (os.environ.get("FB_PAGE_ID", "").strip() or os.environ.get("FB_PAGE_TOKEN", "").strip()): return None   # not set up
-    page = os.environ.get("FB_PAGE_ID", "").strip() or PAGE_ID
-    token = _page_token(page)
+    SECRETS.extend(os.environ.get(k, "").strip() for k in ("FB_PAGE_TOKEN", "IG_TOKEN"))
+    page, token = _page_token(os.environ.get("FB_PAGE_ID", "").strip() or PAGE_ID)
     if not token: raise RuntimeError("no Page token (the token needs the Page assigned and pages_manage_posts)")
     caption = fb_caption(caption)
+    finish_sent = False
     try:   # a Facebook Reel reaches more people than a page video
-        vid = _post(f"{GRAPH}/{page}/video_reels", {"upload_phase": "start", "access_token": token})["video_id"]
-        _post(f"https://rupload.facebook.com/video-upload/{GRAPH.rsplit('/', 1)[1]}/{vid}", body=b"",
-              headers={"Authorization": f"OAuth {token}", "file_url": video_url})
-        done = _post(f"{GRAPH}/{page}/video_reels", {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
-                                                      "description": caption, "access_token": token})
+        vid = _fb_post(f"{GRAPH}/{page}/video_reels", {"upload_phase": "start", "access_token": token})["video_id"]
+        _fb_post(f"https://rupload.facebook.com/video-upload/{GRAPH.rsplit('/', 1)[1]}/{vid}", body=b"",
+                 headers={"Authorization": f"OAuth {token}", "file_url": video_url})
+        for _ in range(12):   # the hosted file is fetched by Meta; publish once its upload is complete
+            try:
+                st = _get(f"{GRAPH}/{vid}?" + urllib.parse.urlencode({"fields": "status", "access_token": token})).get("status", {})
+                if (st.get("uploading_phase") or {}).get("status") == "complete" or st.get("video_status") in ("ready", "upload_complete"): break
+            except Exception:
+                pass
+            time.sleep(5)
+        finish_sent = True
+        done = _fb_post(f"{GRAPH}/{page}/video_reels", {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
+                                                         "description": caption, "access_token": token})
         if done.get("success") is False: raise RuntimeError(f"reel not published: {done}")
         return vid
     except Exception as error:
-        print(f"Facebook Reel failed ({error}); posting as a page video.")
-        return _post(f"{GRAPH}/{page}/videos", {"file_url": video_url, "description": caption, "access_token": token}).get("id")
+        if finish_sent: raise RuntimeError(f"Reel finish failed, no fallback so it is never posted twice: {_why(error)}")
+        print(f"Facebook Reel failed ({_why(error)}); posting as a page video.")
+        return _fb_post(f"{GRAPH}/{page}/videos", {"file_url": video_url, "description": caption, "access_token": token}).get("id")
 
 
 def run(item: dict) -> dict:
@@ -199,8 +257,11 @@ def run(item: dict) -> dict:
         if item.get(name): continue
         try:
             got = fn(item)
-            if got: out[name] = got; print(f"Cross-posted {item['id']} → {name} {got}")
+            if got:
+                out[name] = got; print(f"Cross-posted {item['id']} → {name} {got}")
+                item.pop(name.replace("_id", "_error"), None)
         except Exception as error:  # never block Instagram publishing
-            print(f"Cross-post {name} failed for {item['id']}: {error}")
-            out[name.replace("_id", "_error")] = f"{type(error).__name__}: {error}"[:200]   # kept in queue.json, so a failure is seen
+            why = _why(error)
+            print(f"Cross-post {name} failed for {item['id']}: {why}")
+            out[name.replace("_id", "_error")] = why[:200]   # kept in queue.json (tokens removed), so a failure is seen
     return out

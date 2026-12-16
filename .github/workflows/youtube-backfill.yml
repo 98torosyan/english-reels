@@ -61,7 +61,7 @@ jobs:
               except Exception as error:
                   print(rid, "failed:", error); continue
               print(rid, "->", got)
-              if got: item["youtube_id"] = got; left -= 1
+              if got: item["youtube_id"] = got; item.pop("youtube_error", None); left -= 1
           json.dump(q, open("queue.json", "w"), ensure_ascii=False, indent=2)
           open("queue.json", "a").write("\n")
           PY
