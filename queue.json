@@ -8532,7 +8532,7 @@
       "content_id": "nara-bubbles",
       "title": "Bubbles story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/nara-bubbles/1.jpg",
@@ -8543,7 +8543,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-16-story-nara-bubbles/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-16T10:36+04:00",
+      "ig_media_id": "18201461410399716"
     },
     {
       "id": "2026-12-16-reading-hayk-owl",
