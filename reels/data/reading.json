@@ -1700,6 +1700,7 @@
     },
     {
       "id": "hayk-library",
+      "hold": true,
       "number": 105,
       "title": "Saturday at the library",
       "title_hy": "Շաբաթ օրը գրադարանում",
@@ -1779,6 +1780,7 @@
     },
     {
       "id": "hayk-sledge",
+      "hold": true,
       "number": 111,
       "title": "The fastest sledge",
       "title_hy": "Ամենաարագ սահնակը",
@@ -1895,6 +1897,7 @@
     },
     {
       "id": "hayk-snowfight",
+      "hold": true,
       "number": 123,
       "title": "The snowball fight",
       "title_hy": "Ձնագնդի կռիվ",
@@ -1906,6 +1909,7 @@
     },
     {
       "id": "hayk-ill",
+      "hold": true,
       "number": 124,
       "title": "Lia is ill",
       "title_hy": "Լիան հիվանդ է",
@@ -1928,6 +1932,7 @@
     },
     {
       "id": "hayk-lavash",
+      "hold": true,
       "number": 126,
       "title": "Lavash with Grandma",
       "title_hy": "Լավաշ տատիկի հետ",
@@ -2364,8 +2369,8 @@
       "voice": "chatterbox:sonia",
       "series": "LUNA & MAPLE",
       "lang": "en-US",
-      "en": "It is cold and snowy outside. Luna comes in with red cheeks. She has a big cup of hot cocoa. She puts in three marshmallows. Yum! Maple comes to look. He puts his nose in the cream. Now he has a white nose! Luna laughs and laughs.",
-      "hy": "Դրսում ցուրտ է ու ձյունոտ։ Լունան ներս է գալիս կարմրած այտերով։ Նա մի մեծ բաժակ տաք կակաո ունի։ Նա մեջը երեք մարշմելոու է գցում։ Համո՜վ է։ Մեյփլը գալիս է նայելու։ Նա քիթը մտցնում է սերուցքի մեջ։ Հիմա նրա քիթը սպիտակ է։ Լունան ծիծաղում է ու ծիծաղում։"
+      "en": "It is cold and snowy outside. Luna comes in with red cheeks. She has a big cup of hot cocoa with cream. She puts in three marshmallows. Yum! Maple comes to look. He puts his nose in the cream. Now he has a white nose! Luna laughs and laughs.",
+      "hy": "Դրսում ցուրտ է ու ձյունոտ։ Լունան ներս է գալիս կարմրած այտերով։ Նա մի մեծ բաժակ տաք կակաո ունի՝ սերուցքով։ Նա մեջը երեք մարշմելոու է գցում։ Համո՜վ է։ Մեյփլը գալիս է նայելու։ Նա քիթը մտցնում է սերուցքի մեջ։ Հիմա նրա քիթը սպիտակ է։ Լունան ծիծաղում է ու ծիծաղում։"
     },
     {
       "id": "luna-pancakes",
@@ -2377,7 +2382,7 @@
       "series": "LUNA & MAPLE",
       "lang": "en-US",
       "en": "It is Sunday morning. Luna and Dad make pancakes. Luna mixes the batter in a big bowl. Dad flips a pancake high in the air. Oops! It falls on the floor. Maple runs to it. ‘That one is for you, Maple,’ says Luna. Maple is very happy.",
-      "hy": "Կիրակի առավոտ է։ Լունան ու հայրիկը նրբաբլիթներ են պատրաստում։ Լունան մեծ ամանի մեջ խառնում է խմորը։ Հայրիկը նրբաբլիթը բարձր օդ է նետում ու շուռ տալիս։ Վա՜յ։ Այն ընկնում է հատակին։ Մեյփլը վազում է դեպի այն։ «Դա քեզ համար է, Մեյփլ»,– ասում է Լունան։ Մեյփլը շատ ուրախ է։"
+      "hy": "Կիրակի առավոտ է։ Լունան ու հայրիկը նրբաբլիթներ են պատրաստում։ Լունան մեծ ամանի մեջ խառնում է խմորը։ Հայրիկը նրբաբլիթը բարձր օդ է նետում ու շուռ տալիս։ Վա՜յ։ Այն ընկնում է հատակին։ Մեյփլը վազում է նրբաբլիթի մոտ։ «Դա քեզ համար է, Մեյփլ»,– ասում է Լունան։ Մեյփլը շատ ուրախ է։"
     },
     {
       "id": "luna-snowman",
@@ -2388,8 +2393,8 @@
       "voice": "chatterbox:sonia",
       "series": "LUNA & MAPLE",
       "lang": "en-US",
-      "en": "Luna makes a snowman in the yard. He has two black eyes and a long orange carrot nose. Then Maple jumps up and takes the carrot! He runs and runs. ‘Come back, Maple!’ says Luna. Now the snowman has no nose. So Luna gives him a red apple nose.",
-      "hy": "Լունան բակում ձնեմարդ է սարքում։ Նա երկու սև աչք ունի ու երկար նարնջագույն գազարե քիթ։ Հետո Մեյփլը ցատկում է ու վերցնում գազարը։ Նա վազում է ու վազում։ «Ետ արի, Մեյփլ»,– ասում է Լունան։ Հիմա ձնեմարդը քիթ չունի։ Եվ Լունան նրան կարմիր խնձորից քիթ է դնում։"
+      "en": "Luna makes a snowman in the yard. The snowman has two black eyes and a long orange carrot nose. Then Maple jumps up and takes the carrot! He runs and runs. ‘Come back, Maple!’ says Luna. Now the snowman has no nose. So Luna gives him a red apple nose.",
+      "hy": "Լունան բակում ձնեմարդ է սարքում։ Ձնեմարդը երկու սև աչք ունի ու երկար նարնջագույն գազարե քիթ։ Հետո Մեյփլը ցատկում է ու վերցնում գազարը։ Նա վազում է ու վազում։ «Ետ արի, Մեյփլ»,– ասում է Լունան։ Հիմա ձնեմարդը քիթ չունի։ Եվ Լունան նրան կարմիր խնձորից քիթ է դնում։"
     },
     {
       "id": "luna-bus",
@@ -2413,7 +2418,7 @@
       "series": "LUNA & MAPLE",
       "lang": "en-US",
       "en": "Luna wraps a gift for Mom. She has red paper and a long gold ribbon. Maple wants to play with the ribbon. He runs around and around. Now Maple is in the ribbon too! ‘Look, Mom! Two gifts!’ says Luna. Mom laughs and hugs them both.",
-      "hy": "Լունան նվեր է փաթեթավորում մայրիկի համար։ Նա կարմիր թուղթ ունի ու երկար ոսկեգույն ժապավեն։ Մեյփլը ուզում է խաղալ ժապավենի հետ։ Նա պտտվում է ու պտտվում։ Հիմա Մեյփլն էլ է ժապավենի մեջ։ «Նայի՛ր, մայրիկ։ Երկու նվեր»,– ասում է Լունան։ Մայրիկը ծիծաղում է ու գրկում երկուսին էլ։"
+      "hy": "Լունան նվեր է փաթեթավորում մայրիկի համար։ Նա կարմիր թուղթ ունի ու երկար ոսկեգույն ժապավեն։ Մեյփլը ուզում է խաղալ ժապավենի հետ։ Նա պտտվում է ու պտտվում։ Հիմա Մեյփլն էլ է ժապավենի մեջ։ «Նայի՛ր, մայրիկ։ Երկու նվե՜ր»,– ասում է Լունան։ Մայրիկը ծիծաղում է ու գրկում երկուսին էլ։"
     },
     {
       "id": "finn-library",
@@ -2424,8 +2429,8 @@
       "voice": "chatterbox:sonia",
       "series": "FINN & HAZEL",
       "lang": "en-US",
-      "en": "Every Saturday, Finn takes Hazel to the library. Hazel can’t read yet, so Finn reads to her. Today they pick a big book about the ocean. Hazel loves the pictures of whales. ‘Read it again!’ she says. The librarian smiles. ‘You are a great big brother, Finn.’",
-      "hy": "Ամեն շաբաթ օր Ֆիննը Հեյզելին տանում է գրադարան։ Հեյզելը դեռ կարդալ չգիտի, այդ պատճառով Ֆիննն է նրա համար կարդում։ Այսօր նրանք օվկիանոսի մասին մի մեծ գիրք են ընտրում։ Հեյզելին շատ են դուր գալիս կետերի նկարները։ «Նորից կարդա»,– ասում է նա։ Գրադարանավարուհին ժպտում է. «Դու հիանալի ավագ եղբայր ես, Ֆինն»։"
+      "en": "Every Saturday, Finn takes Hazel to the library. Hazel can’t read yet, so Finn reads to her. Today they pick a big book about the ocean. Hazel loves the pictures of whales. ‘Read it again!’ she says. The librarian smiles. ‘You are a very good big brother, Finn.’",
+      "hy": "Ամեն շաբաթ օր Ֆիննը Հեյզելին տանում է գրադարան։ Հեյզելը դեռ կարդալ չգիտի, այդ պատճառով Ֆիննն է նրա համար կարդում։ Այսօր նրանք օվկիանոսի մասին մի մեծ գիրք են ընտրում։ Հեյզելին շատ են դուր գալիս կետերի նկարները։ «Նորից կարդա՛»,– ասում է նա։ Գրադարանավարուհին ժպտում է. «Դու շատ լավ ավագ եղբայր ես, Ֆինն»։"
     },
     {
       "id": "finn-sled",
@@ -2437,7 +2442,7 @@
       "series": "FINN & HAZEL",
       "lang": "en-US",
       "en": "Finn and Hazel pull their red sled up the big hill. They sit on it together. Ready, set, go! The sled goes very fast. Whoosh! At the bottom, it turns, and they fall in the soft snow. They are white from head to toe. ‘Again!’ says Hazel.",
-      "hy": "Ֆիննն ու Հեյզելը իրենց կարմիր սահնակը քաշում են մեծ բլրի վրա։ Նրանք միասին նստում են դրա վրա։ Պատրաստվե՛լ, սկսե՛լ։ Սահնակը շատ արագ է գնում։ Ֆշշշ։ Ներքևում այն շրջվում է, և նրանք ընկնում են փափուկ ձյան մեջ։ Նրանք գլխից ոտք սպիտակ են։ «Էլի»,– ասում է Հեյզելը։"
+      "hy": "Ֆիննն ու Հեյզելը իրենց կարմիր սահնակը քաշում են մեծ բլրի վրա։ Նրանք միասին նստում են դրա վրա։ Մեկ, երկու, երե՜ք։ Սահնակը շատ արագ է գնում։ Ֆշշշ։ Ներքևում այն շրջվում է, և նրանք ընկնում են փափուկ ձյան մեջ։ Նրանք գլխից ոտք սպիտակ են։ «Էլի»,– ասում է Հեյզելը։"
     },
     {
       "id": "finn-snowball",
@@ -2449,7 +2454,7 @@
       "series": "FINN & HAZEL",
       "lang": "en-US",
       "en": "Finn and Hazel make lots of snowballs. Dad comes out of the house. Splat! A snowball hits his coat. Now everyone throws snowballs. Pepper jumps and tries to catch them. Then Dad falls in the deep snow, and the kids jump on him. Everyone laughs.",
-      "hy": "Ֆիննն ու Հեյզելը շատ ձնագնդիներ են սարքում։ Հայրիկը դուրս է գալիս տնից։ Թը՛խկ։ Ձնագնդին դիպչում է նրա վերարկուին։ Հիմա բոլորն են ձնագնդի նետում։ Փեփերը ցատկում է ու փորձում բռնել դրանք։ Հետո հայրիկը ընկնում է խորը ձյան մեջ, իսկ երեխաները ցատկում են նրա վրա։ Բոլորը ծիծաղում են։"
+      "hy": "Ֆիննն ու Հեյզելը շատ ձնագնդիներ են սարքում։ Հայրիկը դուրս է գալիս տնից։ Շրը՛խկ։ Ձնագնդին դիպչում է նրա վերարկուին։ Հիմա բոլորն են ձնագնդի նետում։ Փեփերը ցատկում է ու փորձում բռնել դրանք։ Հետո հայրիկը ընկնում է խորը ձյան մեջ, իսկ երեխաները ցատկում են նրա վրա։ Բոլորը ծիծաղում են։"
     },
     {
       "id": "finn-pizza",
