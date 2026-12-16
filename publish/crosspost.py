@@ -2,7 +2,8 @@
 
 Each target is used only when its secrets are set, and a failure never blocks Instagram:
   YouTube:  YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN   (YouTube Data API v3, OAuth)
-  Facebook: FB_PAGE_ID and FB_PAGE_TOKEN, or FB_PAGE_ID alone when IG_TOKEN (the system user token) may manage the Page;
+  Facebook: FB_PAGE_TOKEN (a Page token, or a system user token with the Page assigned and pages_manage_posts),
+            or FB_PAGE_ID alone when IG_TOKEN may manage the Page; FB_PAGE_ID defaults to the brand Page;
             posted as a Facebook Reel by URL, with a plain page video as the fallback"""
 import json, os, re, urllib.parse, urllib.request
 from pathlib import Path
@@ -141,21 +142,41 @@ def youtube(item: dict) -> str | None:
     return out.get("id")
 
 
-def _page_token(page: str) -> str:
-    token = os.environ.get("FB_PAGE_TOKEN", "").strip()
-    if token: return token
-    system = os.environ.get("IG_TOKEN", "").strip()   # the system user token can hand out the Page token when the Page is assigned to it
-    if not system: return ""
-    url = f"{GRAPH}/{page}?" + urllib.parse.urlencode({"fields": "access_token", "access_token": system})
+PAGE_ID = "61596277800318"   # English Reading Room · Gayane Torosyan (public Page id); FB_PAGE_ID overrides it
+
+
+def _fetch_page_token(page: str, token: str) -> str:
+    """A system user or user token that may manage the Page hands out the Page's own token."""
+    url = f"{GRAPH}/{page}?" + urllib.parse.urlencode({"fields": "access_token", "access_token": token})
     with urllib.request.urlopen(url, timeout=60) as r:
         return json.load(r).get("access_token", "")
 
 
+def _page_token(page: str) -> str:
+    """FB_PAGE_TOKEN may be a Page token or a system user token with the Page assigned (pages_manage_posts);
+    without it, IG_TOKEN is asked for the Page token. Instagram publishing never depends on this."""
+    own = os.environ.get("FB_PAGE_TOKEN", "").strip()
+    for token in (own, os.environ.get("IG_TOKEN", "").strip()):
+        if not token: continue
+        try:
+            got = _fetch_page_token(page, token)
+            if got: return got
+        except Exception as error:
+            print(f"Facebook: no Page token from {'FB_PAGE_TOKEN' if token == own else 'IG_TOKEN'} ({error})")
+    return own   # a plain Page token cannot hand out itself, so it is used as it is
+
+
+def fb_caption(caption: str) -> str:
+    """Facebook shows links, so the Instagram line about the bio link becomes the lessons link itself."""
+    return "\n".join(f"Ամբողջական դասերը ձայնով՝ {LESSONS}" if "bio" in line and "հղում" in line else line for line in caption.split("\n"))
+
+
 def facebook(video_url: str, caption: str) -> str | None:
-    page = os.environ.get("FB_PAGE_ID", "").strip()
-    if not page: return None
+    if not (os.environ.get("FB_PAGE_ID", "").strip() or os.environ.get("FB_PAGE_TOKEN", "").strip()): return None   # not set up
+    page = os.environ.get("FB_PAGE_ID", "").strip() or PAGE_ID
     token = _page_token(page)
-    if not token: return None
+    if not token: raise RuntimeError("no Page token (the token needs the Page assigned and pages_manage_posts)")
+    caption = fb_caption(caption)
     try:   # a Facebook Reel reaches more people than a page video
         vid = _post(f"{GRAPH}/{page}/video_reels", {"upload_phase": "start", "access_token": token})["video_id"]
         _post(f"https://rupload.facebook.com/video-upload/{GRAPH.rsplit('/', 1)[1]}/{vid}", body=b"",
@@ -181,4 +202,5 @@ def run(item: dict) -> dict:
             if got: out[name] = got; print(f"Cross-posted {item['id']} → {name} {got}")
         except Exception as error:  # never block Instagram publishing
             print(f"Cross-post {name} failed for {item['id']}: {error}")
+            out[name.replace("_id", "_error")] = f"{type(error).__name__}: {error}"[:200]   # kept in queue.json, so a failure is seen
     return out
