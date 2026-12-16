@@ -1,0 +1,55 @@
+{
+ "1-Barer-1.txt": [
+  "feelings",
+  "daily-routine",
+  "colours",
+  "baby-animals",
+  "party"
+ ],
+ "2-Barer-2.txt": [
+  "transport",
+  "dinner",
+  "actions",
+  "playground",
+  "more-fruit"
+ ],
+ "3-Barer-3.txt": [
+  "nature",
+  "city",
+  "birds",
+  "street",
+  "baking"
+ ],
+ "4-Barer-4.txt": [
+  "space",
+  "camping",
+  "technology",
+  "accessories",
+  "more-vegetables"
+ ],
+ "5-Eva-Pip-1.txt": [
+  "eva-boots",
+  "eva-hide",
+  "eva-butterfly",
+  "eva-balloon",
+  "eva-drawing"
+ ],
+ "6-Eva-Pip-2.txt": [
+  "eva-umbrella",
+  "eva-goodnight"
+ ],
+ "7-Sophie-Tom.txt": [
+  "sona-snowday",
+  "sona-skating",
+  "sona-painting",
+  "sona-mitten",
+  "sona-bath"
+ ],
+ "8-Hayk-Lia.txt": [
+  "hayk-library",
+  "hayk-sledge",
+  "hayk-snowfight",
+  "hayk-lavash",
+  "hayk-ill"
+ ]
+}
