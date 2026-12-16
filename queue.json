@@ -8591,7 +8591,7 @@
       "content_id": "hayk-owl",
       "title": "The little owl story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/hayk-owl/1.jpg",
@@ -8602,7 +8602,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-16-story-hayk-owl/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-16T14:06+04:00",
+      "ig_media_id": "18108746201634081"
     },
     {
       "id": "2026-12-16-words-farm-animals",
