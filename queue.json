@@ -8649,7 +8649,7 @@
       "content_id": "farm-animals",
       "title": "Farm animals story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "title": "Farm animals",
@@ -8708,7 +8708,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-16-story-farm-animals/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-16T17:36+04:00",
+      "ig_media_id": "18208439065379010"
     },
     {
       "id": "2026-12-20-reading-eva-wool",
