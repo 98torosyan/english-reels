@@ -1,0 +1,40 @@
+name: Voice samples
+# Listening samples of British voices for one story (tools/voice_samples.py); runs only on the voice-samples branch.
+on:
+  push:
+    branches: [voice-samples]
+    paths: ["tools/voice_samples.py", ".github/workflows/voice-samples.yml"]
+permissions:
+  contents: write
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg espeak-ng >/dev/null && pip install -q "edge-tts>=7.0" soundfile numpy
+      - run: python tools/voice_samples.py current
+      - run: python tools/voice_samples.py edge
+        continue-on-error: true
+      - name: Kokoro
+        continue-on-error: true
+        run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q "kokoro>=0.9" && python tools/voice_samples.py kokoro
+      - name: Piper
+        continue-on-error: true
+        run: pip install -q piper-tts && python tools/voice_samples.py piper
+      - name: Chatterbox Turbo
+        continue-on-error: true
+        run: |
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q -U chatterbox-tts "setuptools<81"
+          python tools/voice_samples.py turbo
+      - name: Save samples
+        if: always()
+        run: |
+          git config user.name 98torosyan
+          git config user.email 98torosyan@gmail.com
+          git add samples
+          git commit -m "Ձայների նմուշներ" && git push || echo "nothing to save"
