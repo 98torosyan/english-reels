@@ -171,7 +171,7 @@ SECRETS = set()   # every token seen here, so no error text can carry one into t
 
 
 def _remember(*tokens):
-    SECRETS.update(t for t in tokens if t)
+    SECRETS.update(t for t in tokens if t and len(t) >= 8)   # real tokens are long; a stray short value must not garble the text
 
 
 def _clean(text) -> str:
@@ -201,9 +201,13 @@ def _page(page: str, token: str, clock) -> tuple[str, str]:
     may manage the Page hands out the Page token, found among its own Pages by id (or by the brand name, if the Page's id
     differs from the one known here). Any other Page is never used: the owner runs other brands too."""
     me = _get(f"{GRAPH}/me?" + urllib.parse.urlencode({"fields": "id,name", "access_token": token}), clock)
-    if me.get("id") == page: return page, token   # already the Page's own token
+    brand = lambda x: "english reading room" in (x.get("name") or "").lower()
+    if me.get("id") == page or brand(me):   # already a Page's own token: only the brand Page is accepted
+        if not brand(me): raise RuntimeError("this Page is not English Reading Room")
+        return me["id"], token
     pages = _get(f"{GRAPH}/me/accounts?" + urllib.parse.urlencode({"fields": "id,name,access_token", "limit": 100, "access_token": token}), clock).get("data", [])
-    match = [x for x in pages if x.get("id") == page] or [x for x in pages if "english reading room" in (x.get("name") or "").lower()][:1]
+    named = [x for x in pages if brand(x)]
+    match = [x for x in named if x.get("id") == page] or (named if len(named) == 1 else [])
     if not match or not match[0].get("access_token"):
         raise RuntimeError(f"the Page is not among this token's Pages ({len(pages)} found)")
     print(f"Facebook Page: {match[0].get('name', '')} ({match[0]['id']})")
