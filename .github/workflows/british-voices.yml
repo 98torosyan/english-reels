@@ -1,9 +1,9 @@
-name: Voice samples
-# Listening samples of British voices for one story (tools/voice_samples.py); runs only on the voice-samples branch.
+name: British voice samples
+# Listening samples of British voices for one story (tools/voice_samples.py); runs only on the british-voices-dec branch.
 on:
   push:
-    branches: [voice-samples]
-    paths: ["tools/voice_samples.py", ".github/workflows/voice-samples.yml"]
+    branches: [british-voices-dec]
+    paths: ["tools/voice_samples.py", ".github/workflows/british-voices.yml"]
 permissions:
   contents: write
 jobs:
