@@ -45,11 +45,48 @@
   "sona-mitten",
   "sona-bath"
  ],
- "8-Hayk-Lia.txt": [
-  "hayk-library",
-  "hayk-sledge",
-  "hayk-snowfight",
-  "hayk-lavash",
-  "hayk-ill"
+ "12-Ivy-Theo-A.txt": [
+  "maple-snowday",
+  "maple-cookies",
+  "maple-sled",
+  "maple-peanut"
+ ],
+ "12-Ivy-Theo-B.txt": [
+  "maple-snowman",
+  "maple-library",
+  "maple-pancakes"
+ ],
+ "12-Ivy-Theo-C.txt": [
+  "maple-birds",
+  "maple-box",
+  "maple-tooth"
+ ],
+ "12-Ivy-Theo-D.txt": [
+  "maple-drum",
+  "maple-june",
+  "maple-goodnight"
+ ],
+ "13-Ruby-Benny-A.txt": [
+  "farm-eggs",
+  "farm-scarf",
+  "farm-milk",
+  "farm-tractor"
+ ],
+ "13-Ruby-Benny-B.txt": [
+  "farm-kittens",
+  "farm-sled",
+  "farm-pie",
+  "farm-pig"
+ ],
+ "13-Ruby-Benny-C.txt": [
+  "farm-lamb",
+  "farm-boots",
+  "farm-hen",
+  "farm-horse"
+ ],
+ "13-Ruby-Benny-D.txt": [
+  "farm-pond",
+  "farm-hat",
+  "farm-goodnight"
  ]
 }

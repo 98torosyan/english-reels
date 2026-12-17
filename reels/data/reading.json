@@ -1700,6 +1700,7 @@
     },
     {
       "id": "hayk-library",
+      "hold": true,
       "number": 105,
       "title": "Saturday at the library",
       "title_hy": "Շաբաթ օրը գրադարանում",
@@ -1779,6 +1780,7 @@
     },
     {
       "id": "hayk-sledge",
+      "hold": true,
       "number": 111,
       "title": "The fastest sledge",
       "title_hy": "Ամենաարագ սահնակը",
@@ -1895,6 +1897,7 @@
     },
     {
       "id": "hayk-snowfight",
+      "hold": true,
       "number": 123,
       "title": "The snowball fight",
       "title_hy": "Ձնագնդի կռիվ",
@@ -1906,6 +1909,7 @@
     },
     {
       "id": "hayk-ill",
+      "hold": true,
       "number": 124,
       "title": "Lia is ill",
       "title_hy": "Լիան հիվանդ է",
@@ -1928,6 +1932,7 @@
     },
     {
       "id": "hayk-lavash",
+      "hold": true,
       "number": 126,
       "title": "Lavash with Grandma",
       "title_hy": "Լավաշ տատիկի հետ",
@@ -2354,6 +2359,686 @@
       "series": "MAPLE STREET",
       "en": "It is snowing! Eva and Pip make a snowball. The snowball is big. Now it is a snowman! Eva puts a hat on him. Eva and Pip hug the snowman. Hooray! It is a happy snowman!",
       "hy": "Ձյուն է գալիս։ Էվան ու Փիփը ձնագնդի են սարքում։ Ձնագնդին մեծ է։ Հիմա սա ձնեմարդ է։ Էվան գլխարկ է դնում նրա գլխին։ Էվան ու Փիփը գրկում են ձնեմարդուն։ Ուռա՜։ Սա ուրախ ձնեմարդ է։"
+    },
+    {
+      "id": "maple-snowday",
+      "number": 169,
+      "title": "Snow day!",
+      "title_hy": "Ձյան օր",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAPLE STREET",
+      "lang": "en-US",
+      "en": "It is morning. Ivy looks out the window. Everything is white! It is a snow day. Ivy and her friend Theo run outside in warm coats. They lie in the snow and move their arms and legs. Look! Two snow angels! Peanut the dog jumps in too and rolls in the snow.",
+      "hy": "Առավոտ է։ Այվին նայում է պատուհանից։ Ամեն ինչ սպիտակ է։ Ձյան օր է։ Այվին ու նրա ընկեր Թեոն տաք բաճկոններով դուրս են վազում։ Նրանք պառկում են ձյան մեջ ու շարժում ձեռքերն ու ոտքերը։ Նայի՛ր։ Երկու ձյունե հրեշտակ։ Փինաթ շնիկն էլ է ցատկում ձյան մեջ ու թավալ գալիս։",
+      "pic_words": [
+        0,
+        8,
+        16,
+        26,
+        37,
+        41
+      ]
+    },
+    {
+      "id": "maple-cookies",
+      "number": 170,
+      "title": "Cookies for Mr. Bloom",
+      "title_hy": "Թխվածքաբլիթներ պարոն Բլումի համար",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAPLE STREET",
+      "lang": "en-US",
+      "en": "Ivy and Grandma Rose make cookies. Ivy puts in sugar, eggs and chocolate chips. The cookies are big and brown. They smell so good! Ivy takes a plate to Mr. Bloom at the bakery. Mr. Bloom is very surprised. The cookies are for him! He smiles and gives Ivy a warm cinnamon roll.",
+      "hy": "Այվին ու տատիկ Ռոուզը թխվածքաբլիթ են պատրաստում։ Այվին ամանի մեջ շաքար, ձու ու շոկոլադի կտորներ է լցնում։ Թխվածքաբլիթները մեծ են ու շագանակագույն։ Այնքա՜ն լավ բույր ունեն։ Այվին մի ափսե թխվածքաբլիթ է տանում փուռ՝ պարոն Բլումին։ Պարոն Բլումը շատ է զարմանում։ Թխվածքաբլիթները նրա համար են։ Նա ժպտում է ու Այվիին տաք դարչինով բուլկի տալիս։",
+      "pic_words": [
+        0,
+        6,
+        14,
+        24,
+        34,
+        44
+      ]
+    },
+    {
+      "id": "maple-sled",
+      "number": 171,
+      "title": "The red sled",
+      "title_hy": "Կարմիր սահնակը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAPLE STREET",
+      "lang": "en-US",
+      "en": "Theo has a new red sled. Ivy and Theo pull it up the big hill. They sit on the sled. One, two, three, go! The sled goes fast down the hill. Oh no! They fall into the snow. Peanut runs to them. They hug him and laugh.",
+      "hy": "Թեոն նոր կարմիր սահնակ ունի։ Այվին ու Թեոն այն քաշելով բարձրանում են մեծ բլուրը։ Նրանք նստում են սահնակին։ Մեկ, երկու, երեք, գնացի՜նք։ Սահնակն արագ սահում է բլրից ցած։ Վա՜յ։ Նրանք ընկնում են ձյան մեջ։ Փինաթը վազում է նրանց մոտ։ Նրանք գրկում են նրան ու ծիծաղում։",
+      "pic_words": [
+        0,
+        6,
+        15,
+        24,
+        31,
+        38
+      ]
+    },
+    {
+      "id": "maple-peanut",
+      "number": 172,
+      "title": "Where is Peanut?",
+      "title_hy": "Ո՞ւր է Փինաթը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAPLE STREET",
+      "lang": "en-US",
+      "en": "Ivy cannot find Peanut. She looks under the bed. No Peanut. She looks behind the couch. No Peanut. Then she hears a little sound in the laundry basket. Ivy looks in the basket. There is Peanut! He is asleep on the warm, clean towels.",
+      "hy": "Այվին չի կարողանում գտնել Փինաթին։ Նա նայում է մահճակալի տակ։ Փինաթը չկա։ Նա նայում է բազմոցի հետևում։ Փինաթը չկա։ Հետո նա մի փոքրիկ ձայն է լսում լվացքի զամբյուղից։ Այվին նայում է զամբյուղի մեջ։ Ահա՛ Փինաթը։ Նա քնած է տաք ու մաքուր սրբիչների վրա։",
+      "pic_words": [
+        0,
+        4,
+        11,
+        18,
+        28,
+        36
+      ]
+    },
+    {
+      "id": "maple-snowman",
+      "number": 173,
+      "title": "A snowman for Grandma",
+      "title_hy": "Ձնեմարդ տատիկի համար",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAPLE STREET",
+      "lang": "en-US",
+      "en": "Grandma Rose sits by the window with a cup of tea. Ivy and Theo make a big snowman in the yard. They give him a carrot nose and two black buttons. Ivy puts Grandma's old pink scarf on him. Grandma Rose looks out and laughs. She waves to Ivy and Theo, and they wave back.",
+      "hy": "Տատիկ Ռոուզը նստած է պատուհանի մոտ՝ մի բաժակ թեյով։ Այվին ու Թեոն բակում մեծ ձնեմարդ են սարքում։ Նրանք ձնեմարդուն գազարե քիթ ու երկու սև կոճակ են դնում։ Այվին տատիկի հին վարդագույն շարֆը փաթաթում է նրա վզին։ Տատիկ Ռոուզը նայում է դուրս ու ծիծաղում։ Նա ձեռքով է անում Այվիին ու Թեոյին, իսկ նրանք էլ ձեռքով են անում նրան։",
+      "pic_words": [
+        0,
+        11,
+        21,
+        31,
+        39,
+        45
+      ]
+    },
+    {
+      "id": "maple-library",
+      "number": 174,
+      "title": "At the library",
+      "title_hy": "Գրադարանում",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAPLE STREET",
+      "lang": "en-US",
+      "en": "Ivy and Theo go to the library. There are so many books! Ivy finds a book about dogs. Theo finds a book about space. They sit on big soft pillows and read. Then Theo laughs. His book is upside down! Ivy laughs too and turns it the right way. Now they read together.",
+      "hy": "Այվին ու Թեոն գնում են գրադարան։ Այնքա՜ն շատ գիրք կա։ Այվին շների մասին գիրք է գտնում։ Թեոն տիեզերքի մասին գիրք է գտնում։ Նրանք նստում են մեծ փափուկ բարձերին ու կարդում։ Հետո Թեոն ծիծաղում է։ Նրա գիրքը գլխիվայր է։ Այվին էլ է ծիծաղում ու ուղղում գիրքը։ Հիմա նրանք միասին են կարդում։",
+      "pic_words": [
+        0,
+        7,
+        12,
+        24,
+        32,
+        40
+      ]
+    },
+    {
+      "id": "maple-pancakes",
+      "number": 175,
+      "title": "Saturday pancakes",
+      "title_hy": "Շաբաթօրյա բլիթներ",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAPLE STREET",
+      "lang": "en-US",
+      "en": "On Saturday, Dad makes pancakes. Ivy puts blueberries on the pancakes. Dad flips a pancake high in the air. Oops! It lands on the floor. Peanut runs fast and eats it. Now Peanut is happy, and Dad makes one more pancake.",
+      "hy": "Շաբաթ օրը հայրիկը բլիթներ է պատրաստում։ Այվին բլիթների վրա հապալաս է դնում։ Հայրիկը մի բլիթ բարձր օդ է նետում։ Վա՜յ։ Այն ընկնում է հատակին։ Փինաթն արագ վազում է ու ուտում այն։ Հիմա Փինաթն ուրախ է, իսկ հայրիկը մի բլիթ էլ է պատրաստում։",
+      "pic_words": [
+        0,
+        5,
+        11,
+        19,
+        25,
+        31
+      ]
+    },
+    {
+      "id": "maple-birds",
+      "number": 176,
+      "title": "The bird feeder",
+      "title_hy": "Թռչունների կերակրիչը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAPLE STREET",
+      "lang": "en-US",
+      "en": "It is cold, and the birds are hungry. Ivy and Grandma Rose make a bird feeder. They put seeds in a small wooden house. Ivy hangs it on the tree in the yard. Soon a little red bird comes. Then two blue birds come! Ivy and Grandma watch them from the window.",
+      "hy": "Ցուրտ է, և թռչունները քաղցած են։ Այվին ու տատիկ Ռոուզը թռչունների համար կերակրիչ են սարքում։ Նրանք սերմեր են լցնում փոքրիկ փայտե տնակի մեջ։ Այվին այն կախում է բակի ծառից։ Շուտով մի փոքրիկ կարմիր թռչուն է գալիս։ Հետո երկու կապույտ թռչուն են գալիս։ Այվին ու տատիկը նրանց նայում են պատուհանից։",
+      "pic_words": [
+        0,
+        8,
+        16,
+        24,
+        33,
+        44
+      ]
+    },
+    {
+      "id": "maple-box",
+      "number": 177,
+      "title": "The big box",
+      "title_hy": "Մեծ արկղը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAPLE STREET",
+      "lang": "en-US",
+      "en": "Mom has a new fridge. It comes in a very big box. Ivy and Theo get the box. They paint windows and a door on it. Now it is a little house! Ivy and Theo sit inside with a flashlight. Then Peanut comes in too. The house is full!",
+      "hy": "Մայրիկը նոր սառնարան ունի։ Այն շատ մեծ արկղի մեջ է։ Այվին ու Թեոն վերցնում են արկղը։ Նրանք վրան պատուհաններ ու դուռ են նկարում։ Հիմա այն փոքրիկ տնակ է։ Այվին ու Թեոն նստում են ներսում՝ լապտերով։ Հետո Փինաթն էլ է ներս գալիս։ Տնակը լեփ-լեցուն է։",
+      "pic_words": [
+        0,
+        12,
+        18,
+        26,
+        32,
+        40
+      ]
+    },
+    {
+      "id": "maple-tooth",
+      "number": 178,
+      "title": "Theo's loose tooth",
+      "title_hy": "Թեոյի շարժվող ատամը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAPLE STREET",
+      "lang": "en-US",
+      "en": "Theo has a loose tooth. It moves when he eats. Grandma Rose gives him a big red apple. Theo takes a big bite. Look! The tooth is in the apple! Theo smiles a big smile. Now he has a little gap!",
+      "hy": "Թեոն շարժվող ատամ ունի։ Այն շարժվում է, երբ նա ուտում է։ Տատիկ Ռոուզը նրան մի մեծ կարմիր խնձոր է տալիս։ Թեոն մի մեծ կտոր է կծում։ Նայի՛ր։ Ատամը խնձորի մեջ է։ Թեոն լայն ժպտում է։ Հիմա նրա ատամների արանքում փոքրիկ բացվածք կա։",
+      "pic_words": [
+        0,
+        5,
+        10,
+        18,
+        23,
+        30
+      ]
+    },
+    {
+      "id": "maple-drum",
+      "number": 179,
+      "title": "A new drum",
+      "title_hy": "Նոր թմբուկ",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAPLE STREET",
+      "lang": "en-US",
+      "en": "Ivy gets a small blue drum. Boom, boom, boom! She plays all day. Peanut covers his ears with his paws. Grandma Rose gives Ivy two soft socks. Ivy puts the socks on her drumsticks. Now the drum is very quiet. Peanut is happy.",
+      "hy": "Այվին փոքրիկ կապույտ թմբուկ է ստանում։ Բում, բում, բում։ Նա ամբողջ օրը նվագում է։ Փինաթը թաթերով փակում է ականջները։ Տատիկ Ռոուզն Այվիին երկու փափուկ գուլպա է տալիս։ Այվին գուլպաները հագցնում է թմբուկի փայտիկներին։ Հիմա թմբուկը շատ կամաց է հնչում։ Փինաթն ուրախ է։",
+      "pic_words": [
+        0,
+        6,
+        13,
+        20,
+        27,
+        34
+      ]
+    },
+    {
+      "id": "maple-june",
+      "number": 180,
+      "title": "A new friend",
+      "title_hy": "Նոր ընկերուհի",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAPLE STREET",
+      "lang": "en-US",
+      "en": "A big truck stops on Maple Street. A new family moves into the yellow house. A little girl sits on the steps. She looks shy. Ivy and Theo say hello and ask her to play. The girl's name is June. She says yes! Now the three friends make a big snowman together.",
+      "hy": "Մի մեծ բեռնատար կանգնում է Մեյփլ փողոցում։ Մի նոր ընտանիք տեղափոխվում է դեղին տունը։ Մի փոքրիկ աղջիկ նստած է աստիճաններին։ Նա ամաչկոտ տեսք ունի։ Այվին ու Թեոն բարևում են ու նրան խաղալու կանչում։ Աղջկա անունը Ջուն է։ Նա համաձայնում է։ Հիմա երեք ընկերները միասին մեծ ձնեմարդ են սարքում։",
+      "pic_words": [
+        0,
+        7,
+        15,
+        25,
+        35,
+        43
+      ]
+    },
+    {
+      "id": "maple-goodnight",
+      "number": 181,
+      "title": "Grandma's story",
+      "title_hy": "Տատիկի հեքիաթը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAPLE STREET",
+      "lang": "en-US",
+      "en": "It is night. Ivy is in bed in her pajamas. Grandma Rose sits next to her with a big book. She reads a story about a brave little mouse. Ivy's eyes close slowly. Peanut jumps on the bed and lies down. Grandma turns off the light. Good night, Ivy. Good night, Peanut.",
+      "hy": "Գիշեր է։ Այվին պառկած է անկողնում՝ իր գիշերազգեստով։ Տատիկ Ռոուզը նստում է նրա կողքին՝ մի մեծ գրքով։ Նա մի պատմություն է կարդում քաջ փոքրիկ մկնիկի մասին։ Այվիի աչքերը դանդաղ փակվում են։ Փինաթը ցատկում է մահճակալին ու պառկում։ Տատիկն անջատում է լույսը։ Բարի գիշեր, Այվի։ Բարի գիշեր, Փինաթ։",
+      "pic_words": [
+        0,
+        10,
+        20,
+        29,
+        33,
+        41
+      ]
+    },
+    {
+      "id": "farm-eggs",
+      "number": 182,
+      "title": "Looking for eggs",
+      "title_hy": "Ձվերի որոնում",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "lang": "en-US",
+      "en": "Ruby and her little brother Benny help Grandpa Joe on his farm. Every morning, they look for eggs. Ruby finds one egg in the hay. Benny finds eggs in a big boot! Then they hear a hen. She is in Grandpa's old hat! There are two more eggs in the hat! Grandpa laughs.",
+      "hy": "Ռուբին ու նրա փոքր եղբայր Բենին օգնում են պապիկ Ջոյին նրա ֆերմայում։ Ամեն առավոտ նրանք ձու են փնտրում։ Ռուբին խոտի մեջ մեկ ձու է գտնում։ Բենին մի մեծ երկարաճիտ կոշիկի մեջ ձվեր է գտնում։ Հետո նրանք մի հավի ձայն են լսում։ Նա պապիկի հին գլխարկի մեջ է։ Գլխարկի մեջ ևս երկու ձու կա։ Պապիկը ծիծաղում է։",
+      "pic_words": [
+        0,
+        12,
+        18,
+        25,
+        32,
+        43
+      ]
+    },
+    {
+      "id": "farm-scarf",
+      "number": 183,
+      "title": "Pickles and the scarf",
+      "title_hy": "Փիքլզն ու շարֆը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "lang": "en-US",
+      "en": "Pickles is a little white goat. He eats hay, apples and carrots. Today, Benny wears a long green scarf. Pickles sees the scarf. Yum! He pulls and pulls, and the scarf comes off! Pickles runs away with it. Benny runs after him, and Ruby laughs.",
+      "hy": "Փիքլզը փոքրիկ սպիտակ այծիկ է։ Նա խոտ, խնձոր ու գազար է ուտում։ Այսօր Բենին երկար կանաչ շարֆ է կապել։ Փիքլզը տեսնում է շարֆը։ Համո՜վ է։ Նա քաշում է ու քաշում, ու շարֆն ընկնում է Բենիի վզից։ Փիքլզը փախչում է շարֆով։ Բենին վազում է նրա հետևից, իսկ Ռուբին ծիծաղում է։",
+      "pic_words": [
+        0,
+        6,
+        12,
+        19,
+        24,
+        33
+      ]
+    },
+    {
+      "id": "farm-milk",
+      "number": 184,
+      "title": "Warm milk",
+      "title_hy": "Տաք կաթ",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "lang": "en-US",
+      "en": "It is a cold day. Ruby and Benny visit the cows. Ruby milks a cow, and Benny helps. In the kitchen, Ruby pours warm milk for Benny. They drink the warm milk. Yum! Muffin, Pickles and Bubbles drink milk too. Even Chestnut and a little duck have some!",
+      "hy": "Ցուրտ օր է։ Ռուբին ու Բենին գնում են կովերի մոտ։ Ռուբին կով է կթում, իսկ Բենին օգնում է։ Խոհանոցում Ռուբին տաք կաթ է լցնում Բենիի համար։ Նրանք խմում են տաք կաթը։ Համո՜վ է։ Մաֆինը, Փիքլզն ու Բաբլզն էլ են կաթ խմում։ Նույնիսկ Չեսթնաթն ու մի փոքրիկ բադ էլ են մի քիչ խմում։",
+      "pic_words": [
+        0,
+        11,
+        18,
+        27,
+        33,
+        40
+      ]
+    },
+    {
+      "id": "farm-tractor",
+      "number": 185,
+      "title": "The big tractor",
+      "title_hy": "Մեծ տրակտորը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "lang": "en-US",
+      "en": "Grandpa Joe has a big red tractor. Today, Benny can sit on it with Grandpa. Vroom, vroom! Off they go. They carry hay to the sheep. The sheep are very happy. Baa, baa! Benny waves to Ruby from the tractor.",
+      "hy": "Պապիկ Ջոն մեծ կարմիր տրակտոր ունի։ Այսօր Բենին կարող է պապիկի հետ նստել տրակտորին։ Վռռռ, վռռռ։ Եվ նրանք ճամփա են ընկնում։ Նրանք խոտ են տանում ոչխարներին։ Ոչխարները շատ ուրախ են։ Մե՜, մե՜։ Բենին տրակտորից ձեռքով է անում Ռուբիին։",
+      "pic_words": [
+        0,
+        7,
+        15,
+        20,
+        26,
+        33
+      ]
+    },
+    {
+      "id": "farm-kittens",
+      "number": 186,
+      "title": "A surprise in the barn",
+      "title_hy": "Անակնկալ գոմում",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "lang": "en-US",
+      "en": "Muffin the cat is not in the house. Ruby and Benny look for her. They go to the barn. They hear a tiny sound. Mew, mew! Muffin is in the hay with four little kittens! Ruby and Benny smile. The farm has four new friends!",
+      "hy": "Մաֆին կատուն տանը չէ։ Ռուբին ու Բենին փնտրում են նրան։ Նրանք գնում են գոմ։ Նրանք մի բարակ ձայն են լսում։ Մյա՜ու, մյա՜ու։ Մաֆինը խոտի մեջ է՝ չորս փոքրիկ ձագուկի հետ։ Ռուբին ու Բենին ժպտում են։ Ֆերման չորս նոր ընկեր ունի։",
+      "pic_words": [
+        0,
+        8,
+        14,
+        19,
+        26,
+        35
+      ]
+    },
+    {
+      "id": "farm-sled",
+      "number": 187,
+      "title": "Pickles and the sled",
+      "title_hy": "Փիքլզն ու սահնակը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "lang": "en-US",
+      "en": "Ruby and Benny have a wooden sled. They go up the snowy hill. Pickles follows them. Ruby and Benny sit on the sled. Pickles jumps on too! Down, down, down they go. Pickles looks very proud. He likes the sled!",
+      "hy": "Ռուբին ու Բենին փայտե սահնակ ունեն։ Նրանք բարձրանում են ձյունոտ բլուրը։ Փիքլզը գնում է նրանց հետևից։ Ռուբին ու Բենին նստում են սահնակին։ Փիքլզն էլ է վրան ցատկում։ Ցած, ցած, ցած են սահում։ Փիքլզը շատ հպարտ տեսք ունի։ Նրան դուր է գալիս սահնակը։",
+      "pic_words": [
+        0,
+        7,
+        13,
+        16,
+        27,
+        32
+      ]
+    },
+    {
+      "id": "farm-pie",
+      "number": 188,
+      "title": "Apple pie",
+      "title_hy": "Խնձորով կարկանդակ",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "lang": "en-US",
+      "en": "Grandpa Joe has a basket of red apples. Ruby puts the apples in the pie. Benny mixes with a big spoon. Grandpa makes the top of the pie. Ruby takes the hot pie out of the oven. Then they eat warm apple pie by the fire. Grandpa has a piece too. They all laugh.",
+      "hy": "Ջո պապիկը մի զամբյուղ կարմիր խնձոր ունի։ Ռուբին խնձորները դնում է կարկանդակի մեջ։ Բենին խառնում է մեծ գդալով։ Պապիկը պատրաստում է կարկանդակի վերին մասը։ Ռուբին տաք կարկանդակը հանում է ջեռոցից։ Հետո նրանք բուխարու մոտ տաք խնձորով կարկանդակ են ուտում։ Պապիկն էլ է մի կտոր ուտում։ Բոլորը ծիծաղում են։",
+      "pic_words": [
+        0,
+        8,
+        21,
+        28,
+        37,
+        46
+      ]
+    },
+    {
+      "id": "farm-pig",
+      "number": 189,
+      "title": "Bubbles loves mud",
+      "title_hy": "Բաբլզը ցեխ է սիրում",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "lang": "en-US",
+      "en": "Bubbles the pig loves mud. Today, Bubbles is very, very dirty. Ruby and Benny wash him with warm water. Now Bubbles is pink and clean. Then he runs back to the mud. Splash! Ruby and Benny are all muddy too! Everyone laughs.",
+      "hy": "Բաբլզ խոզուկը ցեխ է սիրում։ Այսօր Բաբլզը շատ, շատ կեղտոտ է։ Ռուբին ու Բենին նրան լվանում են տաք ջրով։ Հիմա Բաբլզը վարդագույն է ու մաքուր։ Հետո նա նորից վազում է ցեխի մեջ։ Շլո՜փ։ Ռուբին ու Բենին էլ են ամբողջովին ցեխոտ։ Բոլորը ծիծաղում են։",
+      "pic_words": [
+        0,
+        5,
+        11,
+        19,
+        25,
+        33
+      ]
+    },
+    {
+      "id": "farm-lamb",
+      "number": 190,
+      "title": "A baby lamb",
+      "title_hy": "Փոքրիկ գառնուկը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "lang": "en-US",
+      "en": "It is early morning on the farm. Grandpa Joe calls Ruby and Benny to the barn. In the barn, there is a new baby lamb. The lamb stands up. Its legs are wobbly. It takes one step, then two. Benny gives the lamb a name: Snowflake.",
+      "hy": "Ֆերմայում վաղ առավոտ է։ Պապիկ Ջոն Ռուբիին ու Բենիին կանչում է գոմ։ Գոմում մի նորածին գառնուկ կա։ Գառնուկը վեր է կենում։ Նրա ոտքերը դողում են։ Նա մի քայլ է անում, հետո՝ երկու։ Բենին գառնուկին անուն է տալիս՝ Ձյունիկ։",
+      "pic_words": [
+        0,
+        7,
+        16,
+        25,
+        33,
+        39
+      ]
+    },
+    {
+      "id": "farm-boots",
+      "number": 191,
+      "title": "Grandpa's boots",
+      "title_hy": "Պապիկի կոշիկները",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "lang": "en-US",
+      "en": "Benny wants to help Grandpa Joe. He puts on Grandpa's big boots. The boots are very, very big! Benny walks. Clomp, clomp, clomp! Oh no! He falls in the snow. Grandpa laughs and helps him up. Then Benny puts on his own little yellow boots.",
+      "hy": "Բենին ուզում է օգնել պապիկ Ջոյին։ Նա հագնում է պապիկի մեծ կոշիկները։ Կոշիկները շատ, շատ մեծ են։ Բենին քայլում է։ Թը՛խկ, թը՛խկ, թը՛խկ։ Վա՜յ։ Նա ընկնում է ձյան մեջ։ Պապիկը ծիծաղում է ու օգնում նրան վեր կենալ։ Հետո Բենին հագնում է իր փոքրիկ դեղին կոշիկները։",
+      "pic_words": [
+        0,
+        6,
+        12,
+        18,
+        23,
+        30
+      ]
+    },
+    {
+      "id": "farm-hen",
+      "number": 192,
+      "title": "Where is the hen?",
+      "title_hy": "Ո՞ւր է հավը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "lang": "en-US",
+      "en": "One hen is not in the chicken coop. Ruby and Benny look in the yard. They look in the garden. Then Benny looks up. The hen is on top of the big red tractor! Grandpa Joe gets her down, and everyone laughs.",
+      "hy": "Հավերից մեկը հավաբնում չէ։ Ռուբին ու Բենին փնտրում են բակում։ Նրանք փնտրում են այգում։ Հետո Բենին նայում է վեր։ Հավը մեծ կարմիր տրակտորի վրա է։ Պապիկ Ջոն իջեցնում է նրան, ու բոլորը ծիծաղում են։",
+      "pic_words": [
+        0,
+        8,
+        15,
+        20,
+        24,
+        34
+      ]
+    },
+    {
+      "id": "farm-horse",
+      "number": 193,
+      "title": "Carrots for Chestnut",
+      "title_hy": "Գազար Չեսթնաթի համար",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "lang": "en-US",
+      "en": "Chestnut is Grandpa Joe's big brown horse. Ruby gives him a carrot. Crunch! Benny wants to give him a carrot too. But Benny is small, and Chestnut is very tall. Grandpa lifts Benny up high. Chestnut eats the carrot, and Benny gets a big horse kiss!",
+      "hy": "Չեսթնաթը պապիկ Ջոյի մեծ շագանակագույն ձին է։ Ռուբին նրան գազար է տալիս։ Խըրթ։ Բենին էլ է ուզում նրան գազար տալ։ Բայց Բենին փոքր է, իսկ Չեսթնաթը շատ բարձր է։ Պապիկը Բենիին վեր է բարձրացնում։ Չեսթնաթն ուտում է գազարը, իսկ Բենին ձիուց մի մեծ համբույր է ստանում։",
+      "pic_words": [
+        0,
+        7,
+        13,
+        21,
+        30,
+        35
+      ]
+    },
+    {
+      "id": "farm-pond",
+      "number": 194,
+      "title": "The icy pond",
+      "title_hy": "Սառած լճակը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "lang": "en-US",
+      "en": "The pond is frozen. Grandpa Joe says the ice is not safe for people. Ruby and Benny stay on the snowy bank. Three ducks walk to the ice. One duck tries to slide! It slides and spins. Ruby and Benny laugh.",
+      "hy": "Լճակը սառել է։ Պապիկ Ջոն ասում է, որ սառույցը մարդկանց համար վտանգավոր է։ Ռուբին ու Բենին մնում են ձյունոտ ափին։ Երեք բադ գնում են դեպի սառույցը։ Բադերից մեկը փորձում է սահել։ Նա սահում է ու պտտվում։ Ռուբին ու Բենին ծիծաղում են։",
+      "pic_words": [
+        0,
+        4,
+        14,
+        22,
+        28,
+        33
+      ]
+    },
+    {
+      "id": "farm-hat",
+      "number": 195,
+      "title": "A hat for Pickles",
+      "title_hy": "Գլխարկ Փիքլզի համար",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "lang": "en-US",
+      "en": "Grandpa Joe has a big ball of soft white yarn. Ruby knits a hat. It takes a long time. At last, the hat is ready. But the hat is too small for Ruby and Benny. It is perfect for Pickles the goat!",
+      "hy": "Պապիկ Ջոն փափուկ սպիտակ թելի մի մեծ կծիկ ունի։ Ռուբին գլխարկ է գործում։ Դա երկար ժամանակ է տևում։ Վերջապես գլխարկը պատրաստ է։ Բայց գլխարկը փոքր է Ռուբիի ու Բենիի համար։ Իսկ Փիքլզ այծիկին այն հենց չափսով է։",
+      "pic_words": [
+        0,
+        10,
+        14,
+        19,
+        25,
+        35
+      ]
+    },
+    {
+      "id": "farm-goodnight",
+      "number": 196,
+      "title": "Good night, farm",
+      "title_hy": "Բարի գիշեր, ֆերմա",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "lang": "en-US",
+      "en": "It is evening on the farm. Ruby and Benny say good night to the cows. They say good night to the sheep and the hens. Pickles gets an apple. Good night, Pickles! In the house, Muffin sleeps by the fire. Ruby and Benny sleep too. Good night, farm!",
+      "hy": "Ֆերմայում երեկո է։ Ռուբին ու Բենին բարի գիշեր են մաղթում կովերին։ Նրանք բարի գիշեր են մաղթում ոչխարներին ու հավերին։ Փիքլզը մի խնձոր է ստանում։ Բարի գիշեր, Փիքլզ։ Տանը Մաֆինը քնած է բուխարու մոտ։ Ռուբին ու Բենին էլ են քնում։ Բարի գիշեր, ֆերմա։",
+      "pic_words": [
+        0,
+        6,
+        15,
+        25,
+        32,
+        40
+      ]
+    },
+    {
+      "id": "maple-angels",
+      "number": 197,
+      "title": "Peanut in the snow",
+      "title_hy": "Փինաթը ձյան մեջ",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAPLE STREET",
+      "lang": "en-US",
+      "en": "Ivy and Theo make snow angels. They get up and look. So pretty! Peanut rolls in the snow. Ivy and Theo laugh. Peanut licks Ivy's face. It tickles! They all run and play in the snow. Ivy and Theo hug Peanut. What a fun day!",
+      "hy": "Այվին ու Թեոն ձյունե հրեշտակներ են սարքում։ Նրանք վեր են կենում ու նայում։ Ի՜նչ գեղեցիկ են։ Փինաթը թավալ է գալիս ձյան մեջ։ Այվին ու Թեոն ծիծաղում են։ Փինաթը լիզում է Այվիի դեմքը։ Խուտուտ է գալիս։ Նրանք բոլորը վազում ու խաղում են ձյան մեջ։ Այվին ու Թեոն գրկում են Փինաթին։ Ի՜նչ ուրախ օր է։",
+      "pic_words": [
+        0,
+        6,
+        13,
+        22,
+        28,
+        36
+      ]
+    },
+    {
+      "id": "farm-snowman",
+      "number": 198,
+      "title": "A snowman on the farm",
+      "title_hy": "Ձնեմարդ ֆերմայում",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "lang": "en-US",
+      "en": "Ruby and Benny roll a big snowball. They make a snowman with a red scarf. He has a hat and a carrot nose. Hello, snowman! The sun goes down. Ruby and Benny sit and look at him. By the fire, Ruby reads a book about a snowman. Then they go to sleep. Good night, snowman!",
+      "hy": "Ռուբին ու Բենին մի մեծ ձնագունդ են գլորում։ Նրանք կարմիր շարֆով ձնեմարդ են սարքում։ Նա գլխարկ ու գազարե քիթ ունի։ Բարև, ձնեմա՛րդ։ Արևը մայր է մտնում։ Ռուբին ու Բենին նստում ու նայում են նրան։ Բուխարու մոտ Ռուբին ձնեմարդու մասին գիրք է կարդում։ Հետո նրանք քնում են։ Բարի գիշեր, ձնեմա՛րդ։",
+      "pic_words": [
+        0,
+        7,
+        15,
+        25,
+        37,
+        47
+      ]
+    },
+    {
+      "id": "max-cave",
+      "number": 199,
+      "title": "Max meets Frosty",
+      "title_hy": "Մաքսը հանդիպում է Ֆրոստիին",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAX & FROSTY",
+      "lang": "en-US",
+      "en": "Max and Rusty the fox go on a trip. Max has a lamp. They go into a dark cave. Look! A big crystal shines in the dark. Then Max meets a baby dragon. His name is Frosty. Frosty is tired. They all take a nap. In the evening, Frosty flies home to the castle.",
+      "hy": "Մաքսն ու Ռաստի աղվեսը ճամփորդության են գնում։ Մաքսը լապտեր ունի։ Նրանք մտնում են մի մութ քարանձավ։ Նայի՛ր։ Մի մեծ բյուրեղ փայլում է մթության մեջ։ Հետո Մաքսը հանդիպում է մի փոքրիկ վիշապի։ Նրա անունը Ֆրոստի է։ Ֆրոստին հոգնած է։ Նրանք բոլորը միասին մի քիչ քնում են։ Երեկոյան Ֆրոստին թռչում է իր տունը՝ դղյակը։",
+      "pic_words": [
+        0,
+        9,
+        19,
+        27,
+        37,
+        45
+      ]
+    },
+    {
+      "id": "max-bridge",
+      "number": 200,
+      "title": "The star tree",
+      "title_hy": "Աստղերի ծառը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAX & FROSTY",
+      "lang": "en-US",
+      "en": "Max has two good friends: Frosty the dragon and Rusty the fox. In a cave, Max finds a shiny crystal. They walk over a long bridge. Frosty flies! They find a big tree with little gold stars. Max hugs his friends. He loves them. Then they sit and look at the big castle.",
+      "hy": "Մաքսը երկու լավ ընկեր ունի՝ Ֆրոստի վիշապն ու Ռաստի աղվեսը։ Քարանձավում Մաքսը մի փայլուն բյուրեղ է գտնում։ Նրանք անցնում են մի երկար կամրջով։ Ֆրոստին թռչում է։ Նրանք գտնում են մի մեծ ծառ՝ փոքրիկ ոսկե աստղերով։ Մաքսը գրկում է ընկերներին։ Նա սիրում է նրանց։ Հետո նրանք նստում ու նայում են մեծ դղյակին։",
+      "pic_words": [
+        0,
+        12,
+        20,
+        28,
+        37,
+        44
+      ]
+    },
+    {
+      "id": "max-rainbow",
+      "number": 201,
+      "title": "The rainbow road",
+      "title_hy": "Ծիածանե ճանապարհը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAX & FROSTY",
+      "lang": "en-US",
+      "en": "Max has a new friend, Violet the fairy. Today, they fly on Frosty's back! They walk on a rainbow road to the castle. They open a treasure box. There is a pretty crystal inside! At night, they sleep next to Frosty. In the morning, they look at the castle again.",
+      "hy": "Մաքսը նոր ընկեր ունի՝ Վայոլետ փերին։ Այսօր նրանք թռչում են՝ նստած Ֆրոստիի մեջքին։ Նրանք ծիածանե ճանապարհով քայլում են դեպի դղյակ։ Նրանք բացում են գանձերի մի սնդուկ։ Ներսում մի գեղեցիկ բյուրեղ կա։ Գիշերը նրանք քնում են Ֆրոստիի կողքին։ Առավոտյան նրանք նորից նայում են դղյակին։",
+      "pic_words": [
+        0,
+        8,
+        14,
+        23,
+        34,
+        41
+      ]
+    },
+    {
+      "id": "max-star",
+      "number": 202,
+      "title": "The falling star",
+      "title_hy": "Ընկնող աստղը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAX & FROSTY",
+      "lang": "en-US",
+      "en": "Max has a tree house. Poppy the fairy and Coco the bunny come to play. At night, they see a star fall from the sky! Max takes a lamp, and they go into the forest. They find the star next to a big brown bear. The bear is very kind. He gives them a big hug. Then they sit on a hill and look at the castle.",
+      "hy": "Մաքսը ծառի վրա տնակ ունի։ Փոփի փերին ու Կոկո ճագարը գալիս են խաղալու։ Գիշերը նրանք տեսնում են, թե ինչպես է մի աստղ ընկնում երկնքից։ Մաքսը լապտեր է վերցնում, և նրանք գնում են անտառ։ Նրանք աստղը գտնում են մի մեծ գորշ արջի կողքին։ Արջը շատ բարի է։ Նա նրանց ամուր գրկում է։ Հետո նրանք նստում են բլրի վրա ու նայում դղյակին։",
+      "pic_words": [
+        0,
+        15,
+        25,
+        35,
+        45,
+        56
+      ]
     }
   ]
 }
