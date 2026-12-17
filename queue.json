@@ -8756,7 +8756,7 @@
       "content_id": "eva-wool",
       "title": "The ball of wool story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/eva-wool/1.jpg",
@@ -8767,7 +8767,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-20-story-eva-wool/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-17T10:36+04:00",
+      "ig_media_id": "18123123898778076"
     },
     {
       "id": "2026-12-22-reading-arev-school",
