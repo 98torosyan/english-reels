@@ -2670,7 +2670,7 @@
       "series": "STORY TIME",
       "lang": "en-US",
       "en": "It is a cold day. Ruby and Benny visit the cows. Ruby milks a cow, and Benny helps. In the kitchen, Ruby pours warm milk for Benny. They drink the warm milk. Yum! Muffin, Pickles and Bubbles drink milk too. Even Chestnut and a little duck have some!",
-      "hy": "Ցուրտ օր է։ Ռուբին ու Բենին գնում են կովերի մոտ։ Ռուբին կով է կթում, իսկ Բենին օգնում է։ Խոհանոցում Ռուբին տաք կաթ է լցնում Բենիի համար։ Նրանք խմում են տաք կաթը։ Համո՜վ է։ Մաֆինը, Փիքլզն ու Բաբլզն էլ են կաթ խմում։ Նույնիսկ Չեսթնաթն ու մի փոքրիկ բադիկ են մի քիչ խմում։",
+      "hy": "Ցուրտ օր է։ Ռուբին ու Բենին գնում են կովերի մոտ։ Ռուբին կով է կթում, իսկ Բենին օգնում է։ Խոհանոցում Ռուբին տաք կաթ է լցնում Բենիի համար։ Նրանք խմում են տաք կաթը։ Համո՜վ է։ Մաֆինը, Փիքլզն ու Բաբլզն էլ են կաթ խմում։ Նույնիսկ Չեսթնաթն ու մի փոքրիկ բադ էլ են մի քիչ խմում։",
       "pic_words": [
         0,
         11,
@@ -2749,15 +2749,15 @@
       "voice": "chatterbox:sonia",
       "series": "STORY TIME",
       "lang": "en-US",
-      "en": "Grandpa Joe has a basket of red apples. Ruby puts the apples in the pie, and Benny mixes. Grandpa makes the top of the pie. Ruby takes the hot pie out of the oven. Then they eat warm apple pie by the fire. Grandpa has a piece too. They all laugh.",
-      "hy": "Պապիկ Ջոն մի զամբյուղ կարմիր խնձոր ունի։ Ռուբին խնձորները դնում է կարկանդակի մեջ, իսկ Բենին խառնում է։ Պապիկը պատրաստում է կարկանդակի վերևի մասը։ Ռուբին տաք կարկանդակը հանում է ջեռոցից։ Հետո նրանք բուխարու մոտ տաք խնձորով կարկանդակ են ուտում։ Պապիկն էլ է մի կտոր վերցնում։ Բոլորը ծիծաղում են։",
+      "en": "Grandpa Joe has a basket of red apples. Ruby puts the apples in the pie. Benny mixes with a big spoon. Grandpa makes the top of the pie. Ruby takes the hot pie out of the oven. Then they eat warm apple pie by the fire. Grandpa has a piece too. They all laugh.",
+      "hy": "Ջո պապիկը մի զամբյուղ կարմիր խնձոր ունի։ Ռուբին խնձորները դնում է կարկանդակի մեջ։ Բենին խառնում է մեծ գդալով։ Պապիկը պատրաստում է կարկանդակի վերին մասը։ Ռուբին տաք կարկանդակը հանում է ջեռոցից։ Հետո նրանք բուխարու մոտ տաք խնձորով կարկանդակ են ուտում։ Պապիկն էլ է մի կտոր ուտում։ Բոլորը ծիծաղում են։",
       "pic_words": [
         0,
         8,
-        18,
-        25,
-        34,
-        43
+        21,
+        28,
+        37,
+        46
       ]
     },
     {
@@ -2969,15 +2969,15 @@
       "voice": "chatterbox:sonia",
       "series": "MAX & FROSTY",
       "lang": "en-US",
-      "en": "Max and Rusty the fox go on a trip. They go into a dark cave with a lamp. Look! A big crystal shines in the dark. Then they meet a baby dragon. His name is Frosty. Frosty is tired. They all sleep together. In the evening, Frosty flies home to the castle.",
-      "hy": "Մաքսն ու Ռաստի աղվեսը ճամփորդության են գնում։ Նրանք լապտերով մտնում են մի մութ քարանձավ։ Նայի՛ր։ Մի մեծ բյուրեղ փայլում է մթության մեջ։ Հետո նրանք հանդիպում են մի փոքրիկ վիշապի։ Նրա անունը Ֆրոստի է։ Ֆրոստին հոգնած է։ Նրանք բոլորը միասին քնում են։ Երեկոյան Ֆրոստին թռչում է տուն՝ դղյակ։",
+      "en": "Max and Rusty the fox go on a trip. Max has a lamp. They go into a dark cave. Look! A big crystal shines in the dark. Then Max meets a baby dragon. His name is Frosty. Frosty is tired. They all take a nap. In the evening, Frosty flies home to the castle.",
+      "hy": "Մաքսն ու Ռաստի աղվեսը ճամփորդության են գնում։ Մաքսը լապտեր ունի։ Նրանք մտնում են մի մութ քարանձավ։ Նայի՛ր։ Մի մեծ բյուրեղ փայլում է մթության մեջ։ Հետո Մաքսը հանդիպում է մի փոքրիկ վիշապի։ Նրա անունը Ֆրոստի է։ Ֆրոստին հոգնած է։ Նրանք բոլորը միասին մի քիչ քնում են։ Երեկոյան Ֆրոստին թռչում է իր տունը՝ դղյակը։",
       "pic_words": [
         0,
         9,
-        18,
-        26,
-        36,
-        43
+        19,
+        27,
+        37,
+        45
       ]
     },
     {
@@ -2989,7 +2989,7 @@
       "voice": "chatterbox:sonia",
       "series": "MAX & FROSTY",
       "lang": "en-US",
-      "en": "Max has two good friends, Frosty the dragon and Rusty the fox. In a cave, Max finds a shiny crystal. They walk over a long bridge. Frosty flies! They find a big tree with little gold stars. Max hugs his friends. He loves them. Then they sit and look at the big castle.",
+      "en": "Max has two good friends: Frosty the dragon and Rusty the fox. In a cave, Max finds a shiny crystal. They walk over a long bridge. Frosty flies! They find a big tree with little gold stars. Max hugs his friends. He loves them. Then they sit and look at the big castle.",
       "hy": "Մաքսը երկու լավ ընկեր ունի՝ Ֆրոստի վիշապն ու Ռաստի աղվեսը։ Քարանձավում Մաքսը մի փայլուն բյուրեղ է գտնում։ Նրանք անցնում են մի երկար կամրջով։ Ֆրոստին թռչում է։ Նրանք գտնում են մի մեծ ծառ՝ փոքրիկ ոսկե աստղերով։ Մաքսը գրկում է ընկերներին։ Նա սիրում է նրանց։ Հետո նրանք նստում ու նայում են մեծ դղյակին։",
       "pic_words": [
         0,
@@ -3009,8 +3009,8 @@
       "voice": "chatterbox:sonia",
       "series": "MAX & FROSTY",
       "lang": "en-US",
-      "en": "Max has a new friend, Violet the fairy. Today, they fly on Frosty's back! They walk on a rainbow road to the castle. They open an old box. There is a pretty crystal inside! At night, they sleep next to Frosty. In the morning, they look at the castle again.",
-      "hy": "Մաքսը նոր ընկեր ունի՝ Վայոլետ փերին։ Այսօր նրանք թռչում են Ֆրոստիի մեջքին։ Նրանք ծիածանե ճանապարհով քայլում են դեպի դղյակ։ Նրանք բացում են մի հին արկղ։ Ներսում մի գեղեցիկ բյուրեղ կա։ Գիշերը նրանք քնում են Ֆրոստիի կողքին։ Առավոտյան նրանք նորից նայում են դղյակին։",
+      "en": "Max has a new friend, Violet the fairy. Today, they fly on Frosty's back! They walk on a rainbow road to the castle. They open a treasure box. There is a pretty crystal inside! At night, they sleep next to Frosty. In the morning, they look at the castle again.",
+      "hy": "Մաքսը նոր ընկեր ունի՝ Վայոլետ փերին։ Այսօր նրանք թռչում են՝ նստած Ֆրոստիի մեջքին։ Նրանք ծիածանե ճանապարհով քայլում են դեպի դղյակ։ Նրանք բացում են գանձերի մի սնդուկ։ Ներսում մի գեղեցիկ բյուրեղ կա։ Գիշերը նրանք քնում են Ֆրոստիի կողքին։ Առավոտյան նրանք նորից նայում են դղյակին։",
       "pic_words": [
         0,
         8,
@@ -3029,8 +3029,8 @@
       "voice": "chatterbox:sonia",
       "series": "MAX & FROSTY",
       "lang": "en-US",
-      "en": "Max has a tree house. Poppy the fairy and Coco the bunny come to play. At night, they see a star fall from the sky! Max takes a lamp, and they go into the forest. They find the star next to a big brown bear. The bear is very kind. He gives them a big hug. Then they sit on the hill and look at the castle.",
-      "hy": "Մաքսը ծառի վրա տնակ ունի։ Փոփի փերին ու Կոկո ճագարը գալիս են խաղալու։ Գիշերը նրանք տեսնում են, թե ինչպես է մի աստղ ընկնում երկնքից։ Մաքսը լապտեր է վերցնում, և նրանք գնում են անտառ։ Նրանք աստղը գտնում են մի մեծ գորշ արջի կողքին։ Արջը շատ բարի է։ Նա նրանց ամուր գրկում է։ Հետո նրանք նստում են բլրին ու նայում դղյակին։",
+      "en": "Max has a tree house. Poppy the fairy and Coco the bunny come to play. At night, they see a star fall from the sky! Max takes a lamp, and they go into the forest. They find the star next to a big brown bear. The bear is very kind. He gives them a big hug. Then they sit on a hill and look at the castle.",
+      "hy": "Մաքսը ծառի վրա տնակ ունի։ Փոփի փերին ու Կոկո ճագարը գալիս են խաղալու։ Գիշերը նրանք տեսնում են, թե ինչպես է մի աստղ ընկնում երկնքից։ Մաքսը լապտեր է վերցնում, և նրանք գնում են անտառ։ Նրանք աստղը գտնում են մի մեծ գորշ արջի կողքին։ Արջը շատ բարի է։ Նա նրանց ամուր գրկում է։ Հետո նրանք նստում են բլրի վրա ու նայում դղյակին։",
       "pic_words": [
         0,
         15,
