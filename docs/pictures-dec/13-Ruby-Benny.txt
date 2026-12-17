@@ -10,7 +10,7 @@ EVERY IMAGE
 - ONE landscape image, 3:2, a grid of 3 columns x 2 rows = SIX EQUAL SQUARE panels with thin white gutters, read left to right, top to bottom. Six panels, never more, never fewer.
 - Each panel shows one clear moment from that number's list, in order. Characters are whole, never cut by the panel edge; faces clearly visible and easy to read.
 - STYLE: a premium, award-winning children's picture book with the charm and expressive faces of a modern animated feature film, hand-painted in soft watercolor and gouache with delicate colored-pencil detail. Warm golden light, bright happy colors, very cute and cozy. The setting is a small family farm in America in winter: a big red barn, a white farmhouse with a porch, wooden fences, snowy fields and hills, a henhouse, a little frozen pond, and a warm farmhouse kitchen with a wood stove, a fireplace and a wooden table. Simple, clean backgrounds. Not photo-realistic, not 3D, not anime, not flat vector. Nothing scary.
-- NO TEXT: absolutely no text, letters, numbers, signs, street signs, labels, logos, speech bubbles, sound words (like BOOM, WHEE or BAA) or watermarks anywhere. Buckets, mugs, books, the tractor and the barn are plain, with no writing at all. Clocks have no numbers.
+- NO TEXT: absolutely no text, letters, numbers, signs, street signs, labels, logos, speech bubbles, sound words or onomatopoeia or watermarks anywhere. Buckets, mugs, books, the tractor and the barn are plain, with no writing at all. Clocks have no numbers.
 
 THE CHARACTERS (exactly the same faces, hair and clothes in every image)
 - RUBY: an 8-year-old girl, the big sister. Light skin, rosy cheeks, a few freckles, hazel eyes, long straight chestnut-brown hair in one thick braid. Indoors: a red-and-black checked flannel shirt and blue jeans. Outdoors: a dark-green puffy coat, a red knitted hat, red mittens, brown rubber boots. At night: pink flannel pajamas with little white hearts. Kind and clever.
@@ -27,7 +27,7 @@ NUMBER 1 — LOOKING FOR EGGS
 2. Inside the warm henhouse, a few brown hens sit on straw; Ruby and Benny look around with their baskets.
 3. Close-up: Ruby smiles and holds up one brown egg from the hay.
 4. Benny looks into an old rubber boot standing by the wall and finds two eggs inside, very surprised.
-5. A brown hen sits inside Grandpa Joe's old spare brown hat on a shelf; Ruby and Benny look up at it.
+5. A brown hen sits inside an old spare brown felt farmer's hat lying on a shelf (no adult in this panel); Ruby and Benny look up at it.
 6. Grandpa Joe holds the old spare hat with three eggs in it and laughs; Ruby and Benny laugh with him.
 
 NUMBER 2 — PICKLES AND THE SCARF
@@ -35,7 +35,7 @@ NUMBER 2 — PICKLES AND THE SCARF
 2. Pickles munches a carrot; an apple and some hay lie next to him.
 3. Benny (winter outfit) walks proudly in the yard with a very long green knitted scarf around his neck, the end hanging down.
 4. Pickles stares at the end of the green scarf with big hungry eyes, licking his lips.
-5. Pickles holds the end of the scarf in his mouth and pulls; the scarf slides off Benny's neck; Benny looks surprised (funny).
+5. Pickles tugs the loose end of the scarf with his teeth; the scarf slips gently off Benny's shoulders; Benny looks surprised (funny).
 6. Pickles runs across the snowy yard with the long green scarf in his mouth; Benny runs after him; Ruby (winter outfit) laughs by the fence.
 
 NUMBER 3 — WARM MILK
@@ -56,7 +56,7 @@ NUMBER 4 — THE BIG TRACTOR
 
 NUMBER 5 — A SURPRISE IN THE BARN
 1. In the farmhouse kitchen, Muffin's cat bed by the stove is empty; Ruby (indoor outfit) points at it.
-2. Ruby and Benny look under the kitchen table and behind a chair, searching.
+2. Ruby and Benny (indoor outfits) look under the kitchen table and behind a chair, searching.
 3. Ruby and Benny (winter outfits) walk to the red barn through the snow, holding hands.
 4. Inside the barn, Ruby and Benny stop and listen, hands by their ears, near a pile of hay.
 5. Muffin lies in a cozy nest in the hay with four tiny kittens (gray, white, striped, orange) cuddled next to her.
@@ -100,7 +100,7 @@ NUMBER 10 — GRANDPA'S BOOTS
 3. Close-up: Benny's little legs stick out of the huge boots that reach his knees (funny).
 4. Benny, now in his yellow coat and blue hat but wearing Grandpa's giant brown boots instead of his own yellow boots, walks out into the snowy yard with slow big steps, arms out for balance.
 5. Benny falls softly face-first into the soft snow; the giant brown boots stay standing behind him, and his feet are in socks (funny, not hurt).
-6. Grandpa Joe lifts Benny up, laughing, and holds out Benny's own small yellow boots; Benny smiles with snow on his nose.
+6. Grandpa Joe, laughing, has lifted Benny up; Benny, snow on his nose, smiles and pulls on his own small yellow boots.
 
 NUMBER 11 — WHERE IS THE HEN?
 1. Ruby (winter outfit) points at the brown hens on their nests in the henhouse, puzzled; one nest is empty.
@@ -121,8 +121,8 @@ NUMBER 12 — CARROTS FOR CHESTNUT
 NUMBER 13 — THE ICY POND
 1. A small pond on the farm is covered with smooth white-blue ice; snowy trees around it.
 2. Grandpa Joe stands with Ruby and Benny (winter outfits) on the snowy bank, one arm gently out in front of them, shaking his head kindly.
-3. Ruby and Benny stand on the snowy bank and look at the frozen pond, smiling.
-4. Three white ducks waddle across the snow to the edge of the ice; Ruby and Benny watch from the bank.
+3. Ruby and Benny stand on the snowy bank next to Grandpa Joe and look at the frozen pond, smiling.
+4. Three white ducks waddle across the snow to the edge of the ice; Ruby, Benny and Grandpa Joe watch from the bank.
 5. One duck steps onto the ice and slides with its wings out, surprised; the other two ducks watch from the edge.
 6. The duck spins on the ice like a little skater; Ruby and Benny laugh and clap on the snowy bank; Grandpa Joe smiles next to them.
 
@@ -131,13 +131,13 @@ NUMBER 14 — A HAT FOR PICKLES
 2. Ruby sits in an armchair by the fire and knits with two knitting needles, concentrating.
 3. Ruby still knits; Benny is asleep on the sofa and Muffin sleeps on the rug; evening light.
 4. Ruby holds up a small white knitted hat with a little pompom and two holes on top, proud.
-5. Benny tries the hat on: it sits on top of his head, far too small (funny); Ruby laughs.
-6. Pickles the goat wears the little white hat, his horns poking through the two holes, looking very proud; Ruby and Benny smile.
+5. Benny tries the hat on: it sits on top of his head, far too small (funny); Ruby holds her hands up, laughing; it is too small for her too.
+6. In the snowy farmyard, Pickles the goat wears the little white hat, his horns poking through the two holes, looking very proud; Ruby and Benny (winter outfits) smile.
 
 NUMBER 15 — GOOD NIGHT, FARM
 1. Wide view: the farm at dusk, a purple sky, warm lights in the farmhouse windows, snow on the roofs.
 2. Ruby and Benny (winter outfits) wave at two sleepy cows in the barn; a lantern glows.
-3. Ruby and Benny wave at fluffy sheep and hens sitting on a perch in the barn.
+3. Ruby and Benny wave at fluffy sheep lying in the hay and at hens sitting on a wooden perch in the barn.
 4. Benny gives Pickles the goat a red apple; Pickles takes it happily.
 5. Inside the farmhouse, Muffin the cat sleeps curled up on a rug in front of the warm fireplace.
 6. Ruby and Benny sleep in their beds in pajamas under warm quilts; the moon shines over the snowy farm outside the window.

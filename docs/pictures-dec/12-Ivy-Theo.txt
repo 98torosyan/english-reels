@@ -10,7 +10,7 @@ EVERY IMAGE
 - ONE landscape image, 3:2, a grid of 3 columns x 2 rows = SIX EQUAL SQUARE panels with thin white gutters, read left to right, top to bottom. Six panels, never more, never fewer.
 - Each panel shows one clear moment from that number's list, in order. Characters are whole, never cut by the panel edge; faces clearly visible and easy to read.
 - STYLE: a premium, award-winning children's picture book with the charm and expressive faces of a modern animated feature film, hand-painted in soft watercolor and gouache with delicate colored-pencil detail. Warm golden light, bright happy colors, very cute and cozy. The setting is a small, friendly American town in winter: little wooden houses with front porches and snowy front yards, a big bare maple tree in Ivy's yard, a cozy corner bakery with a warm window, an old brick library, a cozy kitchen with a checked tablecloth. Simple, clean backgrounds. Not photo-realistic, not 3D, not anime, not flat vector. Nothing scary.
-- NO TEXT: absolutely no text, letters, numbers, signs, street signs, labels, logos, speech bubbles, sound words (like BOOM, WHEE or BAA) or watermarks anywhere. Mugs, boxes, books, the bakery, the truck and the mailbox are plain, with no writing at all. Clocks have no numbers.
+- NO TEXT: absolutely no text, letters, numbers, signs, street signs, labels, logos, speech bubbles, sound words or onomatopoeia or watermarks anywhere. Mugs, boxes, the bakery and the truck are plain, with no writing at all. Books show only pictures, never words. Clocks have no numbers.
 
 THE CHARACTERS (exactly the same faces, hair and clothes in every image)
 - IVY: a 6-year-old girl, the main character. Warm brown skin, a round face, big dark-brown eyes, a wide smile with dimples. Dark-brown curly hair in two round puffs tied with mint-green hair ties. Indoors: a lavender sweater with a small yellow star on the front, navy leggings, fuzzy white socks. Outdoors: a teal puffy coat, a mustard-yellow knitted hat with ear flaps, mustard-yellow mittens, purple snow boots. At night: light-blue pajamas with little white clouds. Cheerful, kind and curious.
@@ -61,7 +61,7 @@ NUMBER 5 — A SNOWMAN FOR GRANDMA
 3. Close-up: Theo puts a carrot nose on the snowman; Ivy presses two round black buttons into its tummy.
 4. Ivy stands on tiptoe and wraps a pink knitted scarf around the snowman's neck.
 5. Grandma Rose at the window sees the snowman with her pink scarf and laughs, her hand on her cheek.
-6. Wide view: Grandma waves from the window; Ivy and Theo stand by the snowman with the pink scarf and wave back.
+6. Wide view: Grandma waves from the window; Ivy and Theo stand by the snowman with the pink scarf and wave back to her.
 
 NUMBER 6 — AT THE LIBRARY
 1. Ivy and Theo (winter outfits) walk up the steps of a pretty old brick library on a snowy day (no sign).
@@ -73,7 +73,7 @@ NUMBER 6 — AT THE LIBRARY
 
 NUMBER 7 — SATURDAY PANCAKES
 1. Ivy's Dad in a white apron stands at the stove with a frying pan; Ivy (pajamas) watches from a stool.
-2. Close-up: Ivy drops blueberries onto a round pancake in the pan.
+2. Close-up: Ivy, standing on her stool next to Dad, drops blueberries onto a round pancake in the pan that Dad holds.
 3. Dad flips a pancake high up in the air with the pan; Ivy watches with big eyes.
 4. The pancake lies on the kitchen floor; Dad and Ivy look at it, surprised (funny).
 5. Peanut the dachshund dashes across the kitchen floor and grabs the pancake, ears flying.
@@ -101,7 +101,7 @@ NUMBER 10 — THEO'S LOOSE TOOTH
 3. In Ivy's kitchen, Grandma Rose hands Theo a big shiny red apple; Ivy stands next to Theo (indoor outfits).
 4. Theo takes a big crunchy bite of the apple.
 5. Close-up: Theo holds up the apple; a tiny white tooth sits in the bite mark; Ivy and Grandma Rose look amazed.
-6. Theo grins proudly, showing a small gap where the tooth was; Ivy and Grandma Rose clap.
+6. Theo grins proudly, showing a small, clean gap where the tooth was (no blood); Ivy and Grandma Rose clap.
 
 NUMBER 11 — A NEW DRUM
 1. Ivy (indoor outfit) opens a gift and holds up a small blue drum with two drumsticks, delighted.
@@ -116,7 +116,7 @@ NUMBER 12 — A NEW FRIEND
 2. June's Mom and Dad carry plain cardboard boxes (no writing) and a lamp into the yellow house.
 3. June sits alone on the front steps of the yellow house, hugging her knees, looking shy.
 4. Ivy and Theo (winter outfits) walk up to June and wave hello with friendly smiles.
-5. June smiles a big smile and jumps up from the steps.
+5. June smiles a big smile, nods yes and jumps up from the steps; Ivy and Theo smile at her.
 6. Ivy, Theo and June build a big snowman together in the yard, laughing; Peanut runs around them.
 
 NUMBER 13 — GRANDMA'S STORY
