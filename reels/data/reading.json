@@ -2669,15 +2669,15 @@
       "voice": "chatterbox:sonia",
       "series": "STORY TIME",
       "lang": "en-US",
-      "en": "It is very cold today. Grandpa Joe and Ruby go to the barn. The cows are warm in the hay. Grandpa gets a bucket of milk. In the kitchen, Ruby makes warm milk with honey. Benny drinks it. Now he has a white mustache!",
-      "hy": "Այսօր շատ ցուրտ է։ Պապիկ Ջոն ու Ռուբին գնում են գոմ։ Խոտի մեջ կովերին տաք է։ Պապիկը մի դույլ կաթ է կթում։ Խոհանոցում Ռուբին մեղրով տաք կաթ է պատրաստում։ Բենին խմում է։ Հիմա նա սպիտակ բեղեր ունի։",
+      "en": "It is a cold day. Ruby and Benny visit the cows. Ruby milks a cow, and Benny helps. In the kitchen, Ruby pours warm milk for Benny. They drink the warm milk. Yum! Muffin, Pickles and Bubbles drink milk too. Even Chestnut and a little duck have some!",
+      "hy": "Ցուրտ օր է։ Ռուբին ու Բենին գնում են կովերի մոտ։ Ռուբին կով է կթում, իսկ Բենին օգնում է։ Խոհանոցում Ռուբին տաք կաթ է լցնում Բենիի համար։ Նրանք խմում են տաք կաթը։ Համո՜վ է։ Մաֆինը, Փիքլզն ու Բաբլզն էլ են կաթ խմում։ Նույնիսկ Չեսթնաթն ու մի փոքրիկ բադիկ են մի քիչ խմում։",
       "pic_words": [
         0,
-        5,
-        13,
-        20,
-        26,
-        35
+        11,
+        18,
+        27,
+        33,
+        40
       ]
     },
     {
@@ -2749,15 +2749,15 @@
       "voice": "chatterbox:sonia",
       "series": "STORY TIME",
       "lang": "en-US",
-      "en": "Grandpa Joe has a basket of red apples. Ruby washes the apples. Benny puts sugar on them. Grandpa puts the pie in the oven. The kitchen smells so good. They eat warm apple pie by the fire.",
-      "hy": "Պապիկ Ջոն մի զամբյուղ կարմիր խնձոր ունի։ Ռուբին լվանում է խնձորները։ Բենին դրանց վրա շաքար է ցանում։ Պապիկը կարկանդակը դնում է ջեռոցը։ Խոհանոցում այնքա՜ն լավ հոտ է գալիս։ Նրանք բուխարու մոտ տաք խնձորով կարկանդակ են ուտում։",
+      "en": "Grandpa Joe has a basket of red apples. Ruby puts the apples in the pie, and Benny mixes. Grandpa makes the top of the pie. Ruby takes the hot pie out of the oven. Then they eat warm apple pie by the fire. Grandpa has a piece too. They all laugh.",
+      "hy": "Պապիկ Ջոն մի զամբյուղ կարմիր խնձոր ունի։ Ռուբին խնձորները դնում է կարկանդակի մեջ, իսկ Բենին խառնում է։ Պապիկը պատրաստում է կարկանդակի վերևի մասը։ Ռուբին տաք կարկանդակը հանում է ջեռոցից։ Հետո նրանք բուխարու մոտ տաք խնձորով կարկանդակ են ուտում։ Պապիկն էլ է մի կտոր վերցնում։ Բոլորը ծիծաղում են։",
       "pic_words": [
         0,
         8,
-        12,
-        17,
-        24,
-        29
+        18,
+        25,
+        34,
+        43
       ]
     },
     {
@@ -2918,6 +2918,46 @@
         25,
         32,
         40
+      ]
+    },
+    {
+      "id": "maple-angels",
+      "number": 197,
+      "title": "Peanut in the snow",
+      "title_hy": "Փինաթը ձյան մեջ",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAPLE STREET",
+      "lang": "en-US",
+      "en": "Ivy and Theo make snow angels. They get up and look. So pretty! Peanut rolls in the snow. Ivy and Theo laugh. Peanut licks Ivy's face. It tickles! They all run and play in the snow. Ivy and Theo hug Peanut. What a fun day!",
+      "hy": "Այվին ու Թեոն ձյունե հրեշտակներ են սարքում։ Նրանք վեր են կենում ու նայում։ Ի՜նչ գեղեցիկ են։ Փինաթը թավալ է գալիս ձյան մեջ։ Այվին ու Թեոն ծիծաղում են։ Փինաթը լիզում է Այվիի դեմքը։ Խուտուտ է գալիս։ Նրանք բոլորը վազում ու խաղում են ձյան մեջ։ Այվին ու Թեոն գրկում են Փինաթին։ Ի՜նչ ուրախ օր է։",
+      "pic_words": [
+        0,
+        6,
+        13,
+        22,
+        28,
+        36
+      ]
+    },
+    {
+      "id": "farm-snowman",
+      "number": 198,
+      "title": "A snowman on the farm",
+      "title_hy": "Ձնեմարդ ֆերմայում",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "STORY TIME",
+      "lang": "en-US",
+      "en": "Ruby and Benny roll a big snowball. They make a snowman with a red scarf. He has a hat and a carrot nose. Hello, snowman! The sun goes down. Ruby and Benny sit and look at him. By the fire, Ruby reads a book about a snowman. Then they go to sleep. Good night, snowman!",
+      "hy": "Ռուբին ու Բենին մի մեծ ձնագունդ են գլորում։ Նրանք կարմիր շարֆով ձնեմարդ են սարքում։ Նա գլխարկ ու գազարե քիթ ունի։ Բարև, ձնեմա՛րդ։ Արևը մայր է մտնում։ Ռուբին ու Բենին նստում ու նայում են նրան։ Բուխարու մոտ Ռուբին ձնեմարդու մասին գիրք է կարդում։ Հետո նրանք քնում են։ Բարի գիշեր, ձնեմա՛րդ։",
+      "pic_words": [
+        0,
+        7,
+        15,
+        25,
+        37,
+        47
       ]
     }
   ]
