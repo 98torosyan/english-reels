@@ -8873,7 +8873,7 @@
       "content_id": "tools",
       "title": "Tools story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "title": "Tools",
@@ -8932,7 +8932,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-20-story-tools/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-17T17:36+04:00",
+      "ig_media_id": "17927741469225045"
     },
     {
       "id": "2026-12-17-reading-nara-tower",
