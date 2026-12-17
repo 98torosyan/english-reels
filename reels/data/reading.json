@@ -2369,8 +2369,8 @@
       "voice": "chatterbox:sonia",
       "series": "MAPLE STREET",
       "lang": "en-US",
-      "en": "It is morning. Ivy looks out the window. Everything is white! It is a snow day. Ivy and her friend Theo run outside in warm coats. They lie in the snow and move their arms and legs. Look! Two snow angels! Peanut the dog jumps in too and makes a little snow dog.",
-      "hy": "Առավոտ է։ Այվին նայում է պատուհանից։ Ամեն ինչ սպիտակ է։ Ձյան օր է։ Այվին ու նրա ընկեր Թեոն տաք բաճկոններով դուրս են վազում։ Նրանք պառկում են ձյան մեջ ու շարժում ձեռքերն ու ոտքերը։ Նայի՛ր։ Երկու ձյունե հրեշտակ։ Փինաթ շնիկն էլ է ցատկում ձյան մեջ ու փոքրիկ ձյունե շնիկ սարքում։",
+      "en": "It is morning. Ivy looks out the window. Everything is white! It is a snow day. Ivy and her friend Theo run outside in warm coats. They lie in the snow and move their arms and legs. Look! Two snow angels! Peanut the dog jumps in too and rolls in the snow.",
+      "hy": "Առավոտ է։ Այվին նայում է պատուհանից։ Ամեն ինչ սպիտակ է։ Ձյան օր է։ Այվին ու նրա ընկեր Թեոն տաք բաճկոններով դուրս են վազում։ Նրանք պառկում են ձյան մեջ ու շարժում ձեռքերն ու ոտքերը։ Նայի՛ր։ Երկու ձյունե հրեշտակ։ Փինաթ շնիկն էլ է ցատկում ձյան մեջ ու թավալ գալիս։",
       "pic_words": [
         0,
         8,
@@ -2409,15 +2409,15 @@
       "voice": "chatterbox:sonia",
       "series": "MAPLE STREET",
       "lang": "en-US",
-      "en": "Theo has a new red sled. Ivy and Theo pull it up the big hill. They sit on the sled. One, two, three, go! The sled goes fast down the hill. Oh no! It goes into a big pile of snow. Ivy and Theo have snow on their heads. They laugh and laugh.",
-      "hy": "Թեոն նոր կարմիր սահնակ ունի։ Այվին ու Թեոն այն քաշելով բարձրանում են մեծ բլուրը։ Նրանք նստում են սահնակին։ Մեկ, երկու, երեք, գնացի՜նք։ Սահնակն արագ սահում է բլրից ցած։ Վա՜յ։ Այն մտնում է ձյան մեծ կույտի մեջ։ Այվիի ու Թեոյի գլխին ձյուն կա։ Նրանք ծիծաղում են ու ծիծաղում։",
+      "en": "Theo has a new red sled. Ivy and Theo pull it up the big hill. They sit on the sled. One, two, three, go! The sled goes fast down the hill. Oh no! They fall into the snow. Peanut runs to them. They hug him and laugh.",
+      "hy": "Թեոն նոր կարմիր սահնակ ունի։ Այվին ու Թեոն այն քաշելով բարձրանում են մեծ բլուրը։ Նրանք նստում են սահնակին։ Մեկ, երկու, երեք, գնացի՜նք։ Սահնակն արագ սահում է բլրից ցած։ Վա՜յ։ Նրանք ընկնում են ձյան մեջ։ Փինաթը վազում է նրանց մոտ։ Նրանք գրկում են նրան ու ծիծաղում։",
       "pic_words": [
         0,
         6,
         15,
         24,
         31,
-        41
+        38
       ]
     },
     {
@@ -2629,14 +2629,14 @@
       "voice": "chatterbox:sonia",
       "series": "STORY TIME",
       "lang": "en-US",
-      "en": "Ruby and her little brother Benny help Grandpa Joe on his farm. Every morning, they look for eggs. Ruby finds one egg in the hay. Benny finds two eggs in a big boot! Then they hear a hen. She is in Grandpa's hat! There are three more eggs in the hat! Grandpa laughs.",
-      "hy": "Ռուբին ու նրա փոքր եղբայր Բենին օգնում են պապիկ Ջոյին նրա ֆերմայում։ Ամեն առավոտ նրանք ձու են փնտրում։ Ռուբին խոտի մեջ մեկ ձու է գտնում։ Բենին երկու ձու է գտնում մի մեծ երկարաճիտ կոշիկի մեջ։ Հետո նրանք մի հավի ձայն են լսում։ Նա պապիկի գլխարկի մեջ է։ Գլխարկի մեջ ևս երեք ձու կա։ Պապիկը ծիծաղում է։",
+      "en": "Ruby and her little brother Benny help Grandpa Joe on his farm. Every morning, they look for eggs. Ruby finds one egg in the hay. Benny finds eggs in a big boot! Then they hear a hen. She is in Grandpa's old hat! There are two more eggs in the hat! Grandpa laughs.",
+      "hy": "Ռուբին ու նրա փոքր եղբայր Բենին օգնում են պապիկ Ջոյին նրա ֆերմայում։ Ամեն առավոտ նրանք ձու են փնտրում։ Ռուբին խոտի մեջ մեկ ձու է գտնում։ Բենին մի մեծ երկարաճիտ կոշիկի մեջ ձվեր է գտնում։ Հետո նրանք մի հավի ձայն են լսում։ Նա պապիկի հին գլխարկի մեջ է։ Գլխարկի մեջ ևս երկու ձու կա։ Պապիկը ծիծաղում է։",
       "pic_words": [
         0,
         12,
         18,
         25,
-        33,
+        32,
         43
       ]
     },
@@ -2649,7 +2649,7 @@
       "voice": "chatterbox:sonia",
       "series": "STORY TIME",
       "lang": "en-US",
-      "en": "Pickles is a little white goat. He eats grass, apples and carrots. Today, Benny wears a long green scarf. Pickles sees the scarf. Yum! He pulls and pulls, and the scarf comes off! Pickles runs away with it. Benny runs after him, and Ruby laughs.",
+      "en": "Pickles is a little white goat. He eats hay, apples and carrots. Today, Benny wears a long green scarf. Pickles sees the scarf. Yum! He pulls and pulls, and the scarf comes off! Pickles runs away with it. Benny runs after him, and Ruby laughs.",
       "hy": "Փիքլզը փոքրիկ սպիտակ այծիկ է։ Նա խոտ, խնձոր ու գազար է ուտում։ Այսօր Բենին երկար կանաչ շարֆ է կապել։ Փիքլզը տեսնում է շարֆը։ Համո՜վ է։ Նա քաշում է ու քաշում, ու շարֆն ընկնում է Բենիի վզից։ Փիքլզը փախչում է շարֆով։ Բենին վազում է նրա հետևից, իսկ Ռուբին ծիծաղում է։",
       "pic_words": [
         0,
