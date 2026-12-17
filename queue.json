@@ -8815,7 +8815,7 @@
       "content_id": "arev-school",
       "title": "The new girl story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/arev-school/1.jpg",
@@ -8826,7 +8826,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-22-story-arev-school/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-17T14:07+04:00",
+      "ig_media_id": "18085103888724655"
     },
     {
       "id": "2026-12-20-words-tools",
