@@ -45,25 +45,36 @@
   "sona-mitten",
   "sona-bath"
  ],
- "8-Finn-Hazel.txt": [
-  "finn-library",
-  "finn-sled",
-  "finn-snowball",
-  "finn-pizza",
-  "finn-sick"
+ "12-Ivy-Theo.txt": [
+  "maple-snowday",
+  "maple-cookies",
+  "maple-sled",
+  "maple-peanut",
+  "maple-snowman",
+  "maple-library",
+  "maple-pancakes",
+  "maple-birds",
+  "maple-box",
+  "maple-tooth",
+  "maple-drum",
+  "maple-june",
+  "maple-goodnight"
  ],
- "9-Luna-Maple.txt": [
-  "luna-cocoa",
-  "luna-pancakes",
-  "luna-snowman",
-  "luna-bus",
-  "luna-gift"
- ],
- "11-Mila-Leo.txt": [
-  "mila-skate",
-  "mila-jumper",
-  "mila-icedino",
-  "mila-shadows",
-  "st-boot"
+ "13-Ruby-Benny.txt": [
+  "farm-eggs",
+  "farm-scarf",
+  "farm-milk",
+  "farm-tractor",
+  "farm-kittens",
+  "farm-sled",
+  "farm-pie",
+  "farm-pig",
+  "farm-lamb",
+  "farm-boots",
+  "farm-hen",
+  "farm-horse",
+  "farm-pond",
+  "farm-hat",
+  "farm-goodnight"
  ]
 }
