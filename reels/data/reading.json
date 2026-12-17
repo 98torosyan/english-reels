@@ -2959,6 +2959,86 @@
         37,
         47
       ]
+    },
+    {
+      "id": "max-cave",
+      "number": 199,
+      "title": "Max meets Frosty",
+      "title_hy": "Մաքսը հանդիպում է Ֆրոստիին",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAX & FROSTY",
+      "lang": "en-US",
+      "en": "Max and Rusty the fox go on a trip. They go into a dark cave with a lamp. Look! A big crystal shines in the dark. Then they meet a baby dragon. His name is Frosty. Frosty is tired. They all sleep together. In the evening, Frosty flies home to the castle.",
+      "hy": "Մաքսն ու Ռաստի աղվեսը ճամփորդության են գնում։ Նրանք լապտերով մտնում են մի մութ քարանձավ։ Նայի՛ր։ Մի մեծ բյուրեղ փայլում է մթության մեջ։ Հետո նրանք հանդիպում են մի փոքրիկ վիշապի։ Նրա անունը Ֆրոստի է։ Ֆրոստին հոգնած է։ Նրանք բոլորը միասին քնում են։ Երեկոյան Ֆրոստին թռչում է տուն՝ դղյակ։",
+      "pic_words": [
+        0,
+        9,
+        18,
+        26,
+        36,
+        43
+      ]
+    },
+    {
+      "id": "max-bridge",
+      "number": 200,
+      "title": "The star tree",
+      "title_hy": "Աստղերի ծառը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAX & FROSTY",
+      "lang": "en-US",
+      "en": "Max has two good friends, Frosty the dragon and Rusty the fox. In a cave, Max finds a shiny crystal. They walk over a long bridge. Frosty flies! They find a big tree with little gold stars. Max hugs his friends. He loves them. Then they sit and look at the big castle.",
+      "hy": "Մաքսը երկու լավ ընկեր ունի՝ Ֆրոստի վիշապն ու Ռաստի աղվեսը։ Քարանձավում Մաքսը մի փայլուն բյուրեղ է գտնում։ Նրանք անցնում են մի երկար կամրջով։ Ֆրոստին թռչում է։ Նրանք գտնում են մի մեծ ծառ՝ փոքրիկ ոսկե աստղերով։ Մաքսը գրկում է ընկերներին։ Նա սիրում է նրանց։ Հետո նրանք նստում ու նայում են մեծ դղյակին։",
+      "pic_words": [
+        0,
+        12,
+        20,
+        28,
+        37,
+        44
+      ]
+    },
+    {
+      "id": "max-rainbow",
+      "number": 201,
+      "title": "The rainbow road",
+      "title_hy": "Ծիածանե ճանապարհը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAX & FROSTY",
+      "lang": "en-US",
+      "en": "Max has a new friend, Violet the fairy. Today, they fly on Frosty's back! They walk on a rainbow road to the castle. They open an old box. There is a pretty crystal inside! At night, they sleep next to Frosty. In the morning, they look at the castle again.",
+      "hy": "Մաքսը նոր ընկեր ունի՝ Վայոլետ փերին։ Այսօր նրանք թռչում են Ֆրոստիի մեջքին։ Նրանք ծիածանե ճանապարհով քայլում են դեպի դղյակ։ Նրանք բացում են մի հին արկղ։ Ներսում մի գեղեցիկ բյուրեղ կա։ Գիշերը նրանք քնում են Ֆրոստիի կողքին։ Առավոտյան նրանք նորից նայում են դղյակին։",
+      "pic_words": [
+        0,
+        8,
+        14,
+        23,
+        34,
+        41
+      ]
+    },
+    {
+      "id": "max-star",
+      "number": 202,
+      "title": "The falling star",
+      "title_hy": "Ընկնող աստղը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MAX & FROSTY",
+      "lang": "en-US",
+      "en": "Max has a tree house. Poppy the fairy and Coco the bunny come to play. At night, they see a star fall from the sky! Max takes a lamp, and they go into the forest. They find the star next to a big brown bear. The bear is very kind. He gives them a big hug. Then they sit on the hill and look at the castle.",
+      "hy": "Մաքսը ծառի վրա տնակ ունի։ Փոփի փերին ու Կոկո ճագարը գալիս են խաղալու։ Գիշերը նրանք տեսնում են, թե ինչպես է մի աստղ ընկնում երկնքից։ Մաքսը լապտեր է վերցնում, և նրանք գնում են անտառ։ Նրանք աստղը գտնում են մի մեծ գորշ արջի կողքին։ Արջը շատ բարի է։ Նա նրանց ամուր գրկում է։ Հետո նրանք նստում են բլրին ու նայում դղյակին։",
+      "pic_words": [
+        0,
+        15,
+        25,
+        35,
+        45,
+        56
+      ]
     }
   ]
 }
