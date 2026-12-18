@@ -9097,7 +9097,7 @@
       "content_id": "pets",
       "title": "Pets story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "title": "Pets",
@@ -9156,7 +9156,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-18-story-pets/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-18T17:36+04:00",
+      "ig_media_id": "18138252400758499"
     },
     {
       "id": "2026-12-23-reading-toby-apple",
