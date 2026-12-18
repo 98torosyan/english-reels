@@ -8980,7 +8980,7 @@
       "content_id": "nara-tower",
       "title": "The tall tower story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/nara-tower/1.jpg",
@@ -8991,7 +8991,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-17-story-nara-tower/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-18T10:36+04:00",
+      "ig_media_id": "17886912222630299"
     },
     {
       "id": "2026-12-17-reading-hayk-puppy",
