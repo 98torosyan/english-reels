@@ -11208,6 +11208,52 @@
       }
     },
     {
+      "id": "2026-12-30-reading-farm-eggs",
+      "date": "2026-12-30",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "farm-eggs",
+      "title": "Story time 182",
+      "caption": "Պատմության ժամ · Story time\nLooking for eggs · Ձվերի որոնում (A1)\n\nRuby and her little brother Benny help Grandpa Joe on his farm. Every morning, they look for eggs. Ruby finds one egg in the hay. Benny finds eggs in a big boot! Then they hear a hen. She is in Grandpa's old hat! There are two more eggs in the hat! Grandpa laughs.\n\nԹարգմանություն՝\nՌուբին ու նրա փոքր եղբայր Բենին օգնում են պապիկ Ջոյին նրա ֆերմայում։ Ամեն առավոտ նրանք ձու են փնտրում։ Ռուբին խոտի մեջ մեկ ձու է գտնում։ Բենին մի մեծ երկարաճիտ կոշիկի մեջ ձվեր է գտնում։ Հետո նրանք մի հավի ձայն են լսում։ Նա պապիկի հին գլխարկի մեջ է։ Գլխարկի մեջ ևս երկու ձու կա։ Պապիկը ծիծաղում է։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "farm-eggs",
+        "music": "quiet-page.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-reading-farm-eggs/reading-farm-eggs.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-reading-farm-eggs/cover.jpg"
+      }
+    },
+    {
+      "id": "2026-12-30-story-farm-eggs",
+      "date": "2026-12-30",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "farm-eggs",
+      "title": "Looking for eggs story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/farm-eggs/1.jpg",
+          "title": "Looking for eggs",
+          "hook": "Ruby and her little brother Benny\nhelp Grandpa Joe on his farm.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-story-farm-eggs/story.jpg"
+      }
+    },
+    {
       "id": "2026-12-30-words-music",
       "date": "2026-12-30",
       "time": "17:00",
@@ -11763,6 +11809,98 @@
       }
     },
     {
+      "id": "2027-01-03-reading-maple-snowday",
+      "date": "2027-01-03",
+      "time": "10:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "maple-snowday",
+      "title": "Daily reading 169",
+      "caption": "Կարդանք միասին · Daily reading\nSnow day! · Ձյան օր (A1)\n\nIt is morning. Ivy looks out the window. Everything is white! It is a snow day. Ivy and her friend Theo run outside in warm coats. They lie in the snow and move their arms and legs. Look! Two snow angels! Peanut the dog jumps in too and rolls in the snow.\n\nԹարգմանություն՝\nԱռավոտ է։ Այվին նայում է պատուհանից։ Ամեն ինչ սպիտակ է։ Ձյան օր է։ Այվին ու նրա ընկեր Թեոն տաք բաճկոններով դուրս են վազում։ Նրանք պառկում են ձյան մեջ ու շարժում ձեռքերն ու ոտքերը։ Նայի՛ր։ Երկու ձյունե հրեշտակ։ Փինաթ շնիկն էլ է ցատկում ձյան մեջ ու թավալ գալիս։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "maple-snowday",
+        "music": "evening-strings.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-03-reading-maple-snowday/reading-maple-snowday.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-03-reading-maple-snowday/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-03-story-maple-snowday",
+      "date": "2027-01-03",
+      "time": "10:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "maple-snowday",
+      "title": "Snow day! story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/maple-snowday/1.jpg",
+          "title": "Snow day!",
+          "hook": "It is morning. Ivy\nlooks out the window.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-03-story-maple-snowday/story.jpg"
+      }
+    },
+    {
+      "id": "2027-01-03-reading-farm-scarf",
+      "date": "2027-01-03",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "farm-scarf",
+      "title": "Story time 183",
+      "caption": "Պատմության ժամ · Story time\nPickles and the scarf · Փիքլզն ու շարֆը (A1)\n\nPickles is a little white goat. He eats hay, apples and carrots. Today, Benny wears a long green scarf. Pickles sees the scarf. Yum! He pulls and pulls, and the scarf comes off! Pickles runs away with it. Benny runs after him, and Ruby laughs.\n\nԹարգմանություն՝\nՓիքլզը փոքրիկ սպիտակ այծիկ է։ Նա խոտ, խնձոր ու գազար է ուտում։ Այսօր Բենին երկար կանաչ շարֆ է կապել։ Փիքլզը տեսնում է շարֆը։ Համո՜վ է։ Նա քաշում է ու քաշում, ու շարֆն ընկնում է Բենիի վզից։ Փիքլզը փախչում է շարֆով։ Բենին վազում է նրա հետևից, իսկ Ռուբին ծիծաղում է։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "farm-scarf",
+        "music": "evening-strings.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-03-reading-farm-scarf/reading-farm-scarf.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-03-reading-farm-scarf/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-03-story-farm-scarf",
+      "date": "2027-01-03",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "farm-scarf",
+      "title": "Pickles and the scarf story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/farm-scarf/1.jpg",
+          "title": "Pickles and the scarf",
+          "hook": "Pickles is a\nlittle white goat.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-03-story-farm-scarf/story.jpg"
+      }
+    },
+    {
       "id": "2027-01-03-words-space",
       "date": "2027-01-03",
       "time": "17:00",
@@ -11853,6 +11991,98 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-03-story-space/story.jpg"
+      }
+    },
+    {
+      "id": "2027-01-04-reading-maple-cookies",
+      "date": "2027-01-04",
+      "time": "10:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "maple-cookies",
+      "title": "Daily reading 170",
+      "caption": "Կարդանք միասին · Daily reading\nCookies for Mr. Bloom · Թխվածքաբլիթներ պարոն Բլումի համար (A1)\n\nIvy and Grandma Rose make cookies. Ivy puts in sugar, eggs and chocolate chips. The cookies are big and brown. They smell so good! Ivy takes a plate to Mr. Bloom at the bakery. Mr. Bloom is very surprised. The cookies are for him! He smiles and gives Ivy a warm cinnamon roll.\n\nԹարգմանություն՝\nԱյվին ու տատիկ Ռոուզը թխվածքաբլիթ են պատրաստում։ Այվին ամանի մեջ շաքար, ձու ու շոկոլադի կտորներ է լցնում։ Թխվածքաբլիթները մեծ են ու շագանակագույն։ Այնքա՜ն լավ բույր ունեն։ Այվին մի ափսե թխվածքաբլիթ է տանում փուռ՝ պարոն Բլումին։ Պարոն Բլումը շատ է զարմանում։ Թխվածքաբլիթները նրա համար են։ Նա ժպտում է ու Այվիին տաք դարչինով բուլկի տալիս։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "maple-cookies",
+        "music": "calm-study.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-04-reading-maple-cookies/reading-maple-cookies.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-04-reading-maple-cookies/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-04-story-maple-cookies",
+      "date": "2027-01-04",
+      "time": "10:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "maple-cookies",
+      "title": "Cookies for Mr. Bloom story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/maple-cookies/1.jpg",
+          "title": "Cookies for Mr. Bloom",
+          "hook": "Ivy and Grandma\nRose make cookies.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-04-story-maple-cookies/story.jpg"
+      }
+    },
+    {
+      "id": "2027-01-04-reading-farm-milk",
+      "date": "2027-01-04",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "farm-milk",
+      "title": "Story time 184",
+      "caption": "Պատմության ժամ · Story time\nWarm milk · Տաք կաթ (A1)\n\nIt is a cold day. Ruby and Benny visit the cows. Ruby milks a cow, and Benny helps. In the kitchen, Ruby pours warm milk for Benny. They drink the warm milk. Yum! Muffin, Pickles and Bubbles drink milk too. Even Chestnut and a little duck have some!\n\nԹարգմանություն՝\nՑուրտ օր է։ Ռուբին ու Բենին գնում են կովերի մոտ։ Ռուբին կով է կթում, իսկ Բենին օգնում է։ Խոհանոցում Ռուբին տաք կաթ է լցնում Բենիի համար։ Նրանք խմում են տաք կաթը։ Համո՜վ է։ Մաֆինը, Փիքլզն ու Բաբլզն էլ են կաթ խմում։ Նույնիսկ Չեսթնաթն ու մի փոքրիկ բադ էլ են մի քիչ խմում։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "farm-milk",
+        "music": "calm-study.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-04-reading-farm-milk/reading-farm-milk.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-04-reading-farm-milk/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-04-story-farm-milk",
+      "date": "2027-01-04",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "farm-milk",
+      "title": "Warm milk story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/farm-milk/1.jpg",
+          "title": "Warm milk",
+          "hook": "It is a cold day. Ruby\nand Benny visit the cows.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-04-story-farm-milk/story.jpg"
       }
     },
     {
@@ -11949,6 +12179,98 @@
       }
     },
     {
+      "id": "2027-01-05-reading-maple-sled",
+      "date": "2027-01-05",
+      "time": "10:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "maple-sled",
+      "title": "Daily reading 171",
+      "caption": "Կարդանք միասին · Daily reading\nThe red sled · Կարմիր սահնակը (A1)\n\nTheo has a new red sled. Ivy and Theo pull it up the big hill. They sit on the sled. One, two, three, go! The sled goes fast down the hill. Oh no! They fall into the snow. Peanut runs to them. They hug him and laugh.\n\nԹարգմանություն՝\nԹեոն նոր կարմիր սահնակ ունի։ Այվին ու Թեոն այն քաշելով բարձրանում են մեծ բլուրը։ Նրանք նստում են սահնակին։ Մեկ, երկու, երեք, գնացի՜նք։ Սահնակն արագ սահում է բլրից ցած։ Վա՜յ։ Նրանք ընկնում են ձյան մեջ։ Փինաթը վազում է նրանց մոտ։ Նրանք գրկում են նրան ու ծիծաղում։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "maple-sled",
+        "music": "warm-tea.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-05-reading-maple-sled/reading-maple-sled.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-05-reading-maple-sled/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-05-story-maple-sled",
+      "date": "2027-01-05",
+      "time": "10:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "maple-sled",
+      "title": "The red sled story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/maple-sled/1.jpg",
+          "title": "The red sled",
+          "hook": "Theo has a new red sled. Ivy and\nTheo pull it up the big hill.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-05-story-maple-sled/story.jpg"
+      }
+    },
+    {
+      "id": "2027-01-05-reading-farm-kittens",
+      "date": "2027-01-05",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "farm-kittens",
+      "title": "Story time 186",
+      "caption": "Պատմության ժամ · Story time\nA surprise in the barn · Անակնկալ գոմում (A1)\n\nMuffin the cat is not in the house. Ruby and Benny look for her. They go to the barn. They hear a tiny sound. Mew, mew! Muffin is in the hay with four little kittens! Ruby and Benny smile. The farm has four new friends!\n\nԹարգմանություն՝\nՄաֆին կատուն տանը չէ։ Ռուբին ու Բենին փնտրում են նրան։ Նրանք գնում են գոմ։ Նրանք մի բարակ ձայն են լսում։ Մյա՜ու, մյա՜ու։ Մաֆինը խոտի մեջ է՝ չորս փոքրիկ ձագուկի հետ։ Ռուբին ու Բենին ժպտում են։ Ֆերման չորս նոր ընկեր ունի։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "farm-kittens",
+        "music": "warm-tea.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-05-reading-farm-kittens/reading-farm-kittens.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-05-reading-farm-kittens/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-05-story-farm-kittens",
+      "date": "2027-01-05",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "farm-kittens",
+      "title": "A surprise in the barn story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/farm-kittens/1.jpg",
+          "title": "A surprise in the barn",
+          "hook": "Muffin the cat is\nnot in the house.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-05-story-farm-kittens/story.jpg"
+      }
+    },
+    {
       "id": "2027-01-05-words-birds",
       "date": "2027-01-05",
       "time": "17:00",
@@ -12039,6 +12361,98 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-05-story-birds/story.jpg"
+      }
+    },
+    {
+      "id": "2027-01-06-reading-maple-angels",
+      "date": "2027-01-06",
+      "time": "10:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "maple-angels",
+      "title": "Daily reading 197",
+      "caption": "Կարդանք միասին · Daily reading\nPeanut in the snow · Փինաթը ձյան մեջ (A1)\n\nIvy and Theo make snow angels. They get up and look. So pretty! Peanut rolls in the snow. Ivy and Theo laugh. Peanut licks Ivy's face. It tickles! They all run and play in the snow. Ivy and Theo hug Peanut. What a fun day!\n\nԹարգմանություն՝\nԱյվին ու Թեոն ձյունե հրեշտակներ են սարքում։ Նրանք վեր են կենում ու նայում։ Ի՜նչ գեղեցիկ են։ Փինաթը թավալ է գալիս ձյան մեջ։ Այվին ու Թեոն ծիծաղում են։ Փինաթը լիզում է Այվիի դեմքը։ Խուտուտ է գալիս։ Նրանք բոլորը վազում ու խաղում են ձյան մեջ։ Այվին ու Թեոն գրկում են Փինաթին։ Ի՜նչ ուրախ օր է։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "maple-angels",
+        "music": "soft-evening.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-06-reading-maple-angels/reading-maple-angels.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-06-reading-maple-angels/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-06-story-maple-angels",
+      "date": "2027-01-06",
+      "time": "10:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "maple-angels",
+      "title": "Peanut in the snow story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/maple-angels/1.jpg",
+          "title": "Peanut in the snow",
+          "hook": "Ivy and Theo make\nsnow angels.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-06-story-maple-angels/story.jpg"
+      }
+    },
+    {
+      "id": "2027-01-06-reading-farm-sled",
+      "date": "2027-01-06",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "farm-sled",
+      "title": "Story time 187",
+      "caption": "Պատմության ժամ · Story time\nPickles and the sled · Փիքլզն ու սահնակը (A1)\n\nRuby and Benny have a wooden sled. They go up the snowy hill. Pickles follows them. Ruby and Benny sit on the sled. Pickles jumps on too! Down, down, down they go. Pickles looks very proud. He likes the sled!\n\nԹարգմանություն՝\nՌուբին ու Բենին փայտե սահնակ ունեն։ Նրանք բարձրանում են ձյունոտ բլուրը։ Փիքլզը գնում է նրանց հետևից։ Ռուբին ու Բենին նստում են սահնակին։ Փիքլզն էլ է վրան ցատկում։ Ցած, ցած, ցած են սահում։ Փիքլզը շատ հպարտ տեսք ունի։ Նրան դուր է գալիս սահնակը։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "farm-sled",
+        "music": "soft-evening.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-06-reading-farm-sled/reading-farm-sled.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-06-reading-farm-sled/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-06-story-farm-sled",
+      "date": "2027-01-06",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "farm-sled",
+      "title": "Pickles and the sled story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/farm-sled/1.jpg",
+          "title": "Pickles and the sled",
+          "hook": "Ruby and Benny have\na wooden sled.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-06-story-farm-sled/story.jpg"
       }
     },
     {
@@ -12135,6 +12549,52 @@
       }
     },
     {
+      "id": "2027-01-07-reading-farm-pie",
+      "date": "2027-01-07",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "farm-pie",
+      "title": "Story time 188",
+      "caption": "Պատմության ժամ · Story time\nApple pie · Խնձորով կարկանդակ (A1)\n\nGrandpa Joe has a basket of red apples. Ruby puts the apples in the pie. Benny mixes with a big spoon. Grandpa makes the top of the pie. Ruby takes the hot pie out of the oven. Then they eat warm apple pie by the fire. Grandpa has a piece too. They all laugh.\n\nԹարգմանություն՝\nՋո պապիկը մի զամբյուղ կարմիր խնձոր ունի։ Ռուբին խնձորները դնում է կարկանդակի մեջ։ Բենին խառնում է մեծ գդալով։ Պապիկը պատրաստում է կարկանդակի վերին մասը։ Ռուբին տաք կարկանդակը հանում է ջեռոցից։ Հետո նրանք բուխարու մոտ տաք խնձորով կարկանդակ են ուտում։ Պապիկն էլ է մի կտոր ուտում։ Բոլորը ծիծաղում են։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "farm-pie",
+        "music": "quiet-page.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-07-reading-farm-pie/reading-farm-pie.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-07-reading-farm-pie/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-07-story-farm-pie",
+      "date": "2027-01-07",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "farm-pie",
+      "title": "Apple pie story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/farm-pie/1.jpg",
+          "title": "Apple pie",
+          "hook": "Grandpa Joe has a\nbasket of red apples.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-07-story-farm-pie/story.jpg"
+      }
+    },
+    {
       "id": "2027-01-07-words-dinner",
       "date": "2027-01-07",
       "time": "17:00",
@@ -12228,6 +12688,52 @@
       }
     },
     {
+      "id": "2027-01-08-reading-farm-snowman",
+      "date": "2027-01-08",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "farm-snowman",
+      "title": "Story time 198",
+      "caption": "Պատմության ժամ · Story time\nA snowman on the farm · Ձնեմարդ ֆերմայում (A1)\n\nRuby and Benny roll a big snowball. They make a snowman with a red scarf. He has a hat and a carrot nose. Hello, snowman! The sun goes down. Ruby and Benny sit and look at him. By the fire, Ruby reads a book about a snowman. Then they go to sleep. Good night, snowman!\n\nԹարգմանություն՝\nՌուբին ու Բենին մի մեծ ձնագունդ են գլորում։ Նրանք կարմիր շարֆով ձնեմարդ են սարքում։ Նա գլխարկ ու գազարե քիթ ունի։ Բարև, ձնեմա՛րդ։ Արևը մայր է մտնում։ Ռուբին ու Բենին նստում ու նայում են նրան։ Բուխարու մոտ Ռուբին ձնեմարդու մասին գիրք է կարդում։ Հետո նրանք քնում են։ Բարի գիշեր, ձնեմա՛րդ։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "farm-snowman",
+        "music": "marimba-walk.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-08-reading-farm-snowman/reading-farm-snowman.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-08-reading-farm-snowman/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-08-story-farm-snowman",
+      "date": "2027-01-08",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "farm-snowman",
+      "title": "A snowman on the farm story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/farm-snowman/1.jpg",
+          "title": "A snowman on the farm",
+          "hook": "Ruby and Benny roll\na big snowball.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-08-story-farm-snowman/story.jpg"
+      }
+    },
+    {
       "id": "2027-01-08-words-street",
       "date": "2027-01-08",
       "time": "17:00",
@@ -12318,6 +12824,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-08-story-street/story.jpg"
+      }
+    },
+    {
+      "id": "2027-01-09-reading-max-cave",
+      "date": "2027-01-09",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "max-cave",
+      "title": "Daily reading 199",
+      "caption": "Կարդանք միասին · Daily reading\nMax meets Frosty · Մաքսը հանդիպում է Ֆրոստիին (A1)\n\nMax and Rusty the fox go on a trip. Max has a lamp. They go into a dark cave. Look! A big crystal shines in the dark. Then Max meets a baby dragon. His name is Frosty. Frosty is tired. They all take a nap. In the evening, Frosty flies home to the castle.\n\nԹարգմանություն՝\nՄաքսն ու Ռաստի աղվեսը ճամփորդության են գնում։ Մաքսը լապտեր ունի։ Նրանք մտնում են մի մութ քարանձավ։ Նայի՛ր։ Մի մեծ բյուրեղ փայլում է մթության մեջ։ Հետո Մաքսը հանդիպում է մի փոքրիկ վիշապի։ Նրա անունը Ֆրոստի է։ Ֆրոստին հոգնած է։ Նրանք բոլորը միասին մի քիչ քնում են։ Երեկոյան Ֆրոստին թռչում է իր տունը՝ դղյակը։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "max-cave",
+        "music": "little-steps.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-09-reading-max-cave/reading-max-cave.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-09-reading-max-cave/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-09-story-max-cave",
+      "date": "2027-01-09",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "max-cave",
+      "title": "Max meets Frosty story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/max-cave/1.jpg",
+          "title": "Max meets Frosty",
+          "hook": "Max and Rusty the\nfox go on a trip.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-09-story-max-cave/story.jpg"
       }
     },
     {
@@ -12507,6 +13059,52 @@
       }
     },
     {
+      "id": "2027-01-11-reading-max-bridge",
+      "date": "2027-01-11",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "max-bridge",
+      "title": "Daily reading 200",
+      "caption": "Կարդանք միասին · Daily reading\nThe star tree · Աստղերի ծառը (A1)\n\nMax has two good friends: Frosty the dragon and Rusty the fox. In a cave, Max finds a shiny crystal. They walk over a long bridge. Frosty flies! They find a big tree with little gold stars. Max hugs his friends. He loves them. Then they sit and look at the big castle.\n\nԹարգմանություն՝\nՄաքսը երկու լավ ընկեր ունի՝ Ֆրոստի վիշապն ու Ռաստի աղվեսը։ Քարանձավում Մաքսը մի փայլուն բյուրեղ է գտնում։ Նրանք անցնում են մի երկար կամրջով։ Ֆրոստին թռչում է։ Նրանք գտնում են մի մեծ ծառ՝ փոքրիկ ոսկե աստղերով։ Մաքսը գրկում է ընկերներին։ Նա սիրում է նրանց։ Հետո նրանք նստում ու նայում են մեծ դղյակին։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "max-bridge",
+        "music": "evening-strings.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-11-reading-max-bridge/reading-max-bridge.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-11-reading-max-bridge/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-11-story-max-bridge",
+      "date": "2027-01-11",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "max-bridge",
+      "title": "The star tree story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/max-bridge/1.jpg",
+          "title": "The star tree",
+          "hook": "Max has two good friends: Frosty\nthe dragon and Rusty the fox.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-11-story-max-bridge/story.jpg"
+      }
+    },
+    {
       "id": "2027-01-11-words-actions",
       "date": "2027-01-11",
       "time": "17:00",
@@ -12693,6 +13291,52 @@
       }
     },
     {
+      "id": "2027-01-13-reading-max-rainbow",
+      "date": "2027-01-13",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "max-rainbow",
+      "title": "Daily reading 201",
+      "caption": "Կարդանք միասին · Daily reading\nThe rainbow road · Ծիածանե ճանապարհը (A1)\n\nMax has a new friend, Violet the fairy. Today, they fly on Frosty's back! They walk on a rainbow road to the castle. They open a treasure box. There is a pretty crystal inside! At night, they sleep next to Frosty. In the morning, they look at the castle again.\n\nԹարգմանություն՝\nՄաքսը նոր ընկեր ունի՝ Վայոլետ փերին։ Այսօր նրանք թռչում են՝ նստած Ֆրոստիի մեջքին։ Նրանք ծիածանե ճանապարհով քայլում են դեպի դղյակ։ Նրանք բացում են գանձերի մի սնդուկ։ Ներսում մի գեղեցիկ բյուրեղ կա։ Գիշերը նրանք քնում են Ֆրոստիի կողքին։ Առավոտյան նրանք նորից նայում են դղյակին։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "max-rainbow",
+        "music": "warm-tea.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-13-reading-max-rainbow/reading-max-rainbow.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-13-reading-max-rainbow/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-13-story-max-rainbow",
+      "date": "2027-01-13",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "max-rainbow",
+      "title": "The rainbow road story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/max-rainbow/1.jpg",
+          "title": "The rainbow road",
+          "hook": "Max has a new friend,\nViolet the fairy.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-13-story-max-rainbow/story.jpg"
+      }
+    },
+    {
       "id": "2027-01-13-words-more-fruit",
       "date": "2027-01-13",
       "time": "17:00",
@@ -12783,6 +13427,52 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-13-story-more-fruit/story.jpg"
+      }
+    },
+    {
+      "id": "2027-01-14-reading-max-star",
+      "date": "2027-01-14",
+      "time": "13:30",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "max-star",
+      "title": "Daily reading 202",
+      "caption": "Կարդանք միասին · Daily reading\nThe falling star · Ընկնող աստղը (A1)\n\nMax has a tree house. Poppy the fairy and Coco the bunny come to play. At night, they see a star fall from the sky! Max takes a lamp, and they go into the forest. They find the star next to a big brown bear. The bear is very kind. He gives them a big hug. Then they sit on a hill and look at the castle.\n\nԹարգմանություն՝\nՄաքսը ծառի վրա տնակ ունի։ Փոփի փերին ու Կոկո ճագարը գալիս են խաղալու։ Գիշերը նրանք տեսնում են, թե ինչպես է մի աստղ ընկնում երկնքից։ Մաքսը լապտեր է վերցնում, և նրանք գնում են անտառ։ Նրանք աստղը գտնում են մի մեծ գորշ արջի կողքին։ Արջը շատ բարի է։ Նա նրանց ամուր գրկում է։ Հետո նրանք նստում են բլրի վրա ու նայում դղյակին։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "max-star",
+        "music": "soft-evening.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-14-reading-max-star/reading-max-star.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-14-reading-max-star/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-14-story-max-star",
+      "date": "2027-01-14",
+      "time": "14:00",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "max-star",
+      "title": "The falling star story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/max-star/1.jpg",
+          "title": "The falling star",
+          "hook": "Max has a\ntree house.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-14-story-max-star/story.jpg"
       }
     },
     {
