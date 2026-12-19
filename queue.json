@@ -9321,7 +9321,7 @@
       "content_id": "vegetables",
       "title": "Vegetables story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "title": "Vegetables",
@@ -9380,7 +9380,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-21-story-vegetables/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-19T17:36+04:00",
+      "ig_media_id": "18038866619856932"
     },
     {
       "id": "2026-12-21-reading-eva-milk",
