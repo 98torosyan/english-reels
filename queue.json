@@ -9263,7 +9263,7 @@
       "content_id": "ruben-morning",
       "title": "My morning story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/ruben-morning/1.jpg",
@@ -9274,7 +9274,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-28-story-ruben-morning/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-19T14:06+04:00",
+      "ig_media_id": "18104874461404381"
     },
     {
       "id": "2026-12-21-words-vegetables",
