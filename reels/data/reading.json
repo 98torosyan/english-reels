@@ -3039,6 +3039,106 @@
         45,
         56
       ]
+    },
+    {
+      "id": "zoe-morning",
+      "number": 205,
+      "title": "Good morning, Zoe!",
+      "title_hy": "Բարի լույս, Զոի",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "ZOE & JACK",
+      "lang": "en-US",
+      "en": "Good morning! Zoe wakes up. She washes her face. She puts on her red coat. Zoe and Jack drink milk. Now they go out. They make a little snowman.",
+      "hy": "Բարի լույս։ Զոին արթնանում է։ Նա լվանում է դեմքը։ Նա հագնում է իր կարմիր վերարկուն։ Զոին ու Ջեքը կաթ են խմում։ Հիմա նրանք դուրս են գնում։ Նրանք մի փոքրիկ ձնեմարդ են սարքում։",
+      "pic_words": [
+        0,
+        5,
+        9,
+        15,
+        20,
+        24
+      ]
+    },
+    {
+      "id": "zoe-blocks",
+      "number": 206,
+      "title": "The tall tower",
+      "title_hy": "Բարձր աշտարակը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "ZOE & JACK",
+      "lang": "en-US",
+      "en": "Zoe and Jack have lots of blocks. They make a tower. Up, up, up! Zoe puts a red roof on top. Yay! High five! Look at the tall tower! Zoe hugs Jack. Good job!",
+      "hy": "Զոին ու Ջեքը շատ խորանարդիկներ ունեն։ Նրանք աշտարակ են սարքում։ Վերև, վերև, վերև։ Զոին վերևում կարմիր տանիք է դնում։ Ուռա՜։ Ափ տուր։ Նայի՛ր, ինչ բարձր աշտարակ է։ Զոին գրկում է Ջեքին։ Ապրե՛ս։",
+      "pic_words": [
+        0,
+        7,
+        14,
+        21,
+        24,
+        29
+      ]
+    },
+    {
+      "id": "zoe-snowman",
+      "number": 207,
+      "title": "Hello, snowman!",
+      "title_hy": "Բարև, ձնեմարդ",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "ZOE & JACK",
+      "lang": "en-US",
+      "en": "Zoe and Jack roll big snowballs. They put one ball on top. Zoe gives the snowman a carrot nose. They put on a red scarf. Then Zoe puts a black hat on him. Hello, Mr. Snowman! They are so happy.",
+      "hy": "Զոին ու Ջեքը մեծ ձնագնդեր են գլորում։ Նրանք մի գունդը դնում են մյուսի վրա։ Զոին ձնեմարդուն գազարից քիթ է դնում։ Նրանք կարմիր շարֆ են կապում։ Հետո Զոին նրա գլխին սև գլխարկ է դնում։ Բարև, պարոն Ձնեմարդ։ Նրանք շատ ուրախ են։",
+      "pic_words": [
+        0,
+        6,
+        12,
+        19,
+        25,
+        33
+      ]
+    },
+    {
+      "id": "zoe-picnic",
+      "number": 208,
+      "title": "A picnic at home",
+      "title_hy": "Պիկնիկ տանը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "ZOE & JACK",
+      "lang": "en-US",
+      "en": "Zoe and Jack put a blanket on the floor. They each have a red apple. Then they add grapes and strawberries. Yum! They eat sandwiches. Zoe eats a strawberry. Jack laughs. A picnic at home is so much fun!",
+      "hy": "Զոին ու Ջեքը հատակին ծածկոց են փռում։ Երկուսն էլ մի-մի կարմիր խնձոր ունեն։ Հետո ավելացնում են խաղող ու ելակ։ Համո՜վ է։ Նրանք սենդվիչ են ուտում։ Զոին ելակ է ուտում։ Ջեքը ծիծաղում է։ Տանը պիկնիկը շատ ուրախ է։",
+      "pic_words": [
+        0,
+        9,
+        15,
+        21,
+        25,
+        31
+      ]
+    },
+    {
+      "id": "zoe-sled",
+      "number": 209,
+      "title": "The red sled",
+      "title_hy": "Կարմիր սահնակը",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "ZOE & JACK",
+      "lang": "en-US",
+      "en": "Zoe and Jack play in the snow. They take the red sled up the hill. Zoe sits on the sled. Jack watches. Zoe slides down the hill. Jack waves. Now they sit in the snow and laugh. Zoe hugs Jack. What a fun day!",
+      "hy": "Զոին ու Ջեքը խաղում են ձյան մեջ։ Նրանք կարմիր սահնակը տանում են բլրի վրա։ Զոին նստում է սահնակին։ Ջեքը նայում է։ Զոին սահում է բլրից ներքև։ Ջեքը ձեռքով է անում։ Հիմա նրանք նստած են ձյան մեջ ու ծիծաղում են։ Զոին գրկում է Ջեքին։ Ի՜նչ ուրախ օր է։",
+      "pic_words": [
+        0,
+        7,
+        15,
+        22,
+        29,
+        37
+      ]
     }
   ]
 }
