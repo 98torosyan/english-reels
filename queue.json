@@ -9428,7 +9428,7 @@
       "content_id": "eva-milk",
       "title": "Pip wants milk story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/eva-milk/1.jpg",
@@ -9439,7 +9439,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-21-story-eva-milk/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-20T10:36+04:00",
+      "ig_media_id": "18658582189057290"
     },
     {
       "id": "2026-12-20-reading-frostletter",
