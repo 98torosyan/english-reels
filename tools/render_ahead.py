@@ -17,8 +17,10 @@ def files_for(item):
 
 def reading_cover(i, folder):
     """Reel cover for a story: its first picture, large and whole, and the title, both inside the middle 1080×1440
-    that the profile grid shows (reels/story_still.js, cover mode). Falls back to the video's first frame."""
-    pic = ROOT / "assets" / "reading" / i / "1.jpg"
+    that the profile grid shows (reels/story_still.js, cover mode). A story.jpg next to the pictures (the whole first
+    picture, when 1.jpg is framed for the reel) is used instead. Falls back to the video's first frame."""
+    d = ROOT / "assets" / "reading" / i
+    pic = d / "story.jpg" if (d / "story.jpg").exists() else d / "1.jpg"
     story = next((s for s in json.loads((ROOT / "reels" / "data" / "reading.json").read_text(encoding="utf-8"))["stories"] if s["id"] == i), None)
     if not pic.exists() or not story: return False
     work = folder / ".card"; work.mkdir(exist_ok=True)
