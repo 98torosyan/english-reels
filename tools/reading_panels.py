@@ -51,7 +51,8 @@ def place(im, x, y, h, paper=(0xF4, 0xEF, 0xE4)):
     scaled to h, set at x, y and melted on every side into a blurred, paper-tinted copy of itself."""
     from PIL import ImageFilter
     W, H = 2160, round(2160 / 1.42)
-    art = im.resize((min(round(im.width * h / im.height), W - x), h), Image.LANCZOS)
+    art = im.resize((round(im.width * h / im.height), h), Image.LANCZOS)
+    art = art.crop((0, 0, min(art.width, W - x), art.height))   # never squashed: what runs past the right edge is cut off
     bg = np.asarray(im.resize((W, H), Image.LANCZOS).filter(ImageFilter.GaussianBlur(110))).astype(np.float32)
     bg = Image.fromarray((bg * 0.35 + np.array(paper, np.float32) * 0.65).astype("uint8"))
     f = 140; m = np.ones((art.height, art.width), np.float32)
