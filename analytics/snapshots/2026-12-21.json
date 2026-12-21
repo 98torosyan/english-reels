@@ -1,16 +1,36 @@
 {
  "date": "2026-12-21",
- "followers": 3379,
- "media_count": 96,
+ "followers": 3405,
+ "media_count": 98,
  "insights": false,
  "posts": [
+  {
+   "id": "18087137336356823",
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "timestamp": "2026-12-21T09:37:10+0000",
+   "permalink": "https://www.instagram.com/reel/DhNK8rxsUIP/",
+   "like_count": 9,
+   "comments_count": 0,
+   "title": "Read and listen in English: Lia on the ice"
+  },
+  {
+   "id": "18085755341401789",
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "timestamp": "2026-12-21T06:07:40+0000",
+   "permalink": "https://www.instagram.com/reel/DhMy84BtQ0r/",
+   "like_count": 20,
+   "comments_count": 0,
+   "title": "Read and listen in English: Bedtime for Teddy"
+  },
   {
    "id": "18418348033088021",
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "timestamp": "2026-12-20T13:07:22+0000",
    "permalink": "https://www.instagram.com/reel/DhK-MQ4BHgk/",
-   "like_count": 55,
+   "like_count": 56,
    "comments_count": 1,
    "title": "Bugs and insects in English 🐞 12 words with pictures"
   },
@@ -20,7 +40,7 @@
    "media_type": "VIDEO",
    "timestamp": "2026-12-20T09:36:46+0000",
    "permalink": "https://www.instagram.com/reel/DhKmG8GFIXR/",
-   "like_count": 38,
+   "like_count": 42,
    "comments_count": 0,
    "title": "Read and listen in English: A letter to Grandpa Frost"
   },
@@ -30,8 +50,8 @@
    "media_type": "VIDEO",
    "timestamp": "2026-12-20T06:06:43+0000",
    "permalink": "https://www.instagram.com/reel/DhKOEr6CVg3/",
-   "like_count": 9,
-   "comments_count": 1,
+   "like_count": 10,
+   "comments_count": 2,
    "title": "Read and listen in English: Pip wants milk"
   },
   {
@@ -50,7 +70,7 @@
    "media_type": "VIDEO",
    "timestamp": "2026-12-19T09:38:51+0000",
    "permalink": "https://www.instagram.com/reel/DhIBVc0vAtJ/",
-   "like_count": 73,
+   "like_count": 74,
    "comments_count": 3,
    "title": "Read and listen in English: My morning"
   },
@@ -170,7 +190,7 @@
    "media_type": "VIDEO",
    "timestamp": "2026-12-15T09:38:12+0000",
    "permalink": "https://www.instagram.com/reel/Dg9uSMgtauU/",
-   "like_count": 73,
+   "like_count": 74,
    "comments_count": 0,
    "title": "Read and listen in English: The bird on the page"
   },
@@ -510,7 +530,7 @@
    "media_type": "VIDEO",
    "timestamp": "2026-12-05T16:36:41+0000",
    "permalink": "https://www.instagram.com/reel/DgkuPRYhGh3/",
-   "like_count": 138,
+   "like_count": 139,
    "comments_count": 2,
    "title": "Read and listen in English: Footprints in the snow"
   },
@@ -583,26 +603,6 @@
    "like_count": 24,
    "comments_count": 0,
    "title": "Read and listen in English: Where is Toffee?"
-  },
-  {
-   "id": "18382578622232311",
-   "media_product_type": "REELS",
-   "media_type": "VIDEO",
-   "timestamp": "2026-12-03T13:07:06+0000",
-   "permalink": "https://www.instagram.com/reel/DgfMqUNgVBB/",
-   "like_count": 105,
-   "comments_count": 3,
-   "title": "Bedroom in English 🛏️ 12 words with pictures"
-  },
-  {
-   "id": "18244150159316270",
-   "media_product_type": "REELS",
-   "media_type": "VIDEO",
-   "timestamp": "2026-12-03T06:06:56+0000",
-   "permalink": "https://www.instagram.com/reel/DgeckULCyj1/",
-   "like_count": 32,
-   "comments_count": 0,
-   "title": "Read and listen in English: Ani has hiccups"
   }
  ]
 }
