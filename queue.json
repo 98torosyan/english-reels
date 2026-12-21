@@ -12000,7 +12000,7 @@
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/reading/maple-snowday/1.jpg",
+          "picture": "assets/reading/maple-snowday/story.jpg",
           "title": "Snow day!",
           "hook": "It is morning. Ivy\nlooks out the window.",
           "style": "peach"
@@ -12555,7 +12555,7 @@
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/reading/maple-angels/1.jpg",
+          "picture": "assets/reading/maple-angels/story.jpg",
           "title": "Peanut in the snow",
           "hook": "Ivy and Theo make\nsnow angels.",
           "style": "peach"
