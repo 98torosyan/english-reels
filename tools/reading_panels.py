@@ -46,6 +46,25 @@ def fit_wide(im, side=0.06, paper=(0xF4, 0xEF, 0xE4)):
     return bg.resize((2160, round(2160 / 1.42)), Image.LANCZOS)
 
 
+def place(im, x, y, h, paper=(0xF4, 0xEF, 0xE4)):
+    """Move a panel's art inside the reel's 1.42 picture box (e.g. away from the title badge at the top left): the art is
+    scaled to h, set at x, y and melted on every side into a blurred, paper-tinted copy of itself."""
+    from PIL import ImageFilter
+    W, H = 2160, round(2160 / 1.42)
+    art = im.resize((round(im.width * h / im.height), h), Image.LANCZOS)
+    art = art.crop((0, 0, min(art.width, W - x), art.height))   # never squashed: what runs past the right edge is cut off
+    bg = np.asarray(im.resize((W, H), Image.LANCZOS).filter(ImageFilter.GaussianBlur(110))).astype(np.float32)
+    bg = Image.fromarray((bg * 0.35 + np.array(paper, np.float32) * 0.65).astype("uint8"))
+    f = 140; m = np.ones((art.height, art.width), np.float32)
+    ramp = np.linspace(0, 1, f)
+    if x > 0: m[:, :f] *= ramp[None, :]
+    if x + art.width < W: m[:, -f:] *= ramp[::-1][None, :]
+    if y > 0: m[:f, :] *= ramp[:, None]
+    if y + art.height < H: m[-f:, :] *= ramp[::-1][:, None]
+    bg.paste(art, (x, y), Image.fromarray((m * 255).astype("uint8")))
+    return bg
+
+
 def main():
     rid, sheet = sys.argv[1], Path(sys.argv[2])
     dest = ROOT / "assets" / "reading" / rid; dest.mkdir(parents=True, exist_ok=True)
@@ -76,8 +95,10 @@ def main():
         size = (2160, round(2160 * p.height / p.width))
         a = up(p).resize(size, Image.LANCZOS)
         out.append(Image.blend(a, p.convert("RGB").resize(size, Image.LANCZOS), 0.35))
+    moves = dest / "place.json"   # {"6": [x, y, h]}: a panel whose face would sit under the title badge
+    moves = __import__("json").loads(moves.read_text()) if moves.exists() else {}
     for k, a in enumerate(harmonise(out, .5), 1):
-        fit_wide(a).save(dest / f"{k}.jpg", quality=93)
+        (place(a, *moves[str(k)]) if str(k) in moves else fit_wide(a)).save(dest / f"{k}.jpg", quality=93)
     print(rid, len(out), "pictures")
 
 
