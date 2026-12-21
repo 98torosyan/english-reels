@@ -3357,15 +3357,15 @@
       "voice": "chatterbox:sonia",
       "series": "MIA & OWEN",
       "lang": "en-US",
-      "en": "Good morning! I am Mia. My clothes are on my bed. I put on my socks. I put on my jeans. I put on my pink T-shirt. I put on my shoes. Look, Mom! I am ready!",
-      "hy": "Բարի լույս։ Ես Միան եմ։ Իմ շորերը անկողնու վրա են։ Ես հագնում եմ գուլպաներս։ Ես հագնում եմ ջինսս։ Ես հագնում եմ վարդագույն շապիկս։ Ես հագնում եմ կոշիկներս։ Նայի՛ր, մայրիկ։ Ես պատրաստ եմ։",
+      "en": "Good morning! I am Mia. My clothes are on my bed. I put on my socks. I put on my pink T-shirt. I put on my jeans. I pull my T-shirt down. I put on my shoes. Look, Mom! I am ready!",
+      "hy": "Բարի լույս։ Ես Միան եմ։ Շորերս անկողնու վրա են։ Ես հագնում եմ գուլպաներս։ Ես հագնում եմ վարդագույն շապիկս։ Ես հագնում եմ ջինսս։ Ես շապիկս ներքև եմ քաշում։ Ես հագնում եմ կոշիկներս։ Նայի՛ր, մայրիկ։ Ես պատրաստ եմ։",
       "pic_words": [
         0,
         11,
         16,
-        21,
         27,
-        32
+        32,
+        37
       ]
     },
     {
@@ -3377,15 +3377,15 @@
       "voice": "chatterbox:sonia",
       "series": "MIA & OWEN",
       "lang": "en-US",
-      "en": "Oh no! Our toys are on the floor. I put the toys in a box. Owen puts the books on the shelf. I make my bed. Owen puts his teddy on the bed. Now our room is clean. Mom is happy. High five!",
-      "hy": "Վա՜յ։ Մեր խաղալիքները հատակին են։ Ես խաղալիքները դնում եմ տուփի մեջ։ Օուենը գրքերը դնում է դարակին։ Ես հավաքում եմ իմ անկողինը։ Օուենը իր արջուկին դնում է անկողնու վրա։ Հիմա մեր սենյակը մաքուր է։ Մայրիկը ուրախ է։ Ափդ տո՛ւր։",
+      "en": "Oh no! Our toys are on the floor. I put the toys in a box. My brother Owen puts the books on the shelf. I make my bed. Owen puts his teddy bear on the bed. Now our room is clean. Mom is happy. High five!",
+      "hy": "Վա՜յ։ Մեր խաղալիքները հատակին են։ Ես խաղալիքները դնում եմ տուփի մեջ։ Եղբայրս՝ Օուենը, գրքերը դնում է դարակին։ Ես հավաքում եմ անկողինս։ Օուենն իր արջուկը դնում է անկողնու վրա։ Հիմա մեր սենյակը մաքուր է։ Մայրիկն ուրախ է։ Ափդ տո՛ւր։",
       "pic_words": [
         0,
         8,
         15,
-        22,
-        26,
-        33
+        24,
+        28,
+        36
       ]
     },
     {
@@ -3397,15 +3397,15 @@
       "voice": "chatterbox:sonia",
       "series": "MIA & OWEN",
       "lang": "en-US",
-      "en": "I carry the clothes. Mom and I put them in the washing machine. Owen pushes the button. Later, I hang up my pink T-shirt. Then I fold it. We put the clothes in the drawer. Good job!",
-      "hy": "Ես տանում եմ շորերը։ Մայրիկն ու ես դրանք դնում ենք լվացքի մեքենայի մեջ։ Օուենը սեղմում է կոճակը։ Ավելի ուշ ես կախում եմ իմ վարդագույն շապիկը։ Հետո ես այն ծալում եմ։ Մենք շորերը դնում ենք գզրոցի մեջ։ Ապրե՛ք։",
+      "en": "I carry the clothes. Mom and I put them in the washing machine. My brother Owen pushes the button. Later, I hang up my pink T-shirt. Then I fold it. We put the clothes in the drawer. Good job!",
+      "hy": "Ես տանում եմ շորերը։ Մայրիկն ու ես դրանք դնում ենք լվացքի մեքենայի մեջ։ Եղբայրս՝ Օուենը, սեղմում է կոճակը։ Ավելի ուշ ես փռում եմ վարդագույն շապիկս։ Հետո ես այն ծալում եմ։ Մենք շորերը դնում ենք գզրոցի մեջ։ Ապրե՛ք։",
       "pic_words": [
         0,
         4,
         13,
-        17,
-        24,
-        28
+        19,
+        26,
+        30
       ]
     },
     {
@@ -3417,8 +3417,8 @@
       "voice": "chatterbox:sonia",
       "series": "MIA & OWEN",
       "lang": "en-US",
-      "en": "My little brother Owen has long hair. Today he gets a haircut. He sits in a big chair. The lady cuts his hair. Owen laughs. He looks in the mirror. I like his new hair. We all hug Owen.",
-      "hy": "Իմ փոքր եղբայրը՝ Օուենը, երկար մազեր ունի։ Այսօր նրա մազերը կտրում են։ Նա նստում է մեծ աթոռին։ Տիկինը կտրում է նրա մազերը։ Օուենը ծիծաղում է։ Նա նայում է հայելուն։ Ինձ դուր է գալիս նրա նոր սանրվածքը։ Մենք բոլորս գրկում ենք Օուենին։",
+      "en": "My little brother Owen has long hair. Today he gets a haircut. He sits in a big chair. The lady cuts his hair. Owen laughs. Now his hair is short. I like his new haircut. We all hug Owen.",
+      "hy": "Իմ փոքր եղբայրը՝ Օուենը, երկար մազեր ունի։ Այսօր նրա մազերը կտրում են։ Նա նստում է մեծ աթոռին։ Տիկինը կտրում է նրա մազերը։ Օուենը ծիծաղում է։ Հիմա նրա մազերը կարճ են։ Ինձ դուր է գալիս նրա նոր սանրվածքը։ Մենք բոլորս գրկում ենք Օուենին։",
       "pic_words": [
         0,
         12,
