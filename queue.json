@@ -9652,7 +9652,7 @@
       "content_id": "nara-teddy",
       "title": "Bedtime for Teddy story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/nara-teddy/1.jpg",
@@ -9663,7 +9663,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-18-story-nara-teddy/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-21T10:35+04:00",
+      "ig_media_id": "18114954263339892"
     },
     {
       "id": "2026-12-18-reading-hayk-skate",
