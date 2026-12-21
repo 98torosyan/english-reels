@@ -19,7 +19,7 @@ BASE = "https://98torosyan.github.io/english-reels-media"
 # One slot per series, Asia/Yerevan (the owner's plan, 1 Dec 2026; mornings to the new heroes from 15 Dec):
 # words after school; Mila at 13:30 (the 20:30 slot stopped working, Dec 2026). Each Story follows its post half an hour later.
 # From 15 Dec 2026 (owner): the morning belongs to the new heroes (small children, English names); the older series move to 13:30.
-NEW_SERIES = {"MAPLE STREET", "SOPHIE & TOM", "ROSIE & BOBBY", "EVA & PIP", "ZOE & JACK"}
+NEW_SERIES = {"MAPLE STREET", "SOPHIE & TOM", "ROSIE & BOBBY", "EVA & PIP", "ZOE & JACK", "MIA & OWEN"}
 SERIES_AT = {"new": "10:00", "ani": "13:30", "mila": "13:30"}   # other stories fill a free slot
 WORDS_AT = "17:00"
 QUIET_STORY_AT = "13:00"

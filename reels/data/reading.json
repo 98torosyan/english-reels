@@ -3347,6 +3347,86 @@
         29,
         33
       ]
+    },
+    {
+      "id": "mia-dressed",
+      "number": 216,
+      "title": "I get dressed",
+      "title_hy": "Ես հագնվում եմ",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MIA & OWEN",
+      "lang": "en-US",
+      "en": "Good morning! I am Mia. My clothes are on my bed. I put on my socks. I put on my jeans. I put on my pink T-shirt. I put on my shoes. Look, Mom! I am ready!",
+      "hy": "Բարի լույս։ Ես Միան եմ։ Իմ շորերը անկողնու վրա են։ Ես հագնում եմ գուլպաներս։ Ես հագնում եմ ջինսս։ Ես հագնում եմ վարդագույն շապիկս։ Ես հագնում եմ կոշիկներս։ Նայի՛ր, մայրիկ։ Ես պատրաստ եմ։",
+      "pic_words": [
+        0,
+        11,
+        16,
+        21,
+        27,
+        32
+      ]
+    },
+    {
+      "id": "mia-room",
+      "number": 217,
+      "title": "A clean room",
+      "title_hy": "Մաքուր սենյակ",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MIA & OWEN",
+      "lang": "en-US",
+      "en": "Oh no! Our toys are on the floor. I put the toys in a box. Owen puts the books on the shelf. I make my bed. Owen puts his teddy on the bed. Now our room is clean. Mom is happy. High five!",
+      "hy": "Վա՜յ։ Մեր խաղալիքները հատակին են։ Ես խաղալիքները դնում եմ տուփի մեջ։ Օուենը գրքերը դնում է դարակին։ Ես հավաքում եմ իմ անկողինը։ Օուենը իր արջուկին դնում է անկողնու վրա։ Հիմա մեր սենյակը մաքուր է։ Մայրիկը ուրախ է։ Ափդ տո՛ւր։",
+      "pic_words": [
+        0,
+        8,
+        15,
+        22,
+        26,
+        33
+      ]
+    },
+    {
+      "id": "mia-laundry",
+      "number": 218,
+      "title": "Laundry day",
+      "title_hy": "Լվացքի օր",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MIA & OWEN",
+      "lang": "en-US",
+      "en": "I carry the clothes. Mom and I put them in the washing machine. Owen pushes the button. Later, I hang up my pink T-shirt. Then I fold it. We put the clothes in the drawer. Good job!",
+      "hy": "Ես տանում եմ շորերը։ Մայրիկն ու ես դրանք դնում ենք լվացքի մեքենայի մեջ։ Օուենը սեղմում է կոճակը։ Ավելի ուշ ես կախում եմ իմ վարդագույն շապիկը։ Հետո ես այն ծալում եմ։ Մենք շորերը դնում ենք գզրոցի մեջ։ Ապրե՛ք։",
+      "pic_words": [
+        0,
+        4,
+        13,
+        17,
+        24,
+        28
+      ]
+    },
+    {
+      "id": "mia-haircut",
+      "number": 219,
+      "title": "A new haircut",
+      "title_hy": "Նոր սանրվածք",
+      "level": "A1",
+      "voice": "chatterbox:sonia",
+      "series": "MIA & OWEN",
+      "lang": "en-US",
+      "en": "My little brother Owen has long hair. Today he gets a haircut. He sits in a big chair. The lady cuts his hair. Owen laughs. He looks in the mirror. I like his new hair. We all hug Owen.",
+      "hy": "Իմ փոքր եղբայրը՝ Օուենը, երկար մազեր ունի։ Այսօր նրա մազերը կտրում են։ Նա նստում է մեծ աթոռին։ Տիկինը կտրում է նրա մազերը։ Օուենը ծիծաղում է։ Նա նայում է հայելուն։ Ինձ դուր է գալիս նրա նոր սանրվածքը։ Մենք բոլորս գրկում ենք Օուենին։",
+      "pic_words": [
+        0,
+        12,
+        18,
+        25,
+        30,
+        35
+      ]
     }
   ]
 }
