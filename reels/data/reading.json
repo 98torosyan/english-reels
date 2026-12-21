@@ -3169,15 +3169,15 @@
       "voice": "chatterbox:sonia",
       "series": "ZOE & JACK",
       "lang": "en-US",
-      "en": "Zoe and Jack help Mom. They take the plates. They carry the plates to the sink. Mom washes the plates. Zoe dries a plate. Jack stands on a stool. He dries a cup. They put the plates and cups away. Mom hugs them. Thank you, Zoe and Jack!",
-      "hy": "Զոին ու Ջեքն օգնում են մայրիկին։ Նրանք վերցնում են ափսեները։ Նրանք ափսեները տանում են լվացարանի մոտ։ Մայրիկը լվանում է ափսեները։ Զոին չորացնում է մի ափսե։ Ջեքը կանգնած է աթոռակին։ Նա չորացնում է մի բաժակ։ Նրանք ափսեներն ու բաժակները դնում են իրենց տեղը։ Մայրիկը գրկում է նրանց։ Շնորհակալ եմ, Զոի ու Ջեք։",
+      "en": "Zoe and Jack help Mom. They take the plates. Zoe carries the plates to the sink. Jack carries a cup. Mom washes the plates. Zoe dries a plate. Jack stands on a stool. He dries a cup. Zoe gives Jack a plate. Now the dishes are clean. Mom hugs them. Thank you, Zoe and Jack!",
+      "hy": "Զոին ու Ջեքն օգնում են մայրիկին։ Նրանք վերցնում են ափսեները։ Զոին ափսեները տանում է լվացարանի մոտ։ Ջեքը բաժակ է տանում։ Մայրիկը լվանում է ափսեները։ Զոին չորացնում է մի ափսե։ Ջեքը կանգնած է աթոռակին։ Նա չորացնում է մի բաժակ։ Զոին մի ափսե է տալիս Ջեքին։ Հիմա ամանները մաքուր են։ Մայրիկը գրկում է նրանց։ Շնորհակալ եմ, Զոի ու Ջեք։",
       "pic_words": [
         0,
         9,
-        16,
-        24,
-        33,
-        40
+        20,
+        28,
+        37,
+        47
       ]
     },
     {
@@ -3189,15 +3189,15 @@
       "voice": "chatterbox:sonia",
       "series": "ZOE & JACK",
       "lang": "en-US",
-      "en": "Zoe and Jack wash their hands with Mom. Zoe puts bread on a plate. Jack puts cheese on the bread. Zoe claps. Zoe puts on red tomatoes. Mom cuts the big sandwich. Zoe and Jack eat it. Yum, yum!",
-      "hy": "Զոին ու Ջեքը մայրիկի հետ լվանում են ձեռքերը։ Զոին հացը դնում է ափսեի վրա։ Ջեքը պանիրը դնում է հացի վրա։ Զոին ծափ է տալիս։ Զոին վրան կարմիր լոլիկ է դնում։ Մայրիկը կտրում է մեծ սենդվիչը։ Զոին ու Ջեքն ուտում են այն։ Համո՜վ է։",
+      "en": "Zoe and Jack wash their hands with Mom. Zoe puts bread on a plate. Jack puts cheese on the bread. Zoe claps. Zoe puts red tomatoes on top. Mom cuts the big sandwich. Zoe and Jack eat it. Yum, yum!",
+      "hy": "Զոին ու Ջեքը մայրիկի հետ լվանում են ձեռքերը։ Զոին հացը դնում է ափսեի վրա։ Ջեքը պանիրը դնում է հացի վրա։ Զոին ծափ է տալիս։ Զոին վրան կարմիր լոլիկ է դնում։ Մայրիկը կտրում է մեծ սենդվիչը։ Զոին ու Ջեքն ուտում են սենդվիչը։ Համո՜վ է։",
       "pic_words": [
         0,
         8,
         14,
         22,
-        27,
-        32
+        28,
+        33
       ]
     },
     {
@@ -3229,8 +3229,8 @@
       "voice": "chatterbox:sonia",
       "series": "ZOE & JACK",
       "lang": "en-US",
-      "en": "Zoe and Jack go to the park. They hold hands. Zoe goes down the slide. Jack watches. Jack sits on the swing. Zoe pushes him. They climb on the bars. High five! They sit on a bench and drink hot cocoa. Dad walks home with them. What a happy day!",
-      "hy": "Զոին ու Ջեքը գնում են այգի։ Նրանք բռնում են իրար ձեռքը։ Զոին սահում է սահարանով։ Ջեքը նայում է։ Ջեքը նստում է ճոճանակին։ Զոին հրում է նրան։ Նրանք մագլցում են ձողերի վրա։ Ափդ տուր։ Նրանք նստում են նստարանին ու տաք կակաո են խմում։ Հայրիկը նրանց հետ քայլում է տուն։ Ի՜նչ երջանիկ օր է։",
+      "en": "Zoe and Jack go to the park. They hold hands. Zoe goes down the slide. Jack watches. Jack sits on the swing. Zoe pushes him. They play on the bars. High five! They sit on a bench and drink hot cocoa. Dad walks home with them. What a happy day!",
+      "hy": "Զոին ու Ջեքը գնում են այգի։ Նրանք իրար ձեռք են բռնում։ Զոին սահում է սահարանով։ Ջեքը նայում է։ Ջեքը նստում է ճոճանակին։ Զոին ճոճում է նրան։ Նրանք խաղում են ձողերի մոտ։ Ափդ տո՛ւր։ Նրանք նստում են նստարանին ու տաք կակաո են խմում։ Նրանք հայրիկի հետ տուն են գնում։ Ի՜նչ ուրախ օր է։",
       "pic_words": [
         0,
         10,
@@ -3249,8 +3249,8 @@
       "voice": "chatterbox:sonia",
       "series": "ZOE & JACK",
       "lang": "en-US",
-      "en": "Zoe and Jack run to the bathroom. Mom fills the bath. Look at all the bubbles! Zoe and Jack play in the bubbles. Splash! Jack has a bubble hat. Zoe washes her hair. Now they are clean and warm. Zoe hugs Jack.",
-      "hy": "Զոին ու Ջեքը վազում են լոգարան։ Մայրիկը ջուր է լցնում վաննան։ Նայի՛ր, որքա՜ն փրփուր կա։ Զոին ու Ջեքը խաղում են փրփուրի մեջ։ Ջուրը ցայտում է։ Ջեքի գլխին փրփուրե գլխարկ կա։ Զոին լվանում է մազերը։ Հիմա նրանք մաքուր են ու տաք։ Զոին գրկում է Ջեքին։",
+      "en": "Zoe and Jack run to the bathroom. Mom fills the tub. Look at all the bubbles! Zoe and Jack play in the bubbles. Splash! Jack has a bubble hat. Zoe washes her hair. Now they are clean and warm. Zoe hugs Jack.",
+      "hy": "Զոին ու Ջեքը վազում են լոգարան։ Մայրիկը վաննան ջրով է լցնում։ Նայի՛ր, որքա՜ն փրփուր կա։ Զոին ու Ջեքը խաղում են փրփուրի մեջ։ Ջուրը ցայտում է։ Ջեքի գլխին փրփուրից գլխարկ կա։ Զոին լվանում է մազերը։ Հիմա նրանք մաքուր են, ու նրանց տաք է։ Զոին գրկում է Ջեքին։",
       "pic_words": [
         0,
         7,
