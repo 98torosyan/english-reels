@@ -1450,7 +1450,15 @@
       "series": "STORY TIME",
       "season": "newyear",
       "en": "Gor and Grandpa decorate the New Year tree. They hang shiny red balls on it. But where is the big gold star? It is not in the box. Gor looks under the sofa. Grandpa looks behind the curtains. Then Gor laughs. Snowball, the white cat, is asleep in her basket, with the star! Grandpa lifts Gor up, and Gor puts the star on top.",
-      "hy": "Գոռն ու պապիկը զարդարում են տոնածառը։ Նրանք դրա վրա փայլուն կարմիր գնդեր են կախում։ Բայց որտե՞ղ է մեծ ոսկե աստղը։ Տուփի մեջ չէ։ Գոռը նայում է բազմոցի տակ։ Պապիկը նայում է վարագույրների հետևում։ Հետո Գոռը ծիծաղում է։ Ձնագնդին՝ սպիտակ կատուն, քնած է իր զամբյուղում՝ աստղի հետ։ Պապիկը բարձրացնում է Գոռին, և Գոռը աստղը դնում է ամենավերևում։"
+      "hy": "Գոռն ու պապիկը զարդարում են տոնածառը։ Նրանք դրա վրա փայլուն կարմիր գնդեր են կախում։ Բայց որտե՞ղ է մեծ ոսկե աստղը։ Տուփի մեջ չէ։ Գոռը նայում է բազմոցի տակ։ Պապիկը նայում է վարագույրների հետևում։ Հետո Գոռը ծիծաղում է։ Ձնագնդին՝ սպիտակ կատուն, քնած է իր զամբյուղում՝ աստղի հետ։ Պապիկը բարձրացնում է Գոռին, և Գոռը աստղը դնում է ամենավերևում։",
+      "pic_words": [
+        0,
+        15,
+        28,
+        38,
+        41,
+        53
+      ]
     },
     {
       "id": "st-gata",
@@ -1593,7 +1601,15 @@
       "series": "NARE & BAMBAK",
       "en": "Grandma Arpi is making anushapur, a sweet New Year pudding. Nare helps her. First, they cook the wheat in a big pot. Then Nare adds dried apricots, raisins and walnuts. Grandma adds honey and stirs. The kitchen smells wonderful. Bambak sits and waits with big eyes. ‘Not for dogs!’ laughs Nare, and she gives him a little biscuit.",
       "hy": "Արփի տատիկը անուշապուր է եփում՝ քաղցր ամանորյա ճաշատեսակ։ Նարեն օգնում է նրան։ Նախ նրանք մեծ կաթսայում ցորենն են եփում։ Հետո Նարեն ավելացնում է ծիրանաչիր, չամիչ ու ընկույզ։ Տատիկը մեղր է ավելացնում ու խառնում։ Խոհանոցում հրաշալի բույր է։ Բամբակը նստած սպասում է՝ մեծ-մեծ աչքերով։ «Շների համար չէ»,— ծիծաղում է Նարեն ու նրան մի փոքրիկ թխվածքաբլիթ տալիս։",
-      "season": "newyear"
+      "season": "newyear",
+      "pic_words": [
+        0,
+        22,
+        30,
+        35,
+        39,
+        46
+      ]
     },
     {
       "id": "nare-neighbour",
@@ -1765,7 +1781,15 @@
       "voice": "chatterbox:sonia",
       "series": "HAYK & LIA",
       "en": "Hayk and Lia find a tiny kitten in the snow. It is cold and hungry. They take it home and put it by the warm fire. Hayk gives it milk from a little bottle. Soon, the kitten is warm and sleepy. The next day, it plays with Grandma’s ball of wool. The whole family loves it. ‘Welcome home, little kitten!’ says Lia.",
-      "hy": "Հայկն ու Լիան ձյան մեջ մի փոքրիկ կատվի ձագ են գտնում։ Այն մրսած է ու սոված։ Նրանք նրան տուն են տանում ու դնում տաք բուխարու մոտ։ Հայկը նրան փոքրիկ շշով կաթ է տալիս։ Շուտով կատվի ձագը տաքանում է ու քնկոտ դառնում։ Հաջորդ օրը այն խաղում է տատիկի բրդե կծիկի հետ։ Ամբողջ ընտանիքը սիրում է նրան։ «Բարի գալուստ տուն, փոքրիկ ձագուկ»,— ասում է Լիան։"
+      "hy": "Հայկն ու Լիան ձյան մեջ մի փոքրիկ կատվի ձագ են գտնում։ Այն մրսած է ու սոված։ Նրանք նրան տուն են տանում ու դնում տաք բուխարու մոտ։ Հայկը նրան փոքրիկ շշով կաթ է տալիս։ Շուտով կատվի ձագը տաքանում է ու քնկոտ դառնում։ Հաջորդ օրը այն խաղում է տատիկի բրդե կծիկի հետ։ Ամբողջ ընտանիքը սիրում է նրան։ «Բարի գալուստ տուն, փոքրիկ ձագուկ»,— ասում է Լիան։",
+      "pic_words": [
+        0,
+        15,
+        34,
+        41,
+        51,
+        56
+      ]
     },
     {
       "id": "hayk-hedgehog",
@@ -2171,7 +2195,15 @@
       "voice": "chatterbox:sonia",
       "series": "ROSIE & BOBBY",
       "en": "Look! It’s snowing! Rosie and Bobby put on their boots. They go outside. They make footprints in the snow. Rosie makes a snow angel. Bobby catches a snowflake on his tongue. ‘Hello, snow!’",
-      "hy": "Նայի՛ր։ Ձյուն է գալիս։ Ռոզին ու Բոբին հագնում են իրենց կոշիկները։ Դուրս են գալիս։ Ձյան վրա ոտնահետքեր են թողնում։ Ռոզին ձյան հրեշտակ է սարքում։ Բոբին լեզվով ձյան փաթիլ է բռնում։ «Բարև, ձյուն»։"
+      "hy": "Նայի՛ր։ Ձյուն է գալիս։ Ռոզին ու Բոբին հագնում են իրենց կոշիկները։ Դուրս են գալիս։ Ձյան վրա ոտնահետքեր են թողնում։ Ռոզին ձյան հրեշտակ է սարքում։ Բոբին լեզվով ձյան փաթիլ է բռնում։ «Բարև, ձյուն»։",
+      "pic_words": [
+        0,
+        3,
+        10,
+        19,
+        24,
+        31
+      ]
     },
     {
       "id": "eva-wool",
@@ -2204,7 +2236,15 @@
       "voice": "chatterbox:sonia",
       "series": "EVA & PIP",
       "en": "Eva is in the garden. She makes a little hole. Then she plants a pink flower. Look! A butterfly comes. ‘Hello, butterfly!’ says Eva. The butterfly sits on Pip’s nose. Eva and Pip are very happy.",
-      "hy": "Էվան այգում է։ Նա փոքրիկ փոս է փորում։ Հետո վարդագույն ծաղիկ է տնկում։ Նայի՛ր։ Մի թիթեռ է գալիս։ «Բարև, թիթեռ»,– ասում է Էվան։ Թիթեռը նստում է Փիփի քթին։ Էվան ու Փիփը շատ ուրախ են։"
+      "hy": "Էվան այգում է։ Նա փոքրիկ փոս է փորում։ Հետո վարդագույն ծաղիկ է տնկում։ Նայի՛ր։ Մի թիթեռ է գալիս։ «Բարև, թիթեռ»,– ասում է Էվան։ Թիթեռը նստում է Փիփի քթին։ Էվան ու Փիփը շատ ուրախ են։",
+      "pic_words": [
+        0,
+        10,
+        16,
+        20,
+        24,
+        30
+      ]
     },
     {
       "id": "eva-boots",
@@ -2303,7 +2343,15 @@
       "voice": "chatterbox:sonia",
       "series": "MAPLE STREET",
       "en": "Toby sees one duck. Now he sees two ducks. Look! Three ducks! Toby has some bread. The ducks eat and eat. Toby loves the ducks!",
-      "hy": "Թոբին մեկ բադ է տեսնում։ Հիմա նա երկու բադ է տեսնում։ Նայի՛ր։ Երեք բադ։ Թոբին մի քիչ հաց ունի։ Բադերը ուտում են ու ուտում։ Թոբին սիրում է բադերին։"
+      "hy": "Թոբին մեկ բադ է տեսնում։ Հիմա նա երկու բադ է տեսնում։ Նայի՛ր։ Երեք բադ։ Թոբին մի քիչ հաց ունի։ Բադերը ուտում են ու ուտում։ Թոբին սիրում է բադերին։",
+      "pic_words": [
+        0,
+        4,
+        9,
+        12,
+        16,
+        21
+      ]
     },
     {
       "id": "lucy-spike",
@@ -2383,13 +2431,13 @@
     {
       "id": "maple-cookies",
       "number": 170,
-      "title": "Cookies for Mr. Bloom",
+      "title": "Cookies for Mister Bloom",
       "title_hy": "Թխվածքաբլիթներ պարոն Բլումի համար",
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "MAPLE STREET",
       "lang": "en-US",
-      "en": "Ivy and Grandma Rose make cookies. Ivy puts in sugar, eggs and chocolate chips. The cookies are big and brown. They smell so good! Ivy takes a plate to Mr. Bloom at the bakery. Mr. Bloom is very surprised. The cookies are for him! He smiles and gives Ivy a warm cinnamon roll.",
+      "en": "Ivy and Grandma Rose make cookies. Ivy puts in sugar, eggs and chocolate chips. The cookies are big and brown. They smell so good! Ivy takes a plate to Mister Bloom at the bakery. Mister Bloom is very surprised. The cookies are for him! He smiles and gives Ivy a warm cinnamon roll.",
       "hy": "Այվին ու տատիկ Ռոուզը թխվածքաբլիթ են պատրաստում։ Այվին ամանի մեջ շաքար, ձու ու շոկոլադի կտորներ է լցնում։ Թխվածքաբլիթները մեծ են ու շագանակագույն։ Այնքա՜ն լավ բույր ունեն։ Այվին մի ափսե թխվածքաբլիթ է տանում փուռ՝ պարոն Բլումին։ Պարոն Բլումը շատ է զարմանում։ Թխվածքաբլիթները նրա համար են։ Նա ժպտում է ու Այվիին տաք դարչինով բուլկի տալիս։",
       "pic_words": [
         0,
@@ -3103,14 +3151,14 @@
     {
       "id": "zoe-blocks",
       "number": 206,
-      "title": "The tall tower",
-      "title_hy": "Բարձր աշտարակը",
+      "title": "Up, up, up!",
+      "title_hy": "Վե՜ր, վե՜ր, վե՜ր",
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "ZOE & JACK",
       "lang": "en-US",
       "en": "Zoe and Jack have lots of blocks. They make a tower. Up, up, up! Zoe puts a red roof on top. Yay! High five! Look at the tall tower! Zoe hugs Jack. Good job!",
-      "hy": "Զոին ու Ջեքը շատ խորանարդիկներ ունեն։ Նրանք աշտարակ են սարքում։ Վե՜ր, վե՜ր, վե՜ր։ Զոին ամենավերևում կարմիր տանիք է դնում։ Ուռա՜։ Ափդ տուր։ Նայի՛ր, ի՜նչ բարձր աշտարակ է։ Զոին գրկում է Ջեքին։ Ապրե՛ս։",
+      "hy": "Զոին ու Ջեքը շատ խորանարդիկներ ունեն։ Նրանք աշտարակ են սարքում։ Վե՜ր, վե՜ր, վե՜ր։ Զոին ամենավերևում կարմիր տանիք է դնում։ Ուռա՜։ Ափդ տո՛ւր։ Նայի՛ր, ի՜նչ բարձր աշտարակ է։ Զոին գրկում է Ջեքին։ Ապրե՛ս։",
       "pic_words": [
         0,
         7,
@@ -3163,8 +3211,8 @@
     {
       "id": "zoe-sled",
       "number": 209,
-      "title": "The red sled",
-      "title_hy": "Կարմիր սահնակը",
+      "title": "Fun in the snow",
+      "title_hy": "Խաղեր ձյան մեջ",
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "ZOE & JACK",
@@ -3270,7 +3318,7 @@
       "series": "ZOE & JACK",
       "lang": "en-US",
       "en": "Zoe and Jack go to the park. They hold hands. Zoe goes down the slide. Jack watches. Jack sits on the swing. Zoe pushes him. They play on the bars. High five! They sit on a bench and drink hot cocoa. Dad walks home with them. What a happy day!",
-      "hy": "Զոին ու Ջեքը գնում են այգի։ Նրանք իրար ձեռք են բռնում։ Զոին սահում է սահարանով։ Ջեքը նայում է։ Ջեքը նստում է ճոճանակին։ Զոին ճոճում է նրան։ Նրանք խաղում են ձողերի մոտ։ Ափդ տո՛ւր։ Նրանք նստում են նստարանին ու տաք կակաո են խմում։ Նրանք հայրիկի հետ տուն են գնում։ Ի՜նչ ուրախ օր է։",
+      "hy": "Զոին ու Ջեքը գնում են այգի։ Նրանք իրար ձեռք են բռնում։ Զոին սահում է սահարանով։ Ջեքը նայում է։ Ջեքը նստում է ճոճանակին։ Զոին ճոճում է նրան։ Նրանք խաղում են ձողերի վրա։ Ափդ տո՛ւր։ Նրանք նստում են նստարանին ու տաք կակաո են խմում։ Նրանք հայրիկի հետ տուն են գնում։ Ի՜նչ ուրախ օր է։",
       "pic_words": [
         0,
         10,

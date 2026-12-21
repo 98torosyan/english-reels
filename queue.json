@@ -12000,7 +12000,7 @@
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/reading/maple-snowday/1.jpg",
+          "picture": "assets/reading/maple-snowday/story.jpg",
           "title": "Snow day!",
           "hook": "It is morning. Ivy\nlooks out the window.",
           "style": "peach"
@@ -12159,7 +12159,7 @@
       "kind": "reading",
       "content_id": "maple-cookies",
       "title": "Daily reading 170",
-      "caption": "Կարդանք միասին · Daily reading\nCookies for Mr. Bloom · Թխվածքաբլիթներ պարոն Բլումի համար (A1)\n\nIvy and Grandma Rose make cookies. Ivy puts in sugar, eggs and chocolate chips. The cookies are big and brown. They smell so good! Ivy takes a plate to Mr. Bloom at the bakery. Mr. Bloom is very surprised. The cookies are for him! He smiles and gives Ivy a warm cinnamon roll.\n\nԹարգմանություն՝\nԱյվին ու տատիկ Ռոուզը թխվածքաբլիթ են պատրաստում։ Այվին ամանի մեջ շաքար, ձու ու շոկոլադի կտորներ է լցնում։ Թխվածքաբլիթները մեծ են ու շագանակագույն։ Այնքա՜ն լավ բույր ունեն։ Այվին մի ափսե թխվածքաբլիթ է տանում փուռ՝ պարոն Բլումին։ Պարոն Բլումը շատ է զարմանում։ Թխվածքաբլիթները նրա համար են։ Նա ժպտում է ու Այվիին տաք դարչինով բուլկի տալիս։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "caption": "Կարդանք միասին · Daily reading\nCookies for Mister Bloom · Թխվածքաբլիթներ պարոն Բլումի համար (A1)\n\nIvy and Grandma Rose make cookies. Ivy puts in sugar, eggs and chocolate chips. The cookies are big and brown. They smell so good! Ivy takes a plate to Mister Bloom at the bakery. Mister Bloom is very surprised. The cookies are for him! He smiles and gives Ivy a warm cinnamon roll.\n\nԹարգմանություն՝\nԱյվին ու տատիկ Ռոուզը թխվածքաբլիթ են պատրաստում։ Այվին ամանի մեջ շաքար, ձու ու շոկոլադի կտորներ է լցնում։ Թխվածքաբլիթները մեծ են ու շագանակագույն։ Այնքա՜ն լավ բույր ունեն։ Այվին մի ափսե թխվածքաբլիթ է տանում փուռ՝ պարոն Բլումին։ Պարոն Բլումը շատ է զարմանում։ Թխվածքաբլիթները նրա համար են։ Նա ժպտում է ու Այվիին տաք դարչինով բուլկի տալիս։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
       "review_status": "staged",
       "thumb_offset": 1400,
       "render": {
@@ -12180,13 +12180,13 @@
       "format": "STORIES",
       "kind": "story-video",
       "content_id": "maple-cookies",
-      "title": "Cookies for Mr. Bloom story",
+      "title": "Cookies for Mister Bloom story",
       "caption": "",
       "review_status": "staged",
       "render": {
         "story_card": {
           "picture": "assets/reading/maple-cookies/1.jpg",
-          "title": "Cookies for Mr. Bloom",
+          "title": "Cookies for Mister Bloom",
           "hook": "Ivy and Grandma\nRose make cookies.",
           "style": "peach"
         }
@@ -12521,7 +12521,7 @@
     },
     {
       "id": "2027-01-06-reading-maple-angels",
-      "date": "2027-01-06",
+      "date": "2027-01-12",
       "time": "10:00",
       "timezone": "Asia/Yerevan",
       "type": "REEL",
@@ -12543,7 +12543,7 @@
     },
     {
       "id": "2027-01-06-story-maple-angels",
-      "date": "2027-01-06",
+      "date": "2027-01-12",
       "time": "10:30",
       "timezone": "Asia/Yerevan",
       "type": "STORY",
@@ -12555,7 +12555,7 @@
       "review_status": "staged",
       "render": {
         "story_card": {
-          "picture": "assets/reading/maple-angels/1.jpg",
+          "picture": "assets/reading/maple-angels/story.jpg",
           "title": "Peanut in the snow",
           "hook": "Ivy and Theo make\nsnow angels.",
           "style": "peach"
