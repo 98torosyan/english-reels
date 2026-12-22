@@ -1,16 +1,36 @@
 {
  "date": "2026-12-22",
- "followers": 3466,
- "media_count": 99,
+ "followers": 3475,
+ "media_count": 101,
  "insights": false,
  "posts": [
+  {
+   "id": "18296939962295639",
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "timestamp": "2026-12-22T09:37:28+0000",
+   "permalink": "https://www.instagram.com/reel/DhPvxgkBnvu/",
+   "like_count": 8,
+   "comments_count": 2,
+   "title": "Read and listen in English: Edgar’s busy morning"
+  },
+  {
+   "id": "18438020281146540",
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "timestamp": "2026-12-22T06:07:06+0000",
+   "permalink": "https://www.instagram.com/reel/DhPXuOmBdNg/",
+   "like_count": 11,
+   "comments_count": 0,
+   "title": "Read and listen in English: Lucy and Spike"
+  },
   {
    "id": "18118435624869502",
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "timestamp": "2026-12-21T13:08:00+0000",
    "permalink": "https://www.instagram.com/reel/DhNi_gasfyA/",
-   "like_count": 36,
+   "like_count": 38,
    "comments_count": 0,
    "title": "Housework in English 🧹 12 words with pictures"
   },
@@ -20,7 +40,7 @@
    "media_type": "VIDEO",
    "timestamp": "2026-12-21T09:37:10+0000",
    "permalink": "https://www.instagram.com/reel/DhNK8rxsUIP/",
-   "like_count": 46,
+   "like_count": 47,
    "comments_count": 0,
    "title": "Read and listen in English: Lia on the ice"
   },
@@ -30,7 +50,7 @@
    "media_type": "VIDEO",
    "timestamp": "2026-12-21T06:07:40+0000",
    "permalink": "https://www.instagram.com/reel/DhMy84BtQ0r/",
-   "like_count": 24,
+   "like_count": 25,
    "comments_count": 0,
    "title": "Read and listen in English: Bedtime for Teddy"
   },
@@ -50,7 +70,7 @@
    "media_type": "VIDEO",
    "timestamp": "2026-12-20T09:36:46+0000",
    "permalink": "https://www.instagram.com/reel/DhKmG8GFIXR/",
-   "like_count": 42,
+   "like_count": 43,
    "comments_count": 0,
    "title": "Read and listen in English: A letter to Grandpa Frost"
   },
@@ -300,7 +320,7 @@
    "media_type": "VIDEO",
    "timestamp": "2026-12-12T13:07:46+0000",
    "permalink": "https://www.instagram.com/reel/Dg2X2n6O7o_/",
-   "like_count": 56,
+   "like_count": 57,
    "comments_count": 0,
    "title": "Shapes in English 🔺 12 words with pictures"
   },
@@ -583,26 +603,6 @@
    "like_count": 27,
    "comments_count": 0,
    "title": "Read and listen in English: The gingerbread house"
-  },
-  {
-   "id": "17867697381692491",
-   "media_product_type": "REELS",
-   "media_type": "VIDEO",
-   "timestamp": "2026-12-04T13:07:12+0000",
-   "permalink": "https://www.instagram.com/reel/Dghxc2Hpos5/",
-   "like_count": 165,
-   "comments_count": 10,
-   "title": "Kitchen in English 🍽️ 12 words with pictures"
-  },
-  {
-   "id": "18133462285829503",
-   "media_product_type": "REELS",
-   "media_type": "VIDEO",
-   "timestamp": "2026-12-04T06:07:25+0000",
-   "permalink": "https://www.instagram.com/reel/DghBaOCT5PK/",
-   "like_count": 47,
-   "comments_count": 0,
-   "title": "Read and listen in English: Pyjama day"
   }
  ]
 }
