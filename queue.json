@@ -14231,6 +14231,52 @@
       }
     },
     {
+      "id": "2027-01-17-reading-mia-dressed",
+      "date": "2027-01-17",
+      "time": "10:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "mia-dressed",
+      "title": "Daily reading 216",
+      "caption": "Կարդանք միասին · Daily reading\nI get dressed · Ես հագնվում եմ (A1)\n\nGood morning! I am Mia. My clothes are on my bed. I put on my socks. I put on my pink T-shirt. I put on my jeans. I pull my T-shirt down. I put on my shoes. Look, Mom! I am ready!\n\nԹարգմանություն՝\nԲարի լույս։ Ես Միան եմ։ Շորերս անկողնու վրա են։ Ես հագնում եմ գուլպաներս։ Ես հագնում եմ վարդագույն շապիկս։ Ես հագնում եմ ջինսս։ Ես շապիկս ներքև եմ քաշում։ Ես հագնում եմ կոշիկներս։ Նայի՛ր, մայրիկ։ Ես պատրաստ եմ։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "mia-dressed",
+        "music": "little-steps.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-17-reading-mia-dressed/reading-mia-dressed.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-17-reading-mia-dressed/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-17-story-mia-dressed",
+      "date": "2027-01-17",
+      "time": "10:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "mia-dressed",
+      "title": "I get dressed story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/mia-dressed/1.jpg",
+          "title": "I get dressed",
+          "hook": "Good morning!\nI am Mia.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-17-story-mia-dressed/story.jpg"
+      }
+    },
+    {
       "id": "2027-01-18-reading-zoe-drawing",
       "date": "2027-01-18",
       "time": "10:00",
@@ -14320,6 +14366,144 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-19-story-zoe-park/story.jpg"
+      }
+    },
+    {
+      "id": "2027-01-20-reading-mia-room",
+      "date": "2027-01-20",
+      "time": "10:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "mia-room",
+      "title": "Daily reading 217",
+      "caption": "Կարդանք միասին · Daily reading\nA clean room · Մաքուր սենյակ (A1)\n\nOh no! Our toys are on the floor. I put the toys in a box. My brother Owen puts the books on the shelf. I make my bed. Owen puts his teddy bear on the bed. Now our room is clean. Mom is happy. High five!\n\nԹարգմանություն՝\nՎա՜յ։ Մեր խաղալիքները հատակին են։ Ես խաղալիքները դնում եմ տուփի մեջ։ Եղբայրս՝ Օուենը, գրքերը դնում է դարակին։ Ես հավաքում եմ անկողինս։ Օուենն իր արջուկը դնում է անկողնու վրա։ Հիմա մեր սենյակը մաքուր է։ Մայրիկն ուրախ է։ Ափդ տո՛ւր։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "mia-room",
+        "music": "calm-study.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-20-reading-mia-room/reading-mia-room.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-20-reading-mia-room/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-20-story-mia-room",
+      "date": "2027-01-20",
+      "time": "10:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "mia-room",
+      "title": "A clean room story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/mia-room/1.jpg",
+          "title": "A clean room",
+          "hook": "Oh no! Our toys\nare on the floor.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-20-story-mia-room/story.jpg"
+      }
+    },
+    {
+      "id": "2027-01-22-reading-mia-laundry",
+      "date": "2027-01-22",
+      "time": "10:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "mia-laundry",
+      "title": "Daily reading 218",
+      "caption": "Կարդանք միասին · Daily reading\nLaundry day · Լվացքի օր (A1)\n\nI carry the clothes. Mom and I put them in the washing machine. My brother Owen pushes the button. Later, I hang up my pink T-shirt. Then I fold it. We put the clothes in the drawer. Good job!\n\nԹարգմանություն՝\nԵս տանում եմ շորերը։ Մայրիկն ու ես դրանք դնում ենք լվացքի մեքենայի մեջ։ Եղբայրս՝ Օուենը, սեղմում է կոճակը։ Ավելի ուշ ես փռում եմ վարդագույն շապիկս։ Հետո ես այն ծալում եմ։ Մենք շորերը դնում ենք գզրոցի մեջ։ Ապրե՛ք։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "mia-laundry",
+        "music": "soft-evening.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-22-reading-mia-laundry/reading-mia-laundry.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-22-reading-mia-laundry/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-22-story-mia-laundry",
+      "date": "2027-01-22",
+      "time": "10:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "mia-laundry",
+      "title": "Laundry day story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/mia-laundry/1.jpg",
+          "title": "Laundry day",
+          "hook": "I carry the clothes. Mom and I\nput them in the washing machine.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-22-story-mia-laundry/story.jpg"
+      }
+    },
+    {
+      "id": "2027-01-24-reading-mia-haircut",
+      "date": "2027-01-24",
+      "time": "10:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "reading",
+      "content_id": "mia-haircut",
+      "title": "Daily reading 219",
+      "caption": "Կարդանք միասին · Daily reading\nA new haircut · Նոր սանրվածք (A1)\n\nThis is my little brother Owen. Today he gets a haircut. He sits in a big chair. The lady cuts his hair. Owen laughs. Now his hair is short. I like his new haircut. We all hug Owen.\n\nԹարգմանություն՝\nՍա իմ փոքր եղբայրն է՝ Օուենը։ Այսօր նրա մազերը կտրում են։ Նա նստում է մեծ աթոռին։ Տիկինը կտրում է նրա մազերը։ Օուենը ծիծաղում է։ Հիմա նրա մազերը կարճ են։ Ինձ դուր է գալիս նրա նոր սանրվածքը։ Մենք բոլորս գրկում ենք Օուենին։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
+      "review_status": "staged",
+      "thumb_offset": 1400,
+      "render": {
+        "reading": "mia-haircut",
+        "music": "marimba-walk.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-24-reading-mia-haircut/reading-mia-haircut.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-24-reading-mia-haircut/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-24-story-mia-haircut",
+      "date": "2027-01-24",
+      "time": "10:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "mia-haircut",
+      "title": "A new haircut story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "picture": "assets/reading/mia-haircut/1.jpg",
+          "title": "A new haircut",
+          "hook": "This is my little\nbrother Owen.",
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-24-story-mia-haircut/story.jpg"
       }
     }
   ]
