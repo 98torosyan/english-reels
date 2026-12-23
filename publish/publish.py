@@ -5,6 +5,7 @@ from __future__ import annotations
 import http.client
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -21,12 +22,16 @@ ASSUMED_LIVE = False   # True when a Story was counted as posted because a live 
 COMMENT_ERROR = ""   # why the first comment was not added ("" when it was, or when there was none)
 ON_CONTAINER = None   # run_due sets it: keeps the new container in the queue before publishing (a stopped run then knows it)
 # errors that are not the post's fault (rate limits, an expired session, a server or network hiccup): tried again later
-TRANSIENT_MARKS = ("code 1)", "code 2)", "code 4)", "code 17)", "code 32)", "code 190)", "code 341)", "code 613)",
-                   "HTTP 429", "HTTP 500", "HTTP 502", "HTTP 503", "HTTP 504", "Network request failed")
+TRANSIENT_CODES = {"1", "2", "4", "17", "32", "190", "341", "613"}
+TRANSIENT_HTTP = {"429", "500", "502", "503", "504"}
 
 
 def is_transient(error) -> bool:
-    return any(mark in str(error) for mark in TRANSIENT_MARKS)
+    """Read from the error's own head only ("(HTTP 400, code 4)"), never from Instagram's message text after it."""
+    text = str(error)
+    m = re.search(r"\(HTTP (\d+), code (\w+)\)", text)   # the first one is the real head: a message always follows it
+    if m: return m.group(1) in TRANSIENT_HTTP or m.group(2) in TRANSIENT_CODES
+    return "Network request failed (" in text   # only this script writes it (timeouts, dropped connections)
 RETRY_DELAYS = (2, 4, 8)
 POLL_SECONDS = 10
 POLL_TIMEOUT = 600
@@ -238,7 +243,9 @@ def run(content_path: Path, dry_run: bool) -> int:
             state = str(client.request("GET", previous, {"fields": "status_code"}).get("status_code", ""))
         except PublishError as error:
             # it may have gone live: when the answer is only delayed (network, rate limit), wait for the next run
-            if is_transient(error):
+            # a Story has no caption for Safety 1 to find, so only a container that is surely expired (over a day old) is let go
+            young = str(content["kind"]).upper() == "STORIES" and not _older_than(content.get("_container_at"), hours=24)
+            if is_transient(error) or young:
                 raise PublishError(f"Could not read the earlier attempt's container, so nothing was published ({error})") from error
             state = "GONE"   # Instagram no longer knows it (expired): Safety 1 above already looked for the live post
         print(f"Previous container {previous}: {state}.")
@@ -281,6 +288,17 @@ def run(content_path: Path, dry_run: bool) -> int:
             COMMENT_ERROR = str(error)[:200]   # kept in the queue: the watchdog reports it
             print(f"::warning::The post is live, but the first comment was not added ({error}).")
     return 0
+
+
+def _older_than(stamp, hours: float) -> bool:
+    """True when the ISO time `stamp` is more than `hours` ago (False when it is missing or cannot be read)."""
+    from datetime import datetime, timedelta, timezone
+    try:
+        at = datetime.fromisoformat(str(stamp))
+    except (TypeError, ValueError):
+        return False
+    if at.tzinfo is None: at = at.replace(tzinfo=timezone(timedelta(hours=4)))   # queue times are Yerevan time
+    return datetime.now(timezone.utc) - at > timedelta(hours=hours)
 
 
 def live_id(client: GraphClient, user_id: str, content: dict):

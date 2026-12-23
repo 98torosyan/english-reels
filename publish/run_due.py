@@ -108,25 +108,23 @@ def _season_ok(item, day):
         return None
 
 
-def _tried(item) -> bool:
-    """True when a publishing attempt already reached Instagram for this item (it may have gone live unnoticed)."""
-    return bool(item.get("container_id") or item.get("last_error") or item.get("attempts") or item.get("transient_errors")
-                or item.get("tried_at"))
-
-
 def found_live(item, client, user_id):
-    """For a post that was tried: True when it is on Instagram already, False when it is not, None when that cannot be
-    told now (then it is not moved: moving a live post would post it a second time on its new day)."""
+    """For a missed post: True when it is on Instagram already, False when it is not, None when that cannot be told now
+    (then it is not moved: moving a live post would post it a second time on its new day). Asked for every missed post,
+    tried or not: a run whose record was lost (its queue push failed) leaves no mark of having tried."""
     cid = str(item.get("container_id") or "").strip()
+    unread = False
     if cid:
         try:
             if str(client.request("GET", cid, {"fields": "status_code"}).get("status_code", "")) == "PUBLISHED": return True
         except publish.PublishError as error:
-            if publish.is_transient(error): return None
-            # Instagram no longer knows the container (it expired): the caption check below decides
-    if item.get("format") == "STORIES": return False   # no caption to look for; a Story on its own is skipped anyway
+            # Instagram no longer knows the container (it expired), or cannot answer now: the caption check below decides
+            unread = publish.is_transient(error)
+    if item.get("format") == "STORIES": return None if unread else False   # no caption to look for
+    try: caption = caption_reach.improve(item)
+    except Exception: caption = item.get("caption", "")   # as main() does: the caption it would have posted with
     try:
-        return bool(publish.find_existing(client, user_id, caption_reach.improve(item)))
+        return bool(publish.find_existing(client, user_id, caption))
     except Exception as error:
         print(f"could not tell whether {item.get('id')} is live ({error})"); return None
 
@@ -143,8 +141,9 @@ def recover_missed(queue: dict, now: datetime, horizon: int = 120, check=None) -
     stopped, 11 Dec 2026) is never lost: it moves, together with its Story, to the first day on which both of their
     times are free. Ids stay the same, so the media folders (named after the id) are used as they are.
     A Story whose post already went out is not posted on its own any more: it is marked "skipped".
-    `check(item)` (found_live) is asked first for a post that was tried: a post that went live without being marked is
-    marked published, never moved; when it cannot be told, the post waits for the next run."""
+    `check(item)` (found_live) is asked first: a post that went live without being marked is marked published, never
+    moved; when it cannot be told, the post waits for the next run, for three days at most (then it is marked failed
+    and a person looks: failed is never posted, so it can never be posted twice)."""
     items = queue["items"]
     live = lambda i: i.get("review_status") in ("staged", "published", "draft")
     missed = lambda i: (i.get("review_status") == "staged" and not i.get("published_at") and i.get("media") and _when(i) + MAX_LATE <= now)
@@ -157,17 +156,28 @@ def recover_missed(queue: dict, now: datetime, horizon: int = 120, check=None) -
         return min(c, key=_when) if c else None
 
     paired = set()
+
+    def give_up(post, story, reason):   # waited too long to tell: a person decides (failed is never posted)
+        post.update(review_status="failed", failed_reason=reason, moved_at=stamp)
+        if story: story.update(review_status="skipped", skipped_reason="its post failed", moved_at=stamp)
+        notes.append(f"{post['id']}: {reason}, marked failed")
+
     for post in sorted((i for i in items if i.get("format") != "STORIES" and missed(i)), key=_when):
         story = story_of(post); gap = _when(story) - _when(post) if story else None
-        if check and _tried(post):
-            live = check(post)
-            if live is None:   # cannot tell now (network, rate limit): it stays, the next run asks again
+        if check:
+            is_live = check(post)
+            if is_live is None:   # cannot tell now (network, rate limit): it stays, the next run asks again
+                if _when(post) + timedelta(days=3) <= now:
+                    give_up(post, story, "missed, and for three days it could not be told whether it is live"); continue
                 paired.add(id(story)); notes.append(f"{post['id']}: missed, could not check whether it is live; waits"); continue
-            if live:   # it went out, only the mark was lost: never post it again (its Story is skipped below if missed)
+            if is_live:   # it went out, only the mark was lost: never post it again; its Story, hours late now, is skipped
                 post.update(review_status="published", published_at=stamp, found_live_at=stamp)
+                if story: story.update(review_status="skipped", skipped_reason="its post was found live hours later", moved_at=stamp)
                 notes.append(f"{post['id']}: found live on Instagram, marked published"); continue
         paired.add(id(story))
-        failed_today = post.get("day_errors", 0) >= 1 or post.get("transient_errors", 0) >= 6
+        # one short blip a day is not a failure: two errors, many waits for the files, or a long outage are
+        failed_today = (post.get("day_errors", 0) >= 2 or post.get("media_waits", 0) >= 4
+                        or post.get("transient_errors", 0) >= 6)
         if failed_today and post.get("bad_days", 0) >= 1:   # failed on its own day and again on the day it moved to: a person looks
             post.update(review_status="failed", failed_reason="kept failing after it was moved once", moved_at=stamp)
             if story: story.update(review_status="skipped", skipped_reason="its post failed", moved_at=stamp)
@@ -190,7 +200,7 @@ def recover_missed(queue: dict, now: datetime, horizon: int = 120, check=None) -
                 sw = datetime.fromisoformat(f"{ds}T{pt}").replace(tzinfo=TZ) + gap
                 if (sw.date().isoformat(), f"{sw:%H:%M}") in taken: continue
             post.update(date=ds, time=pt, moved_from=f"{old_post[0]} {old_post[1]}", moved_at=stamp,
-                        bad_days=post.get("bad_days", 0) + (1 if failed_today else 0), transient_errors=0, day_errors=0)
+                        bad_days=post.get("bad_days", 0) + (1 if failed_today else 0), transient_errors=0, day_errors=0, media_waits=0)
             taken.add((ds, pt))
             notes.append(f"{post['id']}: missed {old_post[0]} {old_post[1]}, moved to {ds} {pt}")
             if story:
@@ -205,9 +215,11 @@ def recover_missed(queue: dict, now: datetime, horizon: int = 120, check=None) -
             if story: story.update(review_status="skipped", skipped_reason="its post failed", moved_at=stamp)
             notes.append(f"{post['id']}: missed {old_post[0]} {old_post[1]}, no free day found: marked failed")
             continue
-        if unknown:   # the season rule could not be read: it stays where it is this run
+        if unknown:   # the season rule could not be read: it stays where it is this run (three days at most)
             taken.add(old_post)
             if old_story: taken.add(old_story)
+            if _when(post) + timedelta(days=3) <= now:
+                give_up(post, story, "missed, and its season rule could not be read for three days"); continue
             notes.append(f"{post['id']}: missed {old_post[0]} {old_post[1]}, season check failed; waits")
     for story in (i for i in items if i.get("format") == "STORIES" and missed(i) and id(i) not in paired):
         story.update(review_status="skipped", skipped_reason="missed, and its post is not waiting for it", moved_at=stamp)
@@ -244,7 +256,10 @@ def main() -> int:
     check = None
     if not dry and os.environ.get("IG_TOKEN", "").strip() and os.environ.get("IG_USER_ID", "").strip():
         client, user_id = publish.GraphClient(os.environ["IG_TOKEN"].strip()), os.environ["IG_USER_ID"].strip()
-        check = lambda item: found_live(item, client, user_id)
+        budget = time.monotonic() + 120   # an outage must not hold back this run's own posts: later checks wait a run
+
+        def check(item):
+            return found_live(item, client, user_id) if time.monotonic() < budget else None
     notes = recover_missed(queue, now, check=check)
     for n in notes: print("Recovered:", n)
     if notes and not dry: save(queue)
@@ -259,7 +274,7 @@ def main() -> int:
         except Exception as error: print(f"caption kept as written for {item['id']} ({type(error).__name__}: {error})")
         item["hashtags"] = [w for w in item["caption"].split() if w.startswith("#")]   # kept, so analytics can tell which tags work
         content = {"kind": item["format"], "caption": item.get("caption", ""), **item["media"], **({"thumb_offset": item["thumb_offset"]} if item.get("thumb_offset") else {}), **({"trial": True} if item.get("trial") else {}), **({"first_comment": first_comment(item, queue)} if first_comment(item, queue) else {}),
-                   **({"_container": item["container_id"]} if item.get("container_id") else {}),
+                   **({"_container": item["container_id"], "_container_at": item.get("container_at", "")} if item.get("container_id") else {}),
                    **({"_due": _when(item).isoformat(), "_until": (_when(item) + MAX_LATE).isoformat(),
                        "_media_type": "VIDEO" if item["media"].get("video_url") else "IMAGE",
                        "_known_ids": [i["ig_media_id"] for i in queue["items"] if i.get("format") == "STORIES" and i.get("ig_media_id")],
@@ -273,7 +288,7 @@ def main() -> int:
             missing = media_ready(item["media"], max(0.0, wait_until - time.monotonic()))
             if missing:   # not a failed attempt: the files are still being deployed, the next run tries again
                 # counted for the day: a post whose files never come is marked failed after its second missed day
-                item["media_waits"] = item.get("media_waits", 0) + 1; item["day_errors"] = item.get("day_errors", 0) + 1; save(queue)
+                item["media_waits"] = item.get("media_waits", 0) + 1; save(queue)
                 print(f"Waiting for {len(missing)} media link(s) of {item['id']} (e.g. {missing[0]}); trying on the next run."); continue
         publish.LAST_MEDIA_ID = None; publish.LAST_CONTAINER_ID = None; publish.ASSUMED_LIVE = False; publish.COMMENT_ERROR = ""
         started = datetime.now(TZ).isoformat(timespec="seconds")   # a Story that goes live in this attempt does so after this moment

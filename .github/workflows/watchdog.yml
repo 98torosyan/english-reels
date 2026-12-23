@@ -35,15 +35,25 @@ jobs:
           # Problems must not fail the scheduled run (the issue below is the alert), but they must be visible.
           # its own time limit, below the job's: a stuck check still leaves time for the issue step
           if timeout 420 python publish/watchdog.py; then
-            echo "Watchdog: all clear."
-            echo "clear=1" >> "$GITHUB_OUTPUT"
+            # "clear" only when every check ran (a skipped check is not a clear one, and a test message is not a check)
+            if [ -f watchdog-clear.txt ]; then echo "Watchdog: all clear."; echo "clear=1" >> "$GITHUB_OUTPUT"; fi
           else
             code=$?
             echo "::warning title=Watchdog::Something needs attention (exit $code), see the log above and watchdog.md"
             # a crash before the report (a broken file, a stuck network call) must never end as a quiet green run
             if [ ! -s watchdog.md ]; then
-              echo "Պահակը չի աշխատել (exit $code)՝ ստուգե՛ք Actions → Watchdog-ի վերջին գործարկումը։" > watchdog.md
-              echo "Էջի պահակ · ՇՏԱՊ · $(TZ=Asia/Yerevan date +%Y-%m-%d) · watchdog" > watchdog-title.txt
+              title="Էջի պահակ · ՇՏԱՊ · $(TZ=Asia/Yerevan date +%Y-%m-%d) · watchdog"
+              msg="Պահակը չի աշխատել (exit $code)՝ ստուգե՛ք Actions → Watchdog-ի վերջին գործարկումը։"
+              echo "$title" > watchdog-title.txt
+              echo "$msg" > watchdog.md
+              # Telegram too, once a day (the issue below with this title is the mark that it was told)
+              if [ -n "$TG_BOT_TOKEN" ] && [ -n "$TG_CHAT_ID" ] && \
+                 ! gh issue list --state open --limit 200 --json title -q '.[].title' 2>/dev/null | grep -Fxq "$title"; then
+                curl -s -o /dev/null --max-time 30 --data-urlencode "chat_id=$TG_CHAT_ID" \
+                  --data-urlencode "text=English Reading Room · պահակ
+
+          $msg" "https://api.telegram.org/bot$TG_BOT_TOKEN/sendMessage" || echo "telegram failed"
+              fi
             fi
             echo "late=1" >> "$GITHUB_OUTPUT"
           fi
