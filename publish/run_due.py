@@ -142,8 +142,9 @@ def recover_missed(queue: dict, now: datetime, horizon: int = 120, check=None) -
     times are free. Ids stay the same, so the media folders (named after the id) are used as they are.
     A Story whose post already went out is not posted on its own any more: it is marked "skipped".
     `check(item)` (found_live) is asked first: a post that went live without being marked is marked published, never
-    moved; when it cannot be told, the post waits for the next run, for three days at most (then it is marked failed
-    and a person looks: failed is never posted, so it can never be posted twice)."""
+    moved; when it cannot be told, the post waits for the next run. Only after a full week of answers that cannot tell
+    (counted from the first one, not from its day) is it marked failed for a person to look at: failed is never
+    posted, so it can never be posted twice. `check` answers "later" when this run has no time left to ask: no answer."""
     items = queue["items"]
     live = lambda i: i.get("review_status") in ("staged", "published", "draft")
     missed = lambda i: (i.get("review_status") == "staged" and not i.get("published_at") and i.get("media") and _when(i) + MAX_LATE <= now)
@@ -162,14 +163,24 @@ def recover_missed(queue: dict, now: datetime, horizon: int = 120, check=None) -
         if story: story.update(review_status="skipped", skipped_reason="its post failed", moved_at=stamp)
         notes.append(f"{post['id']}: {reason}, marked failed")
 
+    def unknown_for_a_week(post, key):   # the first "cannot tell" is kept; a definite answer clears it
+        post.setdefault(key, stamp)
+        try: since = datetime.fromisoformat(post[key])
+        except (TypeError, ValueError): post[key] = stamp; return False
+        if since.tzinfo is None: since = since.replace(tzinfo=TZ)
+        return now - since >= timedelta(days=7)
+
     for post in sorted((i for i in items if i.get("format") != "STORIES" and missed(i)), key=_when):
         story = story_of(post); gap = _when(story) - _when(post) if story else None
         if check:
             is_live = check(post)
-            if is_live is None:   # cannot tell now (network, rate limit): it stays, the next run asks again
-                if _when(post) + timedelta(days=3) <= now:
-                    give_up(post, story, "missed, and for three days it could not be told whether it is live"); continue
+            if is_live == "later":   # this run's time for checks is used up: the next run asks
+                paired.add(id(story)); notes.append(f"{post['id']}: missed, checked on the next run; waits"); continue
+            if is_live is None:   # cannot tell now (network, rate limit, an expired token): it stays, the next run asks again
+                if unknown_for_a_week(post, "unknown_since"):
+                    give_up(post, story, "missed, and for a week it could not be told whether it is live"); continue
                 paired.add(id(story)); notes.append(f"{post['id']}: missed, could not check whether it is live; waits"); continue
+            post.pop("unknown_since", None)
             if is_live:   # it went out, only the mark was lost: never post it again; its Story, hours late now, is skipped
                 post.update(review_status="published", published_at=stamp, found_live_at=stamp)
                 if story: story.update(review_status="skipped", skipped_reason="its post was found live hours later", moved_at=stamp)
@@ -199,6 +210,7 @@ def recover_missed(queue: dict, now: datetime, horizon: int = 120, check=None) -
             if story:
                 sw = datetime.fromisoformat(f"{ds}T{pt}").replace(tzinfo=TZ) + gap
                 if (sw.date().isoformat(), f"{sw:%H:%M}") in taken: continue
+            post.pop("season_unknown_since", None)
             post.update(date=ds, time=pt, moved_from=f"{old_post[0]} {old_post[1]}", moved_at=stamp,
                         bad_days=post.get("bad_days", 0) + (1 if failed_today else 0), transient_errors=0, day_errors=0, media_waits=0)
             taken.add((ds, pt))
@@ -218,8 +230,8 @@ def recover_missed(queue: dict, now: datetime, horizon: int = 120, check=None) -
         if unknown:   # the season rule could not be read: it stays where it is this run (three days at most)
             taken.add(old_post)
             if old_story: taken.add(old_story)
-            if _when(post) + timedelta(days=3) <= now:
-                give_up(post, story, "missed, and its season rule could not be read for three days"); continue
+            if unknown_for_a_week(post, "season_unknown_since"):
+                give_up(post, story, "missed, and its season rule could not be read for a week"); continue
             notes.append(f"{post['id']}: missed {old_post[0]} {old_post[1]}, season check failed; waits")
     for story in (i for i in items if i.get("format") == "STORIES" and missed(i) and id(i) not in paired):
         story.update(review_status="skipped", skipped_reason="missed, and its post is not waiting for it", moved_at=stamp)
@@ -259,7 +271,7 @@ def main() -> int:
         budget = time.monotonic() + 120   # an outage must not hold back this run's own posts: later checks wait a run
 
         def check(item):
-            return found_live(item, client, user_id) if time.monotonic() < budget else None
+            return found_live(item, client, user_id) if time.monotonic() < budget else "later"
     notes = recover_missed(queue, now, check=check)
     for n in notes: print("Recovered:", n)
     if notes and not dry: save(queue)

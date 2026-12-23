@@ -174,7 +174,12 @@ def stale_publisher(now=None, event=None):
     (it does so every 2 hours, day and night): a dead ticker is then reported at night too."""
     now = now or dt.datetime.now(dt.timezone.utc)
     event = os.environ.get("GITHUB_EVENT_NAME", "") if event is None else event
-    limit = STALE_AFTER if TICKER_HOURS[0] <= now.time() <= TICKER_HOURS[1] else dt.timedelta(hours=12)
+    if TICKER_HOURS[0] <= now.time() <= TICKER_HOURS[1]:
+        limit = STALE_AFTER
+    else:   # at night: counted from the ticker's last run of the evening (19:35 UTC), not from now
+        end = dt.datetime.combine(now.date() - dt.timedelta(days=1 if now.time() < TICKER_HOURS[0] else 0),
+                                  dt.time(19, 35), tzinfo=dt.timezone.utc)
+        limit = now - end + STALE_AFTER
     try:
         at = _last_dispatch("publish.yml")
         woke = _last_dispatch("watchdog.yml") if event == "schedule" else None
@@ -185,7 +190,7 @@ def stale_publisher(now=None, event=None):
         return (f"**Publish due post**-ը չի գործարկվել {since(at)}՝ հրապարակողին ոչ ոք չի արթնացնում։ "
                 "Ստուգե՛ք english-reels-media-ի ticker-ը և PUBLISH_TOKEN-ը։")
     if event == "schedule" and not (woke and now - woke <= dt.timedelta(hours=4)):
-        return (f"Ticker-ը պահակին չի արթնացրել {since(woke)}՝ շուտով կկանգնեն նաև հրապարակումները։ "
+        return (f"Ticker-ը պահակին չի արթնացրել {since(woke)}՝ շուտով կկանգնի նաև **Publish due post**-ը։ "
                 "Ստուգե՛ք english-reels-media-ի ticker-ը և PUBLISH_TOKEN-ը։")
     print("publisher ok (last ticker run", f"{at:%H:%M} UTC)"); return ""
 
@@ -383,12 +388,14 @@ def covering(day, tokens, urgent, issues=None):
     """Today's open watchdog issue that already names every current problem (an urgent one only by an urgent issue), or
     None. A problem that goes away must not re-announce the ones that were already told today."""
     issues = open_issues() if issues is None else issues
+    found = []
     for i in issues or []:
         t, b = str(i.get("title", "")), str(i.get("body") or "")
         m = re.search(r"<!-- keys: (.*?) -->", b)
         if t.startswith("Էջի պահակ") and day in t and ("ՇՏԱՊ" in t or not urgent) and m and set(tokens) <= set(m.group(1).split("|")):
-            return i
-    return None
+            found.append(i)
+    # one whose message went out comes first: then a newer copy still waiting to be sent is not sent twice
+    return next((i for i in found if UNSENT not in str(i.get("body") or "")), found[0] if found else None)
 
 
 def mark_sent(issue):
@@ -442,10 +449,16 @@ def main():
         rows = "\n".join(f"- {n}: {u}" for n, u in runs)
         body += "\nՎերջին 24 ժամում ձախողված գործարկումներ.\n\n" + rows + "\n"
         print(rows)
+    found = [i for i in moved if i.get("found_live_at")]
+    if found:
+        rows = "\n".join(f"- `{i.get('id', '?')}`" for i in found)
+        body += ("\nԱյս գրառումները Instagram-ում արդեն կային, բայց հերթում նշված չէին (պահպանումը չէր հասցրել)։ "
+                 "Նշվել են հրապարակված, կրկին չեն դրվի.\n\n" + rows + "\n")
+        print(rows)
+    moved = [i for i in moved if not i.get("found_live_at")]
     if moved:
-        rows = "\n".join(f"- `{i.get('id', '?')}`: " + ("գտնվել է Instagram-ում, նշվել է հրապարակված (կրկին չի դրվի)" if i.get("found_live_at")
-                                                     else f"{i.get('moved_from', '')} → " + ("բաց թողնված (առանձին Story-ն այլևս իմաստ չունի)"
-                                                     if i.get("review_status") == "skipped" else f"{i.get('date', '')} {i.get('time', '')}")) for i in moved)
+        rows = "\n".join(f"- `{i.get('id', '?')}`: {i.get('moved_from', '')} → " + ("բաց թողնված (առանձին Story-ն այլևս իմաստ չունի)"
+                                                     if i.get("review_status") == "skipped" else f"{i.get('date', '')} {i.get('time', '')}") for i in moved)
         body += "\nԺամանակին չհրապարակված գրառումները ավտոմատ տեղափոխվել են (ոչինչ չի կորել).\n\n" + rows + "\n\nՍտուգե՛ք english-reels-media-ի ticker-ը։\n"
         print(rows)
     if assumed:
@@ -463,7 +476,7 @@ def main():
     urgent = bool(items or media or any(m in warn for m in URGENT_MARKS))
     # the key names every problem (not its wording), so a new problem on the same day gets its own issue and message
     tokens = sorted(set(["late:" + i.get("id", "?") for _, i in items] + ["media:" + i.get("id", "?") for _, i, _ in media] + [m for m in URGENT_MARKS if m in warn]
-                                       + ["run:" + n for n, _ in runs] + ["yt:" + str(i.get("id", "?")) for i in yt] + ["moved:" + str(i.get("id", "?")) for i in moved]
+                                       + ["run:" + n for n, _ in runs] + ["yt:" + str(i.get("id", "?")) for i in yt] + ["moved:" + str(i.get("id", "?")) for i in moved] + ["found:" + str(i.get("id", "?")) for i in found]
                                        + [n for n in SLOTS.values() if n in warn] + (["token-expiry"] if "լրանում է" in warn else [])
                                        + (["stories-check"] if stories else []) + ["assumed:" + i.get("id", "?") for i in assumed]
                                        + ["comment:" + str(i.get("id", "?")) for i in comments] + (["render-stale"] if "Render ahead**-ը" in warn else [])
@@ -481,8 +494,8 @@ def main():
     else:
         yesterday = (dt.datetime.now(ZoneInfo("Asia/Yerevan")) - dt.timedelta(days=1)).strftime("%Y-%m-%d")
         before = covering(yesterday, tokens, urgent, issues or [])
-        if issues is None:   # GitHub cannot be asked whether this was told: the message waits in the issue for the next run
-            body += UNSENT + "\n"
+        if issues is None:   # GitHub cannot be asked whether this was told: this run opens and closes nothing, the next decides
+            body += UNSENT + "\n"; (ROOT / "watchdog-noissues.txt").write_text("issues unread\n", encoding="utf-8")
         elif before and UNSENT not in str(before.get("body") or ""):   # the same problems, told last night: no message at midnight
             print("still the problems told yesterday; the new day's issue opens without a new message")
         elif not telegram(message):

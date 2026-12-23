@@ -20,6 +20,7 @@ LAST_MEDIA_ID = None  # set after a real publish, so the queue can keep the medi
 LAST_CONTAINER_ID = None  # kept in the queue after a failed attempt: the next attempt checks it first (works for stories too)
 ASSUMED_LIVE = False   # True when a Story was counted as posted because a live one was found
 COMMENT_ERROR = ""   # why the first comment was not added ("" when it was, or when there was none)
+STORIES_READ = False   # True when the last look at the live Stories got an answer (so "none found" can be trusted)
 ON_CONTAINER = None   # run_due sets it: keeps the new container in the queue before publishing (a stopped run then knows it)
 # errors that are not the post's fault (rate limits, an expired session, a server or network hiccup): tried again later
 TRANSIENT_CODES = {"1", "2", "4", "17", "32", "190", "341", "613"}
@@ -223,8 +224,8 @@ def run(content_path: Path, dry_run: bool) -> int:
     if not user_id:
         raise PublishError("IG_USER_ID is missing.")
     client = GraphClient(os.environ.get("IG_TOKEN", ""))
-    global LAST_MEDIA_ID, ASSUMED_LIVE, COMMENT_ERROR
-    COMMENT_ERROR = ""
+    global LAST_MEDIA_ID, ASSUMED_LIVE, COMMENT_ERROR, STORIES_READ
+    COMMENT_ERROR = ""; STORIES_READ = False
     # Safety 1: never post the same thing twice. If a post with this caption is already on the account, stop here.
     if str(content["kind"]).upper() == "STORIES":   # a Story has no caption: look for it among the account's live Stories
         existing = live_story(client, user_id, content)
@@ -243,8 +244,10 @@ def run(content_path: Path, dry_run: bool) -> int:
             state = str(client.request("GET", previous, {"fields": "status_code"}).get("status_code", ""))
         except PublishError as error:
             # it may have gone live: when the answer is only delayed (network, rate limit), wait for the next run
-            # a Story has no caption for Safety 1 to find, so only a container that is surely expired (over a day old) is let go
-            young = str(content["kind"]).upper() == "STORIES" and not _older_than(content.get("_container_at"), hours=24)
+            # a Story has no caption for Safety 1 to find: its container is let go only when the live Stories were read
+            # and showed nothing (Safety 1 above), or when it is surely expired (over a day old)
+            young = (str(content["kind"]).upper() == "STORIES" and not STORIES_READ
+                     and not _older_than(content.get("_container_at"), hours=24))
             if is_transient(error) or young:
                 raise PublishError(f"Could not read the earlier attempt's container, so nothing was published ({error})") from error
             state = "GONE"   # Instagram no longer knows it (expired): Safety 1 above already looked for the live post
@@ -342,8 +345,11 @@ def find_live_story(client: GraphClient, user_id: str, due: str, known: set[str]
     if not due:
         return ""
     from datetime import datetime, timedelta
+    global STORIES_READ
+    STORIES_READ = False
     try:
         live = client.request("GET", f"{user_id}/stories", {"fields": "id,timestamp,media_type", "limit": "50"}).get("data", [])
+        STORIES_READ = isinstance(live, list)
     except PublishError as error:
         print(f"::warning::Could not read the live Stories ({error}); posting without that check.")
         return ""
