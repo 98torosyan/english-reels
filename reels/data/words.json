@@ -4732,6 +4732,896 @@
         "#fairytales",
         "#englishforkids"
       ]
+    },
+    {
+      "id": "where-is-it",
+      "title": "Where is it?",
+      "title_hy": "Որտե՞ղ է",
+      "music": "new/kalimba-steps.m4a",
+      "intro": "Let's learn some new words! Where is it?",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "in",
+          "/ɪn/",
+          "մեջ"
+        ],
+        [
+          "on",
+          "/ɒn/",
+          "վրա"
+        ],
+        [
+          "under",
+          "/ˈʌndə/",
+          "տակ"
+        ],
+        [
+          "next to",
+          "/ˈnekst tuː/",
+          "կողքին"
+        ],
+        [
+          "behind",
+          "/bɪˈhaɪnd/",
+          "ետևում"
+        ],
+        [
+          "in front of",
+          "/ɪn ˈfrʌnt ɒv/",
+          "առջև"
+        ],
+        [
+          "between",
+          "/bɪˈtwiːn/",
+          "միջև"
+        ],
+        [
+          "above",
+          "/əˈbʌv/",
+          "վերևում"
+        ],
+        [
+          "over",
+          "/ˈəʊvə/",
+          "վրայով"
+        ],
+        [
+          "through",
+          "/θruː/",
+          "միջով"
+        ],
+        [
+          "around",
+          "/əˈraʊnd/",
+          "շուրջը"
+        ],
+        [
+          "out of",
+          "/ˈaʊt ɒv/",
+          "միջից դուրս"
+        ]
+      ],
+      "picture": [
+        "the kitten sitting in the open box, only its head and front paws peeping out over the edge",
+        "the kitten sitting on top of the closed box",
+        "the kitten lying under a small wooden table, with the box standing on the table",
+        "the kitten sitting next to the closed box, its side touching the box",
+        "the kitten hiding behind the closed box, only its ears and the tip of its tail showing",
+        "the kitten sitting directly in front of the closed box, facing us, its body covering the lower middle of the box",
+        "the kitten sitting between two closed boxes, one on each side",
+        "the closed box on the floor at the bottom of the panel and the kitten peeking down from a small wall shelf at the top of the panel, with clear empty space between them",
+        "the kitten in mid-jump high over the closed box from one side to the other, legs stretched out, a soft curved motion arc under it",
+        "the kitten crawling through the box, which is open at both ends like a tunnel, its head coming out of one end and its tail still showing at the other end",
+        "the kitten walking around the closed box, a ring of small paw prints going all the way round the box",
+        "the kitten leaping up and out of the open box, its back paws just leaving the rim, the box flaps open"
+      ],
+      "emoji": "📦",
+      "tags": [
+        "#prepositions",
+        "#englishforkids"
+      ]
+    },
+    {
+      "id": "even-more-actions",
+      "title": "Even more actions",
+      "title_hy": "Գործողություններ 3",
+      "music": "new/marimba-sunrise.m4a",
+      "intro": "Let's learn some new words! Even more actions.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "push",
+          "/pʊʃ/",
+          "հրել"
+        ],
+        [
+          "pull",
+          "/pʊl/",
+          "քաշել"
+        ],
+        [
+          "carry",
+          "/ˈkæri/",
+          "տանել"
+        ],
+        [
+          "pour",
+          "/pɔː/",
+          "լցնել"
+        ],
+        [
+          "cut",
+          "/kʌt/",
+          "կտրել"
+        ],
+        [
+          "build",
+          "/bɪld/",
+          "կառուցել"
+        ],
+        [
+          "point",
+          "/pɔɪnt/",
+          "մատով ցույց տալ"
+        ],
+        [
+          "look",
+          "/lʊk/",
+          "նայել"
+        ],
+        [
+          "listen",
+          "/ˈlɪsn/",
+          "լսել"
+        ],
+        [
+          "smell",
+          "/smel/",
+          "հոտոտել"
+        ],
+        [
+          "taste",
+          "/teɪst/",
+          "համտեսել"
+        ],
+        [
+          "touch",
+          "/tʌtʃ/",
+          "դիպչել"
+        ]
+      ],
+      "picture": [
+        "a child pushing a small wooden cart full of toys, leaning forward, both hands on the handle",
+        "a child leaning back, pulling a little red toy wagon towards them by its long handle with both hands",
+        "a child carrying a big basket of red apples in both arms",
+        "a child pouring milk from a small jug into a cup",
+        "a child cutting a sheet of coloured paper with small round-tipped scissors",
+        "a child building a tall tower of colourful wooden blocks",
+        "a child pointing up at a little bird flying just above their head",
+        "a child looking at a ladybird on a leaf through a big magnifying glass",
+        "a child holding a big seashell to one ear, listening with eyes closed",
+        "a child smelling a pink flower, eyes closed, smiling",
+        "a child tasting soup from a wooden spoon",
+        "a child gently touching a soft fluffy white bunny with one hand"
+      ],
+      "emoji": "👀",
+      "tags": [
+        "#verbs",
+        "#englishforkids"
+      ]
+    },
+    {
+      "id": "arts-and-crafts",
+      "title": "Arts and crafts",
+      "title_hy": "Արվեստ և ձեռքի աշխատանք",
+      "music": "new/lofi-desk.m4a",
+      "intro": "Let's learn some new words! Arts and crafts.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "easel",
+          "/ˈiːzl/",
+          "նկարակալ"
+        ],
+        [
+          "palette",
+          "/ˈpælət/",
+          "ներկապնակ"
+        ],
+        [
+          "chalk",
+          "/tʃɔːk/",
+          "կավիճ"
+        ],
+        [
+          "clay",
+          "/kleɪ/",
+          "պլաստիլին"
+        ],
+        [
+          "stickers",
+          "/ˈstɪkəz/",
+          "սթիքերներ"
+        ],
+        [
+          "glitter",
+          "/ˈɡlɪtə/",
+          "փայլեր"
+        ],
+        [
+          "beads",
+          "/biːdz/",
+          "ուլունքներ"
+        ],
+        [
+          "string",
+          "/strɪŋ/",
+          "թել"
+        ],
+        [
+          "colouring book",
+          "/ˈkʌlərɪŋ bʊk/",
+          "գունազարդման գիրք"
+        ],
+        [
+          "sticky tape",
+          "/ˌstɪki ˈteɪp/",
+          "կպչուն ժապավեն"
+        ],
+        [
+          "paper",
+          "/ˈpeɪpə/",
+          "թուղթ"
+        ],
+        [
+          "felt-tip pens",
+          "/ˌfelt tɪp ˈpenz/",
+          "ֆլոմաստերներ"
+        ]
+      ],
+      "picture": [
+        "a small wooden easel holding a canvas with a simple painted sun and green hill",
+        "a wooden painter's palette with bright blobs of paint",
+        "a few sticks of coloured chalk lying in front of a small blackboard with only a simple chalk flower on it, no letters or numbers",
+        "lumps of soft modelling clay in bright colours next to a little clay snail",
+        "a sheet of shiny star and heart stickers, one sticker peeling off",
+        "gold glitter spilling out of a small plain unlabelled glass jar",
+        "a small bowl of colourful round beads with a few beads rolling out",
+        "a small bundle of thin brown string with one loose end",
+        "an open colouring book with a big flower outline, half coloured in",
+        "a roll of clear sticky tape in a small dispenser, plain with no brand or writing",
+        "a neat pile of sheets of coloured paper",
+        "a row of bright felt-tip pens, one with its cap off"
+      ],
+      "emoji": "🎨",
+      "tags": [
+        "#artsandcrafts",
+        "#englishforkids"
+      ]
+    },
+    {
+      "id": "flowers-and-plants",
+      "title": "Flowers and plants",
+      "title_hy": "Ծաղիկներ և բույսեր",
+      "music": "new/nylon-garden.m4a",
+      "intro": "Let's learn some new words! Flowers and plants.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "seed",
+          "/siːd/",
+          "սերմ"
+        ],
+        [
+          "roots",
+          "/ruːts/",
+          "արմատներ"
+        ],
+        [
+          "stem",
+          "/stem/",
+          "ցողուն"
+        ],
+        [
+          "petal",
+          "/ˈpetl/",
+          "ծաղկաթերթ"
+        ],
+        [
+          "sunflower",
+          "/ˈsʌnflaʊə/",
+          "արևածաղիկ"
+        ],
+        [
+          "tulip",
+          "/ˈtjuːlɪp/",
+          "վարդակակաչ"
+        ],
+        [
+          "rose",
+          "/rəʊz/",
+          "վարդ"
+        ],
+        [
+          "daisy",
+          "/ˈdeɪzi/",
+          "երիցուկ"
+        ],
+        [
+          "cactus",
+          "/ˈkæktəs/",
+          "կակտուս"
+        ],
+        [
+          "flowerpot",
+          "/ˈflaʊəpɒt/",
+          "թաղար"
+        ],
+        [
+          "poppy",
+          "/ˈpɒpi/",
+          "կակաչ"
+        ],
+        [
+          "dandelion",
+          "/ˈdændɪlaɪən/",
+          "խտուտիկ"
+        ]
+      ],
+      "picture": [
+        "one big striped sunflower seed on a small heap of soil",
+        "a young green plant lifted out of the soil, its white roots clearly showing",
+        "a single tall green stem with two small leaves and a closed flower bud on top",
+        "one soft pink petal gently falling",
+        "a big bright sunflower",
+        "a yellow tulip with a closed cup-shaped flower on a straight stem",
+        "a red rose",
+        "a white daisy with a yellow centre",
+        "a small round green cactus with a pink flower on top",
+        "an empty terracotta flowerpot",
+        "a bright red poppy with four open papery petals and a black centre",
+        "a fluffy white dandelion clock with a few seeds floating away"
+      ],
+      "emoji": "🌷",
+      "tags": [
+        "#flowers",
+        "#englishvocabulary"
+      ]
+    },
+    {
+      "id": "forest",
+      "title": "In the forest",
+      "title_hy": "Անտառում",
+      "music": "new/warm-guitar.m4a",
+      "intro": "Let's learn some new words! In the forest.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "pine cone",
+          "/ˈpaɪn kəʊn/",
+          "սոճու կոն"
+        ],
+        [
+          "acorn",
+          "/ˈeɪkɔːn/",
+          "կաղին"
+        ],
+        [
+          "log",
+          "/lɒɡ/",
+          "գերան"
+        ],
+        [
+          "tree stump",
+          "/ˈtriː stʌmp/",
+          "կոճղ"
+        ],
+        [
+          "berries",
+          "/ˈberiz/",
+          "հատապտուղներ"
+        ],
+        [
+          "moss",
+          "/mɒs/",
+          "մամուռ"
+        ],
+        [
+          "fern",
+          "/fɜːn/",
+          "ձարխոտ"
+        ],
+        [
+          "pine tree",
+          "/ˈpaɪn triː/",
+          "սոճի"
+        ],
+        [
+          "stick",
+          "/stɪk/",
+          "փայտ"
+        ],
+        [
+          "stone",
+          "/stəʊn/",
+          "քար"
+        ],
+        [
+          "path",
+          "/pɑːθ/",
+          "արահետ"
+        ],
+        [
+          "spider's web",
+          "/ˌspaɪdəz ˈweb/",
+          "սարդոստայն"
+        ]
+      ],
+      "picture": [
+        "a brown pine cone",
+        "an acorn with its little cap and an oak leaf",
+        "a thick fallen tree trunk lying on its side, with rough bark",
+        "a tree stump showing its rings",
+        "a small branch with bright red berries",
+        "a close-up of a soft, thick green cushion of moss on the forest floor",
+        "a green fern",
+        "a tall green pine tree",
+        "a thin bare brown stick, slightly bent, with one tiny twig, lying flat",
+        "a smooth grey stone",
+        "a narrow path winding between green trees",
+        "a round spider's web with tiny dew drops, no spider"
+      ],
+      "emoji": "🌲",
+      "tags": [
+        "#nature",
+        "#englishvocabulary"
+      ]
+    },
+    {
+      "id": "more-opposites",
+      "title": "More opposites",
+      "title_hy": "Հականիշներ 2",
+      "music": "new/piano-glow.m4a",
+      "intro": "Let's learn some new words! More opposites.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "heavy",
+          "/ˈhevi/",
+          "ծանր"
+        ],
+        [
+          "light",
+          "/laɪt/",
+          "թեթև"
+        ],
+        [
+          "new",
+          "/njuː/",
+          "նոր"
+        ],
+        [
+          "old",
+          "/əʊld/",
+          "հին"
+        ],
+        [
+          "clean",
+          "/kliːn/",
+          "մաքուր"
+        ],
+        [
+          "dirty",
+          "/ˈdɜːti/",
+          "կեղտոտ"
+        ],
+        [
+          "soft",
+          "/sɒft/",
+          "փափուկ"
+        ],
+        [
+          "hard",
+          "/hɑːd/",
+          "պինդ"
+        ],
+        [
+          "loud",
+          "/laʊd/",
+          "բարձրաձայն"
+        ],
+        [
+          "quiet",
+          "/ˈkwaɪət/",
+          "լուռ"
+        ],
+        [
+          "thick",
+          "/θɪk/",
+          "հաստ"
+        ],
+        [
+          "thin",
+          "/θɪn/",
+          "բարակ"
+        ]
+      ],
+      "picture": [
+        "a child straining to lift a big heavy orange pumpkin",
+        "the same child easily holding a big beach ball high with one hand, smiling",
+        "a shiny new red boot",
+        "the same red boot, but old and worn, with a patch and a loose lace",
+        "a clean white T-shirt",
+        "the same white T-shirt covered in brown mud stains",
+        "a soft, fluffy round cushion squashed in, with a deep dent in the middle",
+        "a hard grey rock",
+        "a child banging a drum loudly, motion lines around the drum, no sound words or letters",
+        "the same child with one finger on the lips, next to a sleeping kitten, no \"Zzz\" or any letters",
+        "a thick slice of bread standing upright, seen from the side",
+        "the same bread, but a very thin slice standing upright, seen from the side"
+      ],
+      "emoji": "⚖️",
+      "tags": [
+        "#opposites",
+        "#englishforkids"
+      ]
+    },
+    {
+      "id": "on-the-farm",
+      "title": "On the farm",
+      "title_hy": "Ֆերմայում",
+      "music": "new/cafe-accordion.m4a",
+      "intro": "Let's learn some new words! On the farm.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "barn",
+          "/bɑːn/",
+          "գոմ"
+        ],
+        [
+          "haystack",
+          "/ˈheɪstæk/",
+          "խոտի դեզ"
+        ],
+        [
+          "scarecrow",
+          "/ˈskeəkrəʊ/",
+          "խրտվիլակ"
+        ],
+        [
+          "windmill",
+          "/ˈwɪndmɪl/",
+          "հողմաղաց"
+        ],
+        [
+          "well",
+          "/wel/",
+          "ջրհոր"
+        ],
+        [
+          "pond",
+          "/pɒnd/",
+          "լճակ"
+        ],
+        [
+          "wheat",
+          "/wiːt/",
+          "ցորեն"
+        ],
+        [
+          "saddle",
+          "/ˈsædl/",
+          "թամբ"
+        ],
+        [
+          "stable",
+          "/ˈsteɪbl/",
+          "ախոռ"
+        ],
+        [
+          "horseshoe",
+          "/ˈhɔːsʃuː/",
+          "պայտ"
+        ],
+        [
+          "feather",
+          "/ˈfeðə/",
+          "փետուր"
+        ],
+        [
+          "beehive",
+          "/ˈbiːhaɪv/",
+          "փեթակ"
+        ]
+      ],
+      "picture": [
+        "a big red barn with white doors",
+        "a round golden haystack",
+        "a cute, friendly smiling scarecrow with a straw hat",
+        "an old wooden windmill with four big sails",
+        "a round stone well with a little roof and a bucket",
+        "a small round pond with reeds and water lilies",
+        "a bundle of golden wheat ears",
+        "a brown leather saddle",
+        "a small low stable of natural brown wood with a split door, its top half open and a friendly brown horse looking out over it",
+        "a shiny silver horseshoe",
+        "a soft brown and white feather",
+        "a wooden beehive box on short legs, a few little bees flying around it"
+      ],
+      "emoji": "🌾",
+      "tags": [
+        "#farm",
+        "#englishvocabulary"
+      ]
+    },
+    {
+      "id": "more-toys",
+      "title": "More toys",
+      "title_hy": "Խաղալիքներ 2",
+      "music": "new/book-waltz.m4a",
+      "intro": "Let's learn some new words! More toys.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "rocking horse",
+          "/ˈrɒkɪŋ hɔːs/",
+          "ճոճաձի"
+        ],
+        [
+          "spinning top",
+          "/ˌspɪnɪŋ ˈtɒp/",
+          "հոլ"
+        ],
+        [
+          "marbles",
+          "/ˈmɑːblz/",
+          "ապակե գնդիկներ"
+        ],
+        [
+          "bubbles",
+          "/ˈbʌblz/",
+          "օճառի պղպջակներ"
+        ],
+        [
+          "dice",
+          "/daɪs/",
+          "զառեր"
+        ],
+        [
+          "dinosaur",
+          "/ˈdaɪnəsɔː/",
+          "դինոզավր"
+        ],
+        [
+          "doll's house",
+          "/ˈdɒlz haʊs/",
+          "տիկնիկների տնակ"
+        ],
+        [
+          "puppet",
+          "/ˈpʌpɪt/",
+          "ձեռնոցային տիկնիկ"
+        ],
+        [
+          "rubber duck",
+          "/ˌrʌbə ˈdʌk/",
+          "ռետինե բադիկ"
+        ],
+        [
+          "toy box",
+          "/ˈtɔɪ bɒks/",
+          "խաղալիքների արկղ"
+        ],
+        [
+          "board game",
+          "/ˈbɔːd ɡeɪm/",
+          "սեղանի խաղ"
+        ],
+        [
+          "skateboard",
+          "/ˈskeɪtbɔːd/",
+          "սքեյթբորդ"
+        ]
+      ],
+      "picture": [
+        "a wooden rocking horse",
+        "a colourful spinning top, spinning with a few motion lines",
+        "a few shiny glass marbles",
+        "a bubble wand with shiny soap bubbles floating away",
+        "two white dice with black dots",
+        "a cute green toy dinosaur",
+        "a small doll's house with an open front showing tiny rooms",
+        "a smiling hand puppet of a friendly brown dog, worn on a child's hand",
+        "a yellow rubber duck",
+        "an open plain wooden toy box full of toys, with no word on it",
+        "a board game with a coloured path and a few playing pieces, no numbers or writing on the squares",
+        "a blue skateboard"
+      ],
+      "emoji": "🦆",
+      "tags": [
+        "#toys",
+        "#englishforkids"
+      ]
+    },
+    {
+      "id": "snacks-and-drinks",
+      "title": "Snacks and drinks",
+      "title_hy": "Խորտիկներ և ըմպելիքներ",
+      "music": "new/cafe-accordion.m4a",
+      "intro": "Let's learn some new words! Snacks and drinks.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "popcorn",
+          "/ˈpɒpkɔːn/",
+          "ադիբուդի"
+        ],
+        [
+          "crisps",
+          "/krɪsps/",
+          "չիպսեր"
+        ],
+        [
+          "crackers",
+          "/ˈkrækəz/",
+          "կրեկերներ"
+        ],
+        [
+          "pretzel",
+          "/ˈpretsl/",
+          "պրեցել"
+        ],
+        [
+          "waffle",
+          "/ˈwɒfl/",
+          "վաֆլի"
+        ],
+        [
+          "croissant",
+          "/ˈkwæsɒ̃/",
+          "կրուասան"
+        ],
+        [
+          "bun",
+          "/bʌn/",
+          "բուլկի"
+        ],
+        [
+          "cereal",
+          "/ˈsɪəriəl/",
+          "փաթիլներ"
+        ],
+        [
+          "lemonade",
+          "/ˌleməˈneɪd/",
+          "լիմոնադ"
+        ],
+        [
+          "water",
+          "/ˈwɔːtə/",
+          "ջուր"
+        ],
+        [
+          "milkshake",
+          "/ˈmɪlkʃeɪk/",
+          "կաթնային կոկտեյլ"
+        ],
+        [
+          "smoothie",
+          "/ˈsmuːði/",
+          "սմուզի"
+        ]
+      ],
+      "picture": [
+        "a big plain bowl full of popcorn",
+        "a small bowl of golden potato crisps",
+        "a few square crackers on a plate",
+        "a big soft pretzel",
+        "a golden waffle with strawberries on top",
+        "a golden croissant",
+        "a round sweet iced bun with white icing on top",
+        "a bowl of cereal with milk and a spoon",
+        "a glass of lemonade with a slice of lemon and a straw",
+        "a clear glass of cold water with a few ice cubes",
+        "a tall pink strawberry milkshake with a straw",
+        "a glass of green fruit smoothie with a slice of kiwi"
+      ],
+      "emoji": "🍿",
+      "tags": [
+        "#food",
+        "#englishvocabulary"
+      ]
+    },
+    {
+      "id": "on-holiday",
+      "title": "On holiday",
+      "title_hy": "Արձակուրդում",
+      "music": "new/marimba-sunrise.m4a",
+      "intro": "Let's learn some new words! On holiday.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "suitcase",
+          "/ˈsuːtkeɪs/",
+          "ճամպրուկ"
+        ],
+        [
+          "passport",
+          "/ˈpɑːspɔːt/",
+          "անձնագիր"
+        ],
+        [
+          "ticket",
+          "/ˈtɪkɪt/",
+          "տոմս"
+        ],
+        [
+          "airport",
+          "/ˈeəpɔːt/",
+          "օդանավակայան"
+        ],
+        [
+          "hotel",
+          "/həʊˈtel/",
+          "հյուրանոց"
+        ],
+        [
+          "postcard",
+          "/ˈpəʊstkɑːd/",
+          "բացիկ"
+        ],
+        [
+          "swimming pool",
+          "/ˈswɪmɪŋ puːl/",
+          "լողավազան"
+        ],
+        [
+          "sun cream",
+          "/ˈsʌn kriːm/",
+          "արևապաշտպան քսուք"
+        ],
+        [
+          "goggles",
+          "/ˈɡɒɡlz/",
+          "լողի ակնոց"
+        ],
+        [
+          "deckchair",
+          "/ˈdektʃeə/",
+          "շեզլոնգ"
+        ],
+        [
+          "armbands",
+          "/ˈɑːmbændz/",
+          "լողալու թևիկներ"
+        ],
+        [
+          "life jacket",
+          "/ˈlaɪf ˌdʒækɪt/",
+          "փրկաբաճկոն"
+        ]
+      ],
+      "picture": [
+        "a blue suitcase on wheels",
+        "a closed passport with a plain dark-red cover, with no writing, emblem or crest on it",
+        "a plane ticket with coloured stripes and a small plane shape, no barcode, letters or numbers",
+        "a small airport building with a control tower and a plane outside, the plane plain white with no markings",
+        "a cheerful white hotel with blue balconies and palm trees, with no sign and no letters on the building",
+        "a postcard showing a picture of a sunny beach, picture side only, no writing",
+        "a small blue swimming pool with a ladder",
+        "a plain white bottle of sun cream with only a small yellow sun shape on it, no label text and no numbers",
+        "a pair of blue swimming goggles",
+        "a striped deckchair",
+        "a pair of yellow swimming armbands",
+        "a bright orange life jacket"
+      ],
+      "emoji": "🧳",
+      "tags": [
+        "#travel",
+        "#englishvocabulary"
+      ]
     }
   ]
 }
