@@ -12,7 +12,7 @@ YT_SINCE = dt.datetime(2026, 11, 26, 11, 0, tzinfo=ZoneInfo("Asia/Yerevan"))   #
 YT_GRACE = dt.timedelta(hours=2)
 REPO, MEDIA_REPO, MEDIA_BRANCH = "98torosyan/english-reels", "98torosyan/english-reels-media", "media"
 WATCHED = ("Render ahead", "Publish due post", "YouTube backfill", "Code check", "YouTube listening lesson",
-           "Make voices", "Word sets", "Reading sheets to pictures")
+           "Make voices", "Word sets", "Reading sheets to pictures", "Analytics", "Voice check", "English check", "Watchdog")
 GRAPH_VERSION = os.environ.get("META_GRAPH_API_VERSION", "v27.0")   # same default as publish.py
 AUTH_CODES = (190, 10, 200)   # Graph error codes for a dead token or a missing permission
 STALE_AFTER = dt.timedelta(minutes=75)
@@ -237,24 +237,27 @@ def token_warning(days=10):
     return "\n".join(out)
 
 
-def runway(min_days=10):
-    """Warn early when any series is about to run dry, so the page never goes quiet (checked per series, not overall)."""
-    today = dt.datetime.now(ZoneInfo("Asia/Yerevan")).date()
-    def series(i):
-        cid = str(i.get("content_id", ""))
-        if i.get("kind") == "reading": return "Միլա և Լեո" if cid.startswith("mila") else "Story time" if cid.startswith("st-") else "Ընթերցանություն (Անի)"
-        return {"words": "Բառերի ռիլեր"}.get(i.get("kind"))
-    last = {}
-    for i in json.loads((ROOT / "queue.json").read_text(encoding="utf-8"))["items"]:
-        name = series(i)
-        if not name or i.get("format") == "STORIES" or i.get("published_at"): continue
-        if i.get("review_status") == "staged" and i["date"] >= today.isoformat(): last[name] = max(last.get(name, ""), i["date"])
-        else: last.setdefault(name, "")
+SLOTS = {"13:30": "Ընթերցանություն 13:30", "20:00": "Բառեր 20:00"}   # the two daily reels (from 24 Dec 2026)
+
+
+def runway(min_days=14, items=None, today=None):
+    """Per posting slot: the first day from tomorrow with no reel planned. Warns `min_days` ahead and catches holes."""
+    today = today or dt.datetime.now(ZoneInfo("Asia/Yerevan")).date()
+    have = {(i["date"], i["time"]) for i in (items if items is not None else queue_items())
+            if i.get("format") == "REELS" and i.get("review_status") in ("staged", "published")}
     out = []
-    for name, d in sorted(last.items()):
-        left = (dt.date.fromisoformat(d) - today).days if d else -1
-        if left < min_days: out.append(f"«{name}»՝ պատրաստ է միայն **{max(left, 0)} օր**ի համար (մինչև {d or '—'})։")
+    for t, name in SLOTS.items():
+        d = max(today + dt.timedelta(days=1), dt.date(2026, 12, 24))
+        while (d.isoformat(), t) in have and (d - today).days <= min_days: d += dt.timedelta(days=1)
+        if (d - today).days <= min_days: out.append(f"«{name}»՝ առաջին դատարկ օրը **{d}** է ({(d - today).days} օր հետո)։")
     return ("Ժամանակն է նոր նյութ պատրաստելու.\n" + "\n".join(out)) if out else ""
+
+
+def already_open(title):
+    """True when an open issue has exactly this title: the owner was told already (Telegram is sent once per issue)."""
+    try: return any(i.get("title") == title for i in _gh(f"repos/{REPO}/issues?state=open&per_page=100"))
+    except Exception as e:
+        print("issue check skipped:", type(e).__name__); return False
 
 
 def main():
@@ -295,12 +298,26 @@ def main():
     (ROOT / "watchdog.md").write_text(body, encoding="utf-8")
     # an urgent problem gets its own issue (and e-mail) once per problem and day, so the daily runway note can never hide it
     urgent = bool(items or media or any(m in warn for m in URGENT_MARKS))
-    key = hashlib.sha1(" ".join(sorted([i["id"] for _, i in items] + [i["id"] for _, i, _ in media] + [m for m in URGENT_MARKS if m in warn])).encode()).hexdigest()[:6]
+    # the key names every problem (not its wording), so a new problem on the same day gets its own issue and message
+    key = hashlib.sha1(" ".join(sorted([i["id"] for _, i in items] + [i["id"] for _, i, _ in media] + [m for m in URGENT_MARKS if m in warn]
+                                       + [n for n, _ in runs] + [i["id"] for i in yt] + [i["id"] for i in moved]
+                                       + [n for n in SLOTS.values() if n in warn] + (["token-expiry"] if "լրանում է" in warn else []))).encode()).hexdigest()[:6]
     day = dt.datetime.now(ZoneInfo("Asia/Yerevan")).strftime("%Y-%m-%d")
-    (ROOT / "watchdog-title.txt").write_text(f"Էջի պահակ · ՇՏԱՊ · {day} · {key}" if urgent else f"Էջի պահակ · ուշադրություն · {day}", encoding="utf-8")
-    telegram("English Reading Room · պահակ\n\n" + body.replace("**", "").replace("`", ""))
+    title = f"Էջի պահակ · {'ՇՏԱՊ' if urgent else 'ուշադրություն'} · {day} · {key}"
+    (ROOT / "watchdog-title.txt").write_text(title, encoding="utf-8")
+    if already_open(title): print("already reported:", title)
+    else: telegram("English Reading Room · պահակ\n\n" + body.replace("**", "").replace("`", ""))
     return 1
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        sys.exit(main())
+    except Exception as e:   # a broken watchdog must never be silent (a bad queue item made it crash with no alert)
+        day = dt.datetime.now(ZoneInfo("Asia/Yerevan")).strftime("%Y-%m-%d")
+        msg = f"Պահակը խափանվել է՝ {type(e).__name__}: {e}"[:500]
+        (ROOT / "watchdog.md").write_text(msg + "\n", encoding="utf-8")
+        title = f"Էջի պահակ · ՇՏԱՊ · {day} · watchdog"
+        (ROOT / "watchdog-title.txt").write_text(title, encoding="utf-8")
+        if not already_open(title): telegram("English Reading Room · պահակ\n\n" + msg)
+        raise

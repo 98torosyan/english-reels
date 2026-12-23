@@ -411,3 +411,11 @@ Open:
 - queue.json: the staged readings from 24 Dec moved to one a day at 13:30, the words to 20:00; each Story moves with its post (30 min later); ids kept (media folders), the old slot in `rescheduled_from` (not `moved_at`, so the watchdog does not report them as missed posts). No two posts with the same children on neighbouring days. Seasonal: nye 31 Dec 13:30, mila-market ("the last day of the year") 31 Dec 20:00 (that day has no word set), hayk-snowboy 1 Jan, st-star and nare-anushapur by 10 Jan. st-pomegranate (a third "last day of the year" story) is held as draft, dated 31 Dec 2027.
 - autoplan.py: one reading slot (13:30) for every series, MAX_READINGS_A_DAY 1, WORDS_AT 20:00; waiting readings are interleaved new hero / older series, going on from the last planned one. plan_reading.py default 13:30, plan_words.py default 20:00.
 - Runway: readings to 10 Feb, words to 14 Jan. New word sets (PR #172) are planned at 20:00 by autoplan once their pictures and voices are in main.
+
+## 2026-12-23 — Running alone: safer publishing and clearer alerts
+- publish.py: a Story is checked against the account's live Stories before posting (a run that posted but could not save the queue no longer repeats it); the first comment is never retried (no double comment).
+- run_due.py: a Story waits until its own post is live; network outages count as temporary (no used-up attempts); missed posts look 120 days ahead.
+- publish.yml: only main publishes; the publish step stops at 24 min so the save step always runs; an unsaved queue is kept as an artifact.
+- plan_story_cards.py: a published or failed Story keeps its status.
+- watchdog: queue runway per slot (13:30 readings, 20:00 words), warned 14 days ahead, holes included; every problem has its own issue key and Telegram goes once per issue; a crashed watchdog alerts; earlier days' watchdog issues close themselves; Analytics, Voice check, English check and Watchdog are watched.
+- autoplan: look-alike word sets (more-opposites/opposites, the action sets, more-toys/toys …) are never on neighbouring days.

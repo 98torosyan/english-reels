@@ -41,6 +41,10 @@ def series_of(r):
 LOOK_NAMES = r"\b(Ani|Mila|Leo|Hayk|Lia|Nare|Arev|Ruben|Eva|Toby|Oliver|Molly|Lucy|Kiki|Rosie|Sophie|Sona|Gor)\b"
 SAME_LOOK = {"Leo": "Mila", "Lia": "Hayk"}   # brother and sister always shown together
 ANIMAL_SETS = {"farm-animals", "pets", "wild-animals", "wild-animals-2", "sea-animals", "insects", "birds", "baby-animals"}
+# word sets that look alike in the grid (the same kind of pictures): never on neighbouring days
+WORD_LOOKS = {"more-opposites": "opposites", "more-actions": "actions", "even-more-actions": "actions", "daily-routine": "actions",
+              "more-toys": "toys", "more-fruit": "fruit", "more-vegetables": "vegetables",
+              "face-and-body": "body", "vehicles": "transport", "forest": "nature"}
 LOOK_WINDOW = 4   # how many days later a post may go to keep look-alikes off neighbouring days
 
 
@@ -49,7 +53,7 @@ def look_of(r, words=False):
     uses most) or, for words, its theme. The owner does not want look-alike posts (the same children, the same kind of
     pictures) on neighbouring days."""
     import re
-    if words: return "animals" if r.get("id") in ANIMAL_SETS else r.get("id")
+    if words: return "animals" if r.get("id") in ANIMAL_SETS else WORD_LOOKS.get(r.get("id"), r.get("id"))
     s = r.get("series") or ""
     if s and s not in ("MAPLE STREET", "STORY TIME", "DID YOU KNOW?"): return s.split()[0].title()
     names = [SAME_LOOK.get(n, n) for n in re.findall(LOOK_NAMES, r.get("en") or "")]

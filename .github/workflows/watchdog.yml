@@ -49,3 +49,11 @@ jobs:
           if ! gh issue list --state open --limit 200 --json title -q '.[].title' | grep -Fxq "$title"; then
             gh issue create --title "$title" --body-file watchdog.md
           fi
+      - name: Close earlier days' watchdog issues (an open issue means a problem of today)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          today=$(TZ=Asia/Yerevan date +%Y-%m-%d)
+          gh issue list --state open --limit 200 --json number,title -q '.[] | select(.title|startswith("Էջի պահակ")) | "\(.number)\t\(.title)"' |
+          while IFS=$'\t' read -r n t; do case "$t" in *"$today"*) ;; *) gh issue close "$n" -c "Փակվել է ավտոմատ (հին ծանուցում)";; esac; done
