@@ -2,19 +2,21 @@ ENGLISH READING ROOM — WORD PICTURES · FILE 6 · FOR GEMINI (12 pictures)
 
 HOW TO USE
 1. Open Gemini and start a NEW chat for each picture.
-2. In one block, copy from the line that starts "Create one tall portrait image" down to the line that ends "nothing scary." Do NOT copy the "=== PICTURE ... ===" heading line. Paste it into Gemini and send.
+2. Attach the style picture first (reference-style.png: the good "More actions" picture with the children), then paste one block: copy from the line that starts "Use the attached reference picture" down to the line that ends "nothing scary." Do NOT copy the "=== PICTURE ... ===" heading line. Send both together.
 3. One block makes one picture. Never send two blocks in one message.
-4. Before downloading, check the picture: tall, 3 panels across and 4 down, 12 in total, in the listed order, and no writing anywhere. If anything is wrong, send this in the same chat:
-   Make it again: exactly 12 square panels, 3 columns and 4 rows, no fifth row and no extra or empty panels, in the same order, tall portrait 3:4, with no text, letters or numbers anywhere.
+4. Before downloading, check the picture: tall, 3 panels across and 4 down, 12 in total, in the listed order, bright colours like the style picture, and no writing anywhere. If anything is wrong, send this in the same chat:
+   Make it again: exactly 12 square panels, 3 columns and 4 rows, no fifth row and no extra or empty panels, in the same order, tall portrait 3:4, with no text, letters or numbers anywhere. Use the same style as the reference picture I attached: rich saturated colours, bold clean outlines, fully painted and coloured in, big subjects. No pencil sketch, nothing pale.
 5. Download the picture in full size and send it with its number.
 
 === PICTURE 1 — OPPOSITES ===
 
+Use the attached reference picture as the style guide only: match its art style, rich saturated colours, bold clean outlines, full painted shading and polished finish. Make a completely new picture; do not edit or redraw the attached picture, and do not copy its children, faces, clothes or scenes. Draw people only where this prompt asks for them.
+
 Create one tall portrait image in a 3:4 aspect ratio. The image is a clean sheet of exactly 12 square illustration panels in a grid of exactly 3 columns and 4 rows: 3 panels across and 4 panels down, 12 in total. No fifth row, no fourth column, no extra panels and no empty panels. The panels are equal in size and separated by thin white gutters of equal width. There is no title, heading or border text.
 
-Every panel is a warm, detailed children's picture-book illustration with the charm of a modern animated film: soft gouache and coloured-pencil texture, gentle warm light, rich cosy colours. Each panel has a plain, soft warm-cream background, the colour of light vanilla, with a soft shadow under the subject. Each panel shows only what its line describes and nothing else, whole and not cut off, centred, filling about 70% of the panel. All 12 panels share the same style, light and background, so they look like one set.
+Every panel is a bright, colourful, fully painted children's illustration in the polished style of a modern animated film: rich, saturated, cheerful colours, bold clean outlines, full colour shading with soft highlights and depth, crisp detail. It is NOT a pencil sketch, NOT a line drawing, NOT pale, faded, washed-out or watercolour-light; every subject is completely coloured in. Each panel has a plain, soft warm-cream background with a soft shadow under the subject. The subject is big: it fills about 75% of its panel, whole and not cut off, centred. Each panel shows only what its line describes and nothing else. All 12 panels share the same style, colours, light and background, so they look like one set.
 
-Things and animals only, no people. Panels come in opposite pairs, read in order. In each pair except the rabbit and the snail, draw the SAME object, so the difference is clear at once. Here size may change: the small or short thing may fill much less of its panel.
+Things and animals only, no people. Panels come in opposite pairs, read in order. In each pair except the rabbit and the snail, draw the SAME object, so the difference is clear at once. Exception to the size rule above: the small teddy bear and the short pencil stub must be drawn tiny, filling only about a quarter of their panels, with lots of empty cream space around them, so big and small, long and short are obvious at once.
 
 The panels, row by row (no numbers are drawn):
 Top row, left to right: a big brown teddy bear that fills almost the whole panel; the same brown teddy bear, but very small, tiny in the middle of the panel; a very long yellow pencil lying across the whole panel.
@@ -26,13 +28,15 @@ The finished image is exactly 12 equal square panels, 3 across and 4 down, and i
 
 === PICTURE 2 — FAIRY TALES ===
 
+Use the attached reference picture as the style guide only: match its art style, rich saturated colours, bold clean outlines, full painted shading and polished finish. Make a completely new picture; do not edit or redraw the attached picture, and do not copy its children, faces, clothes or scenes. Draw people only where this prompt asks for them.
+
 Create one tall portrait image in a 3:4 aspect ratio. The image is a clean sheet of exactly 12 square illustration panels in a grid of exactly 3 columns and 4 rows: 3 panels across and 4 panels down, 12 in total. No fifth row, no fourth column, no extra panels and no empty panels. The panels are equal in size and separated by thin white gutters of equal width. There is no title, heading or border text.
 
-Every panel is a warm, detailed children's picture-book illustration with the charm of a modern animated film: soft gouache and coloured-pencil texture, gentle warm light, rich cosy colours. Each panel has a plain, soft warm-cream background, the colour of light vanilla, with a soft shadow under the subject. Each panel shows only what its line describes and nothing else, whole and not cut off, centred, filling about 70% of the panel. All 12 panels share the same style, light and background, so they look like one set.
+Every panel is a bright, colourful, fully painted children's illustration in the polished style of a modern animated film: rich, saturated, cheerful colours, bold clean outlines, full colour shading with soft highlights and depth, crisp detail. It is NOT a pencil sketch, NOT a line drawing, NOT pale, faded, washed-out or watercolour-light; every subject is completely coloured in. Each panel has a plain, soft warm-cream background with a soft shadow under the subject. The subject is big: it fills about 75% of its panel, whole and not cut off, centred. Each panel shows only what its line describes and nothing else. All 12 panels share the same style, colours, light and background, so they look like one set.
 
 Any people are small, cute children of about 4 to 7 years old with clear, friendly, expressive faces. No adults anywhere.
 
-Every person is a small, cute child of about 4 to 7 years old. Everything is gentle and friendly; the dragon and the pirate are cute, not scary.
+Everything is gentle and friendly; the dragon and the pirate are cute, not scary.
 
 The panels, row by row (no numbers are drawn):
 Top row, left to right: a pink-and-white fairy-tale castle with pointed towers; a golden crown with small red and blue jewels; a cute, friendly little green dragon with small wings, smiling.
@@ -44,9 +48,11 @@ The finished image is exactly 12 equal square panels, 3 across and 4 down, and i
 
 === PICTURE 3 — WHERE IS IT? ===
 
+Use the attached reference picture as the style guide only: match its art style, rich saturated colours, bold clean outlines, full painted shading and polished finish. Make a completely new picture; do not edit or redraw the attached picture, and do not copy its children, faces, clothes or scenes. Draw people only where this prompt asks for them.
+
 Create one tall portrait image in a 3:4 aspect ratio. The image is a clean sheet of exactly 12 square illustration panels in a grid of exactly 3 columns and 4 rows: 3 panels across and 4 panels down, 12 in total. No fifth row, no fourth column, no extra panels and no empty panels. The panels are equal in size and separated by thin white gutters of equal width. There is no title, heading or border text.
 
-Every panel is a warm, detailed children's picture-book illustration with the charm of a modern animated film: soft gouache and coloured-pencil texture, gentle warm light, rich cosy colours. Each panel has a plain, soft warm-cream background, the colour of light vanilla, with a soft shadow under the subject. Each panel shows only what its line describes and nothing else, whole and not cut off, centred, filling about 70% of the panel. All 12 panels share the same style, light and background, so they look like one set.
+Every panel is a bright, colourful, fully painted children's illustration in the polished style of a modern animated film: rich, saturated, cheerful colours, bold clean outlines, full colour shading with soft highlights and depth, crisp detail. It is NOT a pencil sketch, NOT a line drawing, NOT pale, faded, washed-out or watercolour-light; every subject is completely coloured in. Each panel has a plain, soft warm-cream background with a soft shadow under the subject. The subject is big: it fills about 75% of its panel, whole and not cut off, centred. Each panel shows only what its line describes and nothing else. All 12 panels share the same style, colours, light and background, so they look like one set.
 
 A kitten, plain boxes and simple furniture only, no people. Use the SAME little ginger kitten with white paws and the SAME plain brown cardboard box (no writing, tape marks, arrows or symbols on it) in all twelve panels; in the panel with two boxes, both are identical copies of that box. Where the kitten is must be obvious at a glance.
 
@@ -60,9 +66,11 @@ The finished image is exactly 12 equal square panels, 3 across and 4 down, and i
 
 === PICTURE 4 — EVEN MORE ACTIONS ===
 
+Use the attached reference picture as the style guide only: match its art style, rich saturated colours, bold clean outlines, full painted shading and polished finish. Make a completely new picture; do not edit or redraw the attached picture, and do not copy its children, faces, clothes or scenes. Draw people only where this prompt asks for them.
+
 Create one tall portrait image in a 3:4 aspect ratio. The image is a clean sheet of exactly 12 square illustration panels in a grid of exactly 3 columns and 4 rows: 3 panels across and 4 panels down, 12 in total. No fifth row, no fourth column, no extra panels and no empty panels. The panels are equal in size and separated by thin white gutters of equal width. There is no title, heading or border text.
 
-Every panel is a warm, detailed children's picture-book illustration with the charm of a modern animated film: soft gouache and coloured-pencil texture, gentle warm light, rich cosy colours. Each panel has a plain, soft warm-cream background, the colour of light vanilla, with a soft shadow under the subject. Each panel shows only what its line describes and nothing else, whole and not cut off, centred, filling about 70% of the panel. All 12 panels share the same style, light and background, so they look like one set.
+Every panel is a bright, colourful, fully painted children's illustration in the polished style of a modern animated film: rich, saturated, cheerful colours, bold clean outlines, full colour shading with soft highlights and depth, crisp detail. It is NOT a pencil sketch, NOT a line drawing, NOT pale, faded, washed-out or watercolour-light; every subject is completely coloured in. Each panel has a plain, soft warm-cream background with a soft shadow under the subject. The subject is big: it fills about 75% of its panel, whole and not cut off, centred. Each panel shows only what its line describes and nothing else. All 12 panels share the same style, colours, light and background, so they look like one set.
 
 Any people are small, cute children of about 4 to 7 years old with clear, friendly, expressive faces. No adults anywhere.
 
@@ -78,9 +86,11 @@ The finished image is exactly 12 equal square panels, 3 across and 4 down, and i
 
 === PICTURE 5 — ARTS AND CRAFTS ===
 
+Use the attached reference picture as the style guide only: match its art style, rich saturated colours, bold clean outlines, full painted shading and polished finish. Make a completely new picture; do not edit or redraw the attached picture, and do not copy its children, faces, clothes or scenes. Draw people only where this prompt asks for them.
+
 Create one tall portrait image in a 3:4 aspect ratio. The image is a clean sheet of exactly 12 square illustration panels in a grid of exactly 3 columns and 4 rows: 3 panels across and 4 panels down, 12 in total. No fifth row, no fourth column, no extra panels and no empty panels. The panels are equal in size and separated by thin white gutters of equal width. There is no title, heading or border text.
 
-Every panel is a warm, detailed children's picture-book illustration with the charm of a modern animated film: soft gouache and coloured-pencil texture, gentle warm light, rich cosy colours. Each panel has a plain, soft warm-cream background, the colour of light vanilla, with a soft shadow under the subject. Each panel shows only what its line describes and nothing else, whole and not cut off, centred, filling about 70% of the panel. All 12 panels share the same style, light and background, so they look like one set.
+Every panel is a bright, colourful, fully painted children's illustration in the polished style of a modern animated film: rich, saturated, cheerful colours, bold clean outlines, full colour shading with soft highlights and depth, crisp detail. It is NOT a pencil sketch, NOT a line drawing, NOT pale, faded, washed-out or watercolour-light; every subject is completely coloured in. Each panel has a plain, soft warm-cream background with a soft shadow under the subject. The subject is big: it fills about 75% of its panel, whole and not cut off, centred. Each panel shows only what its line describes and nothing else. All 12 panels share the same style, colours, light and background, so they look like one set.
 
 Things only, no people. Pages, paper and canvas show only simple shapes or colours, never writing.
 
@@ -94,9 +104,11 @@ The finished image is exactly 12 equal square panels, 3 across and 4 down, and i
 
 === PICTURE 6 — FLOWERS AND PLANTS ===
 
+Use the attached reference picture as the style guide only: match its art style, rich saturated colours, bold clean outlines, full painted shading and polished finish. Make a completely new picture; do not edit or redraw the attached picture, and do not copy its children, faces, clothes or scenes. Draw people only where this prompt asks for them.
+
 Create one tall portrait image in a 3:4 aspect ratio. The image is a clean sheet of exactly 12 square illustration panels in a grid of exactly 3 columns and 4 rows: 3 panels across and 4 panels down, 12 in total. No fifth row, no fourth column, no extra panels and no empty panels. The panels are equal in size and separated by thin white gutters of equal width. There is no title, heading or border text.
 
-Every panel is a warm, detailed children's picture-book illustration with the charm of a modern animated film: soft gouache and coloured-pencil texture, gentle warm light, rich cosy colours. Each panel has a plain, soft warm-cream background, the colour of light vanilla, with a soft shadow under the subject. Each panel shows only what its line describes and nothing else, whole and not cut off, centred, filling about 70% of the panel. All 12 panels share the same style, light and background, so they look like one set.
+Every panel is a bright, colourful, fully painted children's illustration in the polished style of a modern animated film: rich, saturated, cheerful colours, bold clean outlines, full colour shading with soft highlights and depth, crisp detail. It is NOT a pencil sketch, NOT a line drawing, NOT pale, faded, washed-out or watercolour-light; every subject is completely coloured in. Each panel has a plain, soft warm-cream background with a soft shadow under the subject. The subject is big: it fills about 75% of its panel, whole and not cut off, centred. Each panel shows only what its line describes and nothing else. All 12 panels share the same style, colours, light and background, so they look like one set.
 
 Things only, no people. Each flower or plant part must be easy to see at once.
 
@@ -110,9 +122,11 @@ The finished image is exactly 12 equal square panels, 3 across and 4 down, and i
 
 === PICTURE 7 — IN THE FOREST ===
 
+Use the attached reference picture as the style guide only: match its art style, rich saturated colours, bold clean outlines, full painted shading and polished finish. Make a completely new picture; do not edit or redraw the attached picture, and do not copy its children, faces, clothes or scenes. Draw people only where this prompt asks for them.
+
 Create one tall portrait image in a 3:4 aspect ratio. The image is a clean sheet of exactly 12 square illustration panels in a grid of exactly 3 columns and 4 rows: 3 panels across and 4 panels down, 12 in total. No fifth row, no fourth column, no extra panels and no empty panels. The panels are equal in size and separated by thin white gutters of equal width. There is no title, heading or border text.
 
-Every panel is a warm, detailed children's picture-book illustration with the charm of a modern animated film: soft gouache and coloured-pencil texture, gentle warm light, rich cosy colours. Each panel has a plain, soft warm-cream background, the colour of light vanilla, with a soft shadow under the subject. Each panel shows only what its line describes and nothing else, whole and not cut off, centred, filling about 70% of the panel. All 12 panels share the same style, light and background, so they look like one set.
+Every panel is a bright, colourful, fully painted children's illustration in the polished style of a modern animated film: rich, saturated, cheerful colours, bold clean outlines, full colour shading with soft highlights and depth, crisp detail. It is NOT a pencil sketch, NOT a line drawing, NOT pale, faded, washed-out or watercolour-light; every subject is completely coloured in. Each panel has a plain, soft warm-cream background with a soft shadow under the subject. The subject is big: it fills about 75% of its panel, whole and not cut off, centred. Each panel shows only what its line describes and nothing else. All 12 panels share the same style, colours, light and background, so they look like one set.
 
 Things only, no people and no animals. The pine tree and the path may show a little grass or ground inside the cream panel.
 
@@ -126,9 +140,11 @@ The finished image is exactly 12 equal square panels, 3 across and 4 down, and i
 
 === PICTURE 8 — MORE OPPOSITES ===
 
+Use the attached reference picture as the style guide only: match its art style, rich saturated colours, bold clean outlines, full painted shading and polished finish. Make a completely new picture; do not edit or redraw the attached picture, and do not copy its children, faces, clothes or scenes. Draw people only where this prompt asks for them.
+
 Create one tall portrait image in a 3:4 aspect ratio. The image is a clean sheet of exactly 12 square illustration panels in a grid of exactly 3 columns and 4 rows: 3 panels across and 4 panels down, 12 in total. No fifth row, no fourth column, no extra panels and no empty panels. The panels are equal in size and separated by thin white gutters of equal width. There is no title, heading or border text.
 
-Every panel is a warm, detailed children's picture-book illustration with the charm of a modern animated film: soft gouache and coloured-pencil texture, gentle warm light, rich cosy colours. Each panel has a plain, soft warm-cream background, the colour of light vanilla, with a soft shadow under the subject. Each panel shows only what its line describes and nothing else, whole and not cut off, centred, filling about 70% of the panel. All 12 panels share the same style, light and background, so they look like one set.
+Every panel is a bright, colourful, fully painted children's illustration in the polished style of a modern animated film: rich, saturated, cheerful colours, bold clean outlines, full colour shading with soft highlights and depth, crisp detail. It is NOT a pencil sketch, NOT a line drawing, NOT pale, faded, washed-out or watercolour-light; every subject is completely coloured in. Each panel has a plain, soft warm-cream background with a soft shadow under the subject. The subject is big: it fills about 75% of its panel, whole and not cut off, centred. Each panel shows only what its line describes and nothing else. All 12 panels share the same style, colours, light and background, so they look like one set.
 
 Any people are small, cute children of about 4 to 7 years old with clear, friendly, expressive faces. No adults anywhere.
 
@@ -144,9 +160,11 @@ The finished image is exactly 12 equal square panels, 3 across and 4 down, and i
 
 === PICTURE 9 — ON THE FARM ===
 
+Use the attached reference picture as the style guide only: match its art style, rich saturated colours, bold clean outlines, full painted shading and polished finish. Make a completely new picture; do not edit or redraw the attached picture, and do not copy its children, faces, clothes or scenes. Draw people only where this prompt asks for them.
+
 Create one tall portrait image in a 3:4 aspect ratio. The image is a clean sheet of exactly 12 square illustration panels in a grid of exactly 3 columns and 4 rows: 3 panels across and 4 panels down, 12 in total. No fifth row, no fourth column, no extra panels and no empty panels. The panels are equal in size and separated by thin white gutters of equal width. There is no title, heading or border text.
 
-Every panel is a warm, detailed children's picture-book illustration with the charm of a modern animated film: soft gouache and coloured-pencil texture, gentle warm light, rich cosy colours. Each panel has a plain, soft warm-cream background, the colour of light vanilla, with a soft shadow under the subject. Each panel shows only what its line describes and nothing else, whole and not cut off, centred, filling about 70% of the panel. All 12 panels share the same style, light and background, so they look like one set.
+Every panel is a bright, colourful, fully painted children's illustration in the polished style of a modern animated film: rich, saturated, cheerful colours, bold clean outlines, full colour shading with soft highlights and depth, crisp detail. It is NOT a pencil sketch, NOT a line drawing, NOT pale, faded, washed-out or watercolour-light; every subject is completely coloured in. Each panel has a plain, soft warm-cream background with a soft shadow under the subject. The subject is big: it fills about 75% of its panel, whole and not cut off, centred. Each panel shows only what its line describes and nothing else. All 12 panels share the same style, colours, light and background, so they look like one set.
 
 Things and places only, no people. No animals except the horse looking out of the stable and a few tiny friendly bees around the beehive. The barn, windmill, well, pond and stable may show a little grass or sky inside the cream panel.
 
@@ -160,9 +178,11 @@ The finished image is exactly 12 equal square panels, 3 across and 4 down, and i
 
 === PICTURE 10 — MORE TOYS ===
 
+Use the attached reference picture as the style guide only: match its art style, rich saturated colours, bold clean outlines, full painted shading and polished finish. Make a completely new picture; do not edit or redraw the attached picture, and do not copy its children, faces, clothes or scenes. Draw people only where this prompt asks for them.
+
 Create one tall portrait image in a 3:4 aspect ratio. The image is a clean sheet of exactly 12 square illustration panels in a grid of exactly 3 columns and 4 rows: 3 panels across and 4 panels down, 12 in total. No fifth row, no fourth column, no extra panels and no empty panels. The panels are equal in size and separated by thin white gutters of equal width. There is no title, heading or border text.
 
-Every panel is a warm, detailed children's picture-book illustration with the charm of a modern animated film: soft gouache and coloured-pencil texture, gentle warm light, rich cosy colours. Each panel has a plain, soft warm-cream background, the colour of light vanilla, with a soft shadow under the subject. Each panel shows only what its line describes and nothing else, whole and not cut off, centred, filling about 70% of the panel. All 12 panels share the same style, light and background, so they look like one set.
+Every panel is a bright, colourful, fully painted children's illustration in the polished style of a modern animated film: rich, saturated, cheerful colours, bold clean outlines, full colour shading with soft highlights and depth, crisp detail. It is NOT a pencil sketch, NOT a line drawing, NOT pale, faded, washed-out or watercolour-light; every subject is completely coloured in. Each panel has a plain, soft warm-cream background with a soft shadow under the subject. The subject is big: it fills about 75% of its panel, whole and not cut off, centred. Each panel shows only what its line describes and nothing else. All 12 panels share the same style, colours, light and background, so they look like one set.
 
 Toys only, no people except one child's hand inside the hand puppet. The dice show dots only.
 
@@ -176,9 +196,11 @@ The finished image is exactly 12 equal square panels, 3 across and 4 down, and i
 
 === PICTURE 11 — SNACKS AND DRINKS ===
 
+Use the attached reference picture as the style guide only: match its art style, rich saturated colours, bold clean outlines, full painted shading and polished finish. Make a completely new picture; do not edit or redraw the attached picture, and do not copy its children, faces, clothes or scenes. Draw people only where this prompt asks for them.
+
 Create one tall portrait image in a 3:4 aspect ratio. The image is a clean sheet of exactly 12 square illustration panels in a grid of exactly 3 columns and 4 rows: 3 panels across and 4 panels down, 12 in total. No fifth row, no fourth column, no extra panels and no empty panels. The panels are equal in size and separated by thin white gutters of equal width. There is no title, heading or border text.
 
-Every panel is a warm, detailed children's picture-book illustration with the charm of a modern animated film: soft gouache and coloured-pencil texture, gentle warm light, rich cosy colours. Each panel has a plain, soft warm-cream background, the colour of light vanilla, with a soft shadow under the subject. Each panel shows only what its line describes and nothing else, whole and not cut off, centred, filling about 70% of the panel. All 12 panels share the same style, light and background, so they look like one set.
+Every panel is a bright, colourful, fully painted children's illustration in the polished style of a modern animated film: rich, saturated, cheerful colours, bold clean outlines, full colour shading with soft highlights and depth, crisp detail. It is NOT a pencil sketch, NOT a line drawing, NOT pale, faded, washed-out or watercolour-light; every subject is completely coloured in. Each panel has a plain, soft warm-cream background with a soft shadow under the subject. The subject is big: it fills about 75% of its panel, whole and not cut off, centred. Each panel shows only what its line describes and nothing else. All 12 panels share the same style, colours, light and background, so they look like one set.
 
 Food and drinks only, no people. No packets or brand boxes: everything is in plain bowls, plates, cups or glasses.
 
@@ -192,9 +214,11 @@ The finished image is exactly 12 equal square panels, 3 across and 4 down, and i
 
 === PICTURE 12 — ON HOLIDAY ===
 
+Use the attached reference picture as the style guide only: match its art style, rich saturated colours, bold clean outlines, full painted shading and polished finish. Make a completely new picture; do not edit or redraw the attached picture, and do not copy its children, faces, clothes or scenes. Draw people only where this prompt asks for them.
+
 Create one tall portrait image in a 3:4 aspect ratio. The image is a clean sheet of exactly 12 square illustration panels in a grid of exactly 3 columns and 4 rows: 3 panels across and 4 panels down, 12 in total. No fifth row, no fourth column, no extra panels and no empty panels. The panels are equal in size and separated by thin white gutters of equal width. There is no title, heading or border text.
 
-Every panel is a warm, detailed children's picture-book illustration with the charm of a modern animated film: soft gouache and coloured-pencil texture, gentle warm light, rich cosy colours. Each panel has a plain, soft warm-cream background, the colour of light vanilla, with a soft shadow under the subject. Each panel shows only what its line describes and nothing else, whole and not cut off, centred, filling about 70% of the panel. All 12 panels share the same style, light and background, so they look like one set.
+Every panel is a bright, colourful, fully painted children's illustration in the polished style of a modern animated film: rich, saturated, cheerful colours, bold clean outlines, full colour shading with soft highlights and depth, crisp detail. It is NOT a pencil sketch, NOT a line drawing, NOT pale, faded, washed-out or watercolour-light; every subject is completely coloured in. Each panel has a plain, soft warm-cream background with a soft shadow under the subject. The subject is big: it fills about 75% of its panel, whole and not cut off, centred. Each panel shows only what its line describes and nothing else. All 12 panels share the same style, colours, light and background, so they look like one set.
 
 Things and places only, no people. This set is the most likely to get writing on it, so: no signs or letters on buildings, no label text or numbers on bottles, no barcodes or numbers on the ticket, no markings on the plane.
 
