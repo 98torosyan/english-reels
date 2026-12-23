@@ -63,7 +63,7 @@ def main():
     for st in items:
         if st["format"] == "STORIES" and st.get("kind") == "story-video" and st["date"] >= start:
             p = posts.get((st.get("content_id"), st["date"]))
-            if p and p["review_status"] in ("staged", "draft") and st["review_status"] != p["review_status"]:
+            if p and p["review_status"] in ("staged", "draft") and st["review_status"] in ("staged", "draft") and st["review_status"] != p["review_status"]:
                 st["review_status"] = p["review_status"]; synced += 1
     for st in items:   # Stories still waiting: from the old video card to the still picture
         if st["format"] == "STORIES" and st.get("kind") == "story-video" and st["date"] >= start and st["review_status"] in ("staged", "draft") \

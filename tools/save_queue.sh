@@ -10,7 +10,7 @@ git show HEAD:queue.json > "$base"; cp queue.json "$ours"
 git config user.name 98torosyan; git config user.email 98torosyan@gmail.com
 for k in 1 2 3 4 5 6; do
   if git fetch -q origin main && git reset -q --hard origin/main; then
-    python tools/queue_merge.py "$base" "$ours" queue.json || { echo "::error::queue merge failed"; exit 1; }
+    python tools/queue_merge.py "$base" "$ours" queue.json || { cp "$ours" queue-unsaved.json; echo "::error::queue merge failed; this run's version is in queue-unsaved.json"; exit 1; }
     if git diff --quiet HEAD -- queue.json; then echo "queue.json: already up to date"; exit 0; fi
     if git commit -qm "$msg" queue.json && git push -q origin HEAD:main; then echo "queue.json saved"; exit 0; fi
   fi

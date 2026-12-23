@@ -1,7 +1,7 @@
 """Word-set reels: 12 pictures, each word with British IPA and Armenian, said twice (reels/render_words.js).
-Schedules one set on each chosen weekday (Mon, Wed, Fri) at 18:30, after school Asia/Yerevan; "Render ahead" makes the video two days before.
+Schedules one set on each chosen weekday (Mon, Wed, Fri) at 20:00 Asia/Yerevan (default; daily words come from autoplan); "Render ahead" makes the video two days before.
 Only sets whose 12 pictures and 14 voice clips are all in assets/words/<id>/ are planned.
-Usage: python publish/plan_words.py --start 2026-12-02 [--days 2,5] [--time 13:00] [--only id ...] [--dry-run]"""
+Usage: python publish/plan_words.py --start 2026-12-02 [--days 2,5] [--time 20:00] [--only id ...] [--dry-run]"""
 import argparse, datetime as dt, json
 from pathlib import Path
 
@@ -45,7 +45,7 @@ def caption(s, k=0):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--start", required=True); ap.add_argument("--days", default="0,2,4", help="weekdays, Mon=0 (0,2,4 = Mon, Wed, Fri)")
-    ap.add_argument("--time", default="18:30"); ap.add_argument("--only", nargs="*"); ap.add_argument("--dry-run", action="store_true"); a = ap.parse_args()
+    ap.add_argument("--time", default="20:00"); ap.add_argument("--only", nargs="*"); ap.add_argument("--dry-run", action="store_true"); a = ap.parse_args()
     sets = {s["id"]: s for s in json.loads((ROOT / "reels/data/words.json").read_text(encoding="utf-8"))["sets"]}
     q = json.loads(QUEUE.read_text(encoding="utf-8")); items = q["items"]
     done = {i.get("content_id") for i in items if i.get("kind") == "words"}
