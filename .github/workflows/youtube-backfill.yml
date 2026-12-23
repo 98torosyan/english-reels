@@ -19,6 +19,7 @@ concurrency:
 
 jobs:
   upload:
+    if: github.ref == 'refs/heads/main'   # it saves into main's queue: a run from a work branch must not
     runs-on: ubuntu-latest
     timeout-minutes: 25   # a stuck run must never hang for hours
     steps:

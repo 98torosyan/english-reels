@@ -1,7 +1,8 @@
 name: Watchdog
 on:
   schedule:
-    - cron: "50 7,10,13,16,19 * * *"   # 11:50 … 23:50 Yerevan
+    - cron: "20 * * * *"   # every hour; GitHub's own schedule here is late or skipped often, the ticker in english-reels-media
+                           # wakes it every 2 hours too, and a run woken by this schedule reports a stopped ticker
   workflow_dispatch:
     inputs:
       test_alert:
@@ -32,11 +33,28 @@ jobs:
           TEST_ALERT: ${{ inputs.test_alert }}
         run: |
           # Problems must not fail the scheduled run (the issue below is the alert), but they must be visible.
-          if python publish/watchdog.py; then
-            echo "Watchdog: all clear."
+          # its own time limit, below the job's: a stuck check still leaves time for the issue step
+          if timeout 420 python publish/watchdog.py; then
+            # "clear" only when every check ran (a skipped check is not a clear one, and a test message is not a check)
+            if [ -f watchdog-clear.txt ]; then echo "Watchdog: all clear."; echo "clear=1" >> "$GITHUB_OUTPUT"; fi
           else
             code=$?
             echo "::warning title=Watchdog::Something needs attention (exit $code), see the log above and watchdog.md"
+            # a crash before the report (a broken file, a stuck network call) must never end as a quiet green run
+            if [ ! -s watchdog.md ]; then
+              title="Էջի պահակ · ՇՏԱՊ · $(TZ=Asia/Yerevan date +%Y-%m-%d) · watchdog"
+              msg="Պահակը չի աշխատել (exit $code)՝ ստուգե՛ք Actions → Watchdog-ի վերջին գործարկումը։"
+              echo "$title" > watchdog-title.txt
+              echo "$msg" > watchdog.md
+              # Telegram too, once a day (the issue below with this title is the mark that it was told)
+              if [ -n "$TG_BOT_TOKEN" ] && [ -n "$TG_CHAT_ID" ] && \
+                 ! gh issue list --state open --limit 200 --json title -q '.[].title' 2>/dev/null | grep -Fx "$title" >/dev/null; then
+                curl -s -o /dev/null --max-time 30 --data-urlencode "chat_id=$TG_CHAT_ID" \
+                  --data-urlencode "text=English Reading Room · պահակ
+
+          $msg" "https://api.telegram.org/bot$TG_BOT_TOKEN/sendMessage" || echo "telegram failed"
+              fi
+            fi
             echo "late=1" >> "$GITHUB_OUTPUT"
           fi
       - name: Open an issue (GitHub e-mails the owner)
@@ -46,15 +64,19 @@ jobs:
         run: |
           title="$(cat watchdog-title.txt 2>/dev/null || echo "Էջի պահակ · ուշադրություն · $(TZ=Asia/Yerevan date +%Y-%m-%d)")"
           # exact title match (the fuzzy search matched other days and swallowed the alert of 12 Dec 2026)
-          if ! gh issue list --state open --limit 200 --json title -q '.[].title' | grep -Fxq "$title"; then
+          if ! gh issue list --state open --limit 200 --json title -q '.[].title' | grep -Fx "$title" >/dev/null; then
             gh issue create --title "$title" --body-file watchdog.md
           fi
-      - name: Close earlier days' watchdog issues (an open issue means a problem of today)
-        if: always()
+      - name: Close earlier days' watchdog issues (an open issue means a problem of today), and today's once all is clear
+        # not when the check could not read the open issues: the next run decides what is still open
+        if: always() && hashFiles('watchdog-noissues.txt') == ''
         continue-on-error: true   # housekeeping: a short GitHub hiccup here must not turn the watchdog red
         env:
           GH_TOKEN: ${{ github.token }}
+          CLEAR: ${{ steps.w.outputs.clear }}
         run: |
           today=$(TZ=Asia/Yerevan date +%Y-%m-%d)
+          # all clear: today's issues close too, so a problem that comes back later today is announced again
+          if [ "$CLEAR" = "1" ]; then today="all-clear-$today"; fi
           gh issue list --state open --limit 200 --json number,title -q '.[] | select(.title|startswith("Էջի պահակ")) | "\(.number)\t\(.title)"' |
           while IFS=$'\t' read -r n t; do case "$t" in *"$today"*) ;; *) gh issue close "$n" -c "Փակվել է ավտոմատ (հին ծանուցում)";; esac; done
