@@ -213,7 +213,8 @@ def run(content_path: Path, dry_run: bool) -> int:
     else:
         existing = find_existing(client, user_id, content.get("caption", ""))
     if existing:
-        LAST_MEDIA_ID = existing; ASSUMED_LIVE = str(content["kind"]).upper() == "STORIES"
+        # a Story found live while an earlier attempt's container is known was most likely that attempt: no warning then
+        LAST_MEDIA_ID = existing; ASSUMED_LIVE = str(content["kind"]).upper() == "STORIES" and not str(content.get("_container", "")).strip()
         print(f"Already on Instagram (media ID {existing}); not publishing again.")
         return 0
     global LAST_CONTAINER_ID
@@ -226,7 +227,7 @@ def run(content_path: Path, dry_run: bool) -> int:
             state = "UNKNOWN"
         print(f"Previous container {previous}: {state}.")
         if state == "PUBLISHED":
-            LAST_MEDIA_ID = (live_story(client, user_id, content) if str(content["kind"]).upper() == "STORIES"
+            LAST_MEDIA_ID = (live_story(client, user_id, content, tries=3) if str(content["kind"]).upper() == "STORIES"
                              else find_existing(client, user_id, content.get("caption", ""))) or None
             print("The previous attempt is already live; not publishing again.")
             return 0
@@ -248,7 +249,7 @@ def run(content_path: Path, dry_run: bool) -> int:
         except PublishError:
             state = "UNKNOWN"
         if state == "PUBLISHED":
-            LAST_MEDIA_ID = (live_story(client, user_id, content) if str(content["kind"]).upper() == "STORIES"
+            LAST_MEDIA_ID = (live_story(client, user_id, content, tries=3) if str(content["kind"]).upper() == "STORIES"
                              else find_existing(client, user_id, content.get("caption", ""))) or None
             print(f"Instagram answered with an error, but the post is live ({error}).")
             return 0
@@ -266,19 +267,27 @@ def run(content_path: Path, dry_run: bool) -> int:
     return 0
 
 
-def live_story(client: GraphClient, user_id: str, content: dict) -> str:
-    return find_live_story(client, user_id, str(content.get("_due", "")), {str(x) for x in content.get("_known_ids") or []},
-                           str(content.get("_until", "")), str(content.get("_media_type", "")))
+def live_story(client: GraphClient, user_id: str, content: dict, tries: int = 1) -> str:
+    """The live Story for this item (see find_live_story). With tries > 1 it asks again after a pause: used right after
+    a Story went live, when Instagram may need a moment to list it."""
+    for k in range(tries):
+        found = find_live_story(client, user_id, str(content.get("_due", "")), {str(x) for x in content.get("_known_ids") or []},
+                                str(content.get("_until", "")), str(content.get("_media_type", "")),
+                                [str(x) for x in content.get("_live_at") or []])
+        if found or k == tries - 1: return found
+        time.sleep(10)
+    return ""
 
 
-def find_live_story(client: GraphClient, user_id: str, due: str, known: set[str], until: str = "", media_type: str = "") -> str:
+def find_live_story(client: GraphClient, user_id: str, due: str, known: set[str], until: str = "", media_type: str = "",
+                    live_at: list[str] | None = None) -> str:
     """Media ID of a live Story of the same kind (picture or video), posted inside this Story's own window (from its
     time to its lateness limit), that the queue does not know yet (a run that posted it but could not save the queue),
     or "" if there is none. A match is marked for a person to look at, since a Story shared by hand looks the same.
     When the check itself fails the Story is still posted: a missing Story would be worse than a rare repeat."""
     if not due:
         return ""
-    from datetime import datetime
+    from datetime import datetime, timedelta
     try:
         live = client.request("GET", f"{user_id}/stories", {"fields": "id,timestamp,media_type", "limit": "50"}).get("data", [])
     except PublishError as error:
@@ -286,12 +295,19 @@ def find_live_story(client: GraphClient, user_id: str, due: str, known: set[str]
         return ""
     start = datetime.fromisoformat(due)
     end = datetime.fromisoformat(until) if until else None
+    stamps = []
+    for t in live_at or []:
+        try: stamps.append(datetime.fromisoformat(t))
+        except ValueError: pass
     for story in live:
         try:
             posted = datetime.strptime(str(story.get("timestamp", "")), "%Y-%m-%dT%H:%M:%S%z")
         except ValueError:
             continue
         if media_type and str(story.get("media_type", "")).upper() != media_type:
+            continue
+        # a Story of ours that went live without its media id being known (its id is not in `known`): never match it
+        if any(timedelta(0) <= posted - t <= timedelta(seconds=300) for t in stamps):
             continue
         if posted >= start and (end is None or posted <= end) and str(story.get("id")) not in known:
             return str(story.get("id"))

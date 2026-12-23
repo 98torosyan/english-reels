@@ -14,13 +14,13 @@ permissions:
   contents: write
 
 concurrency:
-  group: publish
+  group: youtube-backfill   # its own line: it saves through queue_merge, so it may run beside the publisher
   cancel-in-progress: false
 
 jobs:
   upload:
     runs-on: ubuntu-latest
-    timeout-minutes: 25   # a stuck run must never hold the publishing queue for hours
+    timeout-minutes: 25   # a stuck run must never hang for hours
     steps:
       - uses: actions/checkout@v5
       - name: Use the latest queue

@@ -130,7 +130,7 @@ def recover_missed(queue: dict, now: datetime, horizon: int = 120) -> list[str]:
     paired = set()
     for post in sorted((i for i in items if i.get("format") != "STORIES" and missed(i)), key=_when):
         story = story_of(post); paired.add(id(story)); gap = _when(story) - _when(post) if story else None
-        if post.get("transient_errors", 0) >= 6 and post.get("moved_count", 0) >= 1:   # broken for hours on two days: a person looks
+        if post.get("transient_errors", 0) >= 6 and post.get("bad_days", 0) >= 1:   # broken for hours on two days: a person looks
             post.update(review_status="failed", failed_reason="kept failing after it was moved once", moved_at=stamp)
             if story: story.update(review_status="skipped", skipped_reason="its post failed", moved_at=stamp)
             notes.append(f"{post['id']}: kept failing on two days, marked failed"); continue
@@ -144,8 +144,9 @@ def recover_missed(queue: dict, now: datetime, horizon: int = 120) -> list[str]:
             if story:
                 sw = datetime.fromisoformat(f"{ds}T{post['time']}").replace(tzinfo=TZ) + gap
                 if (sw.date().isoformat(), story["time"]) in taken: continue
-            post.update(date=ds, moved_from=f"{old_post[0]} {old_post[1]}", moved_at=stamp, moved_count=post.get("moved_count", 0) + 1,
-                        transient_errors=0); taken.add((ds, post["time"]))
+            post.update(date=ds, moved_from=f"{old_post[0]} {old_post[1]}", moved_at=stamp,
+                        bad_days=post.get("bad_days", 0) + (1 if post.get("transient_errors", 0) >= 6 else 0), transient_errors=0)
+            taken.add((ds, post["time"]))
             notes.append(f"{post['id']}: missed {old_post[0]} {old_post[1]}, moved to {ds} {post['time']}")
             if story:
                 story.update(date=sw.date().isoformat(), moved_from=f"{old_story[0]} {old_story[1]}", moved_at=stamp); taken.add((story["date"], story["time"]))
@@ -204,7 +205,8 @@ def main() -> int:
                    **({"_container": item["container_id"]} if item.get("container_id") else {}),
                    **({"_due": _when(item).isoformat(), "_until": (_when(item) + MAX_LATE).isoformat(),
                        "_media_type": "VIDEO" if item["media"].get("video_url") else "IMAGE",
-                       "_known_ids": [i["ig_media_id"] for i in queue["items"] if i.get("format") == "STORIES" and i.get("ig_media_id")]}
+                       "_known_ids": [i["ig_media_id"] for i in queue["items"] if i.get("format") == "STORIES" and i.get("ig_media_id")],
+                       "_live_at": [i["live_at"] for i in queue["items"] if i.get("format") == "STORIES" and i.get("live_at") and not i.get("ig_media_id")]}
                       if item["format"] == "STORIES" else {})}
         with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
             json.dump(content, f, ensure_ascii=False)
@@ -242,6 +244,8 @@ def main() -> int:
             item["published_at"] = now.isoformat(timespec="minutes")
             item["review_status"] = "published"
             if publish.LAST_MEDIA_ID: item["ig_media_id"] = publish.LAST_MEDIA_ID
+            elif item["format"] == "STORIES":   # live, id unknown: the moment it went live keeps later Stories from matching it
+                item["live_at"] = datetime.now(TZ).isoformat(timespec="seconds")
             if publish.ASSUMED_LIVE: item["assumed_live"] = True   # counted as posted from a live Story found: the watchdog asks for a look
             # saved before the slow YouTube upload: a run stopped by its time limit must still know this post is live
             save(queue)

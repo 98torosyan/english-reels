@@ -2,7 +2,7 @@
 quietly stop the page: a reading missing on YouTube, media missing for a post due soon, a failed workflow run.
 Exit code 1 (and a short Armenian report in watchdog.md) when something needs attention, so the workflow can open
 an issue (GitHub then e-mails the owner) and send the same text to Telegram."""
-import hashlib, datetime as dt, json, os, sys, urllib.error, urllib.parse, urllib.request
+import hashlib, datetime as dt, json, os, re, sys, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -155,7 +155,7 @@ def moved_recently(hours=24):
     now = dt.datetime.now(ZoneInfo("Asia/Yerevan")); out = []
     for i in queue_items():
         try:
-            if not i.get("moved_at"): continue
+            if not i.get("moved_at") or i.get("review_status") == "failed": continue   # a failed post is listed as late
             t = dt.datetime.fromisoformat(str(i["moved_at"]))
             if t.tzinfo is None: t = t.replace(tzinfo=ZoneInfo("Asia/Yerevan"))
             if now - t < dt.timedelta(hours=hours): out.append(i)
@@ -187,7 +187,7 @@ def stories_access_note():
     except urllib.error.HTTPError as h:
         code = _graph_error_code(h)
         print("live Stories check: HTTP", h.code, "code", code)
-        if code in (10, 200, 190) or h.code == 403:
+        if code in (10, 200):   # a missing permission; a dead token or a rate limit is reported elsewhere or passes
             return ("Token-ը չի կարողանում կարդալ էջի Story-ները (Graph error " + str(code) + ")։ Story-ները գնում են, "
                     "բայց կրկնությունից պաշտպանությունը չի աշխատում. token-ին պետք է pages_read_engagement թույլտվությունը։")
         return ""
@@ -292,6 +292,20 @@ def already_open(title):
         print("issue check skipped:", type(e).__name__); return False
 
 
+def covering(day, tokens, urgent):
+    """Title of today's open watchdog issue that already names every current problem (an urgent one only by an urgent
+    issue), or "". A problem that goes away must not re-announce the ones that were already told today."""
+    try: issues = _gh(f"repos/{REPO}/issues?state=open&per_page=100")
+    except Exception as e:
+        print("issue check skipped:", type(e).__name__); return ""
+    for i in issues:
+        t, b = str(i.get("title", "")), str(i.get("body") or "")
+        m = re.search(r"<!-- keys: (.*?) -->", b)
+        if t.startswith("Էջի պահակ") and day in t and ("ՇՏԱՊ" in t or not urgent) and m and set(tokens) <= set(m.group(1).split("|")):
+            return t
+    return ""
+
+
 def main():
     if os.environ.get("TEST_ALERT", "").strip().lower() in ("1", "true", "yes"):
         sent = telegram("English Reading Room · պահակ\n\nWatchdog test ✅ Ծանուցումները հասնում են։")
@@ -299,7 +313,8 @@ def main():
         return 0
     items = late(); warn = (token_warning() + "\n" + stale_publisher()).strip(); dry = runway()
     if dry: warn = (warn + "\n" + dry).strip()   # the day in the title and the open-issue check keep it to one message a day
-    stories = stories_access_note()
+    # not urgent (Stories still go out): Mondays are enough, so it never becomes a daily message
+    stories = stories_access_note() if dt.datetime.now(ZoneInfo("Asia/Yerevan")).weekday() == 0 else ""
     if stories: warn = (warn + "\n" + stories).strip()
     assumed = assumed_stories()
     yt, media, runs = youtube_missing(), media_missing(), failed_runs()
@@ -329,8 +344,8 @@ def main():
         body += "\nԺամանակին չհրապարակված գրառումները ավտոմատ տեղափոխվել են (ոչինչ չի կորել).\n\n" + rows + "\n\nՍտուգե՛ք english-reels-media-ի ticker-ը։\n"
         print(rows)
     if assumed:
-        rows = "\n".join(f"- `{i['id']}` ({i.get('published_at', '')})" for i in assumed)
-        body += ("\nԱյս Story-ները հաշվվել են հրապարակված, քանի որ էջում արդեն կար նույն ժամին դրված Story։ "
+        rows = "\n".join(f"- `{i.get('id', '?')}` ({str(i.get('published_at', ''))[:16].replace('T', ' ')})" for i in assumed)
+        body += ("\nԱյս Story-ները համարվել են հրապարակված, քանի որ էջում արդեն կար այդ ժամից հետո դրված նույն տեսակի Story։ "
                  "Եթե այն ձեռքով եք դրել, ավտոմատ Story-ն չի գնացել. ստուգե՛ք էջը.\n\n" + rows + "\n")
         print(rows)
     if warn:
@@ -339,15 +354,20 @@ def main():
     # an urgent problem gets its own issue (and e-mail) once per problem and day, so the daily runway note can never hide it
     urgent = bool(items or media or any(m in warn for m in URGENT_MARKS))
     # the key names every problem (not its wording), so a new problem on the same day gets its own issue and message
-    key = hashlib.sha1(" ".join(sorted([i["id"] for _, i in items] + [i["id"] for _, i, _ in media] + [m for m in URGENT_MARKS if m in warn]
+    tokens = sorted(set([i["id"] for _, i in items] + [i["id"] for _, i, _ in media] + [m for m in URGENT_MARKS if m in warn]
                                        + [n for n, _ in runs] + [i["id"] for i in yt] + [i["id"] for i in moved]
                                        + [n for n in SLOTS.values() if n in warn] + (["token-expiry"] if "լրանում է" in warn else [])
-                                       + (["stories-check"] if stories else []) + [i["id"] for i in assumed])).encode()).hexdigest()[:6]
+                                       + (["stories-check"] if stories else []) + [i.get("id", "?") for i in assumed]))
+    key = hashlib.sha1("|".join(tokens).encode()).hexdigest()[:6]
     day = dt.datetime.now(ZoneInfo("Asia/Yerevan")).strftime("%Y-%m-%d")
     title = f"Էջի պահակ · {'ՇՏԱՊ' if urgent else 'ուշադրություն'} · {day} · {key}"
+    body += "\n<!-- keys: " + "|".join(tokens) + " -->\n"
+    (ROOT / "watchdog.md").write_text(body, encoding="utf-8")
+    told = covering(day, tokens, urgent) or (title if already_open(title) else "")
+    if told: title = told   # the workflow then finds this open issue by its title and opens no new one
     (ROOT / "watchdog-title.txt").write_text(title, encoding="utf-8")
-    if already_open(title): print("already reported:", title)
-    else: telegram("English Reading Room · պահակ\n\n" + body.replace("**", "").replace("`", ""))
+    if told: print("already reported:", title)
+    else: telegram("English Reading Room · պահակ\n\n" + body.split("\n<!-- keys:")[0].replace("**", "").replace("`", ""))
     return 1
 
 
