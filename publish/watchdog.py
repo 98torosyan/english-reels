@@ -163,6 +163,38 @@ def moved_recently(hours=24):
     return out
 
 
+def assumed_stories(hours=24):
+    """Stories counted as posted in the last day because a live Story was already there (it may have been one shared by hand)."""
+    now = dt.datetime.now(ZoneInfo("Asia/Yerevan")); out = []
+    for i in queue_items():
+        try:
+            if i.get("format") != "STORIES" or not i.get("assumed_live") or not i.get("published_at"): continue
+            t = dt.datetime.fromisoformat(str(i["published_at"]))
+            if t.tzinfo is None: t = t.replace(tzinfo=ZoneInfo("Asia/Yerevan"))
+            if now - t < dt.timedelta(hours=hours): out.append(i)
+        except (ValueError, TypeError): pass
+    return out
+
+
+def stories_access_note():
+    """The check that stops a Story going out twice reads the page's live Stories. Say so if the token cannot read them."""
+    tok, uid = os.environ.get("IG_TOKEN", "").strip(), os.environ.get("IG_USER_ID", "").strip()
+    if not (tok and uid): return ""
+    url = f"https://graph.facebook.com/{GRAPH_VERSION}/{uid}/stories?fields=id&limit=1"
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"Authorization": f"Bearer {tok}"}), timeout=30):
+            print("live Stories readable"); return ""
+    except urllib.error.HTTPError as h:
+        code = _graph_error_code(h)
+        print("live Stories check: HTTP", h.code, "code", code)
+        if code in (10, 200, 190) or h.code == 403:
+            return ("Token-ը չի կարողանում կարդալ էջի Story-ները (Graph error " + str(code) + ")։ Story-ները գնում են, "
+                    "բայց կրկնությունից պաշտպանությունը չի աշխատում. token-ին պետք է pages_read_engagement թույլտվությունը։")
+        return ""
+    except Exception as e:   # network trouble: never alarm on it
+        print("live Stories check: network error", type(e).__name__); return ""
+
+
 def late(now=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     out = []
@@ -243,7 +275,7 @@ SLOTS = {"13:30": "Ընթերցանություն 13:30", "20:00": "Բառեր 2
 def runway(min_days=14, items=None, today=None):
     """Per posting slot: the first day from tomorrow with no reel planned. Warns `min_days` ahead and catches holes."""
     today = today or dt.datetime.now(ZoneInfo("Asia/Yerevan")).date()
-    have = {(i["date"], i["time"]) for i in (items if items is not None else queue_items())
+    have = {(i.get("date"), i.get("time")) for i in (items if items is not None else queue_items())
             if i.get("format") == "REELS" and i.get("review_status") in ("staged", "published")}
     out = []
     for t, name in SLOTS.items():
@@ -266,10 +298,13 @@ def main():
         print("test alert sent to Telegram" if sent else "test alert NOT sent (TG_BOT_TOKEN / TG_CHAT_ID missing or Telegram failed)")
         return 0
     items = late(); warn = (token_warning() + "\n" + stale_publisher()).strip(); dry = runway()
-    if dry and dt.datetime.now(ZoneInfo("Asia/Yerevan")).hour < 13: warn = (warn + "\n" + dry).strip()   # once a day is enough
+    if dry: warn = (warn + "\n" + dry).strip()   # the day in the title and the open-issue check keep it to one message a day
+    stories = stories_access_note()
+    if stories: warn = (warn + "\n" + stories).strip()
+    assumed = assumed_stories()
     yt, media, runs = youtube_missing(), media_missing(), failed_runs()
     moved = moved_recently()
-    if not (items or warn or yt or media or runs or moved):
+    if not (items or warn or yt or media or runs or moved or assumed):
         print("All due posts are published, YouTube is up to date, media and workflows are fine."); return 0
     body = ""
     if items:
@@ -293,6 +328,11 @@ def main():
         rows = "\n".join(f"- `{i['id']}`: {i.get('moved_from', '')} → " + ("բաց թողնված (առանձին Story-ն այլևս իմաստ չունի)" if i.get("review_status") == "skipped" else f"{i['date']} {i['time']}") for i in moved)
         body += "\nԺամանակին չհրապարակված գրառումները ավտոմատ տեղափոխվել են (ոչինչ չի կորել).\n\n" + rows + "\n\nՍտուգե՛ք english-reels-media-ի ticker-ը։\n"
         print(rows)
+    if assumed:
+        rows = "\n".join(f"- `{i['id']}` ({i.get('published_at', '')})" for i in assumed)
+        body += ("\nԱյս Story-ները հաշվվել են հրապարակված, քանի որ էջում արդեն կար նույն ժամին դրված Story։ "
+                 "Եթե այն ձեռքով եք դրել, ավտոմատ Story-ն չի գնացել. ստուգե՛ք էջը.\n\n" + rows + "\n")
+        print(rows)
     if warn:
         body += "\n" + warn + "\n"
     (ROOT / "watchdog.md").write_text(body, encoding="utf-8")
@@ -301,7 +341,8 @@ def main():
     # the key names every problem (not its wording), so a new problem on the same day gets its own issue and message
     key = hashlib.sha1(" ".join(sorted([i["id"] for _, i in items] + [i["id"] for _, i, _ in media] + [m for m in URGENT_MARKS if m in warn]
                                        + [n for n, _ in runs] + [i["id"] for i in yt] + [i["id"] for i in moved]
-                                       + [n for n in SLOTS.values() if n in warn] + (["token-expiry"] if "լրանում է" in warn else []))).encode()).hexdigest()[:6]
+                                       + [n for n in SLOTS.values() if n in warn] + (["token-expiry"] if "լրանում է" in warn else [])
+                                       + (["stories-check"] if stories else []) + [i["id"] for i in assumed])).encode()).hexdigest()[:6]
     day = dt.datetime.now(ZoneInfo("Asia/Yerevan")).strftime("%Y-%m-%d")
     title = f"Էջի պահակ · {'ՇՏԱՊ' if urgent else 'ուշադրություն'} · {day} · {key}"
     (ROOT / "watchdog-title.txt").write_text(title, encoding="utf-8")

@@ -17,7 +17,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: publish
+  group: publish-${{ github.ref }}   # a skipped run from another branch never takes main's place in the line
   cancel-in-progress: false
 
 jobs:

@@ -51,6 +51,7 @@ jobs:
           fi
       - name: Close earlier days' watchdog issues (an open issue means a problem of today)
         if: always()
+        continue-on-error: true   # housekeeping: a short GitHub hiccup here must not turn the watchdog red
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

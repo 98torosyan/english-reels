@@ -104,6 +104,13 @@ def _season_ok(item, day) -> bool:
         return True
 
 
+def save(queue: dict) -> None:
+    """Write queue.json in one step (a run stopped half-way must never leave a cut-off file behind)."""
+    tmp = QUEUE.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    os.replace(tmp, QUEUE)
+
+
 def recover_missed(queue: dict, now: datetime, horizon: int = 120) -> list[str]:
     """A post whose time passed more than MAX_LATE ago without being published (the clock that wakes this workflow
     stopped, 11 Dec 2026) is never lost: it moves, together with its Story, to the first day on which both of their
@@ -123,6 +130,10 @@ def recover_missed(queue: dict, now: datetime, horizon: int = 120) -> list[str]:
     paired = set()
     for post in sorted((i for i in items if i.get("format") != "STORIES" and missed(i)), key=_when):
         story = story_of(post); paired.add(id(story)); gap = _when(story) - _when(post) if story else None
+        if post.get("transient_errors", 0) >= 6 and post.get("moved_count", 0) >= 1:   # broken for hours on two days: a person looks
+            post.update(review_status="failed", failed_reason="kept failing after it was moved once", moved_at=stamp)
+            if story: story.update(review_status="skipped", skipped_reason="its post failed", moved_at=stamp)
+            notes.append(f"{post['id']}: kept failing on two days, marked failed"); continue
         old_post = (post["date"], post["time"]); old_story = (story["date"], story["time"]) if story else None
         taken.discard(old_post)
         if old_story: taken.discard(old_story)
@@ -133,7 +144,8 @@ def recover_missed(queue: dict, now: datetime, horizon: int = 120) -> list[str]:
             if story:
                 sw = datetime.fromisoformat(f"{ds}T{post['time']}").replace(tzinfo=TZ) + gap
                 if (sw.date().isoformat(), story["time"]) in taken: continue
-            post.update(date=ds, moved_from=f"{old_post[0]} {old_post[1]}", moved_at=stamp); taken.add((ds, post["time"]))
+            post.update(date=ds, moved_from=f"{old_post[0]} {old_post[1]}", moved_at=stamp, moved_count=post.get("moved_count", 0) + 1,
+                        transient_errors=0); taken.add((ds, post["time"]))
             notes.append(f"{post['id']}: missed {old_post[0]} {old_post[1]}, moved to {ds} {post['time']}")
             if story:
                 story.update(date=sw.date().isoformat(), moved_from=f"{old_story[0]} {old_story[1]}", moved_at=stamp); taken.add((story["date"], story["time"]))
@@ -177,7 +189,7 @@ def main() -> int:
     queue = json.loads(QUEUE.read_text(encoding="utf-8"))
     notes = recover_missed(queue, now)
     for n in notes: print("Recovered:", n)
-    if notes and not dry: QUEUE.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    if notes and not dry: save(queue)
     items = due_items(queue, now)
     if not items:
         print(f"{now:%Y-%m-%d %H:%M} Yerevan: nothing due.")
@@ -190,7 +202,9 @@ def main() -> int:
         item["hashtags"] = [w for w in item["caption"].split() if w.startswith("#")]   # kept, so analytics can tell which tags work
         content = {"kind": item["format"], "caption": item.get("caption", ""), **item["media"], **({"thumb_offset": item["thumb_offset"]} if item.get("thumb_offset") else {}), **({"trial": True} if item.get("trial") else {}), **({"first_comment": first_comment(item, queue)} if first_comment(item, queue) else {}),
                    **({"_container": item["container_id"]} if item.get("container_id") else {}),
-                   **({"_due": _when(item).isoformat(), "_known_ids": [i["ig_media_id"] for i in queue["items"] if i.get("format") == "STORIES" and i.get("ig_media_id")]}
+                   **({"_due": _when(item).isoformat(), "_until": (_when(item) + MAX_LATE).isoformat(),
+                       "_media_type": "VIDEO" if item["media"].get("video_url") else "IMAGE",
+                       "_known_ids": [i["ig_media_id"] for i in queue["items"] if i.get("format") == "STORIES" and i.get("ig_media_id")]}
                       if item["format"] == "STORIES" else {})}
         with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
             json.dump(content, f, ensure_ascii=False)
@@ -199,7 +213,7 @@ def main() -> int:
             missing = media_ready(item["media"], max(0.0, wait_until - time.monotonic()))
             if missing:   # not a failed attempt: the files are still being deployed, the next run tries again
                 print(f"Waiting for {len(missing)} media link(s) of {item['id']} (e.g. {missing[0]}); trying on the next run."); continue
-        publish.LAST_MEDIA_ID = None; publish.LAST_CONTAINER_ID = None
+        publish.LAST_MEDIA_ID = None; publish.LAST_CONTAINER_ID = None; publish.ASSUMED_LIVE = False
         try:
             rc = publish.run(Path(f.name), dry)
         except publish.PublishError as error:
@@ -208,11 +222,12 @@ def main() -> int:
             # a short outage (rate limit, expired session, server error) is not the post's fault: retry it next run
             # without using up an attempt; the 6-hour lateness limit still stops endless retries
             transient = any(s in str(error) for s in ("code 4)", "code 17)", "code 32)", "code 190)", "code 2)", "HTTP 429", "HTTP 500", "HTTP 502", "HTTP 503",
-                                                      "HTTP 504", "Network request failed", "failed after retries"))
+                                                      "HTTP 504", "Network request failed"))
             item["attempts"] = item.get("attempts", 0) + (0 if transient else 1); item["last_error"] = str(error)[:300]
+            if transient: item["transient_errors"] = item.get("transient_errors", 0) + 1
             if publish.LAST_CONTAINER_ID: item["container_id"] = publish.LAST_CONTAINER_ID
             if item["attempts"] >= 3: item["review_status"] = "failed"
-            if not dry: QUEUE.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            if not dry: save(queue)
             continue
         except Exception as error:   # an unexpected error (a dropped connection, a bad item) must not stop the other due posts
             print(f"Unexpected error for {item['id']}: {type(error).__name__}: {error}"); code = 1
@@ -221,16 +236,17 @@ def main() -> int:
             if publish.LAST_CONTAINER_ID: item["container_id"] = publish.LAST_CONTAINER_ID
             if publish.LAST_MEDIA_ID and not dry:
                 item["published_at"] = now.isoformat(timespec="minutes"); item["review_status"] = "published"; item["ig_media_id"] = publish.LAST_MEDIA_ID
-            if not dry: QUEUE.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            if not dry: save(queue)
             continue
         if rc == 0 and not dry:
             item["published_at"] = now.isoformat(timespec="minutes")
             item["review_status"] = "published"
             if publish.LAST_MEDIA_ID: item["ig_media_id"] = publish.LAST_MEDIA_ID
+            if publish.ASSUMED_LIVE: item["assumed_live"] = True   # counted as posted from a live Story found: the watchdog asks for a look
             # saved before the slow YouTube upload: a run stopped by its time limit must still know this post is live
-            QUEUE.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            save(queue)
             item.update(crosspost.run(item))
-            QUEUE.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            save(queue)
         code = code or rc
     return code
 
