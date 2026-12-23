@@ -7,6 +7,7 @@ import argparse, datetime as dt, json, os, shutil, subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+RENDER_TIMEOUT = 3600   # seconds per step: one stuck render must not hold the whole night's job until its time limit
 OUT = (ROOT / ".." / ".." / "outputs" / "english-reels-samples").resolve()
 
 
@@ -25,7 +26,7 @@ def reading_cover(i, folder):
     if not pic.exists() or not story: return False
     work = folder / ".card"; work.mkdir(exist_ok=True)
     (work / "cover.json").write_text(json.dumps({"picture": str(pic), "title": story["title"], "cover": "poster"}), encoding="utf-8")
-    subprocess.run(["node", str(ROOT / "reels" / "story_still.js"), str(work / "cover.json"), str(folder / "cover.jpg")], cwd=ROOT, check=True)
+    subprocess.run(["node", str(ROOT / "reels" / "story_still.js"), str(work / "cover.json"), str(folder / "cover.jpg")], cwd=ROOT, check=True, timeout=RENDER_TIMEOUT)
     shutil.rmtree(work, ignore_errors=True); (folder / ".cover3").write_text("1"); return True
 
 
@@ -35,9 +36,9 @@ def render(item, media):
         i = spec["reading"]; env = {**os.environ}
         if spec.get("living"):   # living pictures: soft depth movement made from the stills (tools/living_pictures.py)
             live = ROOT / ".render-work" / "live" / i; shutil.rmtree(live, ignore_errors=True)
-            subprocess.run(["python", str(ROOT / "tools" / "living_pictures.py"), i, str(live)], cwd=ROOT, check=True); env["LIVE"] = "1"
+            subprocess.run(["python", str(ROOT / "tools" / "living_pictures.py"), i, str(live)], cwd=ROOT, check=True, timeout=RENDER_TIMEOUT); env["LIVE"] = "1"
         if spec.get("music"): env["MUSIC_TRACK"] = str(ROOT / "music" / spec["music"])
-        subprocess.run(["node", "reels/render_reading.js", i], cwd=ROOT, check=True, stdout=subprocess.DEVNULL, env=env)
+        subprocess.run(["node", "reels/render_reading.js", i], cwd=ROOT, check=True, timeout=RENDER_TIMEOUT, stdout=subprocess.DEVNULL, env=env)
         shutil.copy2(OUT / f"reading-{i}.mp4", folder / f"reading-{i}.mp4")
         if not reading_cover(i, folder):
             from PIL import Image
@@ -47,18 +48,18 @@ def render(item, media):
         if c.get("picture"): c["picture"] = str(ROOT / c["picture"])
         if c.get("words"): c["words"] = [[w, str(ROOT / f)] for w, f in c["words"]]
         (work / "spec.json").write_text(json.dumps(c), encoding="utf-8")
-        subprocess.run(["node", str(ROOT / "reels" / "story_still.js"), str(work / "spec.json"), str(folder / "story.jpg")], cwd=ROOT, check=True)
+        subprocess.run(["node", str(ROOT / "reels" / "story_still.js"), str(work / "spec.json"), str(folder / "story.jpg")], cwd=ROOT, check=True, timeout=RENDER_TIMEOUT)
         shutil.rmtree(work)
     elif "words" in spec:   # a word-set reel (reels/render_words.js): 12 pictures, word, IPA, Armenian, voice twice
         i = spec["words"]; env = {**os.environ}
         if spec.get("music"): env["MUSIC_TRACK"] = str(ROOT / "music" / spec["music"])
-        subprocess.run(["node", "reels/render_words.js", i], cwd=ROOT, check=True, stdout=subprocess.DEVNULL, env=env)
+        subprocess.run(["node", "reels/render_words.js", i], cwd=ROOT, check=True, timeout=RENDER_TIMEOUT, stdout=subprocess.DEVNULL, env=env)
         shutil.copy2(OUT / f"words-{i}.mp4", folder / f"words-{i}.mp4")
         from PIL import Image
         Image.open(OUT / f"words-{i}.png").convert("RGB").save(folder / "cover.jpg", "JPEG", quality=92)
     elif "say" in spec:   # short word reels (reels/render_say.js): "This or that?" pairs and "Say it right"
         name = item["id"]
-        subprocess.run(["node", "reels/render_say.js", str(ROOT / spec["say"]), name], cwd=ROOT, check=True, stdout=subprocess.DEVNULL, env={**os.environ})
+        subprocess.run(["node", "reels/render_say.js", str(ROOT / spec["say"]), name], cwd=ROOT, check=True, timeout=RENDER_TIMEOUT, stdout=subprocess.DEVNULL, env={**os.environ})
         shutil.copy2(OUT / f"{name}.mp4", folder / f"{name}.mp4")
         from PIL import Image
         Image.open(OUT / f"{name}.png").convert("RGB").save(folder / "cover.jpg", "JPEG", quality=92)

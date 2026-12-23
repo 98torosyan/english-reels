@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import http.client
 import json
 import os
 import sys
@@ -17,6 +18,15 @@ GRAPH_BASE = f"https://graph.facebook.com/{API_VERSION}"
 LAST_MEDIA_ID = None  # set after a real publish, so the queue can keep the media ID for analytics
 LAST_CONTAINER_ID = None  # kept in the queue after a failed attempt: the next attempt checks it first (works for stories too)
 ASSUMED_LIVE = False   # True when a Story was counted as posted because a live one was found
+COMMENT_ERROR = ""   # why the first comment was not added ("" when it was, or when there was none)
+ON_CONTAINER = None   # run_due sets it: keeps the new container in the queue before publishing (a stopped run then knows it)
+# errors that are not the post's fault (rate limits, an expired session, a server or network hiccup): tried again later
+TRANSIENT_MARKS = ("code 1)", "code 2)", "code 4)", "code 17)", "code 32)", "code 190)", "code 341)", "code 613)",
+                   "HTTP 429", "HTTP 500", "HTTP 502", "HTTP 503", "HTTP 504", "Network request failed")
+
+
+def is_transient(error) -> bool:
+    return any(mark in str(error) for mark in TRANSIENT_MARKS)
 RETRY_DELAYS = (2, 4, 8)
 POLL_SECONDS = 10
 POLL_TIMEOUT = 600
@@ -60,16 +70,18 @@ class GraphClient:
                     continue
                 try:
                     details = json.loads(error.read().decode("utf-8")).get("error", {})
-                except (ValueError, AttributeError):
+                except (ValueError, AttributeError, OSError):
                     details = {}
                 code = details.get("code", "unknown")
-                raise PublishError(f"Graph API request failed (HTTP {error.code}, code {code}).") from None
-            except (urllib.error.URLError, TimeoutError) as error:
+                extra = f" subcode {details['error_subcode']}" if details.get("error_subcode") else ""
+                message = " ".join(str(details.get("error_user_msg") or details.get("message") or "").split())[:120]
+                raise PublishError(f"Graph API request failed (HTTP {error.code}, code {code}){extra}{': ' + message if message else ''}.") from None
+            except (OSError, http.client.HTTPException, ValueError) as error:   # timeouts, dropped connections, a garbled answer
                 if delay is not None:
                     print(f"Temporary network failure; retrying in {delay}s.")
                     time.sleep(delay)
                     continue
-                reason = error.reason if hasattr(error, "reason") else "timeout"
+                reason = getattr(error, "reason", None) or type(error).__name__
                 raise PublishError(f"Network request failed ({reason}).") from None
         raise PublishError("Graph API request failed after retries.")
 
@@ -206,7 +218,8 @@ def run(content_path: Path, dry_run: bool) -> int:
     if not user_id:
         raise PublishError("IG_USER_ID is missing.")
     client = GraphClient(os.environ.get("IG_TOKEN", ""))
-    global LAST_MEDIA_ID, ASSUMED_LIVE
+    global LAST_MEDIA_ID, ASSUMED_LIVE, COMMENT_ERROR
+    COMMENT_ERROR = ""
     # Safety 1: never post the same thing twice. If a post with this caption is already on the account, stop here.
     if str(content["kind"]).upper() == "STORIES":   # a Story has no caption: look for it among the account's live Stories
         existing = live_story(client, user_id, content)
@@ -223,12 +236,14 @@ def run(content_path: Path, dry_run: bool) -> int:
     if previous:   # Safety 1b: a previous attempt left a container; if it went live, we are done; if it is ready, reuse it
         try:
             state = str(client.request("GET", previous, {"fields": "status_code"}).get("status_code", ""))
-        except PublishError:
-            state = "UNKNOWN"
+        except PublishError as error:
+            # it may have gone live: when the answer is only delayed (network, rate limit), wait for the next run
+            if is_transient(error):
+                raise PublishError(f"Could not read the earlier attempt's container, so nothing was published ({error})") from error
+            state = "GONE"   # Instagram no longer knows it (expired): Safety 1 above already looked for the live post
         print(f"Previous container {previous}: {state}.")
         if state == "PUBLISHED":
-            LAST_MEDIA_ID = (live_story(client, user_id, content, tries=3) if str(content["kind"]).upper() == "STORIES"
-                             else find_existing(client, user_id, content.get("caption", ""))) or None
+            LAST_MEDIA_ID = live_id(client, user_id, content)
             print("The previous attempt is already live; not publishing again.")
             return 0
         if state == "FINISHED":
@@ -237,10 +252,11 @@ def run(content_path: Path, dry_run: bool) -> int:
         print(f"Creating {content['kind']} container for account {user_id}.")
         container_id = create_container(client, user_id, content)
     LAST_CONTAINER_ID = container_id
+    if ON_CONTAINER: ON_CONTAINER(container_id)   # saved before publishing: a run stopped after this point still knows it
     wait_until_finished(client, container_id)
 
-    try:
-        response = client.request("POST", f"{user_id}/media_publish", {"creation_id": container_id})
+    try:   # never sent twice: an answer that does not come back is settled by asking the container (Safety 2)
+        response = client.request("POST", f"{user_id}/media_publish", {"creation_id": container_id}, retry=False)
     except PublishError as error:
         # Safety 2: Instagram sometimes publishes and still answers with an error. Ask the container before giving up.
         time.sleep(20)
@@ -249,8 +265,7 @@ def run(content_path: Path, dry_run: bool) -> int:
         except PublishError:
             state = "UNKNOWN"
         if state == "PUBLISHED":
-            LAST_MEDIA_ID = (live_story(client, user_id, content, tries=3) if str(content["kind"]).upper() == "STORIES"
-                             else find_existing(client, user_id, content.get("caption", ""))) or None
+            LAST_MEDIA_ID = live_id(client, user_id, content)
             print(f"Instagram answered with an error, but the post is live ({error}).")
             return 0
         raise PublishError(f"{error} [container {container_id}: {state}]") from error
@@ -263,8 +278,21 @@ def run(content_path: Path, dry_run: bool) -> int:
             client.request("POST", f"{media_id}/comments", {"message": comment}, retry=False)
             print("First comment added.")
         except PublishError as error:
+            COMMENT_ERROR = str(error)[:200]   # kept in the queue: the watchdog reports it
             print(f"::warning::The post is live, but the first comment was not added ({error}).")
     return 0
+
+
+def live_id(client: GraphClient, user_id: str, content: dict):
+    """Media id of a post its container says is live (None when it cannot be found): the container's word is enough,
+    so a failed lookup here never turns a live post into a failed one."""
+    if str(content["kind"]).upper() == "STORIES":
+        return live_story(client, user_id, content, tries=3) or None
+    try:
+        return find_existing(client, user_id, content.get("caption", "")) or None
+    except PublishError as error:
+        print(f"The post is live, but its id could not be read ({error}).")
+        return None
 
 
 def container_state(client: GraphClient, content: dict) -> str:

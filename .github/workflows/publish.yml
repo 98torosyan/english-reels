@@ -2,7 +2,7 @@ name: Publish due post
 
 on:
   schedule:
-    - cron: "7,37 6-18 * * *"   # UTC = 10:07–22:37 Yerevan, twice an hour, only in posting hours (saves free minutes)
+    - cron: "7,37 6-19 * * *"   # UTC = 10:07–23:37 Yerevan, twice an hour in posting hours (a late 20:00 reel still gets its 20:30 Story)
   push:
     branches: [main]
     paths: ["publish/TRIGGER"]
