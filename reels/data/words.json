@@ -5094,7 +5094,8 @@
         "#flowers",
         "#englishvocabulary"
       ],
-      "colour": 1.15
+      "colour": 1.15,
+      "not_before": "03-01"
     },
     {
       "id": "forest",
@@ -5634,7 +5635,8 @@
         "#travel",
         "#englishvocabulary"
       ],
-      "colour": 1.15
+      "colour": 1.15,
+      "not_before": "04-01"
     }
   ]
 }
