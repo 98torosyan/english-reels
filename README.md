@@ -2,12 +2,12 @@
 
 Gayane Torosyan · English Reading Room — "Let's read together".
 
-The page publishes one format only: **Daily reading** reels with their Story.
+From 24 December 2026 the page posts twice a day, each post with its Story 30 minutes later:
 
-| Series | Weekdays | Weekend | Story |
-|---|---|---|---|
-| Ani | 10:30 | 11:00 | 30 min later |
-| Mila & Leo | 20:30 | 20:30 | 30 min later |
+| Post | Time | Story |
+|---|---|---|
+| Daily reading (new heroes and older series take turns) | 13:30 | 14:00 |
+| Words (12 pictures) | 20:00 | 20:30 |
 
 ## A new lesson
 1. Text: add an entry to `reels/data/reading.json` (id, number, title, title_hy, level, voice `chatterbox:sonia`, pic_words, en, hy).

@@ -1,4 +1,4 @@
-"""Daily reading: render each illustrated story, copy it to the public repo and schedule one a day at 10:30 Asia/Yerevan.
+"""Daily reading: render each illustrated story, copy it to the public repo and schedule one a day at 13:30 Asia/Yerevan.
 Usage: python publish/plan_reading.py --media-repo ../english-reels-media --start 2026-11-13 [--only id ...] [--ahead]
 With --ahead nothing is rendered now: each post carries item["render"] and "Render ahead" makes it two days before."""
 import argparse, datetime as dt, json, os, shutil, subprocess

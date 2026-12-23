@@ -118,7 +118,7 @@ def main():
         return ("reading", r["id"]) not in planned and not r.get("hold") and all((d / f).exists() for f in ("1.jpg", "p.json", "p.mp3"))
     new, older = [r for r in grp["new"] if waiting(r)], [r for r in turns + grp["other"] if waiting(r)]
     # the turn goes on from the last planned reading: after a new hero comes an older series, and the other way round
-    last = max((i for i in live if i.get("kind") == "reading" and i["format"] != "STORIES"), key=lambda i: (i["date"], i["time"]), default=None)
+    last = max((i for i in live if i.get("kind") == "reading" and i["format"] != "STORIES" and i["review_status"] != "draft"), key=lambda i: (i["date"], i["time"]), default=None)
     if last and series_of(rmap.get(last.get("content_id")) or {"id": last.get("content_id") or ""}) == "new": new, older = older, new
     readings = [r for pair in __import__("itertools").zip_longest(new, older) for r in pair if r]
     for r in readings:
