@@ -10159,7 +10159,7 @@
       "content_id": "hayk-kitten",
       "title": "The little kitten story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/hayk-kitten/1.jpg",
@@ -10170,7 +10170,10 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-19-story-hayk-kitten/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "published_at": "2026-12-23T14:06+04:00",
+      "ig_media_id": "18120951449120985"
     },
     {
       "id": "2026-12-23-words-school",
