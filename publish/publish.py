@@ -348,8 +348,9 @@ def find_live_story(client: GraphClient, user_id: str, due: str, known: set[str]
     global STORIES_READ
     STORIES_READ = False
     try:
-        live = client.request("GET", f"{user_id}/stories", {"fields": "id,timestamp,media_type", "limit": "50"}).get("data", [])
-        STORIES_READ = isinstance(live, list)
+        live = client.request("GET", f"{user_id}/stories", {"fields": "id,timestamp,media_type", "limit": "50"}).get("data")
+        STORIES_READ = isinstance(live, list)   # an answer without the list is no answer: "none found" is not trusted
+        live = live if STORIES_READ else []
     except PublishError as error:
         print(f"::warning::Could not read the live Stories ({error}); posting without that check.")
         return ""
@@ -365,6 +366,7 @@ def find_live_story(client: GraphClient, user_id: str, due: str, known: set[str]
         try:
             posted = datetime.strptime(str(story.get("timestamp", "")), "%Y-%m-%dT%H:%M:%S%z")
         except ValueError:
+            STORIES_READ = False   # a Story it could not read may be ours: "none found" is not trusted
             continue
         if media_type and str(story.get("media_type", "")).upper() != media_type:
             continue

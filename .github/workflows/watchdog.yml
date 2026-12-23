@@ -58,8 +58,7 @@ jobs:
             echo "late=1" >> "$GITHUB_OUTPUT"
           fi
       - name: Open an issue (GitHub e-mails the owner)
-        # not when the check could not read the open issues: the next run decides (no second issue or message)
-        if: steps.w.outputs.late == '1' && hashFiles('watchdog.md') != '' && hashFiles('watchdog-noissues.txt') == ''
+        if: steps.w.outputs.late == '1' && hashFiles('watchdog.md') != ''
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -69,6 +68,7 @@ jobs:
             gh issue create --title "$title" --body-file watchdog.md
           fi
       - name: Close earlier days' watchdog issues (an open issue means a problem of today), and today's once all is clear
+        # not when the check could not read the open issues: the next run decides what is still open
         if: always() && hashFiles('watchdog-noissues.txt') == ''
         continue-on-error: true   # housekeeping: a short GitHub hiccup here must not turn the watchdog red
         env:

@@ -169,7 +169,8 @@ def _last_dispatch(workflow):
 def stale_publisher(now=None, event=None):
     """Warn when the ticker (english-reels-media) stopped waking the publisher. Only its own runs count: GitHub's own
     schedule here fires a few times a day at random hours, so one of those runs must not hide a dead ticker. Checked at
-    every hour: in the ticker's hours the publisher must have run in the last 75 minutes, at night in the last 12 hours.
+    every hour: in the ticker's hours the publisher must have run in the last 75 minutes, at night since 18:20 UTC (75
+    minutes before the ticker's last evening run).
     A watchdog run started by GitHub's schedule also checks that the ticker woke the watchdog in the last 4 hours
     (it does so every 2 hours, day and night): a dead ticker is then reported at night too."""
     now = now or dt.datetime.now(dt.timezone.utc)
@@ -490,11 +491,16 @@ def main():
     told = covering(day, tokens, urgent, issues or []) or next((i for i in issues or [] if i.get("title") == title), None)
     if told:   # the workflow then finds this open issue by its title and opens no new one
         title = told["title"]; print("already reported:", title)
-        if UNSENT in str(told.get("body") or "") and telegram(message): mark_sent(told)   # its message failed before: try again
+        if UNSENT in str(told.get("body") or ""):   # its message failed before (or was held back): send it now
+            yesterday = (dt.datetime.now(ZoneInfo("Asia/Yerevan")) - dt.timedelta(days=1)).strftime("%Y-%m-%d")
+            sent_before = covering(yesterday, tokens, urgent, issues or [])
+            if sent_before and UNSENT not in str(sent_before.get("body") or ""): mark_sent(told)   # told last night already
+            elif telegram(message): mark_sent(told)
     else:
         yesterday = (dt.datetime.now(ZoneInfo("Asia/Yerevan")) - dt.timedelta(days=1)).strftime("%Y-%m-%d")
         before = covering(yesterday, tokens, urgent, issues or [])
-        if issues is None:   # GitHub cannot be asked whether this was told: this run opens and closes nothing, the next decides
+        if issues is None:   # GitHub cannot be asked whether this was told: the issue (e-mail) still opens, the message
+                             # waits in it for the next run, and no issue is closed this run
             body += UNSENT + "\n"; (ROOT / "watchdog-noissues.txt").write_text("issues unread\n", encoding="utf-8")
         elif before and UNSENT not in str(before.get("body") or ""):   # the same problems, told last night: no message at midnight
             print("still the problems told yesterday; the new day's issue opens without a new message")

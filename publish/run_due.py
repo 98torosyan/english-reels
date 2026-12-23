@@ -174,7 +174,9 @@ def recover_missed(queue: dict, now: datetime, horizon: int = 120, check=None) -
         story = story_of(post); gap = _when(story) - _when(post) if story else None
         if check:
             is_live = check(post)
-            if is_live == "later":   # this run's time for checks is used up: the next run asks
+            if is_live == "later":   # this run's time for checks is used up (slow answers): the next run asks
+                if unknown_for_a_week(post, "unknown_since"):
+                    give_up(post, story, "missed, and for a week it could not be told whether it is live"); continue
                 paired.add(id(story)); notes.append(f"{post['id']}: missed, checked on the next run; waits"); continue
             if is_live is None:   # cannot tell now (network, rate limit, an expired token): it stays, the next run asks again
                 if unknown_for_a_week(post, "unknown_since"):
@@ -227,7 +229,7 @@ def recover_missed(queue: dict, now: datetime, horizon: int = 120, check=None) -
             if story: story.update(review_status="skipped", skipped_reason="its post failed", moved_at=stamp)
             notes.append(f"{post['id']}: missed {old_post[0]} {old_post[1]}, no free day found: marked failed")
             continue
-        if unknown:   # the season rule could not be read: it stays where it is this run (three days at most)
+        if unknown:   # the season rule could not be read: it stays where it is this run (a week at most)
             taken.add(old_post)
             if old_story: taken.add(old_story)
             if unknown_for_a_week(post, "season_unknown_since"):
