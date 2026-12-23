@@ -45,7 +45,7 @@ def caption(s, k=0):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--start", required=True); ap.add_argument("--days", default="0,2,4", help="weekdays, Mon=0 (0,2,4 = Mon, Wed, Fri)")
-    ap.add_argument("--time", default="18:30"); ap.add_argument("--only", nargs="*"); ap.add_argument("--dry-run", action="store_true"); a = ap.parse_args()
+    ap.add_argument("--time", default="20:00"); ap.add_argument("--only", nargs="*"); ap.add_argument("--dry-run", action="store_true"); a = ap.parse_args()
     sets = {s["id"]: s for s in json.loads((ROOT / "reels/data/words.json").read_text(encoding="utf-8"))["sets"]}
     q = json.loads(QUEUE.read_text(encoding="utf-8")); items = q["items"]
     done = {i.get("content_id") for i in items if i.get("kind") == "words"}

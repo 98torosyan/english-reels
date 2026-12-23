@@ -16,7 +16,7 @@ WATCHED = ("Render ahead", "Publish due post", "YouTube backfill", "Code check",
 GRAPH_VERSION = os.environ.get("META_GRAPH_API_VERSION", "v27.0")   # same default as publish.py
 AUTH_CODES = (190, 10, 200)   # Graph error codes for a dead token or a missing permission
 STALE_AFTER = dt.timedelta(minutes=75)
-STALE_WINDOW = (dt.time(9, 50), dt.time(23, 10))   # the first post of the day is at 10:00   # Yerevan hours when the ticker must wake the publisher
+STALE_WINDOW = (dt.time(9, 50), dt.time(23, 10))   # posts at 13:30 and 20:00 (from 24 Dec 2026)   # Yerevan hours when the ticker must wake the publisher
 
 
 def queue_items():

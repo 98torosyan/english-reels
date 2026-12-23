@@ -1,7 +1,7 @@
 """Keeps the page running on its own: every night it puts ready, not yet planned posts into the free days.
 - A reading is ready when its pictures and voice are in assets/reading/<id>/ (1.jpg, p.json, p.mp3); it goes to the
-  first day that has no post of its series yet, at the series' own time (SERIES_AT: new heroes 10:00, older series 13:30).
-- A word set is ready when plan_words.ready() says so; one set a day at 17:00.
+  first free day, one reading a day at 13:30 (from 24 Dec 2026); new heroes and older series take turns.
+- A word set is ready when plan_words.ready() says so; one set a day at 20:00.
 - New Year content ("season": "newyear" in reels/data) is only planned up to NEWYEAR_LAST; after that it waits a year.
 - Days that still have no post at all get a Story of an earlier reading (a still picture, the "Read and listen" card),
   so the page never goes quiet.
@@ -19,12 +19,14 @@ BASE = "https://98torosyan.github.io/english-reels-media"
 # One slot per series, Asia/Yerevan (the owner's plan, 1 Dec 2026; mornings to the new heroes from 15 Dec):
 # words after school; Mila at 13:30 (the 20:30 slot stopped working, Dec 2026). Each Story follows its post half an hour later.
 # From 15 Dec 2026 (owner): the morning belongs to the new heroes (small children, English names); the older series move to 13:30.
+# From 24 Dec 2026 (owner): two posts a day. One reading at 13:30 (new heroes and older series take turns), words at 20:00;
+# no posts at 10:00 or 17:00 any more.
 NEW_SERIES = {"MAPLE STREET", "SOPHIE & TOM", "ROSIE & BOBBY", "EVA & PIP", "ZOE & JACK", "MIA & OWEN"}
-SERIES_AT = {"new": "10:00", "ani": "13:30", "mila": "13:30"}   # other stories fill a free slot
-WORDS_AT = "17:00"
+SERIES_AT = {"new": "13:30", "ani": "13:30", "mila": "13:30"}   # one reading slot for every series; other stories fill a free day
+WORDS_AT = "20:00"
 QUIET_STORY_AT = "13:00"
 HORIZON = 75
-MAX_READINGS_A_DAY = 2   # three posts a day: new heroes 10:00, an older series 13:30, words 17:00
+MAX_READINGS_A_DAY = 1   # two posts a day: a reading at 13:30, words at 20:00
 
 
 def series_of(r):
@@ -32,7 +34,7 @@ def series_of(r):
     rid, en = r.get("id") or "", r.get("en") or ""
     if r.get("series") in NEW_SERIES: return "new"
     if rid.startswith("mila") or re.search(r"\b(Mila|Leo)\b", en): return "mila"
-    if rid.startswith(("ani", "nare", "hayk", "arev", "ruben")) or re.search(r"\b(Ani|Nare|Hayk|Arev|Ruben)\b", en): return "ani"   # the 10:00 slot: Ani, then Nare & Bambak
+    if rid.startswith(("ani", "nare", "hayk", "arev", "ruben")) or re.search(r"\b(Ani|Nare|Hayk|Arev|Ruben)\b", en): return "ani"   # the older series: Ani, then Nare & Bambak
     return "other"
 
 
@@ -67,7 +69,7 @@ def first_free(r, orig, days, per_day, taken, series_days, apart=None):
         ds = day.isoformat()
         if per_day.get(ds, 0) >= MAX_READINGS_A_DAY or not newyear_ok(day, r): continue
         if apart and near(apart[0], day, apart[1]) > apart[3]: continue
-        for own in ([orig] if orig == "new" else [orig, "new"] if orig != "other" else ["ani", "new"]):   # never leave a morning empty
+        for own in ([orig] if orig == "new" else [orig, "new"] if orig != "other" else ["ani", "new"]):   # every series shares the 13:30 slot
             slot = SERIES_AT[own]
             if (ds, slot) not in taken and (ds, own) not in series_days and (ds, orig) not in series_days:   # one story of a series a day
                 return day, slot, own
@@ -106,13 +108,20 @@ def main():
     runs = []
 
     readings = json.loads((ROOT / "reels/data/reading.json").read_text(encoding="utf-8"))["stories"]
-    # new heroes first; then the older Ani-slot series and Mila take turns (so neither starves); other stories fill the gaps
+    # new heroes and the older series take turns day by day (the older Ani-slot series and Mila take turns among themselves,
+    # so none starves); other stories go with the older series
     grp = {g: [r for r in readings if series_of(r) == g] for g in ("new", "ani", "mila", "other")}
     turns = [r for pair in __import__("itertools").zip_longest(grp["ani"], grp["mila"]) for r in pair if r]
-    readings = grp["new"] + turns + grp["other"]
-    for r in readings:
+
+    def waiting(r):
         d = ROOT / "assets" / "reading" / r["id"]
-        if ("reading", r["id"]) in planned or r.get("hold") or not all((d / f).exists() for f in ("1.jpg", "p.json", "p.mp3")): continue
+        return ("reading", r["id"]) not in planned and not r.get("hold") and all((d / f).exists() for f in ("1.jpg", "p.json", "p.mp3"))
+    new, older = [r for r in grp["new"] if waiting(r)], [r for r in turns + grp["other"] if waiting(r)]
+    # the turn goes on from the last planned reading: after a new hero comes an older series, and the other way round
+    last = max((i for i in live if i.get("kind") == "reading" and i["format"] != "STORIES"), key=lambda i: (i["date"], i["time"]), default=None)
+    if last and series_of(rmap.get(last.get("content_id")) or {"id": last.get("content_id") or ""}) == "new": new, older = older, new
+    readings = [r for pair in __import__("itertools").zip_longest(new, older) for r in pair if r]
+    for r in readings:
         orig = series_of(r); key = look_of(r)
         # the earliest free day, unless the same hero is on a neighbouring day: then a few days later, if one is free
         best = first_free(r, orig, days, per_day, taken, series_days)

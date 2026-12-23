@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 QUEUE = ROOT / "queue.json"
 OUT = (ROOT / ".." / ".." / "outputs" / "english-reels-samples").resolve()
 BASE = "https://98torosyan.github.io/english-reels-media"
-REEL_AT = "10:30"
+REEL_AT = "13:30"   # one reading a day from 24 Dec 2026
 
 
 def caption(st):
