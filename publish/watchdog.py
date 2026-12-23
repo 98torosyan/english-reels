@@ -287,7 +287,7 @@ def runway(min_days=14, items=None, today=None):
 
 def already_open(title):
     """True when an open issue has exactly this title: the owner was told already (Telegram is sent once per issue)."""
-    try: return any(i.get("title") == title for i in _gh(f"repos/{REPO}/issues?state=open&per_page=100"))
+    try: return any(i.get("title") == title and "pull_request" not in i for i in _gh(f"repos/{REPO}/issues?state=open&per_page=100"))
     except Exception as e:
         print("issue check skipped:", type(e).__name__); return False
 
@@ -301,7 +301,7 @@ def covering(day, tokens, urgent):
     for i in issues:
         t, b = str(i.get("title", "")), str(i.get("body") or "")
         m = re.search(r"<!-- keys: (.*?) -->", b)
-        if t.startswith("Էջի պահակ") and day in t and ("ՇՏԱՊ" in t or not urgent) and m and set(tokens) <= set(m.group(1).split("|")):
+        if "pull_request" not in i and t.startswith("Էջի պահակ") and day in t and ("ՇՏԱՊ" in t or not urgent) and m and set(tokens) <= set(m.group(1).split("|")):
             return t
     return ""
 
@@ -354,10 +354,10 @@ def main():
     # an urgent problem gets its own issue (and e-mail) once per problem and day, so the daily runway note can never hide it
     urgent = bool(items or media or any(m in warn for m in URGENT_MARKS))
     # the key names every problem (not its wording), so a new problem on the same day gets its own issue and message
-    tokens = sorted(set([i["id"] for _, i in items] + [i["id"] for _, i, _ in media] + [m for m in URGENT_MARKS if m in warn]
-                                       + [n for n, _ in runs] + [i["id"] for i in yt] + [i["id"] for i in moved]
+    tokens = sorted(set(["late:" + i["id"] for _, i in items] + ["media:" + i["id"] for _, i, _ in media] + [m for m in URGENT_MARKS if m in warn]
+                                       + ["run:" + n for n, _ in runs] + ["yt:" + i["id"] for i in yt] + ["moved:" + i["id"] for i in moved]
                                        + [n for n in SLOTS.values() if n in warn] + (["token-expiry"] if "լրանում է" in warn else [])
-                                       + (["stories-check"] if stories else []) + [i.get("id", "?") for i in assumed]))
+                                       + (["stories-check"] if stories else []) + ["assumed:" + i.get("id", "?") for i in assumed]))
     key = hashlib.sha1("|".join(tokens).encode()).hexdigest()[:6]
     day = dt.datetime.now(ZoneInfo("Asia/Yerevan")).strftime("%Y-%m-%d")
     title = f"Էջի պահակ · {'ՇՏԱՊ' if urgent else 'ուշադրություն'} · {day} · {key}"

@@ -18,6 +18,8 @@ ROOT = Path(__file__).resolve().parents[1]
 QUEUE = ROOT / "queue.json"
 TZ = ZoneInfo("Asia/Yerevan")
 MAX_LATE = timedelta(hours=float(os.environ.get("MAX_LATE_HOURS", "6")))
+SLOT_OF = {"reading": "13:30", "words": "20:00"}   # the two daily reels from 24 Dec 2026 (their Stories 30 minutes later)
+NEW_SLOTS_FROM = datetime(2026, 12, 24).date()
 
 
 # The first comment under each new post: one warm, easy question in English. Each kind has its own list and the
@@ -137,19 +139,23 @@ def recover_missed(queue: dict, now: datetime, horizon: int = 120) -> list[str]:
         old_post = (post["date"], post["time"]); old_story = (story["date"], story["time"]) if story else None
         taken.discard(old_post)
         if old_story: taken.discard(old_story)
-        first = now.date() if datetime.fromisoformat(f"{now.date()}T{post['time']}").replace(tzinfo=TZ) > now else now.date() + timedelta(days=1)
+        # from 24 Dec 2026 a moved reel takes its kind's own time (readings 13:30, words 20:00), never a time no longer used
+        time_on = lambda day, post=post: (SLOT_OF.get(post.get("kind"), post["time"]) if post.get("format") == "REELS" and day >= NEW_SLOTS_FROM
+                                          else post["time"])
+        first = now.date() if datetime.fromisoformat(f"{now.date()}T{time_on(now.date())}").replace(tzinfo=TZ) > now else now.date() + timedelta(days=1)
         for k in range(horizon):
-            day = first + timedelta(days=k); ds = day.isoformat()
-            if (ds, post["time"]) in taken or not _season_ok(post, day): continue
+            day = first + timedelta(days=k); ds = day.isoformat(); pt = time_on(day)
+            if (ds, pt) in taken or not _season_ok(post, day): continue
             if story:
-                sw = datetime.fromisoformat(f"{ds}T{post['time']}").replace(tzinfo=TZ) + gap
-                if (sw.date().isoformat(), story["time"]) in taken: continue
-            post.update(date=ds, moved_from=f"{old_post[0]} {old_post[1]}", moved_at=stamp,
+                sw = datetime.fromisoformat(f"{ds}T{pt}").replace(tzinfo=TZ) + gap
+                if (sw.date().isoformat(), f"{sw:%H:%M}") in taken: continue
+            post.update(date=ds, time=pt, moved_from=f"{old_post[0]} {old_post[1]}", moved_at=stamp,
                         bad_days=post.get("bad_days", 0) + (1 if post.get("transient_errors", 0) >= 6 else 0), transient_errors=0)
-            taken.add((ds, post["time"]))
-            notes.append(f"{post['id']}: missed {old_post[0]} {old_post[1]}, moved to {ds} {post['time']}")
+            taken.add((ds, pt))
+            notes.append(f"{post['id']}: missed {old_post[0]} {old_post[1]}, moved to {ds} {pt}")
             if story:
-                story.update(date=sw.date().isoformat(), moved_from=f"{old_story[0]} {old_story[1]}", moved_at=stamp); taken.add((story["date"], story["time"]))
+                story.update(date=sw.date().isoformat(), time=f"{sw:%H:%M}", moved_from=f"{old_story[0]} {old_story[1]}", moved_at=stamp)
+                taken.add((story["date"], story["time"]))
                 notes.append(f"{story['id']}: moved with its post to {story['date']} {story['time']}")
             break
         else:   # no free day (or the season is over): it waits for a person, the watchdog reports it
@@ -206,7 +212,8 @@ def main() -> int:
                    **({"_due": _when(item).isoformat(), "_until": (_when(item) + MAX_LATE).isoformat(),
                        "_media_type": "VIDEO" if item["media"].get("video_url") else "IMAGE",
                        "_known_ids": [i["ig_media_id"] for i in queue["items"] if i.get("format") == "STORIES" and i.get("ig_media_id")],
-                       "_live_at": [i["live_at"] for i in queue["items"] if i.get("format") == "STORIES" and i.get("live_at") and not i.get("ig_media_id")]}
+                       "_live_at": [i["live_at"] for i in queue["items"] if i.get("format") == "STORIES" and i.get("live_at") and not i.get("ig_media_id")
+                                    and _when(i) > now - timedelta(days=2)]}
                       if item["format"] == "STORIES" else {})}
         with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
             json.dump(content, f, ensure_ascii=False)
@@ -216,6 +223,7 @@ def main() -> int:
             if missing:   # not a failed attempt: the files are still being deployed, the next run tries again
                 print(f"Waiting for {len(missing)} media link(s) of {item['id']} (e.g. {missing[0]}); trying on the next run."); continue
         publish.LAST_MEDIA_ID = None; publish.LAST_CONTAINER_ID = None; publish.ASSUMED_LIVE = False
+        started = datetime.now(TZ).isoformat(timespec="seconds")   # a Story that goes live in this attempt does so after this moment
         try:
             rc = publish.run(Path(f.name), dry)
         except publish.PublishError as error:
@@ -227,7 +235,7 @@ def main() -> int:
                                                       "HTTP 504", "Network request failed"))
             item["attempts"] = item.get("attempts", 0) + (0 if transient else 1); item["last_error"] = str(error)[:300]
             if transient: item["transient_errors"] = item.get("transient_errors", 0) + 1
-            if publish.LAST_CONTAINER_ID: item["container_id"] = publish.LAST_CONTAINER_ID
+            if publish.LAST_CONTAINER_ID: item["container_id"] = publish.LAST_CONTAINER_ID; item.setdefault("container_at", started)
             if item["attempts"] >= 3: item["review_status"] = "failed"
             if not dry: save(queue)
             continue
@@ -235,7 +243,7 @@ def main() -> int:
             print(f"Unexpected error for {item['id']}: {type(error).__name__}: {error}"); code = 1
             item["last_error"] = f"{type(error).__name__}: {error}"[:300]
             # the saved container tells the next run whether this post already went live (Stories have no caption to check)
-            if publish.LAST_CONTAINER_ID: item["container_id"] = publish.LAST_CONTAINER_ID
+            if publish.LAST_CONTAINER_ID: item["container_id"] = publish.LAST_CONTAINER_ID; item.setdefault("container_at", started)
             if publish.LAST_MEDIA_ID and not dry:
                 item["published_at"] = now.isoformat(timespec="minutes"); item["review_status"] = "published"; item["ig_media_id"] = publish.LAST_MEDIA_ID
             if not dry: save(queue)
@@ -245,7 +253,7 @@ def main() -> int:
             item["review_status"] = "published"
             if publish.LAST_MEDIA_ID: item["ig_media_id"] = publish.LAST_MEDIA_ID
             elif item["format"] == "STORIES":   # live, id unknown: the moment it went live keeps later Stories from matching it
-                item["live_at"] = datetime.now(TZ).isoformat(timespec="seconds")
+                item["live_at"] = [item.get("container_at") or started, datetime.now(TZ).isoformat(timespec="seconds")]
             if publish.ASSUMED_LIVE: item["assumed_live"] = True   # counted as posted from a live Story found: the watchdog asks for a look
             # saved before the slow YouTube upload: a run stopped by its time limit must still know this post is live
             save(queue)
