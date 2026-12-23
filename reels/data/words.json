@@ -4287,6 +4287,451 @@
         "#partyvocabulary",
         "#englishforkids"
       ]
+    },
+    {
+      "id": "more-actions",
+      "title": "More actions",
+      "title_hy": "Գործողություններ 2",
+      "music": "new/marimba-sunrise.m4a",
+      "intro": "Let's learn some new words! More actions.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "eat",
+          "/iːt/",
+          "ուտել"
+        ],
+        [
+          "drink",
+          "/drɪŋk/",
+          "խմել"
+        ],
+        [
+          "walk",
+          "/wɔːk/",
+          "քայլել"
+        ],
+        [
+          "sit",
+          "/sɪt/",
+          "նստել"
+        ],
+        [
+          "stand",
+          "/stænd/",
+          "կանգնել"
+        ],
+        [
+          "kick",
+          "/kɪk/",
+          "ոտքով հարվածել"
+        ],
+        [
+          "throw",
+          "/θrəʊ/",
+          "նետել"
+        ],
+        [
+          "catch",
+          "/kætʃ/",
+          "բռնել"
+        ],
+        [
+          "clap",
+          "/klæp/",
+          "ծափ տալ"
+        ],
+        [
+          "laugh",
+          "/lɑːf/",
+          "ծիծաղել"
+        ],
+        [
+          "hug",
+          "/hʌɡ/",
+          "գրկել"
+        ],
+        [
+          "wave",
+          "/weɪv/",
+          "ձեռքով անել"
+        ]
+      ],
+      "picture": [
+        "a child eating a red apple, taking a big bite",
+        "a child drinking water from a clear glass",
+        "a child walking along a path with a small backpack, one foot forward",
+        "a child sitting on a small wooden chair, hands on knees",
+        "a child standing up straight next to an empty small wooden chair, arms at the sides",
+        "a child kicking a football, one leg swinging forward",
+        "a child just after throwing, arm stretched forward, a red ball flying away with motion lines",
+        "a child catching a red ball arriving into both outstretched hands",
+        "a smiling child clapping both hands in front of the chest",
+        "a child laughing happily, eyes closed, mouth wide open",
+        "two small children hugging each other warmly",
+        "a child waving hello with one hand raised high"
+      ],
+      "emoji": "👋",
+      "tags": [
+        "#verbs",
+        "#englishforkids"
+      ]
+    },
+    {
+      "id": "opposites",
+      "title": "Opposites",
+      "title_hy": "Հականիշներ",
+      "music": "new/kalimba-steps.m4a",
+      "intro": "Let's learn some new words! Opposites.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "big",
+          "/bɪɡ/",
+          "մեծ"
+        ],
+        [
+          "small",
+          "/smɔːl/",
+          "փոքր"
+        ],
+        [
+          "long",
+          "/lɒŋ/",
+          "երկար"
+        ],
+        [
+          "short",
+          "/ʃɔːt/",
+          "կարճ"
+        ],
+        [
+          "fast",
+          "/fɑːst/",
+          "արագ"
+        ],
+        [
+          "slow",
+          "/sləʊ/",
+          "դանդաղ"
+        ],
+        [
+          "full",
+          "/fʊl/",
+          "լիքը"
+        ],
+        [
+          "empty",
+          "/ˈempti/",
+          "դատարկ"
+        ],
+        [
+          "open",
+          "/ˈəʊpən/",
+          "բաց"
+        ],
+        [
+          "closed",
+          "/kləʊzd/",
+          "փակ"
+        ],
+        [
+          "wet",
+          "/wet/",
+          "թաց"
+        ],
+        [
+          "dry",
+          "/draɪ/",
+          "չոր"
+        ]
+      ],
+      "picture": [
+        "a big brown teddy bear that fills almost the whole panel",
+        "the same brown teddy bear, but very small, tiny in the middle of the panel",
+        "a very long yellow pencil lying across the whole panel",
+        "the same yellow pencil, but very short, a tiny stub",
+        "a little brown rabbit running fast, ears back, small dust clouds behind it",
+        "a little snail crawling slowly on a green leaf",
+        "a clear glass full of orange juice right to the top",
+        "the same clear glass, completely empty",
+        "a small wooden treasure-style box with its lid wide open",
+        "the same small wooden box with its lid closed",
+        "a small fluffy white puppy, soaking wet after a bath, water drops falling",
+        "the same small white puppy, dry, fluffy and happy"
+      ],
+      "emoji": "↔️",
+      "tags": [
+        "#opposites",
+        "#englishforkids"
+      ]
+    },
+    {
+      "id": "face-and-body",
+      "title": "Face and body",
+      "title_hy": "Դեմք և մարմին",
+      "music": "new/piano-glow.m4a",
+      "intro": "Let's learn some new words! Face and body.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "eyebrow",
+          "/ˈaɪbraʊ/",
+          "հոնք"
+        ],
+        [
+          "cheek",
+          "/tʃiːk/",
+          "այտ"
+        ],
+        [
+          "chin",
+          "/tʃɪn/",
+          "կզակ"
+        ],
+        [
+          "lips",
+          "/lɪps/",
+          "շուրթեր"
+        ],
+        [
+          "tongue",
+          "/tʌŋ/",
+          "լեզու"
+        ],
+        [
+          "neck",
+          "/nek/",
+          "պարանոց"
+        ],
+        [
+          "shoulder",
+          "/ˈʃəʊldə/",
+          "ուս"
+        ],
+        [
+          "elbow",
+          "/ˈelbəʊ/",
+          "արմունկ"
+        ],
+        [
+          "knee",
+          "/niː/",
+          "ծունկ"
+        ],
+        [
+          "thumb",
+          "/θʌm/",
+          "բութ մատ"
+        ],
+        [
+          "toes",
+          "/təʊz/",
+          "ոտքի մատներ"
+        ],
+        [
+          "back",
+          "/bæk/",
+          "մեջք"
+        ]
+      ],
+      "picture": [
+        "close-up of a smiling child raising one eyebrow, one finger touching that eyebrow",
+        "close-up of a child with rosy cheeks, one finger pointing at one cheek",
+        "close-up of a child lifting their chin and pointing at it with one finger",
+        "close-up of a child pushing their lips forward in a funny pout, one finger pointing at the lips",
+        "a child playfully sticking out their tongue",
+        "a child with chin raised high, one hand gently touching the front of their neck",
+        "a child touching one shoulder with the other hand, a tiny parrot sitting on that shoulder",
+        "a child bending one arm and pointing at their elbow with the other hand",
+        "a child sitting on the grass with a small plaster on one knee, pointing at the knee",
+        "a smiling child giving a big thumbs-up",
+        "close-up of a child's bare feet on a soft rug, wiggling the toes",
+        "a child seen from behind, scratching their back with one hand"
+      ],
+      "emoji": "🙂",
+      "tags": [
+        "#bodyparts",
+        "#englishvocabulary"
+      ]
+    },
+    {
+      "id": "vehicles",
+      "title": "Special vehicles",
+      "title_hy": "Փոխադրամիջոցներ",
+      "music": "new/warm-guitar.m4a",
+      "intro": "Let's learn some new words! Special vehicles.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "ambulance",
+          "/ˈæmbjələns/",
+          "շտապօգնության մեքենա"
+        ],
+        [
+          "police car",
+          "/pəˈliːs kɑː/",
+          "ոստիկանական մեքենա"
+        ],
+        [
+          "fire engine",
+          "/ˈfaɪər ˌendʒɪn/",
+          "հրշեջ մեքենա"
+        ],
+        [
+          "tractor",
+          "/ˈtræktə/",
+          "տրակտոր"
+        ],
+        [
+          "digger",
+          "/ˈdɪɡə/",
+          "էքսկավատոր"
+        ],
+        [
+          "motorbike",
+          "/ˈməʊtəbaɪk/",
+          "մոտոցիկլ"
+        ],
+        [
+          "van",
+          "/væn/",
+          "ֆուրգոն"
+        ],
+        [
+          "racing car",
+          "/ˈreɪsɪŋ kɑː/",
+          "մրցարշավային մեքենա"
+        ],
+        [
+          "submarine",
+          "/ˌsʌbməˈriːn/",
+          "սուզանավ"
+        ],
+        [
+          "sailing boat",
+          "/ˈseɪlɪŋ bəʊt/",
+          "առագաստանավ"
+        ],
+        [
+          "hot-air balloon",
+          "/ˌhɒt ˈeə bəˌluːn/",
+          "տաք օդով օդապարիկ"
+        ],
+        [
+          "cable car",
+          "/ˈkeɪbl kɑː/",
+          "ճոպանուղի"
+        ]
+      ],
+      "picture": [
+        "a plain white ambulance with a red stripe and a blue roof light, no words, letters or crosses",
+        "a plain blue-and-white police car with roof lights, no words or badges",
+        "a big red fire engine with a silver ladder on top, no words or numbers",
+        "a green farm tractor with big back wheels",
+        "a yellow digger on caterpillar tracks with a long bent arm and a toothed scoop digging earth",
+        "a shiny red motorbike",
+        "a small blue delivery van",
+        "a low orange racing car with no numbers, stickers or logos",
+        "a yellow submarine under blue water with a few bubbles",
+        "a small sailing boat with a white sail on calm blue water",
+        "a striped rainbow hot-air balloon with a basket, in a blue sky",
+        "a red cable car cabin hanging from a cable over snowy pine trees"
+      ],
+      "emoji": "🚒",
+      "tags": [
+        "#vehicles",
+        "#englishforkids"
+      ]
+    },
+    {
+      "id": "fairy-tales",
+      "title": "Fairy tales",
+      "title_hy": "Հեքիաթներ",
+      "music": "new/harp-dream.m4a",
+      "intro": "Let's learn some new words! Fairy tales.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "castle",
+          "/ˈkɑːsl/",
+          "դղյակ"
+        ],
+        [
+          "crown",
+          "/kraʊn/",
+          "թագ"
+        ],
+        [
+          "dragon",
+          "/ˈdræɡən/",
+          "վիշապ"
+        ],
+        [
+          "unicorn",
+          "/ˈjuːnɪkɔːn/",
+          "միաեղջյուր"
+        ],
+        [
+          "fairy",
+          "/ˈfeəri/",
+          "փերի"
+        ],
+        [
+          "knight",
+          "/naɪt/",
+          "ասպետ"
+        ],
+        [
+          "princess",
+          "/ˌprɪnˈses/",
+          "արքայադուստր"
+        ],
+        [
+          "prince",
+          "/prɪns/",
+          "արքայազն"
+        ],
+        [
+          "magic wand",
+          "/ˌmædʒɪk ˈwɒnd/",
+          "կախարդական փայտիկ"
+        ],
+        [
+          "treasure",
+          "/ˈtreʒə/",
+          "գանձ"
+        ],
+        [
+          "mermaid",
+          "/ˈmɜːmeɪd/",
+          "ջրահարս"
+        ],
+        [
+          "pirate",
+          "/ˈpaɪrət/",
+          "ծովահեն"
+        ]
+      ],
+      "picture": [
+        "a pink-and-white fairy-tale castle with pointed towers",
+        "a golden crown with small red and blue jewels",
+        "a cute, friendly little green dragon with small wings, smiling",
+        "a white unicorn with a golden horn and a rainbow mane",
+        "a small child fairy with shiny wings, flying",
+        "a small child knight in shiny armour with the face visible (no closed helmet), holding a wooden toy sword and a plain shield",
+        "a small girl princess in a long pink dress and a little crown",
+        "a small boy prince in a blue cape and a little crown",
+        "a magic wand with a golden star on top and tiny sparkles",
+        "an open wooden chest full of gold coins and jewels",
+        "a small child mermaid with a turquoise tail, sitting on a rock in the sea",
+        "a small child pirate with a striped shirt, a plain pirate hat with no skull, and a toy telescope"
+      ],
+      "emoji": "🏰",
+      "tags": [
+        "#fairytales",
+        "#englishforkids"
+      ]
     }
   ]
 }
