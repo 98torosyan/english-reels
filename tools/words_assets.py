@@ -1,6 +1,8 @@
 """Word sets: cut the 3 x 4 picture sheet into 12 sharp pictures and make the voice clips.
 
-    python tools/words_assets.py pictures   # assets/words/<id>/01.jpg … 12.jpg (Real-ESRGAN, like the reading panels)
+    python tools/words_assets.py pictures   # assets/words/<id>/01.jpg … 12.jpg (full Real-ESRGAN anime model, 4x)
+A set may carry "keep_size": true (opposites: a small thing stays small in its square) and "colour": 1.15
+(a gentle lift of colour and contrast on the drawing only, the plain background stays as it is).
     python tools/words_assets.py voices     # intro.mp3, 01.mp3 … 12.mp3 (each word said twice), outro.mp3
 Only what is missing is made.
 """
@@ -11,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = json.loads((ROOT / "reels/data/words.json").read_text(encoding="utf-8"))
 
 
-def cells(im, cols=3, rows=4):
+def cells(im, cols=3, rows=4, keep_size=False):
     """Cut the sheet along the white gutters, then put each object in the middle of its own square with an even
     margin of its own background, so nothing touches an edge and no line of a neighbouring tile shows."""
     import numpy as np
@@ -48,6 +50,9 @@ def cells(im, cols=3, rows=4):
             if np.abs(border - bg).sum(axis=1).mean() > 30:   # a whole scene (sea, sky, snow), not one object on cream
                 q = min(th, tw); y = (th - q) // 2; x = (tw - q) // 2
                 out.append(Image.fromarray(tile[y:y + q, x:x + q].astype("uint8"))); continue
+            if keep_size:   # the size of the thing is the meaning (big / small, long / short): keep the tile as drawn
+                q = min(th, tw); y = (th - q) // 2; x = (tw - q) // 2
+                out.append(Image.fromarray(tile[y:y + q, x:x + q].astype("uint8"))); continue
             mask = np.abs(tile - bg).sum(axis=2) > 48
             rows_on = np.where(mask.sum(axis=1) > max(3, tw * 0.004))[0]; cols_on = np.where(mask.sum(axis=0) > max(3, th * 0.004))[0]
             if len(rows_on) == 0: out.append(Image.fromarray(tile.astype("uint8"))); continue
@@ -68,6 +73,22 @@ def cells(im, cols=3, rows=4):
     return out
 
 
+MODEL = "RealESRGAN_x4plus_anime_6B.pth"   # the full model: clean lines and clear colour on painted pictures
+
+
+def lift(im, amount):
+    """Richer colour and a little more contrast on the drawing only. The plain background (the colour around the edge)
+    keeps its own tone, with a soft change between the two, so no halo or edge appears."""
+    import numpy as np
+    from PIL import Image, ImageEnhance, ImageFilter
+    if not amount or abs(amount - 1) < 0.01: return im
+    a = np.asarray(im).astype(float); ring = max(8, im.width // 40)
+    bg = np.median(np.concatenate([a[:ring].reshape(-1, 3), a[-ring:].reshape(-1, 3), a[:, :ring].reshape(-1, 3), a[:, -ring:].reshape(-1, 3)]), axis=0)
+    rich = ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(amount)).enhance(1 + (amount - 1) * 0.35)
+    m = Image.fromarray((np.clip((np.abs(a - bg).sum(axis=2) - 18) / 40, 0, 1) * 255).astype("uint8")).filter(ImageFilter.GaussianBlur(3))
+    return Image.composite(rich, im, m)
+
+
 def pictures():
     import numpy as np, torch
     from PIL import Image
@@ -76,13 +97,14 @@ def pictures():
     for s in DATA["sets"]:
         d = ROOT / "assets/words" / s["id"]
         if not (d / "sheet.png").exists() or (d / "12.jpg").exists(): continue
-        net = net or ModelLoader().load_from_file(str(ROOT / "weights" / "realesr-animevideov3.pth")).eval()
-        for k, p in enumerate(cells(Image.open(d / "sheet.png")), 1):
+        net = net or ModelLoader().load_from_file(str(ROOT / "weights" / MODEL)).eval()
+        for k, p in enumerate(cells(Image.open(d / "sheet.png"), keep_size=s.get("keep_size", False)), 1):
             x = torch.from_numpy(np.asarray(p.convert("RGB")).copy()).permute(2, 0, 1).float().div(255).unsqueeze(0)
             with torch.inference_mode():
                 y = net(x).clamp(0, 1)[0].permute(1, 2, 0).mul(255).round().byte().numpy()
             big = Image.fromarray(y).resize((1600, 1600), Image.LANCZOS)
-            Image.blend(big, p.convert("RGB").resize(big.size, Image.LANCZOS), 0.3).save(d / f"{k:02d}.jpg", quality=93)
+            big = Image.blend(big, p.convert("RGB").resize(big.size, Image.LANCZOS), 0.15)   # a little of the original keeps the painted texture
+            lift(big, s.get("colour", 1)).save(d / f"{k:02d}.jpg", quality=95)
         print(s["id"], "12 pictures")
 
 

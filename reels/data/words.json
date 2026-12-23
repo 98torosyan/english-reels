@@ -4464,7 +4464,9 @@
       "tags": [
         "#opposites",
         "#englishforkids"
-      ]
+      ],
+      "colour": 1.15,
+      "keep_size": true
     },
     {
       "id": "face-and-body",
@@ -4731,7 +4733,8 @@
       "tags": [
         "#fairytales",
         "#englishforkids"
-      ]
+      ],
+      "colour": 1.15
     },
     {
       "id": "where-is-it",
@@ -4820,7 +4823,8 @@
       "tags": [
         "#prepositions",
         "#englishforkids"
-      ]
+      ],
+      "colour": 1.15
     },
     {
       "id": "even-more-actions",
@@ -4909,7 +4913,8 @@
       "tags": [
         "#verbs",
         "#englishforkids"
-      ]
+      ],
+      "colour": 1.15
     },
     {
       "id": "arts-and-crafts",
@@ -4998,7 +5003,8 @@
       "tags": [
         "#artsandcrafts",
         "#englishforkids"
-      ]
+      ],
+      "colour": 1.15
     },
     {
       "id": "flowers-and-plants",
@@ -5087,7 +5093,8 @@
       "tags": [
         "#flowers",
         "#englishvocabulary"
-      ]
+      ],
+      "colour": 1.15
     },
     {
       "id": "forest",
@@ -5176,7 +5183,8 @@
       "tags": [
         "#nature",
         "#englishvocabulary"
-      ]
+      ],
+      "colour": 1.15
     },
     {
       "id": "more-opposites",
@@ -5265,7 +5273,8 @@
       "tags": [
         "#opposites",
         "#englishforkids"
-      ]
+      ],
+      "colour": 1.15
     },
     {
       "id": "on-the-farm",
@@ -5354,7 +5363,8 @@
       "tags": [
         "#farm",
         "#englishvocabulary"
-      ]
+      ],
+      "colour": 1.15
     },
     {
       "id": "more-toys",
@@ -5443,7 +5453,8 @@
       "tags": [
         "#toys",
         "#englishforkids"
-      ]
+      ],
+      "colour": 1.15
     },
     {
       "id": "snacks-and-drinks",
@@ -5532,7 +5543,8 @@
       "tags": [
         "#food",
         "#englishvocabulary"
-      ]
+      ],
+      "colour": 1.15
     },
     {
       "id": "on-holiday",
@@ -5621,7 +5633,8 @@
       "tags": [
         "#travel",
         "#englishvocabulary"
-      ]
+      ],
+      "colour": 1.15
     }
   ]
 }
