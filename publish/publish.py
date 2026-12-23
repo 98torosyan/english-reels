@@ -16,6 +16,7 @@ API_VERSION = os.environ.get("META_GRAPH_API_VERSION", "v27.0")
 GRAPH_BASE = f"https://graph.facebook.com/{API_VERSION}"
 LAST_MEDIA_ID = None  # set after a real publish, so the queue can keep the media ID for analytics
 LAST_CONTAINER_ID = None  # kept in the queue after a failed attempt: the next attempt checks it first (works for stories too)
+ASSUMED_LIVE = False   # True when a Story was counted as posted because a live one was found
 RETRY_DELAYS = (2, 4, 8)
 POLL_SECONDS = 10
 POLL_TIMEOUT = 600
@@ -31,7 +32,7 @@ class GraphClient:
             raise PublishError("IG_TOKEN is missing.")
         self.token = token
 
-    def request(self, method: str, path: str, params: dict[str, str] | None = None) -> dict:
+    def request(self, method: str, path: str, params: dict[str, str] | None = None, retry: bool = True) -> dict:
         url = f"{GRAPH_BASE}/{path.lstrip('/')}"
         payload = None
         headers = {"Authorization": f"Bearer {self.token}", "Accept": "application/json"}
@@ -44,7 +45,7 @@ class GraphClient:
                 headers["Content-Type"] = "application/x-www-form-urlencoded"
         request = urllib.request.Request(url, data=payload, headers=headers, method=method)
 
-        for attempt, delay in enumerate((*RETRY_DELAYS, None)):
+        for attempt, delay in enumerate((*RETRY_DELAYS, None) if retry else (None,)):   # retry=False: a write that must never happen twice
             try:
                 with urllib.request.urlopen(request, timeout=45) as response:
                     result = json.loads(response.read().decode("utf-8"))
@@ -205,11 +206,15 @@ def run(content_path: Path, dry_run: bool) -> int:
     if not user_id:
         raise PublishError("IG_USER_ID is missing.")
     client = GraphClient(os.environ.get("IG_TOKEN", ""))
-    global LAST_MEDIA_ID
+    global LAST_MEDIA_ID, ASSUMED_LIVE
     # Safety 1: never post the same thing twice. If a post with this caption is already on the account, stop here.
-    existing = find_existing(client, user_id, content.get("caption", ""))
+    if str(content["kind"]).upper() == "STORIES":   # a Story has no caption: look for it among the account's live Stories
+        existing = live_story(client, user_id, content)
+    else:
+        existing = find_existing(client, user_id, content.get("caption", ""))
     if existing:
-        LAST_MEDIA_ID = existing
+        # a Story found live is ours without doubt only when an earlier attempt's container says it was published
+        LAST_MEDIA_ID = existing; ASSUMED_LIVE = str(content["kind"]).upper() == "STORIES" and container_state(client, content) != "PUBLISHED"
         print(f"Already on Instagram (media ID {existing}); not publishing again.")
         return 0
     global LAST_CONTAINER_ID
@@ -222,7 +227,8 @@ def run(content_path: Path, dry_run: bool) -> int:
             state = "UNKNOWN"
         print(f"Previous container {previous}: {state}.")
         if state == "PUBLISHED":
-            LAST_MEDIA_ID = find_existing(client, user_id, content.get("caption", "")) or None
+            LAST_MEDIA_ID = (live_story(client, user_id, content, tries=3) if str(content["kind"]).upper() == "STORIES"
+                             else find_existing(client, user_id, content.get("caption", ""))) or None
             print("The previous attempt is already live; not publishing again.")
             return 0
         if state == "FINISHED":
@@ -243,7 +249,8 @@ def run(content_path: Path, dry_run: bool) -> int:
         except PublishError:
             state = "UNKNOWN"
         if state == "PUBLISHED":
-            LAST_MEDIA_ID = find_existing(client, user_id, content.get("caption", "")) or None
+            LAST_MEDIA_ID = (live_story(client, user_id, content, tries=3) if str(content["kind"]).upper() == "STORIES"
+                             else find_existing(client, user_id, content.get("caption", ""))) or None
             print(f"Instagram answered with an error, but the post is live ({error}).")
             return 0
         raise PublishError(f"{error} [container {container_id}: {state}]") from error
@@ -253,11 +260,68 @@ def run(content_path: Path, dry_run: bool) -> int:
     comment = str(content.get("first_comment", "")).strip()
     if comment and media_id:   # a first comment starts the conversation; it needs instagram_manage_comments and never blocks the post
         try:
-            client.request("POST", f"{media_id}/comments", {"message": comment})
+            client.request("POST", f"{media_id}/comments", {"message": comment}, retry=False)
             print("First comment added.")
         except PublishError as error:
             print(f"::warning::The post is live, but the first comment was not added ({error}).")
     return 0
+
+
+def container_state(client: GraphClient, content: dict) -> str:
+    """Status of the container an earlier attempt left ("" when there is none or it cannot be read)."""
+    previous = str(content.get("_container", "")).strip()
+    if not previous: return ""
+    try: return str(client.request("GET", previous, {"fields": "status_code"}).get("status_code", ""))
+    except PublishError: return ""
+
+
+def live_story(client: GraphClient, user_id: str, content: dict, tries: int = 1) -> str:
+    """The live Story for this item (see find_live_story). With tries > 1 it asks again after a pause: used right after
+    a Story went live, when Instagram may need a moment to list it."""
+    for k in range(tries):
+        found = find_live_story(client, user_id, str(content.get("_due", "")), {str(x) for x in content.get("_known_ids") or []},
+                                str(content.get("_until", "")), str(content.get("_media_type", "")),
+                                list(content.get("_live_at") or []))
+        if found or k == tries - 1: break
+        time.sleep(10)
+    return found
+
+
+def find_live_story(client: GraphClient, user_id: str, due: str, known: set[str], until: str = "", media_type: str = "",
+                    live_at: list | None = None) -> str:
+    """Media ID of a live Story of the same kind (picture or video), posted inside this Story's own window (from its
+    time to its lateness limit), that the queue does not know yet (a run that posted it but could not save the queue),
+    or "" if there is none. A match is marked for a person to look at, since a Story shared by hand looks the same.
+    When the check itself fails the Story is still posted: a missing Story would be worse than a rare repeat."""
+    if not due:
+        return ""
+    from datetime import datetime, timedelta
+    try:
+        live = client.request("GET", f"{user_id}/stories", {"fields": "id,timestamp,media_type", "limit": "50"}).get("data", [])
+    except PublishError as error:
+        print(f"::warning::Could not read the live Stories ({error}); posting without that check.")
+        return ""
+    start = datetime.fromisoformat(due)
+    end = datetime.fromisoformat(until) if until else None
+    spans = []   # [from, to] of each attempt of ours that went live without its id being known
+    for t in live_at or []:
+        try:
+            lo, hi = (t, t) if isinstance(t, str) else (t[0], t[-1])
+            spans.append((datetime.fromisoformat(lo) - timedelta(seconds=5), datetime.fromisoformat(hi) + timedelta(seconds=5)))
+        except (ValueError, TypeError, IndexError): pass
+    for story in live:
+        try:
+            posted = datetime.strptime(str(story.get("timestamp", "")), "%Y-%m-%dT%H:%M:%S%z")
+        except ValueError:
+            continue
+        if media_type and str(story.get("media_type", "")).upper() != media_type:
+            continue
+        # a Story of ours that went live without its media id being known (its id is not in `known`): never match it
+        if any(lo <= posted <= hi for lo, hi in spans):
+            continue
+        if posted >= start and (end is None or posted <= end) and str(story.get("id")) not in known:
+            return str(story.get("id"))
+    return ""
 
 
 def find_existing(client: GraphClient, user_id: str, caption: str) -> str:

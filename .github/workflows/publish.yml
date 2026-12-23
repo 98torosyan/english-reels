@@ -17,11 +17,12 @@ permissions:
   contents: write
 
 concurrency:
-  group: publish
+  group: publish-${{ github.ref }}   # a skipped run from another branch never takes main's place in the line
   cancel-in-progress: false
 
 jobs:
   publish:
+    if: github.ref == 'refs/heads/main'   # only main's queue is ever published
     runs-on: ubuntu-latest
     timeout-minutes: 30   # a stuck run must never hold the publishing queue for hours
     steps:
@@ -32,6 +33,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Publish (real only when publish/ENABLED exists)
+        timeout-minutes: 24   # leaves time for the save step below
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
@@ -48,3 +50,10 @@ jobs:
       - name: Save published status (always, even when one post failed, so nothing is ever published twice)
         if: always()
         run: bash tools/save_queue.sh "Նշել հրապարակված նյութը"
+      - name: Keep the unsaved queue (when the save failed)
+        if: failure() && hashFiles('queue-unsaved.json') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: queue-unsaved-${{ github.run_id }}
+          path: queue-unsaved.json
+          retention-days: 14
