@@ -2,7 +2,7 @@ ENGLISH READING ROOM — WORD PICTURES · FILE 6 · FOR GEMINI (12 pictures)
 
 HOW TO USE
 1. Open Gemini and start a NEW chat for each picture.
-2. Attach the style picture first (reference-style.png: the good "More actions" picture with the children), then paste one block: copy from the line that starts "Use the attached reference picture" down to the line that ends "nothing scary." Do NOT copy the "=== PICTURE ... ===" heading line. Send both together.
+2. Attach the style picture first (reference-style.png: the good vehicles picture), then paste one block: copy from the line that starts "Use the attached reference picture" down to the line that ends "nothing scary." Do NOT copy the "=== PICTURE ... ===" heading line. Send both together.
 3. One block makes one picture. Never send two blocks in one message.
 4. Before downloading, check the picture: tall, 3 panels across and 4 down, 12 in total, in the listed order, bright colours like the style picture, and no writing anywhere. If anything is wrong, send this in the same chat:
    Make it again: exactly 12 square panels, 3 columns and 4 rows, no fifth row and no extra or empty panels, in the same order, tall portrait 3:4, with no text, letters or numbers anywhere. Use the same style as the reference picture I attached: rich saturated colours, bold clean outlines, fully painted and coloured in, big subjects. No pencil sketch, nothing pale.
