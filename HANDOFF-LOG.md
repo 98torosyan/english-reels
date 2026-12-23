@@ -405,3 +405,9 @@ Open:
 - Runway: everything that has pictures is planned up to 2 Jan. Missing word posts on 26, 27, 29, 31 Dec and 2 Jan; nothing after 2 Jan. All texts and voices are ready, only pictures are missing.
 - docs/pictures-dec/: 8 picture chats for the owner (he types 1–5): 1–4 word sets (20 sets), 5–6 Eva & Pip (7), 7 Sophie & Tom (5), 8 Hayk & Lia (5). manifest.json maps each file and number to its content id.
 - Checked: publishing, schedules (cron fires in this repo), tokens (IG system user, MEDIA_TOKEN, PUBLISH_TOKEN never expire). Open: token still lacks instagram_manage_insights (views/saves read 0).
+
+## 2026-12-23 — Word sets 5: fifteen new sets in full quality
+- 15 new word sets (reels/data/words.json, assets/words/*): 13 go out at 20:00 from 15 Jan 2027, flowers-and-plants from March and on-holiday from April (`not_before`).
+- tools/words_assets.py: pictures are enlarged with the full Real-ESRGAN anime model (RealESRGAN_x4plus_anime_6B), sets drawn in another style get a gentle colour lift (`colour`), and `keep_size` keeps the opposites' sizes as drawn; words.yml downloads the model and allows 90 minutes.
+- Picture sheets are saved without any embedded metadata.
+- where-is-it uses "Prepositions of place" as its search line in the caption.
