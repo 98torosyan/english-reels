@@ -10335,7 +10335,7 @@
       "content_id": "arev-zoo",
       "title": "A day at the zoo story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/arev-zoo/1.jpg",
@@ -10346,7 +10346,13 @@
       },
       "media": {
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-24-story-arev-zoo/story.jpg"
-      }
+      },
+      "hashtags": [],
+      "tried_at": "2026-12-24T14:07:19+04:00",
+      "container_id": "17939480694242156",
+      "container_at": "2026-12-24T14:07:19+04:00",
+      "published_at": "2026-12-24T14:07+04:00",
+      "ig_media_id": "17889254382525193"
     },
     {
       "id": "2026-12-11-words-new-year",
