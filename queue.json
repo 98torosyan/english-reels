@@ -10404,7 +10404,7 @@
       "content_id": "new-year",
       "title": "New Year story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "title": "New Year",
@@ -10467,7 +10467,13 @@
       "moved_from": "2026-12-11 17:30",
       "moved_at": "2026-12-13T13:20+04:00",
       "rescheduled_from": "2026-12-24 17:30",
-      "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00"
+      "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00",
+      "hashtags": [],
+      "tried_at": "2026-12-24T20:37:23+04:00",
+      "container_id": "17939542992242156",
+      "container_at": "2026-12-24T20:37:23+04:00",
+      "published_at": "2026-12-24T20:37+04:00",
+      "ig_media_id": "18114390734629269"
     },
     {
       "id": "2027-01-07-reading-zoe-morning",
