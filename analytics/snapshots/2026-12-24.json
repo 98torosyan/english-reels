@@ -1,9 +1,19 @@
 {
  "date": "2026-12-24",
- "followers": 3598,
- "media_count": 105,
+ "followers": 3610,
+ "media_count": 106,
  "insights": false,
  "posts": [
+  {
+   "id": "18140094625678804",
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "timestamp": "2026-12-24T09:37:50+0000",
+   "permalink": "https://www.instagram.com/reel/DhU5Y0zBXF4/",
+   "like_count": 8,
+   "comments_count": 0,
+   "title": "Read and listen in English: A day at the zoo"
+  },
   {
    "id": "18097465154207511",
    "media_product_type": "REELS",
@@ -20,7 +30,7 @@
    "media_type": "VIDEO",
    "timestamp": "2026-12-23T09:38:39+0000",
    "permalink": "https://www.instagram.com/reel/DhSUsV6IT2e/",
-   "like_count": 59,
+   "like_count": 64,
    "comments_count": 0,
    "title": "Read and listen in English: The little kitten"
   },
@@ -30,7 +40,7 @@
    "media_type": "VIDEO",
    "timestamp": "2026-12-23T06:07:39+0000",
    "permalink": "https://www.instagram.com/reel/DhR8inFJaSA/",
-   "like_count": 58,
+   "like_count": 60,
    "comments_count": 0,
    "title": "Read and listen in English: A little flower"
   },
@@ -50,7 +60,7 @@
    "media_type": "VIDEO",
    "timestamp": "2026-12-22T09:37:28+0000",
    "permalink": "https://www.instagram.com/reel/DhPvxgkBnvu/",
-   "like_count": 66,
+   "like_count": 67,
    "comments_count": 7,
    "title": "Read and listen in English: Edgar’s busy morning"
   },
@@ -80,7 +90,7 @@
    "media_type": "VIDEO",
    "timestamp": "2026-12-21T09:37:10+0000",
    "permalink": "https://www.instagram.com/reel/DhNK8rxsUIP/",
-   "like_count": 55,
+   "like_count": 57,
    "comments_count": 0,
    "title": "Read and listen in English: Lia on the ice"
   },
@@ -260,7 +270,7 @@
    "media_type": "VIDEO",
    "timestamp": "2026-12-15T09:38:12+0000",
    "permalink": "https://www.instagram.com/reel/Dg9uSMgtauU/",
-   "like_count": 74,
+   "like_count": 75,
    "comments_count": 0,
    "title": "Read and listen in English: The bird on the page"
   },
@@ -340,7 +350,7 @@
    "media_type": "VIDEO",
    "timestamp": "2026-12-13T06:07:21+0000",
    "permalink": "https://www.instagram.com/reel/Dg4Mkr3pSkV/",
-   "like_count": 78,
+   "like_count": 79,
    "comments_count": 0,
    "title": "Read and listen in English: The big snow angel"
   },
@@ -593,16 +603,6 @@
    "like_count": 24,
    "comments_count": 0,
    "title": "Read and listen in English: The moving box"
-  },
-  {
-   "id": "18083196527400099",
-   "media_product_type": "REELS",
-   "media_type": "VIDEO",
-   "timestamp": "2026-12-05T16:36:41+0000",
-   "permalink": "https://www.instagram.com/reel/DgkuPRYhGh3/",
-   "like_count": 142,
-   "comments_count": 2,
-   "title": "Read and listen in English: Footprints in the snow"
   }
  ]
 }
