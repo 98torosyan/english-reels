@@ -28,11 +28,16 @@ jobs:
       - name: Already ran today?
         id: day
         # the ticker wakes this job in the morning and GitHub's own schedule often wakes it again hours later: the second
-        # run only refreshes the numbers, so the morning note and the weekly report go out once a day
-        run: if [ -f "analytics/snapshots/$(TZ=Asia/Yerevan date +%Y-%m-%d).json" ]; then echo "again=1" >> "$GITHUB_OUTPUT"; fi
+        # run only refreshes the numbers, so the morning note goes out once a day
+        # (main as it is now, not this run's checkout: the other run may have saved today's numbers after this one queued)
+        run: |
+          f="analytics/snapshots/$(TZ=Asia/Yerevan date +%Y-%m-%d).json"
+          if [ -f "$f" ] || { git fetch -q --depth=1 origin main && git cat-file -e "FETCH_HEAD:$f"; } 2>/dev/null; then echo "again=1" >> "$GITHUB_OUTPUT"; fi
       - name: Snapshot (and Monday report)
         run: |
-          if [ "${{ inputs.report }}" = "true" ] || { [ "$(TZ=Asia/Yerevan date +%u)" = "1" ] && [ "${{ steps.day.outputs.again }}" != "1" ]; }; then python analytics/insights.py --report; else python analytics/insights.py; fi
+          # the Monday report is built on every Monday run: the issue step opens it only once (by its title), so a
+          # first run whose issue step failed is made good by the second
+          if [ "$(TZ=Asia/Yerevan date +%u)" = "1" ] || [ "${{ inputs.report }}" = "true" ]; then python analytics/insights.py --report; else python analytics/insights.py; fi
       - name: Morning note to Telegram
         if: steps.day.outputs.again != '1'
         continue-on-error: true

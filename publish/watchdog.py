@@ -275,7 +275,8 @@ def late(now=None, items=None):
 
 # The token holds no right to comment (Graph codes 10 and 200): every post then goes out without its first comment, which is
 # only a nice extra, since each caption already ends with a question. Not a problem to report day after day; the publisher
-# keeps trying, so the comments start by themselves once the right is added.
+# keeps trying, so the comments start by themselves once the right is added. A right that is later taken away again goes
+# unreported too: the comment is an extra, and losing the right to publish is caught by publish_access_warning().
 NO_COMMENT_RIGHT = re.compile(r"\(HTTP \d+, code (10|200)\)")
 
 

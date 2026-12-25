@@ -450,3 +450,4 @@ Open:
 - Analytics runs twice a day (the ticker in the morning, GitHub's own schedule hours later). The morning Telegram note and the Monday report now go out only on the first run of the day, and the Monday report is never opened twice; last week's report closes when the new one opens.
 - The nightly code check now closes its old problem issues once the full check passes again.
 - The weekly report hides the views, reach, saves and shares columns while the token cannot read them, instead of showing zeros.
+- Second look, same day: the Monday report is built on every Monday run and opened once by its exact title, so a failed first try is made good by the late run; "already ran today" looks at main as it is now, not at the run's own checkout; the code check finds its open issue by exact title.
