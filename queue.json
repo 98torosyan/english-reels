@@ -10485,8 +10485,8 @@
       "kind": "reading",
       "content_id": "zoe-morning",
       "title": "Daily reading 205",
-      "caption": "Կարդանք միասին · Daily reading\nGood morning, Zoe! · Բարի լույս, Զոի (A1)\n\nGood morning! Zoe wakes up. She washes her face. Zoe and Jack drink milk. Then Zoe puts on her red coat. Now they go out. They make a little snowman.\n\nԹարգմանություն՝\nԲարի լույս։ Զոին արթնանում է։ Նա լվանում է դեմքը։ Զոին ու Ջեքը կաթ են խմում։ Հետո Զոին հագնում է իր կարմիր բաճկոնը։ Հիմա նրանք դուրս են գալիս։ Նրանք մի փոքրիկ ձնեմարդ են սարքում։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan",
-      "review_status": "staged",
+      "caption": "Read and listen in English: Good morning, Zoe!\nԿարդանք միասին · Daily reading\nGood morning, Zoe! · Բարի լույս, Զոի (A1)\n\nGood morning! Zoe wakes up. She washes her face. Zoe and Jack drink milk. Then Zoe puts on her red coat. Now they go out. They make a little snowman.\n\nԹարգմանություն՝\nԲարի լույս։ Զոին արթնանում է։ Նա լվանում է դեմքը։ Զոին ու Ջեքը կաթ են խմում։ Հետո Զոին հագնում է իր կարմիր բաճկոնը։ Հիմա նրանք դուրս են գալիս։ Նրանք մի փոքրիկ ձնեմարդ են սարքում։\n\nԼսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\nՊահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#learningenglish #storytime #readingpractice #englishlesson #անգլերեն",
+      "review_status": "published",
       "thumb_offset": 1400,
       "render": {
         "reading": "zoe-morning",
@@ -10497,7 +10497,21 @@
         "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-07-reading-zoe-morning/cover.jpg"
       },
       "rescheduled_from": "2027-01-07 10:00",
-      "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00"
+      "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00",
+      "hashtags": [
+        "#learningenglish",
+        "#storytime",
+        "#readingpractice",
+        "#englishlesson",
+        "#անգլերեն"
+      ],
+      "tried_at": "2026-12-25T13:36:44+04:00",
+      "container_id": "17939678733242156",
+      "container_at": "2026-12-25T13:36:44+04:00",
+      "published_at": "2026-12-25T13:36+04:00",
+      "ig_media_id": "18408378013161395",
+      "comment_error": "Graph API request failed (HTTP 400, code 10): (#10) Application does not have permission for this action.",
+      "youtube_id": "AylSzuruOVE"
     },
     {
       "id": "2027-01-07-story-zoe-morning",
