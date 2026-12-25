@@ -25,10 +25,16 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+      - name: Already ran today?
+        id: day
+        # the ticker wakes this job in the morning and GitHub's own schedule often wakes it again hours later: the second
+        # run only refreshes the numbers, so the morning note and the weekly report go out once a day
+        run: if [ -f "analytics/snapshots/$(TZ=Asia/Yerevan date +%Y-%m-%d).json" ]; then echo "again=1" >> "$GITHUB_OUTPUT"; fi
       - name: Snapshot (and Monday report)
         run: |
-          if [ "$(TZ=Asia/Yerevan date +%u)" = "1" ] || [ "${{ inputs.report }}" = "true" ]; then python analytics/insights.py --report; else python analytics/insights.py; fi
+          if [ "${{ inputs.report }}" = "true" ] || { [ "$(TZ=Asia/Yerevan date +%u)" = "1" ] && [ "${{ steps.day.outputs.again }}" != "1" ]; }; then python analytics/insights.py --report; else python analytics/insights.py; fi
       - name: Morning note to Telegram
+        if: steps.day.outputs.again != '1'
         continue-on-error: true
         env:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
@@ -36,9 +42,17 @@ jobs:
         run: python analytics/daily_tg.py
       - name: Open the weekly report as an issue
         if: hashFiles('analytics/report.md') != ''
+        continue-on-error: true   # a GitHub hiccup here must not lose today's numbers below
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh issue create --title "Շաբաթական հաշվետվություն · $(TZ=Asia/Yerevan date +%Y-%m-%d)" --body-file analytics/report.md
+        run: |
+          # one report a week: none if this title already exists, and last week's report closes when the new one opens
+          title="Շաբաթական հաշվետվություն · $(TZ=Asia/Yerevan date +%Y-%m-%d)"
+          list="$(gh issue list --state all --limit 200 --json number,title,state -q '.[] | select(.title|startswith("Շաբաթական հաշվետվություն")) | "\(.number)\t\(.state)\t\(.title)"')"
+          if ! printf '%s\n' "$list" | cut -f3 | grep -Fx "$title" >/dev/null; then gh issue create --title "$title" --body-file analytics/report.md; fi
+          printf '%s\n' "$list" | while IFS=$'\t' read -r n state t; do
+            if [ -n "$n" ] && [ "$state" = "OPEN" ] && [ "$t" != "$title" ]; then gh issue close "$n" -c "Նոր շաբաթական հաշվետվություն կա" || true; fi
+          done
       - name: Save snapshot
         run: |
           rm -f analytics/report.md

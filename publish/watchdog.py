@@ -273,12 +273,19 @@ def late(now=None, items=None):
     return out
 
 
+# The token holds no right to comment (Graph codes 10 and 200): every post then goes out without its first comment, which is
+# only a nice extra, since each caption already ends with a question. Not a problem to report day after day; the publisher
+# keeps trying, so the comments start by themselves once the right is added.
+NO_COMMENT_RIGHT = re.compile(r"\(HTTP \d+, code (10|200)\)")
+
+
 def comment_missing(hours=48, items=None):
     """Posts that went live without their first comment (a lost comment permission would otherwise stay unnoticed)."""
     now = dt.datetime.now(ZoneInfo("Asia/Yerevan")); out = []
 
     def one(i):
         if not i.get("comment_error") or not i.get("published_at"): return
+        if NO_COMMENT_RIGHT.search(str(i["comment_error"])): return   # the token has no comment right: the caption asks
         t = dt.datetime.fromisoformat(str(i["published_at"]))
         if t.tzinfo is None: t = t.replace(tzinfo=ZoneInfo("Asia/Yerevan"))
         if now - t < dt.timedelta(hours=hours): out.append(i)

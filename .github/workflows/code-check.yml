@@ -42,3 +42,10 @@ jobs:
           title="Կոդի ստուգում · խնդիր · $(TZ=Asia/Yerevan date +%Y-%m-%d)"
           { echo "Ավտոմատ ստուգումը խնդիր գտավ.";  echo; echo '```'; tail -60 code-check.txt 2>/dev/null; echo '```'; } > body.md
           if ! gh issue list --state open --search "$title in:title" --json number -q '.[0].number' | grep -q .; then gh issue create --title "$title" --body-file body.md; fi
+      - name: Close earlier problem issues once the full check passes
+        if: success() && github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue list --state open --limit 200 --json number,title -q '.[] | select(.title|startswith("Կոդի ստուգում · խնդիր")) | .number' |
+          while read -r n; do gh issue close "$n" -c "Փակվել է ավտոմատ. գիշերային ամբողջական ստուգումն այժմ անցնում է" || true; done

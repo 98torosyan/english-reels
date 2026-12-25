@@ -77,13 +77,18 @@ def report(snap):
     avg = lambda xs, k: round(sum((x.get(k) or 0) for x in xs) / len(xs)) if xs else 0
     lines = [f"# Շաբաթական հաշվետվություն · {snap['date']}", "",
              f"**Հետևորդներ՝** {snap['followers']}" + (f" ({'+' if gained >= 0 else ''}{gained} շաբաթում)" if gained is not None else ""),
-             f"**Գրառումներ այս շաբաթ՝** {len(recent)}", "", "## Շարքերը (միջինը մեկ գրառման համար)", "",
-             "| Շարք | Գրառում | Դիտում | Հասանելիություն | Պահել | Share | Լայք | Մեկնաբ. |", "|---|---|---|---|---|---|---|---|"]
+             f"**Գրառումներ այս շաբաթ՝** {len(recent)}", "", "## Շարքերը (միջինը մեկ գրառման համար)", ""]
+    # views, reach, saves and shares only once the token can read them: a column of zeros would read as "nobody watched"
+    seen = bool(snap.get("insights")) or any(p.get(k) for p in recent for k in ("views", "reach", "saved", "shares"))
+    cols = ([("Դիտում", "views"), ("Հասանելիություն", "reach"), ("Պահել", "saved"), ("Share", "shares")] if seen else []) \
+        + [("Լայք", "like_count"), ("Մեկնաբ.", "comments_count")]
+    lines += ["| Շարք | Գրառում | " + " | ".join(c for c, _ in cols) + " |", "|---|---|" + "---|" * len(cols)]
     for name, ps in sorted(by.items(), key=lambda kv: -sum(score(p) for p in kv[1]) / len(kv[1])):
-        lines.append(f"| {name} | {len(ps)} | {avg(ps, 'views')} | {avg(ps, 'reach')} | {avg(ps, 'saved')} | {avg(ps, 'shares')} | {avg(ps, 'like_count')} | {avg(ps, 'comments_count')} |")
+        lines.append(f"| {name} | {len(ps)} | " + " | ".join(str(avg(ps, k)) for _, k in cols) + " |")
     lines += ["", "## Լավագույն 5 գրառումը", ""]
     for p in sorted(recent, key=score, reverse=True)[:5]:
-        lines.append(f"- [{p['title'] or p['id']}]({p['permalink']}) · դիտում {p.get('views') or 0}, պահել {p.get('saved') or 0}, share {p.get('shares') or 0}, լայք {p.get('like_count') or 0}")
+        more = f"դիտում {p.get('views') or 0}, պահել {p.get('saved') or 0}, share {p.get('shares') or 0}, " if seen else ""
+        lines.append(f"- [{p['title'] or p['id']}]({p['permalink']}) · {more}լայք {p.get('like_count') or 0}, մեկնաբ. {p.get('comments_count') or 0}")
     # which hashtags bring people: average reach (or likes until insights work) of the posts that used each tag
     tag_posts = defaultdict(list); by_id = {p["id"]: p for p in snap["posts"] if "error" not in p}
     for i in queue:
@@ -102,7 +107,7 @@ def report(snap):
         best = sorted(hours.items(), key=lambda kv: -sum(kv[1]) / len(kv[1]))[:3]
         lines += ["", "## Լավագույն ժամերը", "", ", ".join(f"{h:02d}:00" for h, _ in best)]
     if not snap.get("insights"):
-        lines += ["", "_Դիտումները, պահումներն ու share-երը կերևան, երբ token-ը ստանա instagram_manage_insights թույլտվությունը։_"]
+        lines += ["", "_Դիտումներն ու պահումները կերևան, երբ token-ը ստանա instagram_manage_insights թույլտվությունը (պարտադիր չէ)։_"]
     (ROOT / "analytics" / "report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))
 
