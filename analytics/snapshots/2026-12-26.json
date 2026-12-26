@@ -1,16 +1,26 @@
 {
  "date": "2026-12-26",
- "followers": 3701,
- "media_count": 109,
+ "followers": 3711,
+ "media_count": 110,
  "insights": false,
  "posts": [
+  {
+   "id": "17926662498532426",
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "timestamp": "2026-12-26T09:38:04+0000",
+   "permalink": "https://www.instagram.com/reel/DhaC8gyyTfG/",
+   "like_count": 6,
+   "comments_count": 0,
+   "title": "Read and listen in English: The New Year tree"
+  },
   {
    "id": "17933599506185522",
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "timestamp": "2026-12-25T16:08:11+0000",
    "permalink": "https://www.instagram.com/reel/DhYKxpoh6D7/",
-   "like_count": 40,
+   "like_count": 41,
    "comments_count": 0,
    "title": "Wild animals in English 🦁 12 words with pictures"
   },
@@ -20,7 +30,7 @@
    "media_type": "VIDEO",
    "timestamp": "2026-12-25T09:38:13+0000",
    "permalink": "https://www.instagram.com/reel/DhXeK4MP8Wd/",
-   "like_count": 53,
+   "like_count": 56,
    "comments_count": 2,
    "title": "Read and listen in English: Good morning, Zoe!"
   },
@@ -593,16 +603,6 @@
    "like_count": 74,
    "comments_count": 6,
    "title": "Read and listen in English: Where is my sketchbook?"
-  },
-  {
-   "id": "18478252315185718",
-   "media_product_type": "REELS",
-   "media_type": "VIDEO",
-   "timestamp": "2026-12-07T06:07:13+0000",
-   "permalink": "https://www.instagram.com/reel/DgovynttU_7/",
-   "like_count": 16,
-   "comments_count": 1,
-   "title": "Read and listen in English: Grandpa's glasses"
   }
  ]
 }
