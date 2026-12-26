@@ -40,11 +40,13 @@ def series_of(r):
 
 LOOK_NAMES = r"\b(Ani|Mila|Leo|Hayk|Lia|Nare|Arev|Ruben|Eva|Toby|Oliver|Molly|Lucy|Kiki|Rosie|Sophie|Sona|Gor)\b"
 SAME_LOOK = {"Leo": "Mila", "Lia": "Hayk"}   # brother and sister always shown together
-ANIMAL_SETS = {"farm-animals", "pets", "wild-animals", "wild-animals-2", "sea-animals", "insects", "birds", "baby-animals"}
+ANIMAL_SETS = {"farm-animals", "pets", "wild-animals", "wild-animals-2", "sea-animals", "insects", "birds", "baby-animals",
+               "wild-animals-3", "cold-animals", "animal-parts"}
 # word sets that look alike in the grid (the same kind of pictures): never on neighbouring days
 WORD_LOOKS = {"more-opposites": "opposites", "more-actions": "actions", "even-more-actions": "actions", "daily-routine": "actions",
               "more-toys": "toys", "more-fruit": "fruit", "more-vegetables": "vegetables",
-              "face-and-body": "body", "vehicles": "transport", "forest": "nature"}
+              "face-and-body": "body", "vehicles": "transport", "forest": "nature",
+              "more-kitchen": "kitchen", "more-sports": "sports", "rooms": "house", "more-food": "snacks-and-drinks"}
 LOOK_WINDOW = 4   # how many days later a post may go to keep look-alikes off neighbouring days
 
 
