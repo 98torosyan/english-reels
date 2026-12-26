@@ -16,7 +16,7 @@ ORDER = ["winter-clothes", "breakfast", "fruit", "kitchen", "toys", "weather", "
          "colours", "more-vegetables", "actions", "nature", "baby-animals", "more-fruit", "playground", "camping",
          "garden", "seaside", "summer-clothes",
          # the January sets: animals every other day
-         "wild-animals-2", "clothes-3", "animal-parts", "rooms", "cold-animals", "more-kitchen", "wild-animals-3", "more-food", "more-sports"]
+         "wild-animals-2", "clothes-3", "animal-parts", "rooms", "cold-animals", "more-kitchen", "wild-animals-3", "more-food", "more-sports", "home-things", "at-the-doctors"]
 
 
 def ready(s):

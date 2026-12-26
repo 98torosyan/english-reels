@@ -6359,6 +6359,186 @@
         "a bright surfboard with stripes, standing upright"
       ],
       "colour": 1.15
+    },
+    {
+      "id": "home-things",
+      "title": "Things at home",
+      "title_hy": "Տան իրեր",
+      "music": "new/piano-glow.m4a",
+      "intro": "Let's learn some new words! Things at home.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "cupboard",
+          "/ˈkʌbəd/",
+          "պահարան"
+        ],
+        [
+          "drawer",
+          "/drɔː/",
+          "գզրոց"
+        ],
+        [
+          "stool",
+          "/stuːl/",
+          "աթոռակ"
+        ],
+        [
+          "bunk bed",
+          "/ˈbʌŋk bed/",
+          "երկհարկանի մահճակալ"
+        ],
+        [
+          "rocking chair",
+          "/ˈrɒkɪŋ tʃeə/",
+          "ճոճաթոռ"
+        ],
+        [
+          "bean bag",
+          "/ˈbiːn bæɡ/",
+          "փափուկ պարկ-բազկաթոռ"
+        ],
+        [
+          "doormat",
+          "/ˈdɔːmæt/",
+          "դռան գորգիկ"
+        ],
+        [
+          "coat hook",
+          "/ˈkəʊt hʊk/",
+          "վերարկուի կեռիկ"
+        ],
+        [
+          "light switch",
+          "/ˈlaɪt swɪtʃ/",
+          "լույսի անջատիչ"
+        ],
+        [
+          "plug",
+          "/plʌɡ/",
+          "խրոց"
+        ],
+        [
+          "socket",
+          "/ˈsɒkɪt/",
+          "վարդակ"
+        ],
+        [
+          "light bulb",
+          "/ˈlaɪt bʌlb/",
+          "էլեկտրական լամպ"
+        ]
+      ],
+      "emoji": "🛋️",
+      "tags": [
+        "#house",
+        "#englishforkids"
+      ],
+      "picture": [
+        "a tall wooden kitchen cupboard with two closed doors and small round knobs, standing on the floor",
+        "a single wooden drawer pulled half open out of a small chest of drawers, with folded colourful socks inside",
+        "a small round wooden stool with three legs and no back",
+        "a wooden bunk bed: one bed above another, with a small ladder and two colourful blankets",
+        "a wooden rocking chair with curved rockers under its legs and a soft cushion on the seat",
+        "a big, soft, round orange bean bag on the floor, squashy like a giant cushion that you sit in",
+        "a brown, bristly rectangular doormat on the floor in front of the bottom of a closed front door, plain with no pattern",
+        "a row of three metal coat hooks on a wooden board on a wall, with one small blue coat hanging from one hook",
+        "a white light switch on a plain wall: a simple square plate with one rocker button, nothing else",
+        "a white British three-pin electric plug at the end of a short white cable, lying on its own",
+        "a white British electric wall socket with three small holes on a plain wall, nothing plugged in",
+        "a clear glass light bulb glowing warm yellow, with a silver screw base, on its own"
+      ],
+      "colour": 1.15
+    },
+    {
+      "id": "at-the-doctors",
+      "title": "At the doctor's",
+      "title_hy": "Բժշկի մոտ",
+      "music": "new/harp-dream.m4a",
+      "intro": "Let's learn some new words! At the doctor's.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "plaster",
+          "/ˈplɑːstə/",
+          "սպեղանի"
+        ],
+        [
+          "bandage",
+          "/ˈbændɪdʒ/",
+          "վիրակապ"
+        ],
+        [
+          "stethoscope",
+          "/ˈsteθəskəʊp/",
+          "ստետոսկոպ"
+        ],
+        [
+          "medicine",
+          "/ˈmedsn/",
+          "դեղ"
+        ],
+        [
+          "tablets",
+          "/ˈtæbləts/",
+          "հաբեր"
+        ],
+        [
+          "wheelchair",
+          "/ˈwiːltʃeə/",
+          "անվասայլակ"
+        ],
+        [
+          "crutches",
+          "/ˈkrʌtʃɪz/",
+          "անթացուպեր"
+        ],
+        [
+          "first aid kit",
+          "/ˌfɜːst ˈeɪd kɪt/",
+          "դեղարկղ"
+        ],
+        [
+          "cotton wool",
+          "/ˌkɒtn ˈwʊl/",
+          "բամբակ"
+        ],
+        [
+          "tissues",
+          "/ˈtɪʃuːz/",
+          "թղթե թաշկինակներ"
+        ],
+        [
+          "hot-water bottle",
+          "/ˌhɒt ˈwɔːtə ˌbɒtl/",
+          "ջեռակ"
+        ],
+        [
+          "eye drops",
+          "/ˈaɪ drɒps/",
+          "աչքի կաթիլներ"
+        ]
+      ],
+      "emoji": "🩺",
+      "tags": [
+        "#health",
+        "#englishvocabulary"
+      ],
+      "picture": [
+        "three beige sticking plasters with a small white pad in the middle and rounded ends",
+        "a roll of white bandage, partly unrolled",
+        "a doctor's stethoscope: a silver round chest piece on a long curved tube with two earpieces",
+        "a bottle of pink medicine with a white cap, a small measuring spoon beside it, no label",
+        "a few small round white tablets beside a silver strip of tablets, no writing",
+        "an empty wheelchair with two big wheels and a blue seat",
+        "a pair of grey metal crutches standing side by side",
+        "a green first aid box with a carry handle and a white cross on the lid",
+        "a soft, fluffy white pile of cotton wool with two little cotton wool balls",
+        "a plain blue box of tissues with one soft white tissue sticking out of the top",
+        "a red rubber hot-water bottle in a soft knitted cover",
+        "a small white eye drops bottle with a narrow dropper tip and one clear drop falling from it, no label"
+      ],
+      "colour": 1.15
     }
   ]
 }
