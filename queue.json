@@ -10711,7 +10711,7 @@
       "content_id": "tree",
       "title": "The New Year tree story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/tree/1.jpg",
@@ -10724,7 +10724,13 @@
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-27-story-tree/story.jpg"
       },
       "rescheduled_from": "2026-12-27 14:00",
-      "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00"
+      "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00",
+      "hashtags": [],
+      "tried_at": "2026-12-26T14:07:10+04:00",
+      "container_id": "17939864358242156",
+      "container_at": "2026-12-26T14:07:10+04:00",
+      "published_at": "2026-12-26T14:07+04:00",
+      "ig_media_id": "18366213697171934"
     },
     {
       "id": "2026-12-26-words-transport",
