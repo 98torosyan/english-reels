@@ -458,4 +458,9 @@ Open:
 - publish/autoplan.py: the three new animal sets count as "animals"; new look groups keep look-alikes off neighbouring days (food: breakfast, dinner, snacks-and-drinks, more-food; clothes: winter, summer, clothes-3; house: rooms, living-room; colours with party, whose pictures are balloons too; more-kitchen, more-sports).
 - publish/plan_words.py ORDER: the January sets listed so the animal sets fall every other day with no empty evening.
 - Word sets CI cuts and enlarges the pictures and makes the voices; dry run: autoplan puts the thirteen at 20:00 from 28 Jan to 9 Feb 2027, no gaps (13:30 runs to 10 Feb).
-- Waiting: instruments-2 and containers (pictures 9 and 10 of 17-Barer-8): their words, IPA and Armenian still need adding when the pictures come.
+- instruments-2 and containers were later dropped (see the next entry).
+
+## 2026-12-26 — Word sets 7: two new sets wait for their pictures
+- Pictures 9 and 10 of 17-Barer-8 (instruments-2, containers) are dropped for good: they were never in words.json, so nothing waits on them.
+- reels/data/words.json: two new sets with words, British IPA, Armenian and panel descriptions: home-things and at-the-doctors (pictures/18-Barer-9.txt). Word sets CI makes their voices now; autoplan plans them only once their sheet.png comes, so nothing is planned or alerted early.
+- publish/plan_words.py ORDER: both after more-sports; publish/autoplan.py: home-things shares the "house" look with rooms and living-room.
