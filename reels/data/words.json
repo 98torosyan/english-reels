@@ -6394,9 +6394,9 @@
           "ճոճաթոռ"
         ],
         [
-          "bean bag",
-          "/ˈbiːn bæɡ/",
-          "փափուկ պարկ-բազկաթոռ"
+          "beanbag",
+          "/ˈbiːnbæɡ/",
+          "պարկ-բազկաթոռ"
         ],
         [
           "doormat",
@@ -6406,7 +6406,7 @@
         [
           "coat hook",
           "/ˈkəʊt hʊk/",
-          "վերարկուի կեռիկ"
+          "հագուստի կեռիկ"
         ],
         [
           "light switch",
@@ -6435,17 +6435,17 @@
         "#englishforkids"
       ],
       "picture": [
-        "a tall wooden kitchen cupboard with two closed doors and small round knobs, standing on the floor",
+        "a low wooden kitchen cupboard with its two doors open, showing stacked plates, cups and jars inside, with small round knobs",
         "a single wooden drawer pulled half open out of a small chest of drawers, with folded colourful socks inside",
         "a small round wooden stool with three legs and no back",
         "a wooden bunk bed: one bed above another, with a small ladder and two colourful blankets",
         "a wooden rocking chair with curved rockers under its legs and a soft cushion on the seat",
         "a big, soft, round orange bean bag on the floor, squashy like a giant cushion that you sit in",
         "a brown, bristly rectangular doormat on the floor in front of the bottom of a closed front door, plain with no pattern",
-        "a row of three metal coat hooks on a wooden board on a wall, with one small blue coat hanging from one hook",
+        "a row of three big shiny metal coat hooks on a wooden board on a plain wall, all empty",
         "a white light switch on a plain wall: a simple square plate with one rocker button, nothing else",
         "a white British three-pin electric plug at the end of a short white cable, lying on its own",
-        "a white British electric wall socket with three small holes on a plain wall, nothing plugged in",
+        "a white British electric wall socket on a plain wall: a square plate with three small rectangular holes in a triangle, no switch on it, nothing plugged in",
         "a clear glass light bulb glowing warm yellow, with a silver screw base, on its own"
       ],
       "colour": 1.15
@@ -6496,7 +6496,7 @@
         [
           "first aid kit",
           "/ˌfɜːst ˈeɪd kɪt/",
-          "դեղարկղ"
+          "դեղատուփ"
         ],
         [
           "cotton wool",
@@ -6535,7 +6535,7 @@
         "a green first aid box with a carry handle and a white cross on the lid",
         "a soft, fluffy white pile of cotton wool with two little cotton wool balls",
         "a plain blue box of tissues with one soft white tissue sticking out of the top",
-        "a red rubber hot-water bottle in a soft knitted cover",
+        "a red rubber hot-water bottle with ribbed lines and a round stopper in its neck, on its own",
         "a small white eye drops bottle with a narrow dropper tip and one clear drop falling from it, no label"
       ],
       "colour": 1.15
