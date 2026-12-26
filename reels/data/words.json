@@ -3236,7 +3236,22 @@
       "tags": [
         "#playground",
         "#englishforkids"
-      ]
+      ],
+      "picture": [
+        "a bright red playground slide with a short ladder",
+        "a smiling child sitting on a swing hanging from a wooden frame, swinging forward",
+        "two small children sitting at the two ends of a seesaw, one end up and one end down",
+        "a square wooden sandpit full of golden sand, with a small bucket and spade inside",
+        "a colourful climbing frame: a big cube-shaped frame of criss-crossing bars with several levels, like a jungle gym, no people",
+        "a playground roundabout: a low, round, flat spinning platform with handrails (not a carousel, no horses), one child holding on, curved motion lines showing it spinning",
+        "a round trampoline on short legs, seen from slightly above so its black bouncy mat and blue padded edge are clearly visible, no people",
+        "a child hanging by both hands from monkey bars (a horizontal ladder of metal bars held up high on two posts at each end), feet off the ground",
+        "a short, bright crawl tunnel of rainbow-coloured fabric, its round dark opening facing us, lying on the grass, no people",
+        "a hopscotch game drawn in white chalk on a patch of grey ground: the classic pattern of single squares and pairs of squares side by side, going away from us, every square completely empty (plain chalk outlines only, NO numbers), a small flat stone in the nearest square",
+        "a thick climbing rope with big knots hanging down from a wooden beam, no people",
+        "a round blue inflatable paddling pool full of clear blue water with small ripples, a small striped beach ball floating in it"
+      ],
+      "colour": 1.15
     },
     {
       "id": "technology",
@@ -3686,7 +3701,22 @@
       "tags": [
         "#animals",
         "#englishforkids"
-      ]
+      ],
+      "picture": [
+        "a kangaroo standing on its back legs, a baby kangaroo peeping out of its pouch",
+        "a black-and-white giant panda sitting and eating green bamboo",
+        "a grey koala hugging a eucalyptus branch",
+        "a big, round, grey hippo standing, mouth closed, smiling",
+        "a camel with two humps, standing on golden sand",
+        "a green crocodile lying down, smiling with its mouth closed",
+        "a gentle black gorilla sitting calmly",
+        "a white polar bear standing on a piece of white ice",
+        "a red squirrel sitting up, holding a nut, with a big bushy tail",
+        "a small brown hedgehog with spines, a tiny nose and a red apple next to it",
+        "a small cute brown bat hanging upside down from a branch, wings half open so their shape is clear, big friendly eyes",
+        "a grey rhino standing, with two horns on its nose"
+      ],
+      "colour": 1.15
     },
     {
       "id": "actions",
@@ -3836,7 +3866,22 @@
       "tags": [
         "#clothes",
         "#englishvocabulary"
-      ]
+      ],
+      "picture": [
+        "a small child in soft blue pyjamas with white stars (top and trousers), holding a teddy bear",
+        "a pair of fluffy pink slippers with little bunny ears, no person",
+        "a pair of shiny red wellies (tall rubber rain boots) standing in a small puddle, no person",
+        "a small child in a long, fluffy blue dressing gown down to the ankles, tied with a belt, bare feet",
+        "a small child in a matching red tracksuit: a zip-up top and long trousers, with one thin white stripe down each side",
+        "a small child in a green hoodie with the hood up",
+        "a small boy in a bright mustard-yellow waistcoat buttoned over a plain white shirt, no jacket",
+        "a small child in a bright apron with a little flour on it, holding a wooden spoon, no chef's hat",
+        "a pair of brown leather lace-up shoes, no person",
+        "a pair of bright red children's tights laid out flat: one stretchy piece with two long legs and closed feet, like two long socks joined at the top, no person",
+        "a small girl in a light-pink blouse with a frilly round collar, puffed short sleeves and small pearl buttons, tucked into a plain grey skirt",
+        "a small boy in a smart dark-grey suit: matching jacket buttoned and trousers, a white shirt and a small red tie, no waistcoat showing"
+      ],
+      "colour": 1.15
     },
     {
       "id": "housework",
@@ -4136,7 +4181,22 @@
       "tags": [
         "#colours",
         "#englishforkids"
-      ]
+      ],
+      "picture": [
+        "a red balloon",
+        "an orange balloon",
+        "a yellow balloon",
+        "a green balloon",
+        "a blue balloon",
+        "a purple balloon",
+        "a pink balloon",
+        "a brown balloon",
+        "a black balloon",
+        "a white balloon",
+        "a grey balloon",
+        "a shiny gold balloon"
+      ],
+      "colour": 1.15
     },
     {
       "id": "baby-animals",
@@ -4194,7 +4254,7 @@
         [
           "cub",
           "/kʌb/",
-          "արջի ձագ"
+          "առյուծի ձագ"
         ],
         [
           "fawn",
@@ -4211,7 +4271,22 @@
       "tags": [
         "#babyanimals",
         "#englishforkids"
-      ]
+      ],
+      "picture": [
+        "a little light-brown puppy with long floppy ears, a round nose and a wagging tail, sitting",
+        "a little grey-and-white striped kitten with pointed ears, long whiskers and a thin tail, sitting",
+        "a tiny round fluffy yellow chick with a small pointed orange beak and thin orange legs, standing next to a cracked white eggshell",
+        "a fluffy yellow duckling with a wide, flat orange bill and orange webbed feet, swimming on a small patch of blue water",
+        "a little white lamb",
+        "a little black-and-white calf with a pink nose and small ears sticking out",
+        "a little chestnut-brown foal with a short fluffy mane and tail and long thin wobbly legs",
+        "a little pink piglet",
+        "a little fluffy bunny with long ears",
+        "a little golden lion cub with round ears, big paws and a tuft on the end of its tail, fluffy and playful, no mane",
+        "a little brown fawn with white spots on its back, big ears and a short white tail",
+        "a little fluffy grey baby owl sitting on a branch"
+      ],
+      "colour": 1.15
     },
     {
       "id": "party",
@@ -4286,7 +4361,22 @@
       "tags": [
         "#partyvocabulary",
         "#englishforkids"
-      ]
+      ],
+      "picture": [
+        "one shiny red balloon with a curly string",
+        "a round birthday cake with pink icing and plain thin lit candles on top (no number-shaped candles), no writing on it",
+        "one striped birthday candle with a small flame",
+        "a present wrapped in blue paper with a big yellow ribbon and bow, no gift tag",
+        "a colourful cone-shaped party hat with dots and a pompom on top",
+        "a folded greeting card standing up like a little tent, with only a simple red heart on the front, a plain white envelope lying next to it, no writing anywhere",
+        "a small music speaker with no logo or symbols on it, only big colourful music-note shapes floating out of it",
+        "two small children dancing happily, arms in the air, wearing party hats",
+        "three small children playing musical chairs at the moment the music stops: two of them rushing to sit on two small chairs, one left standing, all laughing",
+        "a bowl full of colourful sweets in plain wrappers with no writing",
+        "a jug of orange juice and two full glasses next to it",
+        "three smiling small children standing close together, arms around each other's shoulders, wearing party hats"
+      ],
+      "colour": 1.15
     },
     {
       "id": "more-actions",
@@ -5638,6 +5728,637 @@
       ],
       "colour": 1.15,
       "not_before": "04-01"
+    },
+    {
+      "id": "rooms",
+      "title": "Rooms in the house",
+      "title_hy": "Տան սենյակները",
+      "music": "new/piano-glow.m4a",
+      "intro": "Let's learn some new words! Rooms in the house.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "kitchen",
+          "/ˈkɪtʃɪn/",
+          "խոհանոց"
+        ],
+        [
+          "bedroom",
+          "/ˈbedruːm/",
+          "ննջասենյակ"
+        ],
+        [
+          "bathroom",
+          "/ˈbɑːθruːm/",
+          "լոգարան"
+        ],
+        [
+          "living room",
+          "/ˈlɪvɪŋ ruːm/",
+          "հյուրասենյակ"
+        ],
+        [
+          "dining room",
+          "/ˈdaɪnɪŋ ruːm/",
+          "ճաշասենյակ"
+        ],
+        [
+          "hall",
+          "/hɔːl/",
+          "նախասենյակ"
+        ],
+        [
+          "garage",
+          "/ˈɡærɑːʒ/",
+          "ավտոտնակ"
+        ],
+        [
+          "attic",
+          "/ˈætɪk/",
+          "ձեղնահարկ"
+        ],
+        [
+          "cellar",
+          "/ˈselə/",
+          "նկուղ"
+        ],
+        [
+          "playroom",
+          "/ˈpleɪruːm/",
+          "խաղասենյակ"
+        ],
+        [
+          "shed",
+          "/ʃed/",
+          "պարտեզի տնակ"
+        ],
+        [
+          "garden",
+          "/ˈɡɑːdn/",
+          "այգի"
+        ]
+      ],
+      "emoji": "🏠",
+      "tags": [
+        "#house",
+        "#englishforkids"
+      ],
+      "picture": [
+        "a kitchen with a cooker, a sink, cupboards and a fridge",
+        "a bedroom with a bed, a pillow and a duvet, a bedside lamp and a rug",
+        "a bathroom with a white bath, a toilet, a sink, a mirror and a towel",
+        "a living room with a sofa, a coffee table, a lamp and a television on a cabinet",
+        "a dining room with a long wooden table, chairs around it, plates on the table and a light above it",
+        "a hall with a front door, a coat stand with coats, a doormat and the bottom of some stairs",
+        "a garage with its big door open, a small red car parked inside (not filling the room), with a plain blank number plate, a bike on the wall and tools on a shelf",
+        "an attic, a small room under a sloping wooden roof, with a round window, old boxes and a rocking horse",
+        "a cellar, a cosy stone room under the house, with a few steps going up, shelves of jars and a wooden barrel, lit by a warm lamp",
+        "a playroom with colourful toys on the floor, a toy box, building blocks and a little play tent",
+        "a small wooden garden shed with a door and a little window, a rake and a watering can leaning against it, on a small patch of grass",
+        "a small garden at the back of a house, with green grass, flowers, a small tree and a wooden fence"
+      ],
+      "colour": 1.15
+    },
+    {
+      "id": "more-kitchen",
+      "title": "More kitchen things",
+      "title_hy": "Խոհանոցային իրեր 2",
+      "music": "new/cafe-accordion.m4a",
+      "intro": "Let's learn some new words! More kitchen things.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "cup",
+          "/kʌp/",
+          "բաժակ"
+        ],
+        [
+          "saucer",
+          "/ˈsɔːsə/",
+          "ափսեիկ"
+        ],
+        [
+          "jug",
+          "/dʒʌɡ/",
+          "սափոր"
+        ],
+        [
+          "toaster",
+          "/ˈtəʊstə/",
+          "տոստեր"
+        ],
+        [
+          "microwave",
+          "/ˈmaɪkrəweɪv/",
+          "միկրոալիքային վառարան"
+        ],
+        [
+          "dishwasher",
+          "/ˈdɪʃwɒʃə/",
+          "աման լվացող մեքենա"
+        ],
+        [
+          "tap",
+          "/tæp/",
+          "ծորակ"
+        ],
+        [
+          "chopping board",
+          "/ˈtʃɒpɪŋ bɔːd/",
+          "կտրատելու տախտակ"
+        ],
+        [
+          "ladle",
+          "/ˈleɪdl/",
+          "շերեփ"
+        ],
+        [
+          "grater",
+          "/ˈɡreɪtə/",
+          "քերիչ"
+        ],
+        [
+          "tray",
+          "/treɪ/",
+          "սկուտեղ"
+        ],
+        [
+          "napkin",
+          "/ˈnæpkɪn/",
+          "անձեռոցիկ"
+        ]
+      ],
+      "emoji": "☕",
+      "tags": [
+        "#kitchen",
+        "#englishvocabulary"
+      ],
+      "picture": [
+        "a white teacup with a handle, on its own",
+        "a small bright-blue saucer, much smaller than a plate, with a little round dip in its middle and a teaspoon resting on it",
+        "a blue water jug with a handle, full of water",
+        "a silver toaster with two slices of toast popping up",
+        "a white microwave with its glass door closed, a small round plate visible inside, and plain round knobs, no screen and no digits",
+        "a dishwasher with its door open and clean plates in the rack",
+        "a shiny silver kitchen tap with a little water running out",
+        "a wooden chopping board with a few slices of carrot on it",
+        "a silver soup ladle with a deep round bowl and a long handle, a little soup in it",
+        "a silver cheese grater with a little pile of grated cheese next to it",
+        "a rectangular wooden tray with raised edges and a cut-out handle at each short end, empty",
+        "a folded red-and-white checked paper napkin"
+      ],
+      "colour": 1.15
+    },
+    {
+      "id": "more-food",
+      "title": "More food",
+      "title_hy": "Ուտելիք 2",
+      "music": "new/cafe-accordion.m4a",
+      "intro": "Let's learn some new words! More food.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "noodles",
+          "/ˈnuːdlz/",
+          "արիշտա"
+        ],
+        [
+          "dumplings",
+          "/ˈdʌmplɪŋz/",
+          "պելմենի"
+        ],
+        [
+          "hot dog",
+          "/ˈhɒt dɒɡ/",
+          "հոթ-դոգ"
+        ],
+        [
+          "fish fingers",
+          "/ˌfɪʃ ˈfɪŋɡəz/",
+          "ձկան ձողիկներ"
+        ],
+        [
+          "ham",
+          "/hæm/",
+          "խոզապուխտ"
+        ],
+        [
+          "jelly",
+          "/ˈdʒeli/",
+          "ժելե"
+        ],
+        [
+          "fried egg",
+          "/ˌfraɪd ˈeɡ/",
+          "տապակած ձու"
+        ],
+        [
+          "bagel",
+          "/ˈbeɪɡl/",
+          "բեյգլ"
+        ],
+        [
+          "peanut butter",
+          "/ˌpiːnʌt ˈbʌtə/",
+          "գետնանուշի կարագ"
+        ],
+        [
+          "olives",
+          "/ˈɒlɪvz/",
+          "ձիթապտուղ"
+        ],
+        [
+          "sweetcorn",
+          "/ˈswiːtkɔːn/",
+          "եգիպտացորեն"
+        ],
+        [
+          "mashed potato",
+          "/ˌmæʃt pəˈteɪtəʊ/",
+          "կարտոֆիլի պյուրե"
+        ]
+      ],
+      "emoji": "🍜",
+      "tags": [
+        "#food",
+        "#englishvocabulary"
+      ],
+      "picture": [
+        "a bowl of yellow noodles with chopsticks resting on top",
+        "a plate of plump white dumplings",
+        "a hot dog: a sausage in a long soft bun with a line of ketchup",
+        "a plate of four golden fish fingers, one broken open to show the white fish inside",
+        "a few thin pink slices of ham on a plate",
+        "a wobbly red jelly on a plate",
+        "a fried egg on a plate: a bright yellow round yolk in the middle of the white",
+        "a round golden bagel with sesame seeds and a hole in the middle, not iced and no sprinkles",
+        "an open plain glass jar of light-brown peanut butter with a knife in it, no label, three whole peanuts beside it",
+        "a small bowl of green olives",
+        "a golden cob of sweetcorn",
+        "a bowl of soft white mashed potato with a little piece of butter on top"
+      ],
+      "colour": 1.15
+    },
+    {
+      "id": "animal-parts",
+      "title": "Animal body parts",
+      "title_hy": "Կենդանիների մարմնի մասերը",
+      "music": "new/marimba-sunrise.m4a",
+      "intro": "Let's learn some new words! Animal body parts.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "tail",
+          "/teɪl/",
+          "պոչ"
+        ],
+        [
+          "wing",
+          "/wɪŋ/",
+          "թև"
+        ],
+        [
+          "beak",
+          "/biːk/",
+          "կտուց"
+        ],
+        [
+          "paw",
+          "/pɔː/",
+          "թաթ"
+        ],
+        [
+          "claw",
+          "/klɔː/",
+          "մագիլ"
+        ],
+        [
+          "whiskers",
+          "/ˈwɪskəz/",
+          "բեղիկներ"
+        ],
+        [
+          "fin",
+          "/fɪn/",
+          "լողակ"
+        ],
+        [
+          "horn",
+          "/hɔːn/",
+          "եղջյուր"
+        ],
+        [
+          "trunk",
+          "/trʌŋk/",
+          "կնճիթ"
+        ],
+        [
+          "mane",
+          "/meɪn/",
+          "բաշ"
+        ],
+        [
+          "hoof",
+          "/huːf/",
+          "սմբակ"
+        ],
+        [
+          "antlers",
+          "/ˈæntləz/",
+          "ճյուղավոր եղջյուրներ"
+        ]
+      ],
+      "emoji": "🦁",
+      "tags": [
+        "#animals",
+        "#englishforkids"
+      ],
+      "picture": [
+        "a fluffy orange fox tail, curled and bushy, with a white tip, the fox's back just visible at the edge",
+        "a small blue-and-white bird flying towards us with both wings spread very wide, the wings filling the panel",
+        "close-up of a friendly parrot's head, side view, with its big curved yellow beak",
+        "close-up of a dog's front paw held up, showing its soft pink pads",
+        "a small friendly red crab holding one big open claw up towards us, the claw large in front",
+        "close-up of a grey cat's face showing its long white whiskers",
+        "a friendly orange fish swimming, side view, with its big fan-shaped fins and tail fin spread wide and bright",
+        "a white goat's head with two curved horns",
+        "an elephant's head with its long grey trunk curled up",
+        "a lion's head with a big fluffy golden mane",
+        "a friendly brown pony seen close up from the side, one front leg lifted so the hard dark hoof underneath is big and clear",
+        "a deer's head with big branching brown antlers"
+      ],
+      "colour": 1.15,
+      "keep_size": true
+    },
+    {
+      "id": "cold-animals",
+      "title": "Animals in cold places",
+      "title_hy": "Ցուրտ վայրերի կենդանիները",
+      "music": "new/snow-celesta.m4a",
+      "intro": "Let's learn some new words! Animals in cold places.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "reindeer",
+          "/ˈreɪndɪə/",
+          "հյուսիսային եղջերու"
+        ],
+        [
+          "husky",
+          "/ˈhʌski/",
+          "հասկի"
+        ],
+        [
+          "walrus",
+          "/ˈwɔːlrəs/",
+          "ծովափիղ"
+        ],
+        [
+          "Arctic fox",
+          "/ˌɑːktɪk ˈfɒks/",
+          "բևեռային աղվես"
+        ],
+        [
+          "snowy owl",
+          "/ˌsnəʊi ˈaʊl/",
+          "բևեռային բու"
+        ],
+        [
+          "orca",
+          "/ˈɔːkə/",
+          "օրկա"
+        ],
+        [
+          "puffin",
+          "/ˈpʌfɪn/",
+          "ծովային թութակ"
+        ],
+        [
+          "moose",
+          "/muːs/",
+          "իշայծյամ"
+        ],
+        [
+          "snow leopard",
+          "/ˌsnəʊ ˈlepəd/",
+          "ձյան հովազ"
+        ],
+        [
+          "Arctic hare",
+          "/ˌɑːktɪk ˈheə/",
+          "բևեռային նապաստակ"
+        ],
+        [
+          "beluga",
+          "/bəˈluːɡə/",
+          "սպիտակ կետ"
+        ],
+        [
+          "yak",
+          "/jæk/",
+          "յակ"
+        ]
+      ],
+      "emoji": "🐧",
+      "tags": [
+        "#animals",
+        "#englishforkids"
+      ],
+      "picture": [
+        "a grey-brown reindeer with a white furry neck, branching antlers and a plain black nose",
+        "a grey-and-white husky dog with blue eyes, a curled fluffy tail and its tongue out, happy",
+        "a big brown walrus with short, rounded white tusks and a whiskery smiling face, lying on ice",
+        "a white arctic fox standing, with a pointy nose, small round ears and a big bushy tail",
+        "a white snowy owl with yellow eyes, sitting",
+        "a black-and-white orca whale jumping out of blue water, mouth closed",
+        "a small puffin with a bright orange-striped beak and orange feet, standing on a small snowy rock",
+        "a big dark-brown moose with wide, flat, paddle-shaped antlers, a long droopy nose and a little beard under its chin",
+        "a smoky grey-and-white snow leopard with bold dark rosettes and a long thick tail, lying calmly",
+        "a white arctic hare sitting up, with very long upright ears with black tips and big back feet",
+        "a white beluga whale with a round bulging forehead and no back fin, smiling with its mouth closed, in blue water",
+        "a shaggy brown yak with curved horns"
+      ],
+      "colour": 1.15
+    },
+    {
+      "id": "wild-animals-3",
+      "title": "Even more wild animals",
+      "title_hy": "Վայրի կենդանիներ 3",
+      "music": "new/kalimba-steps.m4a",
+      "intro": "Let's learn some new words! Even more wild animals.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "frog",
+          "/frɒɡ/",
+          "գորտ"
+        ],
+        [
+          "toucan",
+          "/ˈtuːkæn/",
+          "տուկան"
+        ],
+        [
+          "sloth",
+          "/sləʊθ/",
+          "ծուլիկ"
+        ],
+        [
+          "chameleon",
+          "/kəˈmiːliən/",
+          "քամելեոն"
+        ],
+        [
+          "leopard",
+          "/ˈlepəd/",
+          "ընձառյուծ"
+        ],
+        [
+          "lemur",
+          "/ˈliːmə/",
+          "լեմուր"
+        ],
+        [
+          "orangutan",
+          "/ɔːˌræŋuːˈtæn/",
+          "օրանգուտան"
+        ],
+        [
+          "meerkat",
+          "/ˈmɪəkæt/",
+          "սուրիկատ"
+        ],
+        [
+          "anteater",
+          "/ˈæntiːtə/",
+          "մրջնակեր"
+        ],
+        [
+          "armadillo",
+          "/ˌɑːməˈdɪləʊ/",
+          "զրահակիր"
+        ],
+        [
+          "hummingbird",
+          "/ˈhʌmɪŋbɜːd/",
+          "կոլիբրի"
+        ],
+        [
+          "otter",
+          "/ˈɒtə/",
+          "ջրասամույր"
+        ]
+      ],
+      "emoji": "🦥",
+      "tags": [
+        "#animals",
+        "#englishforkids"
+      ],
+      "picture": [
+        "a small bright green frog sitting on a lily pad",
+        "a black toucan with a huge orange-and-yellow beak, sitting on a branch",
+        "a brown sloth hanging from a branch, smiling sleepily",
+        "a chameleon on a branch with a curly tail, big cone-shaped eyes and bright stripes of green, turquoise and orange",
+        "a golden-yellow leopard with black rosette spots, sitting calmly",
+        "a ring-tailed lemur with a long black-and-white striped tail",
+        "an orange orangutan with long arms, sitting",
+        "a meerkat standing up tall on its back legs",
+        "a brown anteater with a long nose and a big bushy tail",
+        "a small armadillo with a grey banded shell",
+        "a tiny shiny green hummingbird hovering by a pink flower",
+        "a cute brown otter floating on its back in blue water, holding a small pebble on its tummy"
+      ],
+      "colour": 1.15
+    },
+    {
+      "id": "more-sports",
+      "title": "More sports things",
+      "title_hy": "Սպորտային պարագաներ 2",
+      "music": "new/warm-guitar.m4a",
+      "intro": "Let's learn some new words! More sports things.",
+      "outro": "Well done! Save this and say them again tomorrow.",
+      "words": [
+        [
+          "volleyball",
+          "/ˈvɒlibɔːl/",
+          "վոլեյբոլի գնդակ"
+        ],
+        [
+          "rugby ball",
+          "/ˈrʌɡbi bɔːl/",
+          "ռեգբիի գնդակ"
+        ],
+        [
+          "golf club",
+          "/ˈɡɒlf klʌb/",
+          "գոլֆի մական"
+        ],
+        [
+          "hockey stick",
+          "/ˈhɒki stɪk/",
+          "հոկեյի մական"
+        ],
+        [
+          "baseball bat",
+          "/ˈbeɪsbɔːl bæt/",
+          "բեյսբոլի մահակ"
+        ],
+        [
+          "boxing gloves",
+          "/ˈbɒksɪŋ ɡlʌvz/",
+          "բռնցքամարտի ձեռնոցներ"
+        ],
+        [
+          "badminton racket",
+          "/ˈbædmɪntən ˌrækɪt/",
+          "բադմինտոնի ռակետ"
+        ],
+        [
+          "table tennis bat",
+          "/ˈteɪbl ˌtenɪs bæt/",
+          "սեղանի թենիսի ռակետ"
+        ],
+        [
+          "frisbee",
+          "/ˈfrɪzbi/",
+          "ֆրիսբի"
+        ],
+        [
+          "bowling ball",
+          "/ˈbəʊlɪŋ bɔːl/",
+          "բոուլինգի գնդակ"
+        ],
+        [
+          "roller skates",
+          "/ˈrəʊlə skeɪts/",
+          "անվաչմուշկներ"
+        ],
+        [
+          "surfboard",
+          "/ˈsɜːfbɔːd/",
+          "սերֆի տախտակ"
+        ]
+      ],
+      "emoji": "🏐",
+      "tags": [
+        "#sports",
+        "#englishvocabulary"
+      ],
+      "picture": [
+        "a white-and-blue volleyball",
+        "a white oval rugby ball with coloured stripes, no laces",
+        "a silver golf club lying next to a small white golf ball",
+        "a wooden hockey stick with a small black puck",
+        "a wooden baseball bat with a white baseball",
+        "a pair of red boxing gloves",
+        "a badminton racket with a white shuttlecock",
+        "a red table tennis bat with a small white ball",
+        "a bright orange frisbee",
+        "a shiny blue bowling ball next to a group of white bowling pins",
+        "a pair of colourful roller skates with four wheels each",
+        "a bright surfboard with stripes, standing upright"
+      ],
+      "colour": 1.15
     }
   ]
 }

@@ -14,7 +14,9 @@ ORDER = ["winter-clothes", "breakfast", "fruit", "kitchen", "toys", "weather", "
          # the December sets: indoor and winter-friendly ones first, outdoor ones nearer spring
          "feelings", "city", "baking", "space", "technology", "birds", "party", "daily-routine", "dinner", "street", "accessories",
          "colours", "more-vegetables", "actions", "nature", "baby-animals", "more-fruit", "playground", "camping",
-         "garden", "seaside", "summer-clothes"]
+         "garden", "seaside", "summer-clothes",
+         # the January sets: animals every other day
+         "wild-animals-2", "clothes-3", "animal-parts", "rooms", "cold-animals", "more-kitchen", "wild-animals-3", "more-food", "more-sports"]
 
 
 def ready(s):
