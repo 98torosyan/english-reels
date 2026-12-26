@@ -3236,7 +3236,22 @@
       "tags": [
         "#playground",
         "#englishforkids"
-      ]
+      ],
+      "picture": [
+        "a bright red playground slide with a short ladder",
+        "a smiling child sitting on a swing hanging from a wooden frame, swinging forward",
+        "two small children sitting at the two ends of a seesaw, one end up and one end down",
+        "a square wooden sandpit full of golden sand, with a small bucket and spade inside",
+        "a colourful climbing frame: a big cube-shaped frame of criss-crossing bars with several levels, like a jungle gym, no people",
+        "a playground roundabout: a low, round, flat spinning platform with handrails (not a carousel, no horses), one child holding on, curved motion lines showing it spinning",
+        "a round trampoline on short legs, seen from slightly above so its black bouncy mat and blue padded edge are clearly visible, no people",
+        "a child hanging by both hands from monkey bars (a horizontal ladder of metal bars held up high on two posts at each end), feet off the ground",
+        "a short, bright crawl tunnel of rainbow-coloured fabric, its round dark opening facing us, lying on the grass, no people",
+        "a hopscotch game drawn in white chalk on a patch of grey ground: the classic pattern of single squares and pairs of squares side by side, going away from us, every square completely empty (plain chalk outlines only, NO numbers), a small flat stone in the nearest square",
+        "a thick climbing rope with big knots hanging down from a wooden beam, no people",
+        "a round blue inflatable paddling pool full of clear blue water with small ripples, a small striped beach ball floating in it"
+      ],
+      "colour": 1.15
     },
     {
       "id": "technology",
@@ -3686,7 +3701,22 @@
       "tags": [
         "#animals",
         "#englishforkids"
-      ]
+      ],
+      "picture": [
+        "a kangaroo standing on its back legs, a baby kangaroo peeping out of its pouch",
+        "a black-and-white giant panda sitting and eating green bamboo",
+        "a grey koala hugging a eucalyptus branch",
+        "a big, round, grey hippo standing, mouth closed, smiling",
+        "a camel with two humps, standing on golden sand",
+        "a green crocodile lying down, smiling with its mouth closed",
+        "a gentle black gorilla sitting calmly",
+        "a white polar bear standing on a piece of white ice",
+        "a red squirrel sitting up, holding a nut, with a big bushy tail",
+        "a small brown hedgehog with spines, a tiny nose and a red apple next to it",
+        "a small cute brown bat hanging upside down from a branch, wings half open so their shape is clear, big friendly eyes",
+        "a grey rhino standing, with two horns on its nose"
+      ],
+      "colour": 1.15
     },
     {
       "id": "actions",
@@ -4136,7 +4166,22 @@
       "tags": [
         "#colours",
         "#englishforkids"
-      ]
+      ],
+      "picture": [
+        "a red balloon",
+        "a orange balloon",
+        "a yellow balloon",
+        "a green balloon",
+        "a blue balloon",
+        "a purple balloon",
+        "a pink balloon",
+        "a brown balloon",
+        "a black balloon",
+        "a white balloon",
+        "a grey balloon",
+        "a shiny gold balloon"
+      ],
+      "colour": 1.15
     },
     {
       "id": "baby-animals",
@@ -4194,7 +4239,7 @@
         [
           "cub",
           "/kʌb/",
-          "արջի ձագ"
+          "առյուծի ձագ"
         ],
         [
           "fawn",
@@ -4211,7 +4256,22 @@
       "tags": [
         "#babyanimals",
         "#englishforkids"
-      ]
+      ],
+      "picture": [
+        "a little light-brown puppy with long floppy ears, a round nose and a wagging tail, sitting",
+        "a little grey-and-white striped kitten with pointed ears, long whiskers and a thin tail, sitting",
+        "a tiny round fluffy yellow chick with a small pointed orange beak and thin orange legs, standing next to a cracked white eggshell",
+        "a fluffy yellow duckling with a wide, flat orange bill and orange webbed feet, swimming on a small patch of blue water",
+        "a little white lamb",
+        "a little black-and-white calf with a pink nose and small ears sticking out",
+        "a little chestnut-brown foal with a short fluffy mane and tail and long thin wobbly legs",
+        "a little pink piglet",
+        "a little fluffy bunny with long ears",
+        "a little golden lion cub with round ears, big paws and a tuft on the end of its tail, fluffy and playful, no mane",
+        "a little brown fawn with white spots on its back, big ears and a short white tail",
+        "a little fluffy grey baby owl sitting on a branch"
+      ],
+      "colour": 1.15
     },
     {
       "id": "party",
@@ -4286,7 +4346,22 @@
       "tags": [
         "#partyvocabulary",
         "#englishforkids"
-      ]
+      ],
+      "picture": [
+        "one shiny red balloon with a curly string",
+        "a round birthday cake with pink icing and plain thin lit candles on top (no number-shaped candles), no writing on it",
+        "one striped birthday candle with a small flame",
+        "a present wrapped in blue paper with a big yellow ribbon and bow, no gift tag",
+        "a colourful cone-shaped party hat with dots and a pompom on top",
+        "a folded greeting card standing up like a little tent, with only a simple red heart on the front, a plain white envelope lying next to it, no writing anywhere",
+        "a small music speaker with no logo or symbols on it, only big colourful music-note shapes floating out of it",
+        "two small children dancing happily, arms in the air, wearing party hats",
+        "three small children playing musical chairs at the moment the music stops: two of them rushing to sit on two small chairs, one left standing, all laughing",
+        "a bowl full of colourful sweets in plain wrappers with no writing",
+        "a jug of orange juice and two full glasses next to it",
+        "three smiling small children standing close together, arms around each other's shoulders, wearing party hats"
+      ],
+      "colour": 1.15
     },
     {
       "id": "more-actions",

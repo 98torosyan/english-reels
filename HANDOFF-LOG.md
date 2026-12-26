@@ -451,3 +451,9 @@ Open:
 - The nightly code check now closes its old problem issues once the full check passes again.
 - The weekly report hides the views, reach, saves and shares columns while the token cannot read them, instead of showing zeros.
 - Second look, same day: the Monday report is built on every Monday run and opened once by its exact title, so a failed first try is made good by the late run; "already ran today" looks at main as it is now, not at the run's own checkout; the code check finds its open issue by exact title.
+
+## 2026-12-26 — Word sets 6: pictures for five sets that had voices
+- assets/words/{playground,wild-animals-2,colours,baby-animals,party}/sheet.png: Gemini pictures made from pictures/16-Barer-7-Gemini.txt with the style picture; every panel checked against the word order. Saved without embedded metadata.
+- reels/data/words.json: the five sets get their panel descriptions (`picture`) and the gentle colour lift (`colour` 1.15) like the other Gemini sets; baby-animals "cub" is shown as a lion cub, so its Armenian is now "առյուծի ձագ".
+- Word sets CI cuts and enlarges the pictures (the voices were already in place); autoplan then puts them at 20:00 from 28 Jan 2027, so words run to 1 Feb.
+- Waiting: 17-Barer-8 (clothes-3 plus nine new sets; their word order is fixed in that file) — the nine new sets still need words, IPA and Armenian in words.json.
