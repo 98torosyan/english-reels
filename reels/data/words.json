@@ -4184,7 +4184,7 @@
       ],
       "picture": [
         "a red balloon",
-        "a orange balloon",
+        "an orange balloon",
         "a yellow balloon",
         "a green balloon",
         "a blue balloon",
@@ -6087,7 +6087,8 @@
         "a friendly brown pony seen close up from the side, one front leg lifted so the hard dark hoof underneath is big and clear",
         "a deer's head with big branching brown antlers"
       ],
-      "colour": 1.15
+      "colour": 1.15,
+      "keep_size": true
     },
     {
       "id": "cold-animals",
