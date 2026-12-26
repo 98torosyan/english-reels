@@ -15485,6 +15485,99 @@
       "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00"
     },
     {
+      "id": "2027-01-28-words-party",
+      "date": "2027-01-28",
+      "time": "20:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "party",
+      "title": "12 words: Party time",
+      "caption": "Տոնական խնջույք · 12 անգլերեն բառ՝ նկարներով և բրիտանական արտասանությամբ 🇬🇧\n\n👂 Լսի՛ր  →  🗣️ կրկնի՛ր բարձրաձայն  →  📌 պահի՛ր\n\n1. balloon /bəˈluːn/ — փուչիկ\n2. birthday cake /ˈbɜːθdeɪ keɪk/ — ծննդյան տորթ\n3. candle /ˈkændl/ — մոմ\n4. present /ˈpreznt/ — նվեր\n5. party hat /ˈpɑːti hæt/ — տոնական գլխարկ\n6. card /kɑːd/ — բացիկ\n7. music /ˈmjuːzɪk/ — երաժշտություն\n8. dance /dɑːns/ — պարել\n9. games /ɡeɪmz/ — խաղեր\n10. sweets /swiːts/ — կոնֆետներ\n11. juice /dʒuːs/ — հյութ\n12. friends /frendz/ — ընկերներ\n\nWhich picture do you like most? 🇬🇧\nՈ՞ր նկարն է քեզ ամենաշատը դուր գալիս։ Գրի՛ր բառը 👇\n\nՈւղարկի՛ր նրան, ով անգլերեն է սովորում 📩\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#partyvocabulary #englishvocabulary #learnenglish #britishenglish #անգլերեն",
+      "review_status": "staged",
+      "render": {
+        "words": "party",
+        "music": "new/cafe-accordion.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-28-words-party/words-party.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-28-words-party/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-28-story-party",
+      "date": "2027-01-28",
+      "time": "20:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "party",
+      "title": "Party time story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "title": "Party time",
+          "words": [
+            [
+              "balloon",
+              "assets/words/party/01.jpg"
+            ],
+            [
+              "birthday cake",
+              "assets/words/party/02.jpg"
+            ],
+            [
+              "candle",
+              "assets/words/party/03.jpg"
+            ],
+            [
+              "present",
+              "assets/words/party/04.jpg"
+            ],
+            [
+              "party hat",
+              "assets/words/party/05.jpg"
+            ],
+            [
+              "card",
+              "assets/words/party/06.jpg"
+            ],
+            [
+              "music",
+              "assets/words/party/07.jpg"
+            ],
+            [
+              "dance",
+              "assets/words/party/08.jpg"
+            ],
+            [
+              "games",
+              "assets/words/party/09.jpg"
+            ],
+            [
+              "sweets",
+              "assets/words/party/10.jpg"
+            ],
+            [
+              "juice",
+              "assets/words/party/11.jpg"
+            ],
+            [
+              "friends",
+              "assets/words/party/12.jpg"
+            ]
+          ],
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-28-story-party/story.jpg"
+      }
+    },
+    {
       "id": "2027-01-10-reading-max-ice",
       "date": "2027-01-29",
       "time": "13:30",
@@ -15533,6 +15626,99 @@
       },
       "rescheduled_from": "2027-01-10 14:00",
       "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00"
+    },
+    {
+      "id": "2027-01-29-words-baby-animals",
+      "date": "2027-01-29",
+      "time": "20:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "baby-animals",
+      "title": "12 words: Baby animals",
+      "caption": "Կենդանիների ձագեր · 12 անգլերեն բառ՝ նկարներով և բրիտանական արտասանությամբ 🇬🇧\n\n👂 Լսի՛ր  →  🗣️ կրկնի՛ր բարձրաձայն  →  📌 պահի՛ր\n\n1. puppy /ˈpʌpi/ — շնիկ\n2. kitten /ˈkɪtn/ — կատվիկ\n3. chick /tʃɪk/ — ճուտ\n4. duckling /ˈdʌklɪŋ/ — բադիկ\n5. lamb /læm/ — գառնուկ\n6. calf /kɑːf/ — հորթ\n7. foal /fəʊl/ — քուռակ\n8. piglet /ˈpɪɡlət/ — խոճկոր\n9. bunny /ˈbʌni/ — ճագարիկ\n10. cub /kʌb/ — առյուծի ձագ\n11. fawn /fɔːn/ — եղնիկի ձագ\n12. owlet /ˈaʊlət/ — բվի ձագ\n\nCan you write a sentence with one of these words? 🇬🇧\nԳրի՛ր մի նախադասություն այս բառերից մեկով 👇\n\nՈւղարկի՛ր նրան, ով անգլերեն է սովորում 📩\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#babyanimals #englishvocabulary #learnenglish #britishenglish #անգլերեն",
+      "review_status": "staged",
+      "render": {
+        "words": "baby-animals",
+        "music": "new/cafe-accordion.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-29-words-baby-animals/words-baby-animals.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-29-words-baby-animals/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-29-story-baby-animals",
+      "date": "2027-01-29",
+      "time": "20:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "baby-animals",
+      "title": "Baby animals story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "title": "Baby animals",
+          "words": [
+            [
+              "puppy",
+              "assets/words/baby-animals/01.jpg"
+            ],
+            [
+              "kitten",
+              "assets/words/baby-animals/02.jpg"
+            ],
+            [
+              "chick",
+              "assets/words/baby-animals/03.jpg"
+            ],
+            [
+              "duckling",
+              "assets/words/baby-animals/04.jpg"
+            ],
+            [
+              "lamb",
+              "assets/words/baby-animals/05.jpg"
+            ],
+            [
+              "calf",
+              "assets/words/baby-animals/06.jpg"
+            ],
+            [
+              "foal",
+              "assets/words/baby-animals/07.jpg"
+            ],
+            [
+              "piglet",
+              "assets/words/baby-animals/08.jpg"
+            ],
+            [
+              "bunny",
+              "assets/words/baby-animals/09.jpg"
+            ],
+            [
+              "cub",
+              "assets/words/baby-animals/10.jpg"
+            ],
+            [
+              "fawn",
+              "assets/words/baby-animals/11.jpg"
+            ],
+            [
+              "owlet",
+              "assets/words/baby-animals/12.jpg"
+            ]
+          ],
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-29-story-baby-animals/story.jpg"
+      }
     },
     {
       "id": "2026-12-19-reading-nara-snow",
@@ -15585,6 +15771,99 @@
       "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00"
     },
     {
+      "id": "2027-01-30-words-colours",
+      "date": "2027-01-30",
+      "time": "20:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "colours",
+      "title": "12 words: Colours",
+      "caption": "Գույներ · 12 անգլերեն բառ՝ նկարներով և բրիտանական արտասանությամբ 🇬🇧\n\n👂 Լսի՛ր  →  🗣️ կրկնի՛ր բարձրաձայն  →  📌 պահի՛ր\n\n1. red /red/ — կարմիր\n2. orange /ˈɒrɪndʒ/ — նարնջագույն\n3. yellow /ˈjeləʊ/ — դեղին\n4. green /ɡriːn/ — կանաչ\n5. blue /bluː/ — կապույտ\n6. purple /ˈpɜːpl/ — մանուշակագույն\n7. pink /pɪŋk/ — վարդագույն\n8. brown /braʊn/ — շագանակագույն\n9. black /blæk/ — սև\n10. white /waɪt/ — սպիտակ\n11. grey /ɡreɪ/ — մոխրագույն\n12. gold /ɡəʊld/ — ոսկեգույն\n\nWhich picture do you like most? 🇬🇧\nՈ՞ր նկարն է քեզ ամենաշատը դուր գալիս։ Գրի՛ր բառը 👇\n\nՈւղարկի՛ր նրան, ով անգլերեն է սովորում 📩\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#colours #englishvocabulary #learnenglish #britishenglish #անգլերեն",
+      "review_status": "staged",
+      "render": {
+        "words": "colours",
+        "music": "new/cafe-accordion.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-30-words-colours/words-colours.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-30-words-colours/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-30-story-colours",
+      "date": "2027-01-30",
+      "time": "20:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "colours",
+      "title": "Colours story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "title": "Colours",
+          "words": [
+            [
+              "red",
+              "assets/words/colours/01.jpg"
+            ],
+            [
+              "orange",
+              "assets/words/colours/02.jpg"
+            ],
+            [
+              "yellow",
+              "assets/words/colours/03.jpg"
+            ],
+            [
+              "green",
+              "assets/words/colours/04.jpg"
+            ],
+            [
+              "blue",
+              "assets/words/colours/05.jpg"
+            ],
+            [
+              "purple",
+              "assets/words/colours/06.jpg"
+            ],
+            [
+              "pink",
+              "assets/words/colours/07.jpg"
+            ],
+            [
+              "brown",
+              "assets/words/colours/08.jpg"
+            ],
+            [
+              "black",
+              "assets/words/colours/09.jpg"
+            ],
+            [
+              "white",
+              "assets/words/colours/10.jpg"
+            ],
+            [
+              "grey",
+              "assets/words/colours/11.jpg"
+            ],
+            [
+              "gold",
+              "assets/words/colours/12.jpg"
+            ]
+          ],
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-30-story-colours/story.jpg"
+      }
+    },
+    {
       "id": "2027-01-11-reading-max-bridge",
       "date": "2027-01-31",
       "time": "13:30",
@@ -15633,6 +15912,99 @@
       },
       "rescheduled_from": "2027-01-11 14:00",
       "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00"
+    },
+    {
+      "id": "2027-01-31-words-playground",
+      "date": "2027-01-31",
+      "time": "20:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "playground",
+      "title": "12 words: The playground",
+      "caption": "Խաղահրապարակ · 12 անգլերեն բառ՝ նկարներով և բրիտանական արտասանությամբ 🇬🇧\n\n👂 Լսի՛ր  →  🗣️ կրկնի՛ր բարձրաձայն  →  📌 պահի՛ր\n\n1. slide /slaɪd/ — սահարան\n2. swing /swɪŋ/ — ճոճանակ\n3. seesaw /ˈsiːsɔː/ — ճոճախաղ\n4. sandpit /ˈsændpɪt/ — ավազարկղ\n5. climbing frame /ˈklaɪmɪŋ freɪm/ — մագլցելու համալիր\n6. roundabout /ˈraʊndəbaʊt/ — պտտվող կարուսել\n7. trampoline /ˈtræmpəliːn/ — բատուտ\n8. monkey bars /ˈmʌŋki bɑːz/ — հորիզոնական սանդուղք\n9. tunnel /ˈtʌnl/ — թունել\n10. hopscotch /ˈhɒpskɒtʃ/ — կլասիկներ (խաղ)\n11. rope /rəʊp/ — պարան\n12. paddling pool /ˈpædlɪŋ puːl/ — մանկական լողավազան\n\nWhich word is new for you? 🇬🇧\nՈ՞ր բառն էր քեզ համար նոր։ Գրի՛ր մեկնաբանություններում 👇\n\nՈւղարկի՛ր նրան, ով անգլերեն է սովորում 📩\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#playground #englishvocabulary #learnenglish #britishenglish #անգլերեն",
+      "review_status": "staged",
+      "render": {
+        "words": "playground",
+        "music": "new/snow-celesta.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-01-31-words-playground/words-playground.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-01-31-words-playground/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-01-31-story-playground",
+      "date": "2027-01-31",
+      "time": "20:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "playground",
+      "title": "The playground story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "title": "The playground",
+          "words": [
+            [
+              "slide",
+              "assets/words/playground/01.jpg"
+            ],
+            [
+              "swing",
+              "assets/words/playground/02.jpg"
+            ],
+            [
+              "seesaw",
+              "assets/words/playground/03.jpg"
+            ],
+            [
+              "sandpit",
+              "assets/words/playground/04.jpg"
+            ],
+            [
+              "climbing frame",
+              "assets/words/playground/05.jpg"
+            ],
+            [
+              "roundabout",
+              "assets/words/playground/06.jpg"
+            ],
+            [
+              "trampoline",
+              "assets/words/playground/07.jpg"
+            ],
+            [
+              "monkey bars",
+              "assets/words/playground/08.jpg"
+            ],
+            [
+              "tunnel",
+              "assets/words/playground/09.jpg"
+            ],
+            [
+              "hopscotch",
+              "assets/words/playground/10.jpg"
+            ],
+            [
+              "rope",
+              "assets/words/playground/11.jpg"
+            ],
+            [
+              "paddling pool",
+              "assets/words/playground/12.jpg"
+            ]
+          ],
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-31-story-playground/story.jpg"
+      }
     },
     {
       "id": "2026-12-24-reading-toby-ducks",
@@ -15685,6 +16057,99 @@
       "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00"
     },
     {
+      "id": "2027-02-01-words-wild-animals-2",
+      "date": "2027-02-01",
+      "time": "20:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "wild-animals-2",
+      "title": "12 words: More wild animals",
+      "caption": "Վայրի կենդանիներ 2 · 12 անգլերեն բառ՝ նկարներով և բրիտանական արտասանությամբ 🇬🇧\n\n👂 Լսի՛ր  →  🗣️ կրկնի՛ր բարձրաձայն  →  📌 պահի՛ր\n\n1. kangaroo /ˌkæŋɡəˈruː/ — ագեվազ\n2. panda /ˈpændə/ — պանդա\n3. koala /kəʊˈɑːlə/ — կոալա\n4. hippo /ˈhɪpəʊ/ — գետաձի\n5. camel /ˈkæml/ — ուղտ\n6. crocodile /ˈkrɒkədaɪl/ — կոկորդիլոս\n7. gorilla /ɡəˈrɪlə/ — գորիլա\n8. polar bear /ˌpəʊlə ˈbeə/ — սպիտակ արջ\n9. squirrel /ˈskwɪrəl/ — սկյուռ\n10. hedgehog /ˈhedʒhɒɡ/ — ոզնի\n11. bat /bæt/ — չղջիկ\n12. rhino /ˈraɪnəʊ/ — ռնգեղջյուր\n\nWhich word is new for you? 🇬🇧\nՈ՞ր բառն էր քեզ համար նոր։ Գրի՛ր մեկնաբանություններում 👇\n\nՈւղարկի՛ր նրան, ով անգլերեն է սովորում 📩\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#animals #englishvocabulary #learnenglish #britishenglish #անգլերեն",
+      "review_status": "staged",
+      "render": {
+        "words": "wild-animals-2",
+        "music": "new/snow-celesta.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-02-01-words-wild-animals-2/words-wild-animals-2.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-02-01-words-wild-animals-2/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-02-01-story-wild-animals-2",
+      "date": "2027-02-01",
+      "time": "20:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "wild-animals-2",
+      "title": "More wild animals story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "title": "More wild animals",
+          "words": [
+            [
+              "kangaroo",
+              "assets/words/wild-animals-2/01.jpg"
+            ],
+            [
+              "panda",
+              "assets/words/wild-animals-2/02.jpg"
+            ],
+            [
+              "koala",
+              "assets/words/wild-animals-2/03.jpg"
+            ],
+            [
+              "hippo",
+              "assets/words/wild-animals-2/04.jpg"
+            ],
+            [
+              "camel",
+              "assets/words/wild-animals-2/05.jpg"
+            ],
+            [
+              "crocodile",
+              "assets/words/wild-animals-2/06.jpg"
+            ],
+            [
+              "gorilla",
+              "assets/words/wild-animals-2/07.jpg"
+            ],
+            [
+              "polar bear",
+              "assets/words/wild-animals-2/08.jpg"
+            ],
+            [
+              "squirrel",
+              "assets/words/wild-animals-2/09.jpg"
+            ],
+            [
+              "hedgehog",
+              "assets/words/wild-animals-2/10.jpg"
+            ],
+            [
+              "bat",
+              "assets/words/wild-animals-2/11.jpg"
+            ],
+            [
+              "rhino",
+              "assets/words/wild-animals-2/12.jpg"
+            ]
+          ],
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-02-01-story-wild-animals-2/story.jpg"
+      }
+    },
+    {
       "id": "2027-01-13-reading-max-rainbow",
       "date": "2027-02-02",
       "time": "13:30",
@@ -15733,6 +16198,99 @@
       },
       "rescheduled_from": "2027-01-13 14:00",
       "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00"
+    },
+    {
+      "id": "2027-02-02-words-clothes-3",
+      "date": "2027-02-02",
+      "time": "20:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "clothes-3",
+      "title": "12 words: More clothes",
+      "caption": "Հագուստ 2 · 12 անգլերեն բառ՝ նկարներով և բրիտանական արտասանությամբ 🇬🇧\n\n👂 Լսի՛ր  →  🗣️ կրկնի՛ր բարձրաձայն  →  📌 պահի՛ր\n\n1. pyjamas /pəˈdʒɑːməz/ — գիշերազգեստ\n2. slippers /ˈslɪpəz/ — հողաթափեր\n3. wellies /ˈweliz/ — ռետինե երկարաճիտ կոշիկներ\n4. dressing gown /ˈdresɪŋ ɡaʊn/ — խալաթ\n5. tracksuit /ˈtræksuːt/ — սպորտային կոստյում\n6. hoodie /ˈhʊdi/ — կապյուշոնով սվիտեր\n7. waistcoat /ˈweɪskəʊt/ — ժիլետ\n8. apron /ˈeɪprən/ — գոգնոց\n9. shoes /ʃuːz/ — կոշիկներ\n10. tights /taɪts/ — զուգագուլպա\n11. blouse /blaʊz/ — բլուզ\n12. suit /suːt/ — կոստյում\n\nHow many words did you know? Write a number from 1 to 12! 🇬🇧\nՔանի՞ բառ գիտեիր։ Գրի՛ր թիվը 1-ից 12 👇\n\nՈւղարկի՛ր նրան, ով անգլերեն է սովորում 📩\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#clothes #englishvocabulary #learnenglish #britishenglish #անգլերեն",
+      "review_status": "staged",
+      "render": {
+        "words": "clothes-3",
+        "music": "new/snow-celesta.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-02-02-words-clothes-3/words-clothes-3.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-02-02-words-clothes-3/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-02-02-story-clothes-3",
+      "date": "2027-02-02",
+      "time": "20:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "clothes-3",
+      "title": "More clothes story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "title": "More clothes",
+          "words": [
+            [
+              "pyjamas",
+              "assets/words/clothes-3/01.jpg"
+            ],
+            [
+              "slippers",
+              "assets/words/clothes-3/02.jpg"
+            ],
+            [
+              "wellies",
+              "assets/words/clothes-3/03.jpg"
+            ],
+            [
+              "dressing gown",
+              "assets/words/clothes-3/04.jpg"
+            ],
+            [
+              "tracksuit",
+              "assets/words/clothes-3/05.jpg"
+            ],
+            [
+              "hoodie",
+              "assets/words/clothes-3/06.jpg"
+            ],
+            [
+              "waistcoat",
+              "assets/words/clothes-3/07.jpg"
+            ],
+            [
+              "apron",
+              "assets/words/clothes-3/08.jpg"
+            ],
+            [
+              "shoes",
+              "assets/words/clothes-3/09.jpg"
+            ],
+            [
+              "tights",
+              "assets/words/clothes-3/10.jpg"
+            ],
+            [
+              "blouse",
+              "assets/words/clothes-3/11.jpg"
+            ],
+            [
+              "suit",
+              "assets/words/clothes-3/12.jpg"
+            ]
+          ],
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-02-02-story-clothes-3/story.jpg"
+      }
     },
     {
       "id": "2026-12-26-reading-kiki-hello",
@@ -15785,6 +16343,99 @@
       "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00"
     },
     {
+      "id": "2027-02-03-words-animal-parts",
+      "date": "2027-02-03",
+      "time": "20:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "animal-parts",
+      "title": "12 words: Animal body parts",
+      "caption": "Կենդանիների մարմնի մասերը · 12 անգլերեն բառ՝ նկարներով և բրիտանական արտասանությամբ 🇬🇧\n\n👂 Լսի՛ր  →  🗣️ կրկնի՛ր բարձրաձայն  →  📌 պահի՛ր\n\n1. tail /teɪl/ — պոչ\n2. wing /wɪŋ/ — թև\n3. beak /biːk/ — կտուց\n4. paw /pɔː/ — թաթ\n5. claw /klɔː/ — մագիլ\n6. whiskers /ˈwɪskəz/ — բեղիկներ\n7. fin /fɪn/ — լողակ\n8. horn /hɔːn/ — եղջյուր\n9. trunk /trʌŋk/ — կնճիթ\n10. mane /meɪn/ — բաշ\n11. hoof /huːf/ — սմբակ\n12. antlers /ˈæntləz/ — ճյուղավոր եղջյուրներ\n\nWhich word is the hardest to say? 🇬🇧\nՈ՞ր բառն է ամենադժվարն արտասանել։ Գրի՛ր մեկնաբանություններում 👇\n\nՈւղարկի՛ր նրան, ով անգլերեն է սովորում 📩\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#animals #englishvocabulary #learnenglish #britishenglish #անգլերեն",
+      "review_status": "staged",
+      "render": {
+        "words": "animal-parts",
+        "music": "new/marimba-sunrise.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-02-03-words-animal-parts/words-animal-parts.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-02-03-words-animal-parts/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-02-03-story-animal-parts",
+      "date": "2027-02-03",
+      "time": "20:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "animal-parts",
+      "title": "Animal body parts story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "title": "Animal body parts",
+          "words": [
+            [
+              "tail",
+              "assets/words/animal-parts/01.jpg"
+            ],
+            [
+              "wing",
+              "assets/words/animal-parts/02.jpg"
+            ],
+            [
+              "beak",
+              "assets/words/animal-parts/03.jpg"
+            ],
+            [
+              "paw",
+              "assets/words/animal-parts/04.jpg"
+            ],
+            [
+              "claw",
+              "assets/words/animal-parts/05.jpg"
+            ],
+            [
+              "whiskers",
+              "assets/words/animal-parts/06.jpg"
+            ],
+            [
+              "fin",
+              "assets/words/animal-parts/07.jpg"
+            ],
+            [
+              "horn",
+              "assets/words/animal-parts/08.jpg"
+            ],
+            [
+              "trunk",
+              "assets/words/animal-parts/09.jpg"
+            ],
+            [
+              "mane",
+              "assets/words/animal-parts/10.jpg"
+            ],
+            [
+              "hoof",
+              "assets/words/animal-parts/11.jpg"
+            ],
+            [
+              "antlers",
+              "assets/words/animal-parts/12.jpg"
+            ]
+          ],
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-02-03-story-animal-parts/story.jpg"
+      }
+    },
+    {
       "id": "2027-01-14-reading-max-star",
       "date": "2027-02-04",
       "time": "13:30",
@@ -15833,6 +16484,99 @@
       },
       "rescheduled_from": "2027-01-14 14:00",
       "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00"
+    },
+    {
+      "id": "2027-02-04-words-rooms",
+      "date": "2027-02-04",
+      "time": "20:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "rooms",
+      "title": "12 words: Rooms in the house",
+      "caption": "Տան սենյակները · 12 անգլերեն բառ՝ նկարներով և բրիտանական արտասանությամբ 🇬🇧\n\n👂 Լսի՛ր  →  🗣️ կրկնի՛ր բարձրաձայն  →  📌 պահի՛ր\n\n1. kitchen /ˈkɪtʃɪn/ — խոհանոց\n2. bedroom /ˈbedruːm/ — ննջասենյակ\n3. bathroom /ˈbɑːθruːm/ — լոգարան\n4. living room /ˈlɪvɪŋ ruːm/ — հյուրասենյակ\n5. dining room /ˈdaɪnɪŋ ruːm/ — ճաշասենյակ\n6. hall /hɔːl/ — նախասենյակ\n7. garage /ˈɡærɑːʒ/ — ավտոտնակ\n8. attic /ˈætɪk/ — ձեղնահարկ\n9. cellar /ˈselə/ — նկուղ\n10. playroom /ˈpleɪruːm/ — խաղասենյակ\n11. shed /ʃed/ — պարտեզի տնակ\n12. garden /ˈɡɑːdn/ — այգի\n\nCan you write a sentence with one of these words? 🇬🇧\nԳրի՛ր մի նախադասություն այս բառերից մեկով 👇\n\nՈւղարկի՛ր նրան, ով անգլերեն է սովորում 📩\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#house #englishvocabulary #learnenglish #britishenglish #անգլերեն",
+      "review_status": "staged",
+      "render": {
+        "words": "rooms",
+        "music": "new/piano-glow.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-02-04-words-rooms/words-rooms.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-02-04-words-rooms/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-02-04-story-rooms",
+      "date": "2027-02-04",
+      "time": "20:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "rooms",
+      "title": "Rooms in the house story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "title": "Rooms in the house",
+          "words": [
+            [
+              "kitchen",
+              "assets/words/rooms/01.jpg"
+            ],
+            [
+              "bedroom",
+              "assets/words/rooms/02.jpg"
+            ],
+            [
+              "bathroom",
+              "assets/words/rooms/03.jpg"
+            ],
+            [
+              "living room",
+              "assets/words/rooms/04.jpg"
+            ],
+            [
+              "dining room",
+              "assets/words/rooms/05.jpg"
+            ],
+            [
+              "hall",
+              "assets/words/rooms/06.jpg"
+            ],
+            [
+              "garage",
+              "assets/words/rooms/07.jpg"
+            ],
+            [
+              "attic",
+              "assets/words/rooms/08.jpg"
+            ],
+            [
+              "cellar",
+              "assets/words/rooms/09.jpg"
+            ],
+            [
+              "playroom",
+              "assets/words/rooms/10.jpg"
+            ],
+            [
+              "shed",
+              "assets/words/rooms/11.jpg"
+            ],
+            [
+              "garden",
+              "assets/words/rooms/12.jpg"
+            ]
+          ],
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-02-04-story-rooms/story.jpg"
+      }
     },
     {
       "id": "2026-12-27-reading-molly-shoes",
@@ -15885,6 +16629,99 @@
       "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00"
     },
     {
+      "id": "2027-02-05-words-cold-animals",
+      "date": "2027-02-05",
+      "time": "20:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "cold-animals",
+      "title": "12 words: Animals in cold places",
+      "caption": "Ցուրտ վայրերի կենդանիները · 12 անգլերեն բառ՝ նկարներով և բրիտանական արտասանությամբ 🇬🇧\n\n👂 Լսի՛ր  →  🗣️ կրկնի՛ր բարձրաձայն  →  📌 պահի՛ր\n\n1. reindeer /ˈreɪndɪə/ — հյուսիսային եղջերու\n2. husky /ˈhʌski/ — հասկի\n3. walrus /ˈwɔːlrəs/ — ծովափիղ\n4. Arctic fox /ˌɑːktɪk ˈfɒks/ — բևեռային աղվես\n5. snowy owl /ˌsnəʊi ˈaʊl/ — բևեռային բու\n6. orca /ˈɔːkə/ — օրկա\n7. puffin /ˈpʌfɪn/ — ծովային թութակ\n8. moose /muːs/ — իշայծյամ\n9. snow leopard /ˌsnəʊ ˈlepəd/ — ձյան հովազ\n10. Arctic hare /ˌɑːktɪk ˈheə/ — բևեռային նապաստակ\n11. beluga /bəˈluːɡə/ — սպիտակ կետ\n12. yak /jæk/ — յակ\n\nWhich picture do you like most? 🇬🇧\nՈ՞ր նկարն է քեզ ամենաշատը դուր գալիս։ Գրի՛ր բառը 👇\n\nՈւղարկի՛ր նրան, ով անգլերեն է սովորում 📩\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#animals #englishvocabulary #learnenglish #britishenglish #անգլերեն",
+      "review_status": "staged",
+      "render": {
+        "words": "cold-animals",
+        "music": "new/snow-celesta.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-02-05-words-cold-animals/words-cold-animals.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-02-05-words-cold-animals/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-02-05-story-cold-animals",
+      "date": "2027-02-05",
+      "time": "20:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "cold-animals",
+      "title": "Animals in cold places story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "title": "Animals in cold places",
+          "words": [
+            [
+              "reindeer",
+              "assets/words/cold-animals/01.jpg"
+            ],
+            [
+              "husky",
+              "assets/words/cold-animals/02.jpg"
+            ],
+            [
+              "walrus",
+              "assets/words/cold-animals/03.jpg"
+            ],
+            [
+              "Arctic fox",
+              "assets/words/cold-animals/04.jpg"
+            ],
+            [
+              "snowy owl",
+              "assets/words/cold-animals/05.jpg"
+            ],
+            [
+              "orca",
+              "assets/words/cold-animals/06.jpg"
+            ],
+            [
+              "puffin",
+              "assets/words/cold-animals/07.jpg"
+            ],
+            [
+              "moose",
+              "assets/words/cold-animals/08.jpg"
+            ],
+            [
+              "snow leopard",
+              "assets/words/cold-animals/09.jpg"
+            ],
+            [
+              "Arctic hare",
+              "assets/words/cold-animals/10.jpg"
+            ],
+            [
+              "beluga",
+              "assets/words/cold-animals/11.jpg"
+            ],
+            [
+              "yak",
+              "assets/words/cold-animals/12.jpg"
+            ]
+          ],
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-02-05-story-cold-animals/story.jpg"
+      }
+    },
+    {
       "id": "2026-12-28-reading-oliver-sandwich",
       "date": "2027-02-06",
       "time": "13:30",
@@ -15933,6 +16770,99 @@
       },
       "rescheduled_from": "2026-12-28 10:30",
       "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00"
+    },
+    {
+      "id": "2027-02-06-words-more-kitchen",
+      "date": "2027-02-06",
+      "time": "20:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "more-kitchen",
+      "title": "12 words: More kitchen things",
+      "caption": "Խոհանոցային իրեր 2 · 12 անգլերեն բառ՝ նկարներով և բրիտանական արտասանությամբ 🇬🇧\n\n👂 Լսի՛ր  →  🗣️ կրկնի՛ր բարձրաձայն  →  📌 պահի՛ր\n\n1. cup /kʌp/ — բաժակ\n2. saucer /ˈsɔːsə/ — ափսեիկ\n3. jug /dʒʌɡ/ — սափոր\n4. toaster /ˈtəʊstə/ — տոստեր\n5. microwave /ˈmaɪkrəweɪv/ — միկրոալիքային վառարան\n6. dishwasher /ˈdɪʃwɒʃə/ — աման լվացող մեքենա\n7. tap /tæp/ — ծորակ\n8. chopping board /ˈtʃɒpɪŋ bɔːd/ — կտրատելու տախտակ\n9. ladle /ˈleɪdl/ — շերեփ\n10. grater /ˈɡreɪtə/ — քերիչ\n11. tray /treɪ/ — սկուտեղ\n12. napkin /ˈnæpkɪn/ — անձեռոցիկ\n\nWhich word is new for you? 🇬🇧\nՈ՞ր բառն էր քեզ համար նոր։ Գրի՛ր մեկնաբանություններում 👇\n\nՈւղարկի՛ր նրան, ով անգլերեն է սովորում 📩\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#kitchen #englishvocabulary #learnenglish #britishenglish #անգլերեն",
+      "review_status": "staged",
+      "render": {
+        "words": "more-kitchen",
+        "music": "new/cafe-accordion.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-02-06-words-more-kitchen/words-more-kitchen.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-02-06-words-more-kitchen/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-02-06-story-more-kitchen",
+      "date": "2027-02-06",
+      "time": "20:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "more-kitchen",
+      "title": "More kitchen things story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "title": "More kitchen things",
+          "words": [
+            [
+              "cup",
+              "assets/words/more-kitchen/01.jpg"
+            ],
+            [
+              "saucer",
+              "assets/words/more-kitchen/02.jpg"
+            ],
+            [
+              "jug",
+              "assets/words/more-kitchen/03.jpg"
+            ],
+            [
+              "toaster",
+              "assets/words/more-kitchen/04.jpg"
+            ],
+            [
+              "microwave",
+              "assets/words/more-kitchen/05.jpg"
+            ],
+            [
+              "dishwasher",
+              "assets/words/more-kitchen/06.jpg"
+            ],
+            [
+              "tap",
+              "assets/words/more-kitchen/07.jpg"
+            ],
+            [
+              "chopping board",
+              "assets/words/more-kitchen/08.jpg"
+            ],
+            [
+              "ladle",
+              "assets/words/more-kitchen/09.jpg"
+            ],
+            [
+              "grater",
+              "assets/words/more-kitchen/10.jpg"
+            ],
+            [
+              "tray",
+              "assets/words/more-kitchen/11.jpg"
+            ],
+            [
+              "napkin",
+              "assets/words/more-kitchen/12.jpg"
+            ]
+          ],
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-02-06-story-more-kitchen/story.jpg"
+      }
     },
     {
       "id": "2026-12-29-reading-eva-snow",
@@ -15985,6 +16915,99 @@
       "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00"
     },
     {
+      "id": "2027-02-07-words-wild-animals-3",
+      "date": "2027-02-07",
+      "time": "20:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "wild-animals-3",
+      "title": "12 words: Even more wild animals",
+      "caption": "Վայրի կենդանիներ 3 · 12 անգլերեն բառ՝ նկարներով և բրիտանական արտասանությամբ 🇬🇧\n\n👂 Լսի՛ր  →  🗣️ կրկնի՛ր բարձրաձայն  →  📌 պահի՛ր\n\n1. frog /frɒɡ/ — գորտ\n2. toucan /ˈtuːkæn/ — տուկան\n3. sloth /sləʊθ/ — ծուլիկ\n4. chameleon /kəˈmiːliən/ — քամելեոն\n5. leopard /ˈlepəd/ — ընձառյուծ\n6. lemur /ˈliːmə/ — լեմուր\n7. orangutan /ɔːˌræŋuːˈtæn/ — օրանգուտան\n8. meerkat /ˈmɪəkæt/ — սուրիկատ\n9. anteater /ˈæntiːtə/ — մրջնակեր\n10. armadillo /ˌɑːməˈdɪləʊ/ — զրահակիր\n11. hummingbird /ˈhʌmɪŋbɜːd/ — կոլիբրի\n12. otter /ˈɒtə/ — ջրասամույր\n\nHow many words did you know? Write a number from 1 to 12! 🇬🇧\nՔանի՞ բառ գիտեիր։ Գրի՛ր թիվը 1-ից 12 👇\n\nՈւղարկի՛ր նրան, ով անգլերեն է սովորում 📩\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#animals #englishvocabulary #learnenglish #britishenglish #անգլերեն",
+      "review_status": "staged",
+      "render": {
+        "words": "wild-animals-3",
+        "music": "new/kalimba-steps.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-02-07-words-wild-animals-3/words-wild-animals-3.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-02-07-words-wild-animals-3/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-02-07-story-wild-animals-3",
+      "date": "2027-02-07",
+      "time": "20:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "wild-animals-3",
+      "title": "Even more wild animals story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "title": "Even more wild animals",
+          "words": [
+            [
+              "frog",
+              "assets/words/wild-animals-3/01.jpg"
+            ],
+            [
+              "toucan",
+              "assets/words/wild-animals-3/02.jpg"
+            ],
+            [
+              "sloth",
+              "assets/words/wild-animals-3/03.jpg"
+            ],
+            [
+              "chameleon",
+              "assets/words/wild-animals-3/04.jpg"
+            ],
+            [
+              "leopard",
+              "assets/words/wild-animals-3/05.jpg"
+            ],
+            [
+              "lemur",
+              "assets/words/wild-animals-3/06.jpg"
+            ],
+            [
+              "orangutan",
+              "assets/words/wild-animals-3/07.jpg"
+            ],
+            [
+              "meerkat",
+              "assets/words/wild-animals-3/08.jpg"
+            ],
+            [
+              "anteater",
+              "assets/words/wild-animals-3/09.jpg"
+            ],
+            [
+              "armadillo",
+              "assets/words/wild-animals-3/10.jpg"
+            ],
+            [
+              "hummingbird",
+              "assets/words/wild-animals-3/11.jpg"
+            ],
+            [
+              "otter",
+              "assets/words/wild-animals-3/12.jpg"
+            ]
+          ],
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-02-07-story-wild-animals-3/story.jpg"
+      }
+    },
+    {
       "id": "2027-01-06-reading-maple-angels",
       "date": "2027-02-08",
       "time": "13:30",
@@ -16035,6 +17058,99 @@
       "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00"
     },
     {
+      "id": "2027-02-08-words-more-food",
+      "date": "2027-02-08",
+      "time": "20:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "more-food",
+      "title": "12 words: More food",
+      "caption": "Ուտելիք 2 · 12 անգլերեն բառ՝ նկարներով և բրիտանական արտասանությամբ 🇬🇧\n\n👂 Լսի՛ր  →  🗣️ կրկնի՛ր բարձրաձայն  →  📌 պահի՛ր\n\n1. noodles /ˈnuːdlz/ — արիշտա\n2. dumplings /ˈdʌmplɪŋz/ — պելմենի\n3. hot dog /ˈhɒt dɒɡ/ — հոթ-դոգ\n4. fish fingers /ˌfɪʃ ˈfɪŋɡəz/ — ձկան ձողիկներ\n5. ham /hæm/ — խոզապուխտ\n6. jelly /ˈdʒeli/ — ժելե\n7. fried egg /ˌfraɪd ˈeɡ/ — տապակած ձու\n8. bagel /ˈbeɪɡl/ — բեյգլ\n9. peanut butter /ˌpiːnʌt ˈbʌtə/ — գետնանուշի կարագ\n10. olives /ˈɒlɪvz/ — ձիթապտուղ\n11. sweetcorn /ˈswiːtkɔːn/ — եգիպտացորեն\n12. mashed potato /ˌmæʃt pəˈteɪtəʊ/ — կարտոֆիլի պյուրե\n\nWhich word is the hardest to say? 🇬🇧\nՈ՞ր բառն է ամենադժվարն արտասանել։ Գրի՛ր մեկնաբանություններում 👇\n\nՈւղարկի՛ր նրան, ով անգլերեն է սովորում 📩\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#food #englishvocabulary #learnenglish #britishenglish #անգլերեն",
+      "review_status": "staged",
+      "render": {
+        "words": "more-food",
+        "music": "new/cafe-accordion.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-02-08-words-more-food/words-more-food.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-02-08-words-more-food/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-02-08-story-more-food",
+      "date": "2027-02-08",
+      "time": "20:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "more-food",
+      "title": "More food story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "title": "More food",
+          "words": [
+            [
+              "noodles",
+              "assets/words/more-food/01.jpg"
+            ],
+            [
+              "dumplings",
+              "assets/words/more-food/02.jpg"
+            ],
+            [
+              "hot dog",
+              "assets/words/more-food/03.jpg"
+            ],
+            [
+              "fish fingers",
+              "assets/words/more-food/04.jpg"
+            ],
+            [
+              "ham",
+              "assets/words/more-food/05.jpg"
+            ],
+            [
+              "jelly",
+              "assets/words/more-food/06.jpg"
+            ],
+            [
+              "fried egg",
+              "assets/words/more-food/07.jpg"
+            ],
+            [
+              "bagel",
+              "assets/words/more-food/08.jpg"
+            ],
+            [
+              "peanut butter",
+              "assets/words/more-food/09.jpg"
+            ],
+            [
+              "olives",
+              "assets/words/more-food/10.jpg"
+            ],
+            [
+              "sweetcorn",
+              "assets/words/more-food/11.jpg"
+            ],
+            [
+              "mashed potato",
+              "assets/words/more-food/12.jpg"
+            ]
+          ],
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-02-08-story-more-food/story.jpg"
+      }
+    },
+    {
       "id": "2027-01-19-reading-zoe-park",
       "date": "2027-02-09",
       "time": "13:30",
@@ -16083,6 +17199,99 @@
       },
       "rescheduled_from": "2027-01-19 10:30",
       "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00"
+    },
+    {
+      "id": "2027-02-09-words-more-sports",
+      "date": "2027-02-09",
+      "time": "20:00",
+      "timezone": "Asia/Yerevan",
+      "type": "REEL",
+      "format": "REELS",
+      "kind": "words",
+      "content_id": "more-sports",
+      "title": "12 words: More sports things",
+      "caption": "Սպորտային պարագաներ 2 · 12 անգլերեն բառ՝ նկարներով և բրիտանական արտասանությամբ 🇬🇧\n\n👂 Լսի՛ր  →  🗣️ կրկնի՛ր բարձրաձայն  →  📌 պահի՛ր\n\n1. volleyball /ˈvɒlibɔːl/ — վոլեյբոլի գնդակ\n2. rugby ball /ˈrʌɡbi bɔːl/ — ռեգբիի գնդակ\n3. golf club /ˈɡɒlf klʌb/ — գոլֆի մական\n4. hockey stick /ˈhɒki stɪk/ — հոկեյի մական\n5. baseball bat /ˈbeɪsbɔːl bæt/ — բեյսբոլի մահակ\n6. boxing gloves /ˈbɒksɪŋ ɡlʌvz/ — բռնցքամարտի ձեռնոցներ\n7. badminton racket /ˈbædmɪntən ˌrækɪt/ — բադմինտոնի ռակետ\n8. table tennis bat /ˈteɪbl ˌtenɪs bæt/ — սեղանի թենիսի ռակետ\n9. frisbee /ˈfrɪzbi/ — ֆրիսբի\n10. bowling ball /ˈbəʊlɪŋ bɔːl/ — բոուլինգի գնդակ\n11. roller skates /ˈrəʊlə skeɪts/ — անվաչմուշկներ\n12. surfboard /ˈsɜːfbɔːd/ — սերֆի տախտակ\n\nCan you write a sentence with one of these words? 🇬🇧\nԳրի՛ր մի նախադասություն այս բառերից մեկով 👇\n\nՈւղարկի՛ր նրան, ով անգլերեն է սովորում 📩\n\nԱնհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n#sports #englishvocabulary #learnenglish #britishenglish #անգլերեն",
+      "review_status": "staged",
+      "render": {
+        "words": "more-sports",
+        "music": "new/warm-guitar.m4a"
+      },
+      "media": {
+        "video_url": "https://98torosyan.github.io/english-reels-media/2027-02-09-words-more-sports/words-more-sports.mp4",
+        "cover_url": "https://98torosyan.github.io/english-reels-media/2027-02-09-words-more-sports/cover.jpg"
+      }
+    },
+    {
+      "id": "2027-02-09-story-more-sports",
+      "date": "2027-02-09",
+      "time": "20:30",
+      "timezone": "Asia/Yerevan",
+      "type": "STORY",
+      "format": "STORIES",
+      "kind": "story-video",
+      "content_id": "more-sports",
+      "title": "More sports things story",
+      "caption": "",
+      "review_status": "staged",
+      "render": {
+        "story_card": {
+          "title": "More sports things",
+          "words": [
+            [
+              "volleyball",
+              "assets/words/more-sports/01.jpg"
+            ],
+            [
+              "rugby ball",
+              "assets/words/more-sports/02.jpg"
+            ],
+            [
+              "golf club",
+              "assets/words/more-sports/03.jpg"
+            ],
+            [
+              "hockey stick",
+              "assets/words/more-sports/04.jpg"
+            ],
+            [
+              "baseball bat",
+              "assets/words/more-sports/05.jpg"
+            ],
+            [
+              "boxing gloves",
+              "assets/words/more-sports/06.jpg"
+            ],
+            [
+              "badminton racket",
+              "assets/words/more-sports/07.jpg"
+            ],
+            [
+              "table tennis bat",
+              "assets/words/more-sports/08.jpg"
+            ],
+            [
+              "frisbee",
+              "assets/words/more-sports/09.jpg"
+            ],
+            [
+              "bowling ball",
+              "assets/words/more-sports/10.jpg"
+            ],
+            [
+              "roller skates",
+              "assets/words/more-sports/11.jpg"
+            ],
+            [
+              "surfboard",
+              "assets/words/more-sports/12.jpg"
+            ]
+          ],
+          "style": "peach"
+        }
+      },
+      "media": {
+        "image_url": "https://98torosyan.github.io/english-reels-media/2027-02-09-story-more-sports/story.jpg"
+      }
     },
     {
       "id": "2027-01-24-reading-mia-haircut",
