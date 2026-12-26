@@ -46,7 +46,9 @@ ANIMAL_SETS = {"farm-animals", "pets", "wild-animals", "wild-animals-2", "sea-an
 WORD_LOOKS = {"more-opposites": "opposites", "more-actions": "actions", "even-more-actions": "actions", "daily-routine": "actions",
               "more-toys": "toys", "more-fruit": "fruit", "more-vegetables": "vegetables",
               "face-and-body": "body", "vehicles": "transport", "forest": "nature",
-              "more-kitchen": "kitchen", "more-sports": "sports", "rooms": "house", "more-food": "snacks-and-drinks"}
+              "more-kitchen": "kitchen", "more-sports": "sports", "rooms": "house", "living-room": "house", "colours": "party",
+              "breakfast": "food", "dinner": "food", "snacks-and-drinks": "food", "more-food": "food",
+              "winter-clothes": "clothes", "summer-clothes": "clothes", "clothes-3": "clothes"}
 LOOK_WINDOW = 4   # how many days later a post may go to keep look-alikes off neighbouring days
 
 

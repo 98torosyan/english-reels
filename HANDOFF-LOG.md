@@ -455,6 +455,7 @@ Open:
 ## 2026-12-26 — Word sets 6: thirteen sets get pictures (seven of them new)
 - assets/words/<id>/sheet.png for playground, wild-animals-2, colours, baby-animals, party (pictures/16-Barer-7-Gemini.txt) and clothes-3, rooms, more-kitchen, more-food, animal-parts, cold-animals, wild-animals-3, more-sports (pictures/17-Barer-8.txt). Gemini pictures with the style picture; every panel checked against the word order. Saved without embedded metadata.
 - reels/data/words.json: all thirteen get their panel descriptions (`picture`) and the gentle colour lift (`colour` 1.15) like the other Gemini sets; seven new sets with British IPA and Armenian. baby-animals "cub" is shown as a lion cub, so its Armenian is now "առյուծի ձագ". "cup" is also in sports (the prize cup); in more-kitchen it is a teacup, on purpose.
-- publish/autoplan.py: the three new animal sets count as "animals", and more-kitchen, more-sports, rooms and more-food are kept off the days next to their look-alikes.
-- Word sets CI cuts and enlarges the pictures and makes the voices of the new sets; autoplan puts them at 20:00 from 28 Jan 2027.
+- publish/autoplan.py: the three new animal sets count as "animals"; new look groups keep look-alikes off neighbouring days (food: breakfast, dinner, snacks-and-drinks, more-food; clothes: winter, summer, clothes-3; house: rooms, living-room; colours with party, whose pictures are balloons too; more-kitchen, more-sports).
+- publish/plan_words.py ORDER: the January sets listed so the animal sets fall every other day with no empty evening.
+- Word sets CI cuts and enlarges the pictures and makes the voices; dry run: autoplan puts the thirteen at 20:00 from 28 Jan to 9 Feb 2027, no gaps (13:30 runs to 10 Feb).
 - Waiting: instruments-2 and containers (pictures 9 and 10 of 17-Barer-8): their words, IPA and Armenian still need adding when the pictures come.

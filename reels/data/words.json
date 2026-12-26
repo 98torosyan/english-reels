@@ -5835,7 +5835,7 @@
         [
           "saucer",
           "/ˈsɔːsə/",
-          "պնակ"
+          "ափսեիկ"
         ],
         [
           "jug",
@@ -5929,7 +5929,7 @@
         ],
         [
           "hot dog",
-          "/ˌhɒt ˈdɒɡ/",
+          "/ˈhɒt dɒɡ/",
           "հոթ-դոգ"
         ],
         [
@@ -5950,7 +5950,7 @@
         [
           "fried egg",
           "/ˌfraɪd ˈeɡ/",
-          "ձվածեղ"
+          "տապակած ձու"
         ],
         [
           "bagel",
@@ -6030,7 +6030,7 @@
         [
           "claw",
           "/klɔː/",
-          "ճանկ"
+          "մագիլ"
         ],
         [
           "whiskers",
@@ -6113,7 +6113,7 @@
           "ծովափիղ"
         ],
         [
-          "arctic fox",
+          "Arctic fox",
           "/ˌɑːktɪk ˈfɒks/",
           "բևեռային աղվես"
         ],
@@ -6143,7 +6143,7 @@
           "ձյան հովազ"
         ],
         [
-          "arctic hare",
+          "Arctic hare",
           "/ˌɑːktɪk ˈheə/",
           "բևեռային նապաստակ"
         ],
@@ -6181,10 +6181,10 @@
     },
     {
       "id": "wild-animals-3",
-      "title": "Wild animals 3",
+      "title": "Even more wild animals",
       "title_hy": "Վայրի կենդանիներ 3",
       "music": "new/kalimba-steps.m4a",
-      "intro": "Let's learn some new words! Wild animals 3.",
+      "intro": "Let's learn some new words! Even more wild animals.",
       "outro": "Well done! Save this and say them again tomorrow.",
       "words": [
         [
@@ -6200,7 +6200,7 @@
         [
           "sloth",
           "/sləʊθ/",
-          "ծույլ"
+          "ծուլիկ"
         ],
         [
           "chameleon",
@@ -6323,9 +6323,9 @@
           "ֆրիսբի"
         ],
         [
-          "bowling",
-          "/ˈbəʊlɪŋ/",
-          "բոուլինգ"
+          "bowling ball",
+          "/ˈbəʊlɪŋ bɔːl/",
+          "բոուլինգի գնդակ"
         ],
         [
           "roller skates",
