@@ -6586,7 +6586,7 @@
         [
           "sunshine",
           "/ˈsʌnʃaɪn/",
-          "արևի լույս"
+          "արևի շողեր"
         ],
         [
           "hail",
@@ -6619,13 +6619,13 @@
         "the same round tree in summer, full of thick dark-green leaves, under a bright blue sky, with green grass below it",
         "the same round tree in autumn, with orange, red and yellow leaves, and fallen leaves on the ground around it",
         "the same round tree in winter, with bare brown branches covered in white snow, on snowy ground",
-        "sunrise: a big orange sun just coming up over green hills, the sky above it glowing pink and yellow",
-        "sunset: a big red-orange sun going down behind the sea, the sky purple and orange, the water shining",
-        "a wide, clear, bright blue sky with two small white clouds, over a thin strip of green grass at the bottom",
-        "warm golden sunshine: bright rays of sunlight shining down through the clouds onto a small field of yellow flowers",
+        "sunrise in the morning: a big orange sun just coming up over green hills, the sky glowing pink and yellow, a rooster on a wooden fence crowing and small birds flying up",
+        "sunset in the evening: a big red-orange sun going down behind the sea, the sky purple and orange, the first two small stars above, a little house on the shore with one warm lit window",
+        "a wide, clear, bright blue sky with no clouds at all, two small birds flying high, over a thin strip of green grass at the bottom",
+        "warm golden sunshine: wide bright rays of sunlight shining down from behind a cloud onto a small field of yellow flowers, with the sun itself hidden and only its rays showing",
         "hail: many small round white balls of ice bouncing on green grass, falling from a grey cloud",
         "frost: green leaves and grass covered in white, sparkly ice crystals on a cold, sunny morning",
-        "a red ball on bright sunny grass with its long, dark shadow stretching out next to it",
+        "a long, dark shadow stretching across bright sunny grass: the shadow is big and fills most of the panel, and the small red ball that makes it sits at one end",
         "a big, round, glowing full moon in a dark-blue night sky, above dark hills"
       ],
       "colour": 1.15
@@ -6659,9 +6659,9 @@
           "լոգարանի գորգիկ"
         ],
         [
-          "flannel",
-          "/ˈflænl/",
-          "լվացվելու շորիկ"
+          "toilet brush",
+          "/ˈtɔɪlət brʌʃ/",
+          "զուգարանի խոզանակ"
         ],
         [
           "towel rail",
@@ -6681,7 +6681,7 @@
         [
           "nail clippers",
           "/ˈneɪl ˌklɪpəz/",
-          "եղունգ կտրիչ"
+          "եղունգկտրիչ"
         ],
         [
           "bubble bath",
@@ -6709,13 +6709,13 @@
         "one white roll of toilet paper, standing on its own",
         "a bright pink hairdryer with a black cable, on its own",
         "a soft, fluffy light-blue bath mat lying flat on the floor, plain with no pattern",
-        "a small folded square of soft green cloth for washing your face, with a little loop on one corner",
+        "a white toilet brush with a long handle standing in its round white holder, on its own",
         "a shiny silver towel rail on a plain wall with one folded orange towel hanging on it",
-        "a small round white set of bathroom scales on the floor, with a plain round dial with no numbers",
+        "a flat square white bathroom scale on the floor, with a small round dial window at the front with no numbers",
         "a small clear pot full of white cotton buds: thin white sticks with a fluffy cotton tip at each end",
         "a small pair of shiny silver nail clippers, on its own",
-        "a big purple bottle of bubble bath with a white cap, no label, and a heap of white bubbles beside it",
-        "a tall green bottle of shower gel with a flip-top cap, no label, and a small blob of green gel beside it",
+        "a big purple bottle of bubble bath with a white cap, no label, next to a huge foamy heap of white bubbles that is bigger than the bottle",
+        "a tall green bottle of shower gel with a flip-top cap, no label, and a shiny, clear green blob of gel in an open hand next to it, with no bubbles",
         "a pink plastic shower cap with an elastic frilly edge and small white dots, on its own"
       ],
       "colour": 1.15
@@ -6751,7 +6751,7 @@
         [
           "mechanic",
           "/məˈkænɪk/",
-          "մեխանիկ"
+          "ավտոմեխանիկ"
         ],
         [
           "cleaner",
@@ -6789,21 +6789,21 @@
           "գրադարանավար"
         ]
       ],
-      "emoji": "🧑‍🍳",
+      "emoji": "🧑‍🔧",
       "tags": [
         "#jobs",
         "#englishvocabulary"
       ],
       "picture": [
         "a vet in a pale-green tunic gently listening to a small puppy's heart with a stethoscope, the puppy on a table",
-        "a hairdresser with scissors and a comb cutting a smiling child's hair; the child sits in a big chair with a cape on",
+        "a hairdresser with scissors and a comb cutting the hair of a smiling child, who sits in a big chair with a cape on",
         "a baker in a white hat and apron holding a big wooden tray of fresh golden loaves of bread",
         "a waiter in a black waistcoat and white shirt carrying a round tray with two glasses of orange juice",
         "a mechanic in blue overalls holding a big spanner next to a red car with its bonnet open",
         "a cleaner in a light-blue uniform mopping a shiny floor, with a yellow bucket next to them",
         "a photographer holding a big black camera up to their eye, taking a photo",
         "a singer in a sparkly blue outfit singing happily into a microphone on a stand, with a few music notes around",
-        "a bus driver in a dark-blue jacket smiling at the big steering wheel of a bus, seen through the front window",
+        "a big, close view of a bus driver in a dark-blue jacket sitting at the big steering wheel and smiling; only the driver's seat and wheel show, not the whole bus",
         "a gardener in a green apron and a straw hat planting a small flower in the soil, with a watering can nearby",
         "a shop assistant in a red shop apron standing behind a counter, smiling and handing over a paper bag",
         "a librarian in a cardigan and glasses putting a book on a tall wooden shelf full of colourful books"
@@ -6859,9 +6859,9 @@
           "խուրմա"
         ],
         [
-          "cranberry",
-          "/ˈkrænbəri/",
-          "լոռամիրգ"
+          "guava",
+          "/ˈɡwɑːvə/",
+          "գուավա"
         ],
         [
           "gooseberry",
@@ -6870,7 +6870,7 @@
         ],
         [
           "redcurrants",
-          "/ˈredkʌrənts/",
+          "/ˌredˈkʌrənts/",
           "կարմիր հաղարջ"
         ],
         [
@@ -6879,22 +6879,22 @@
           "կարամբոլա"
         ]
       ],
-      "emoji": "🥭",
+      "emoji": "🍈",
       "tags": [
         "#fruit",
         "#englishforkids"
       ],
       "picture": [
         "one whole round yellow-pink grapefruit next to one half cut open, showing pink juicy inside",
-        "one big shiny black blackberry with a small green leaf, on its own",
+        "three big shiny black blackberries with a small green leaf",
         "one whole long orange-yellow papaya next to one half cut open, showing orange inside and small black seeds",
         "three lychees: two with bumpy red skin and one peeled, white, round and shiny",
-        "one smooth, shiny red-and-yellow nectarine with a small green leaf, on its own",
+        "one smooth, shiny red-and-yellow nectarine next to one half cut open, showing yellow inside and a brown stone",
         "one round purple passion fruit next to one half cut open, showing yellow juicy inside with black seeds",
         "one bright pink dragon fruit with green tips next to one half cut open, showing white inside with tiny black seeds",
         "one round, shiny orange persimmon with a green four-leaf top, on its own",
-        "a small heap of shiny round dark-red cranberries",
-        "three round light-green gooseberries with thin pale stripes, on a little stem with a leaf",
+        "one whole round green guava next to one half cut open, showing pink inside with small pale seeds",
+        "three round light-green gooseberries, a little see-through and slightly hairy, with thin pale stripes, on a little stem with a leaf",
         "a long bunch of small, shiny, round red redcurrants hanging from a thin green stem",
         "one shiny yellow star fruit next to two slices cut across, each slice shaped like a five-pointed star"
       ],
@@ -6964,9 +6964,9 @@
           "կպչուն թերթիկներ"
         ],
         [
-          "whiteboard",
-          "/ˈwaɪtbɔːd/",
-          "սպիտակ գրատախտակ"
+          "globe",
+          "/ɡləʊb/",
+          "գլոբուս"
         ]
       ],
       "emoji": "📎",
@@ -6980,13 +6980,13 @@
         "a bright blue plastic folder, a little open, with plain white paper inside",
         "a plain white envelope, closed, with nothing written on it",
         "one small square postage stamp with wavy edges, showing a little painted red flower, with no letters or numbers",
-        "a grey calculator with a plain grey screen and blank round buttons with no numbers or signs on them",
+        "a grey calculator with a plain empty grey screen and blank buttons that are plain smooth grey and orange circles with nothing on them",
         "a bright yellow highlighter pen with its cap off, and a short thick yellow line on a white piece of paper next to it",
         "four drawing pins with round coloured heads (red, blue, green and yellow) stuck in a small cork board",
         "a black hole punch, and a white sheet of paper with two round holes next to it",
         "a small notepad with a spiral at the top and plain lined pages, a pencil lying on it",
         "a small stack of square sticky notes in bright yellow, pink and green, with one note stuck on top a little crooked",
-        "a clean white whiteboard on a stand with a red and a blue marker on its little shelf, nothing written on it"
+        "a small globe of the Earth on a wooden stand, with blue seas and green and brown land, no writing or lines on it"
       ],
       "colour": 1.15
     }
