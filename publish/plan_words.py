@@ -16,7 +16,9 @@ ORDER = ["winter-clothes", "breakfast", "fruit", "kitchen", "toys", "weather", "
          "colours", "more-vegetables", "actions", "nature", "baby-animals", "more-fruit", "playground", "camping",
          "garden", "seaside", "summer-clothes",
          # the January sets: animals every other day
-         "wild-animals-2", "clothes-3", "animal-parts", "rooms", "cold-animals", "more-kitchen", "wild-animals-3", "more-food", "more-sports", "home-things", "at-the-doctors"]
+         "wild-animals-2", "clothes-3", "animal-parts", "rooms", "cold-animals", "more-kitchen", "wild-animals-3", "more-food", "more-sports", "home-things", "at-the-doctors",
+         # file 19: five easy sets, each next to a different kind of picture
+         "seasons-and-sky", "more-bathroom", "fruit-3", "more-jobs", "on-the-desk"]
 
 
 def ready(s):
