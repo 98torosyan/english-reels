@@ -10967,7 +10967,7 @@
       "content_id": "feelings",
       "title": "Feelings story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "title": "Feelings",
@@ -11028,7 +11028,13 @@
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-27-story-feelings/story.jpg"
       },
       "rescheduled_from": "2026-12-27 17:30",
-      "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00"
+      "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00",
+      "hashtags": [],
+      "tried_at": "2026-12-27T20:36:39+04:00",
+      "container_id": "17940123204242156",
+      "container_at": "2026-12-27T20:36:39+04:00",
+      "published_at": "2026-12-27T20:36+04:00",
+      "ig_media_id": "18020118435004462"
     },
     {
       "id": "2026-12-30-reading-giftmum",
