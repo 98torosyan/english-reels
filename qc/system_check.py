@@ -5,9 +5,11 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "publish"))
+from caption_reach import improve  # noqa: E402
 BASE = "https://98torosyan.github.io/english-reels-media/"
 EMOJI = re.compile("[\U0001F000-\U0001FAFF☀-➿⬀-⯿️✅❌✔✖✨]")
-FORBIDDEN = re.compile(r"\b(AI|ChatGPT|Claude|Codex|generated)\b")
+FORBIDDEN = re.compile(r"\b(AI|ChatGPT|GPT|OpenAI|Gemini|Claude|Codex|Midjourney|DALL-E|generated|Anthropic)\b", re.I)
 fails, warns = [], []
 def fail(m): fails.append(m)
 def warn(m): warns.append(m)
@@ -47,6 +49,11 @@ def main():
         cap = i.get("caption", "")
         if EMOJI.search(cap) and i.get("kind") not in ("words", "say"): fail(f"{iid}: emoji in caption: {EMOJI.findall(cap)}")   # word reel captions use emoji by design
         if FORBIDDEN.search(cap): fail(f"{iid}: forbidden word in caption")
+        if i["format"] != "STORIES" and st == "staged" and cap.strip():
+            posted = improve(i)   # the caption as it really goes out (hook line, five hashtags)
+            if FORBIDDEN.search(posted): fail(f"{iid}: forbidden word in the posted caption")
+            if not 3 <= posted.split("\n")[-1].count("#") <= 5: warn(f"{iid}: the posted caption does not end with 3-5 hashtags")
+            if i.get("kind") == "reading" and "?" not in posted.split("Թարգմանություն՝")[-1]: warn(f"{iid}: no question for comments")
         if len(cap) > 2200: fail(f"{iid}: caption too long ({len(cap)})")
         if cap.count("#") > 30: fail(f"{iid}: too many hashtags")
         if i["format"] != "STORIES" and st in {"staged", "approved"}:

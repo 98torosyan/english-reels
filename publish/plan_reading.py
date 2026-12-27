@@ -12,12 +12,27 @@ BASE = "https://98torosyan.github.io/english-reels-media"
 REEL_AT = "13:30"   # one reading a day from 24 Dec 2026
 
 
+QUESTIONS = [   # one question for comments (no emoji: the reading captions stay plain)
+    ("Which new word did you learn today?", "Ո՞ր նոր բառը սովորեցիր այսօր։ Գրի՛ր մեկնաբանություններում։"),
+    ("Did you understand it without the translation?", "Հասկացա՞ր առանց թարգմանության։ Գրի՛ր մեկնաբանություններում։"),
+    ("Which word from the text do you like?", "Տեքստի ո՞ր բառն է քեզ դուր գալիս։ Գրի՛ր մեկնաբանություններում։"),
+    ("Can you tell it in one sentence?", "Կարո՞ղ ես պատմել մեկ նախադասությամբ։ Փորձի՛ր մեկնաբանություններում։"),
+    ("Read it once more without the sound. Is it easier now?", "Կարդա՛ ևս մեկ անգամ առանց ձայնի։ Հիմա ավելի հե՞շտ է։"),
+]
+
+
+def question(st):
+    en, hy = QUESTIONS[st.get("number", 0) % len(QUESTIONS)]
+    return f"{en}\n{hy}"
+
+
 def caption(st):
     head = {"DID YOU KNOW?": "Գիտե՞իր · Did you know?", "STORY TIME": "Պատմության ժամ · Story time"}.get(st.get("series"), "Կարդանք միասին · Daily reading")
     return (f"{head}\n{st['title']} · {st['title_hy']} ({st['level']})\n\n{st['en']}\n\n"
             f"Թարգմանություն՝\n{st['hy']}\n\n"
             "Լսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\n"
             "Պահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\n"
+            f"{question(st)}\n\n"
             "Անհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n"
             "#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan")
 
