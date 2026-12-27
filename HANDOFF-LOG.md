@@ -473,3 +473,10 @@ Open:
 - publish/watchdog.py: a publish run stopped by its time limit (cancelled after more than 20 minutes) now alerts like a failed one (25 Dec: a checkout hung for 30 minutes and nobody heard). publish.yml: time limits on checkout (6 min) and the queue pull (2 min), job limit 35 min, so a slow checkout can no longer cut the save step.
 - tools/check_code.py: two feed posts at the same date and time fail the check. qc/system_check.py: captions are also checked as they really go out (any case, more tool names, 3-5 hashtags, a question in readings).
 - .github/workflows/voice-qc.yml: the voice warning issue closes by itself when every clip passes.
+
+## 2026-12-27 — File 10 of pictures: five word sets and five stories, kept in balance
+- The owner keeps words (20:00) and readings (13:30) running out on the same day. Readings need pictures too, so the next ten pictures are five word sets and five stories (pictures/19-Barer-10.txt, all for Gemini: word pictures with reference-style.png, story pictures with reference-story.png, the farm-kittens sheet).
+- reels/data/words.json: five new sets with words, British IPA, Armenian and panel descriptions: seasons-and-sky, more-bathroom, fruit-3, more-jobs, on-the-desk (no word repeats any earlier set). Word sets CI makes their voices; autoplan plans them only once their sheet.png comes.
+- The five stories already have text and voice and wait only for a sheet.png: st-boot, st-violin, st-teacher, st-scarf, st-fruitshop (scenes as in docs/storytime-gpt-chat.txt, matching their pic_words).
+- publish/plan_words.py ORDER: the five after at-the-doctors; publish/autoplan.py looks: more-bathroom with bathroom, more-jobs with jobs, fruit-3 with fruit, on-the-desk with school.
+- Dry run with all pictures in (file 9's two sets too): readings at 13:30 from 11 to 15 Feb, words at 20:00 to 16 Feb 2027, no gaps. Without file 9: words to 14 Feb, readings to 15 Feb.
