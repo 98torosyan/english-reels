@@ -66,6 +66,13 @@ for i in q:
     except publish.PublishError as e: bad(f"queue: {i['id']}: {e}")
     if len(i.get("caption", "")) > 2200: bad(f"queue: {i['id']}: caption longer than Instagram allows")
     if i.get("caption", "").count("#") > 30: bad(f"queue: {i['id']}: more than 30 hashtags")
+# two feed posts at the same date and time would both go out
+_slot = {}
+for i in q:
+    if i.get("review_status") != "staged" or i.get("published_at") or i.get("format") == "STORIES": continue
+    k = (i.get("date"), i.get("time"))
+    if k in _slot: bad(f"queue: {i['id']} and {_slot[k]} are both at {k[0]} {k[1]}")
+    _slot.setdefault(k, i["id"])
 
 # 5. Files named in code and workflows must exist (a deleted data set or script must not stay referenced)
 PATH_RE = re.compile(r"""(?<![\w./-])((?:reels|tools|publish|qc|voices|analytics|music|assets)/[\w./-]+\.(?:py|js|json|m4a|mp3|svg|png|html|txt))(?![\w{])""")

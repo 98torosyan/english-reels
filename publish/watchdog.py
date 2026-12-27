@@ -117,7 +117,9 @@ def failed_runs(now=None, hours=24, runs=None):
     for r in runs:   # newest first
         if r.get("name") not in WATCHED or r.get("status") != "completed" or r.get("head_branch") != "main": continue   # only main
         at = dt.datetime.fromisoformat(r["created_at"].replace("Z", "+00:00"))
-        if r["name"] == "Publish due post" and now - at < dt.timedelta(hours=3) and r.get("conclusion") in BAD_ENDS:
+        # a publish run stopped by its job time limit ends as "cancelled": it counts too (25 Dec: a checkout hung)
+        if r["name"] == "Publish due post" and now - at < dt.timedelta(hours=3) and (
+                r.get("conclusion") in BAD_ENDS or cut_by_time_limit(r, minutes=20)):
             if r["name"] not in {n for n, _ in out}: out.append((r["name"], r.get("html_url", "")))
             continue
         if r["name"] not in latest: latest[r["name"]] = r

@@ -12,12 +12,29 @@ BASE = "https://98torosyan.github.io/english-reels-media"
 REEL_AT = "13:30"   # one reading a day from 24 Dec 2026
 
 
-def caption(st):
+QUESTIONS = [   # one question for comments (no emoji: the reading captions stay plain)
+    ("Which new word did you learn today?", "Ո՞ր նոր բառը սովորեցիր այսօր։ Գրի՛ր մեկնաբանություններում։"),
+    ("Did you understand it without the translation?", "Հասկացա՞ր առանց թարգմանության։ Գրի՛ր մեկնաբանություններում։"),
+    ("Which word from the text do you like?", "Տեքստի ո՞ր բառն է քեզ դուր գալիս։ Գրի՛ր մեկնաբանություններում։"),
+    ("Can you tell it in one sentence?", "Կարո՞ղ ես պատմել մեկ նախադասությամբ։ Փորձի՛ր մեկնաբանություններում։"),
+    ("Turn the sound off and read it aloud yourself. Is it easier now?", "Անջատի՛ր ձայնը և ինքդ կարդա՛ բարձրաձայն։ Հիմա ավելի հե՞շտ է։"),
+]
+
+
+def question(st, day=None, evening=False):
+    """The question turns by post day (and slot), so two posts in a row never ask the same."""
+    k = (dt.date.fromisoformat(day).toordinal() if day else st.get("number", 0)) + 2 * evening
+    en, hy = QUESTIONS[k % len(QUESTIONS)]
+    return f"{en}\n{hy}"
+
+
+def caption(st, day=None, evening=False):
     head = {"DID YOU KNOW?": "Գիտե՞իր · Did you know?", "STORY TIME": "Պատմության ժամ · Story time"}.get(st.get("series"), "Կարդանք միասին · Daily reading")
     return (f"{head}\n{st['title']} · {st['title_hy']} ({st['level']})\n\n{st['en']}\n\n"
             f"Թարգմանություն՝\n{st['hy']}\n\n"
             "Լսի՛ր, հետևի՛ր ընդգծված բառերին, ապա կարդա՛ բարձրաձայն։\n"
             "Պահի՛ր, որ վաղը նորից կարդաս, և ուղարկի՛ր ընկերոջդ։\n\n"
+            f"{question(st, day, evening)}\n\n"
             "Անհատական և խմբային դասերի համար գրե՛ք Direct-ով։\nԱմբողջական դասերը ձայնով՝ bio-ի հղումով։\n\n"
             "#EnglishReadingRoom #Անգլերեն #անգլերենիդասեր #EnglishReading #Yerevan")
 
@@ -47,7 +64,7 @@ def main():
             shutil.copy2(OUT / f"reading-{l['id']}.mp4", rdir / f"reading-{l['id']}.mp4")
             Image.open(OUT / f"reading-{l['id']}.png").convert("RGB").save(rdir / "cover.jpg", "JPEG", quality=92)
         new.append({"id": rid, "date": day, "time": a.time, "timezone": "Asia/Yerevan", "type": "REEL", "format": "REELS",
-                           "kind": "reading", "content_id": l["id"], "title": f"{'Story time' if l.get('series') == 'STORY TIME' else 'Daily reading'} {l['number']:02d}", "caption": caption(l),
+                           "kind": "reading", "content_id": l["id"], "title": f"{'Story time' if l.get('series') == 'STORY TIME' else 'Daily reading'} {l['number']:02d}", "caption": caption(l, day, a.time >= "15:00"),
                            "review_status": "staged", "thumb_offset": 1400,
                            **({"render": {"reading": l["id"], "music": Path(track).name}} if a.ahead else {}),
                            "media": {"video_url": f"{BASE}/{rid}/reading-{l['id']}.mp4", "cover_url": f"{BASE}/{rid}/cover.jpg"}})

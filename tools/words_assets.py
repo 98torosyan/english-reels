@@ -122,12 +122,21 @@ def voices():
     for s in DATA["sets"]:
         d = ROOT / "assets/words" / s["id"]; d.mkdir(parents=True, exist_ok=True)
         jobs = [("intro", s["intro"])] + [(f"{k:02d}", f"{w[0][:1].upper() + w[0][1:]}.") for k, w in enumerate(s["words"], 1)] + [("outro", s["outro"])]
+        # voices.json keeps the text each clip says: when a word changes, its old clip is made again (8 Dec: "read"
+        # kept the voice of "cook" because the file already existed). A clip made before this log is taken as right.
+        log_f = d / "voices.json"
+        log = json.loads(log_f.read_text(encoding="utf-8")) if log_f.exists() else {}
+        before = dict(log)
         for name, text in jobs:
             mp3 = d / f"{name}.mp3"
-            if mp3.exists(): continue
+            if mp3.exists() and log.get(name, text) == text:
+                log[name] = text; continue
             asyncio.run(synth(text, DATA["voice"], "-8%", mp3))
             trim(mp3)
+            log[name] = text
             print(s["id"], name)
+        log = {k: log[k] for k, _ in jobs}
+        if log != before: log_f.write_text(json.dumps(log, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

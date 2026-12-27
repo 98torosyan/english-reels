@@ -2053,7 +2053,7 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "RUBEN",
-      "en": "I go to School Number Five. My class is big and bright. On Mondays, we have maths, English and art. Maths is difficult for me, but I love art! I can draw animals and cars. At twelve o’clock, we have lunch in the canteen. Then we play in the school yard. My teacher is Mrs Lusine. She is kind, and she always smiles.",
+      "en": "I go to School Number Five. My class is big and bright. On Mondays, we have maths, English and art. Maths is difficult for me, but I love art! I can draw animals and cars. At twelve o’clock, we have lunch in the canteen. Then we play in the playground. My teacher is Mrs Lusine. She is kind, and she always smiles.",
       "hy": "Ես սովորում եմ հինգերորդ դպրոցում։ Իմ դասարանը մեծ է ու լուսավոր։ Երկուշաբթի օրերին մենք ունենք մաթեմատիկա, անգլերեն ու նկարչություն։ Մաթեմատիկան ինձ համար դժվար է, բայց նկարչությունը շատ եմ սիրում։ Ես կարողանում եմ կենդանիներ ու մեքենաներ նկարել։ Ժամը տասներկուսին ճաշում ենք ճաշարանում։ Հետո խաղում ենք դպրոցի բակում։ Իմ ուսուցչուհին տիկին Լուսինեն է։ Նա բարի է ու միշտ ժպտում է։"
     },
     {
@@ -2418,7 +2418,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "MAPLE STREET",
-      "lang": "en-US",
       "en": "It is morning. Ivy looks out the window. Everything is white! It is a snow day. Ivy and her friend Theo run outside in warm coats. They lie in the snow and move their arms and legs. Look! Two snow angels! Peanut the dog jumps in too and rolls in the snow.",
       "hy": "Առավոտ է։ Այվին նայում է պատուհանից։ Ամեն ինչ սպիտակ է։ Ձյան օր է։ Այվին ու նրա ընկեր Թեոն տաք բաճկոններով դուրս են վազում։ Նրանք պառկում են ձյան մեջ ու շարժում ձեռքերն ու ոտքերը։ Նայի՛ր։ Երկու ձյունե հրեշտակ։ Փինաթ շնիկն էլ է ցատկում ձյան մեջ ու թավալ գալիս։",
       "pic_words": [
@@ -2438,7 +2437,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "MAPLE STREET",
-      "lang": "en-US",
       "en": "Ivy and Grandma Rose make cookies. Ivy puts in sugar, eggs and chocolate chips. The cookies are big and brown. They smell so good! Ivy takes a plate to Mister Bloom at the bakery. Mister Bloom is very surprised. The cookies are for him! He smiles and gives Ivy a warm cinnamon roll.",
       "hy": "Այվին ու տատիկ Ռոուզը թխվածքաբլիթ են պատրաստում։ Այվին ամանի մեջ շաքար, ձու ու շոկոլադի կտորներ է լցնում։ Թխվածքաբլիթները մեծ են ու շագանակագույն։ Այնքա՜ն լավ բույր ունեն։ Այվին մի ափսե թխվածքաբլիթ է տանում փուռ՝ պարոն Բլումին։ Պարոն Բլումը շատ է զարմանում։ Թխվածքաբլիթները նրա համար են։ Նա ժպտում է ու Այվիին տաք դարչինով բուլկի տալիս։",
       "pic_words": [
@@ -2453,13 +2451,12 @@
     {
       "id": "maple-sled",
       "number": 171,
-      "title": "The red sled",
+      "title": "The red sledge",
       "title_hy": "Կարմիր սահնակը",
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "MAPLE STREET",
-      "lang": "en-US",
-      "en": "Theo has a new red sled. Ivy and Theo pull it up the big hill. They sit on the sled. One, two, three, go! The sled goes fast down the hill. Oh no! They fall into the snow. Peanut runs to them. They hug him and laugh.",
+      "en": "Theo has a new red sledge. Ivy and Theo pull it up the big hill. They sit on the sledge. One, two, three, go! The sledge goes fast down the hill. Oh no! They fall into the snow. Peanut runs to them. They hug him and laugh.",
       "hy": "Թեոն նոր կարմիր սահնակ ունի։ Այվին ու Թեոն այն քաշելով բարձրանում են մեծ բլուրը։ Նրանք նստում են սահնակին։ Մեկ, երկու, երեք, գնացի՜նք։ Սահնակն արագ սահում է բլրից ցած։ Վա՜յ։ Նրանք ընկնում են ձյան մեջ։ Փինաթը վազում է նրանց մոտ։ Նրանք գրկում են նրան ու ծիծաղում։",
       "pic_words": [
         0,
@@ -2478,8 +2475,7 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "MAPLE STREET",
-      "lang": "en-US",
-      "en": "Ivy cannot find Peanut. She looks under the bed. No Peanut. She looks behind the couch. No Peanut. Then she hears a little sound in the laundry basket. Ivy looks in the basket. There is Peanut! He is asleep on the warm, clean towels.",
+      "en": "Ivy cannot find Peanut. She looks under the bed. No Peanut. She looks behind the sofa. No Peanut. Then she hears a little sound in the laundry basket. Ivy looks in the basket. There is Peanut! He is asleep on the warm, clean towels.",
       "hy": "Այվին չի կարողանում գտնել Փինաթին։ Նա նայում է մահճակալի տակ։ Փինաթը չկա։ Նա նայում է բազմոցի հետևում։ Փինաթը չկա։ Հետո նա մի փոքրիկ ձայն է լսում լվացքի զամբյուղից։ Այվին նայում է զամբյուղի մեջ։ Ահա՛ Փինաթը։ Նա քնած է տաք ու մաքուր սրբիչների վրա։",
       "pic_words": [
         0,
@@ -2498,9 +2494,8 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "MAPLE STREET",
-      "lang": "en-US",
-      "en": "Grandma Rose sits by the window with a cup of tea. Ivy and Theo make a big snowman in the yard. They give him a carrot nose and two black buttons. Ivy puts Grandma's old pink scarf on him. Grandma Rose looks out and laughs. She waves to Ivy and Theo, and they wave back.",
-      "hy": "Տատիկ Ռոուզը նստած է պատուհանի մոտ՝ մի բաժակ թեյով։ Այվին ու Թեոն բակում մեծ ձնեմարդ են սարքում։ Նրանք ձնեմարդուն գազարե քիթ ու երկու սև կոճակ են դնում։ Այվին տատիկի հին վարդագույն շարֆը փաթաթում է նրա վզին։ Տատիկ Ռոուզը նայում է դուրս ու ծիծաղում։ Նա ձեռքով է անում Այվիին ու Թեոյին, իսկ նրանք էլ ձեռքով են անում նրան։",
+      "en": "Grandma Rose sits by the window with a cup of tea. Ivy and Theo make a big snowman in the garden. They give him a carrot nose and two black buttons. Ivy puts Grandma's old pink scarf on him. Grandma Rose looks out and laughs. She waves to Ivy and Theo, and they wave back.",
+      "hy": "Տատիկ Ռոուզը նստած է պատուհանի մոտ՝ մի բաժակ թեյով։ Այվին ու Թեոն այգում մեծ ձնեմարդ են սարքում։ Նրանք ձնեմարդուն գազարե քիթ ու երկու սև կոճակ են դնում։ Այվին տատիկի հին վարդագույն շարֆը փաթաթում է նրա վզին։ Տատիկ Ռոուզը նայում է դուրս ու ծիծաղում։ Նա ձեռքով է անում Այվիին ու Թեոյին, իսկ նրանք էլ ձեռքով են անում նրան։",
       "pic_words": [
         0,
         11,
@@ -2518,7 +2513,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "MAPLE STREET",
-      "lang": "en-US",
       "en": "Ivy and Theo go to the library. There are so many books! Ivy finds a book about dogs. Theo finds a book about space. They sit on big soft pillows and read. Then Theo laughs. His book is upside down! Ivy laughs too and turns it the right way. Now they read together.",
       "hy": "Այվին ու Թեոն գնում են գրադարան։ Այնքա՜ն շատ գիրք կա։ Այվին շների մասին գիրք է գտնում։ Թեոն տիեզերքի մասին գիրք է գտնում։ Նրանք նստում են մեծ փափուկ բարձերին ու կարդում։ Հետո Թեոն ծիծաղում է։ Նրա գիրքը գլխիվայր է։ Այվին էլ է ծիծաղում ու ուղղում գիրքը։ Հիմա նրանք միասին են կարդում։",
       "pic_words": [
@@ -2538,7 +2532,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "MAPLE STREET",
-      "lang": "en-US",
       "en": "On Saturday, Dad makes pancakes. Ivy puts blueberries on the pancakes. Dad flips a pancake high in the air. Oops! It lands on the floor. Peanut runs fast and eats it. Now Peanut is happy, and Dad makes one more pancake.",
       "hy": "Շաբաթ օրը հայրիկը բլիթներ է պատրաստում։ Այվին բլիթների վրա հապալաս է դնում։ Հայրիկը մի բլիթ բարձր օդ է նետում։ Վա՜յ։ Այն ընկնում է հատակին։ Փինաթն արագ վազում է ու ուտում այն։ Հիմա Փինաթն ուրախ է, իսկ հայրիկը մի բլիթ էլ է պատրաստում։",
       "pic_words": [
@@ -2558,9 +2551,8 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "MAPLE STREET",
-      "lang": "en-US",
-      "en": "It is cold, and the birds are hungry. Ivy and Grandma Rose make a bird feeder. They put seeds in a small wooden house. Ivy hangs it on the tree in the yard. Soon a little red bird comes. Then two blue birds come! Ivy and Grandma watch them from the window.",
-      "hy": "Ցուրտ է, և թռչունները քաղցած են։ Այվին ու տատիկ Ռոուզը թռչունների համար կերակրիչ են սարքում։ Նրանք սերմեր են լցնում փոքրիկ փայտե տնակի մեջ։ Այվին այն կախում է բակի ծառից։ Շուտով մի փոքրիկ կարմիր թռչուն է գալիս։ Հետո երկու կապույտ թռչուն են գալիս։ Այվին ու տատիկը նրանց նայում են պատուհանից։",
+      "en": "It is cold, and the birds are hungry. Ivy and Grandma Rose make a bird feeder. They put seeds in a small wooden house. Ivy hangs it on the tree in the garden. Soon a little red bird comes. Then two blue birds come! Ivy and Grandma watch them from the window.",
+      "hy": "Ցուրտ է, և թռչունները քաղցած են։ Այվին ու տատիկ Ռոուզը թռչունների համար կերակրիչ են սարքում։ Նրանք սերմեր են լցնում փոքրիկ փայտե տնակի մեջ։ Այվին այն կախում է այգու ծառից։ Շուտով մի փոքրիկ կարմիր թռչուն է գալիս։ Հետո երկու կապույտ թռչուն են գալիս։ Այվին ու տատիկը նրանց նայում են պատուհանից։",
       "pic_words": [
         0,
         8,
@@ -2578,8 +2570,7 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "MAPLE STREET",
-      "lang": "en-US",
-      "en": "Mom has a new fridge. It comes in a very big box. Ivy and Theo get the box. They paint windows and a door on it. Now it is a little house! Ivy and Theo sit inside with a flashlight. Then Peanut comes in too. The house is full!",
+      "en": "Mum has a new fridge. It comes in a very big box. Ivy and Theo get the box. They paint windows and a door on it. Now it is a little house! Ivy and Theo sit inside with a torch. Then Peanut comes in too. The house is full!",
       "hy": "Մայրիկը նոր սառնարան ունի։ Այն շատ մեծ արկղի մեջ է։ Այվին ու Թեոն վերցնում են արկղը։ Նրանք վրան պատուհաններ ու դուռ են նկարում։ Հիմա այն փոքրիկ տնակ է։ Այվին ու Թեոն նստում են ներսում՝ լապտերով։ Հետո Փինաթն էլ է ներս գալիս։ Տնակը լեփ-լեցուն է։",
       "pic_words": [
         0,
@@ -2598,7 +2589,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "MAPLE STREET",
-      "lang": "en-US",
       "en": "Theo has a loose tooth. It moves when he eats. Grandma Rose gives him a big red apple. Theo takes a big bite. Look! The tooth is in the apple! Theo smiles a big smile. Now he has a little gap!",
       "hy": "Թեոն շարժվող ատամ ունի։ Այն շարժվում է, երբ նա ուտում է։ Տատիկ Ռոուզը նրան մի մեծ կարմիր խնձոր է տալիս։ Թեոն մի մեծ կտոր է կծում։ Նայի՛ր։ Ատամը խնձորի մեջ է։ Թեոն լայն ժպտում է։ Հիմա նրա ատամների արանքում փոքրիկ բացվածք կա։",
       "pic_words": [
@@ -2618,7 +2608,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "MAPLE STREET",
-      "lang": "en-US",
       "en": "Ivy gets a small blue drum. Boom, boom, boom! She plays all day. Peanut covers his ears with his paws. Grandma Rose gives Ivy two soft socks. Ivy puts the socks on her drumsticks. Now the drum is very quiet. Peanut is happy.",
       "hy": "Այվին փոքրիկ կապույտ թմբուկ է ստանում։ Բում, բում, բում։ Նա ամբողջ օրը նվագում է։ Փինաթը թաթերով փակում է ականջները։ Տատիկ Ռոուզն Այվիին երկու փափուկ գուլպա է տալիս։ Այվին գուլպաները հագցնում է թմբուկի փայտիկներին։ Հիմա թմբուկը շատ կամաց է հնչում։ Փինաթն ուրախ է։",
       "pic_words": [
@@ -2638,8 +2627,7 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "MAPLE STREET",
-      "lang": "en-US",
-      "en": "A big truck stops on Maple Street. A new family moves into the yellow house. A little girl sits on the steps. She looks shy. Ivy and Theo say hello and ask her to play. The girl's name is June. She says yes! Now the three friends make a big snowman together.",
+      "en": "A big lorry stops on Maple Street. A new family moves into the yellow house. A little girl sits on the steps. She looks shy. Ivy and Theo say hello and ask her to play. The girl's name is June. She says yes! Now the three friends make a big snowman together.",
       "hy": "Մի մեծ բեռնատար կանգնում է Մեյփլ փողոցում։ Մի նոր ընտանիք տեղափոխվում է դեղին տունը։ Մի փոքրիկ աղջիկ նստած է աստիճաններին։ Նա ամաչկոտ տեսք ունի։ Այվին ու Թեոն բարևում են ու նրան խաղալու կանչում։ Աղջկա անունը Ջուն է։ Նա համաձայնում է։ Հիմա երեք ընկերները միասին մեծ ձնեմարդ են սարքում։",
       "pic_words": [
         0,
@@ -2658,8 +2646,7 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "MAPLE STREET",
-      "lang": "en-US",
-      "en": "It is night. Ivy is in bed in her pajamas. Grandma Rose sits next to her with a big book. She reads a story about a brave little mouse. Ivy's eyes close slowly. Peanut jumps on the bed and lies down. Grandma turns off the light. Good night, Ivy. Good night, Peanut.",
+      "en": "It is night. Ivy is in bed in her pyjamas. Grandma Rose sits next to her with a big book. She reads a story about a brave little mouse. Ivy's eyes close slowly. Peanut jumps on the bed and lies down. Grandma turns off the light. Good night, Ivy. Good night, Peanut.",
       "hy": "Գիշեր է։ Այվին պառկած է անկողնում՝ իր գիշերազգեստով։ Տատիկ Ռոուզը նստում է նրա կողքին՝ մի մեծ գրքով։ Նա մի պատմություն է կարդում քաջ փոքրիկ մկնիկի մասին։ Այվիի աչքերը դանդաղ փակվում են։ Փինաթը ցատկում է մահճակալին ու պառկում։ Տատիկն անջատում է լույսը։ Բարի գիշեր, Այվի։ Բարի գիշեր, Փինաթ։",
       "pic_words": [
         0,
@@ -2678,7 +2665,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "STORY TIME",
-      "lang": "en-US",
       "en": "Ruby and her little brother Benny help Grandpa Joe on his farm. Every morning, they look for eggs. Ruby finds one egg in the hay. Benny finds eggs in a big boot! Then they hear a hen. She is in Grandpa's old hat! There are two more eggs in the hat! Grandpa laughs.",
       "hy": "Ռուբին ու նրա փոքր եղբայր Բենին օգնում են պապիկ Ջոյին նրա ֆերմայում։ Ամեն առավոտ նրանք ձու են փնտրում։ Ռուբին խոտի մեջ մեկ ձու է գտնում։ Բենին մի մեծ երկարաճիտ կոշիկի մեջ ձվեր է գտնում։ Հետո նրանք մի հավի ձայն են լսում։ Նա պապիկի հին գլխարկի մեջ է։ Գլխարկի մեջ ևս երկու ձու կա։ Պապիկը ծիծաղում է։",
       "pic_words": [
@@ -2698,7 +2684,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "STORY TIME",
-      "lang": "en-US",
       "en": "Pickles is a little white goat. He eats hay, apples and carrots. Today, Benny wears a long green scarf. Pickles sees the scarf. Yum! He pulls and pulls, and the scarf comes off! Pickles runs away with it. Benny runs after him, and Ruby laughs.",
       "hy": "Փիքլզը փոքրիկ սպիտակ այծիկ է։ Նա խոտ, խնձոր ու գազար է ուտում։ Այսօր Բենին երկար կանաչ շարֆ է կապել։ Փիքլզը տեսնում է շարֆը։ Համո՜վ է։ Նա քաշում է ու քաշում, ու շարֆն ընկնում է Բենիի վզից։ Փիքլզը փախչում է շարֆով։ Բենին վազում է նրա հետևից, իսկ Ռուբին ծիծաղում է։",
       "pic_words": [
@@ -2718,7 +2703,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "STORY TIME",
-      "lang": "en-US",
       "en": "It is a cold day. Ruby and Benny visit the cows. Ruby milks a cow, and Benny helps. In the kitchen, Ruby pours warm milk for Benny. They drink the warm milk. Yum! Muffin, Pickles and Bubbles drink milk too. Even Chestnut and a little duck have some!",
       "hy": "Ցուրտ օր է։ Ռուբին ու Բենին գնում են կովերի մոտ։ Ռուբին կով է կթում, իսկ Բենին օգնում է։ Խոհանոցում Ռուբին տաք կաթ է լցնում Բենիի համար։ Նրանք խմում են տաք կաթը։ Համո՜վ է։ Մաֆինը, Փիքլզն ու Բաբլզն էլ են կաթ խմում։ Նույնիսկ Չեսթնաթն ու մի փոքրիկ բադ էլ են մի քիչ խմում։",
       "pic_words": [
@@ -2738,7 +2722,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "STORY TIME",
-      "lang": "en-US",
       "en": "Grandpa Joe has a big red tractor. Today, Benny can sit on it with Grandpa. Vroom, vroom! Off they go. They carry hay to the sheep. The sheep are very happy. Baa, baa! Benny waves to Ruby from the tractor.",
       "hy": "Պապիկ Ջոն մեծ կարմիր տրակտոր ունի։ Այսօր Բենին կարող է պապիկի հետ նստել տրակտորին։ Վռռռ, վռռռ։ Եվ նրանք ճամփա են ընկնում։ Նրանք խոտ են տանում ոչխարներին։ Ոչխարները շատ ուրախ են։ Մե՜, մե՜։ Բենին տրակտորից ձեռքով է անում Ռուբիին։",
       "pic_words": [
@@ -2758,7 +2741,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "STORY TIME",
-      "lang": "en-US",
       "en": "Muffin the cat is not in the house. Ruby and Benny look for her. They go to the barn. They hear a tiny sound. Mew, mew! Muffin is in the hay with four little kittens! Ruby and Benny smile. The farm has four new friends!",
       "hy": "Մաֆին կատուն տանը չէ։ Ռուբին ու Բենին փնտրում են նրան։ Նրանք գնում են գոմ։ Նրանք մի բարակ ձայն են լսում։ Մյա՜ու, մյա՜ու։ Մաֆինը խոտի մեջ է՝ չորս փոքրիկ ձագուկի հետ։ Ռուբին ու Բենին ժպտում են։ Ֆերման չորս նոր ընկեր ունի։",
       "pic_words": [
@@ -2773,13 +2755,12 @@
     {
       "id": "farm-sled",
       "number": 187,
-      "title": "Pickles and the sled",
+      "title": "Pickles and the sledge",
       "title_hy": "Փիքլզն ու սահնակը",
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "STORY TIME",
-      "lang": "en-US",
-      "en": "Ruby and Benny have a wooden sled. They go up the snowy hill. Pickles follows them. Ruby and Benny sit on the sled. Pickles jumps on too! Down, down, down they go. Pickles looks very proud. He likes the sled!",
+      "en": "Ruby and Benny have a wooden sledge. They go up the snowy hill. Pickles follows them. Ruby and Benny sit on the sledge. Pickles jumps on too! Down, down, down they go. Pickles looks very proud. He likes the sledge!",
       "hy": "Ռուբին ու Բենին փայտե սահնակ ունեն։ Նրանք բարձրանում են ձյունոտ բլուրը։ Փիքլզը գնում է նրանց հետևից։ Ռուբին ու Բենին նստում են սահնակին։ Փիքլզն էլ է վրան ցատկում։ Ցած, ցած, ցած են սահում։ Փիքլզը շատ հպարտ տեսք ունի։ Նրան դուր է գալիս սահնակը։",
       "pic_words": [
         0,
@@ -2798,7 +2779,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "STORY TIME",
-      "lang": "en-US",
       "en": "Grandpa Joe has a basket of red apples. Ruby puts the apples in the pie. Benny mixes with a big spoon. Grandpa makes the top of the pie. Ruby takes the hot pie out of the oven. Then they eat warm apple pie by the fire. Grandpa has a piece too. They all laugh.",
       "hy": "Ջո պապիկը մի զամբյուղ կարմիր խնձոր ունի։ Ռուբին խնձորները դնում է կարկանդակի մեջ։ Բենին խառնում է մեծ գդալով։ Պապիկը պատրաստում է կարկանդակի վերին մասը։ Ռուբին տաք կարկանդակը հանում է ջեռոցից։ Հետո նրանք բուխարու մոտ տաք խնձորով կարկանդակ են ուտում։ Պապիկն էլ է մի կտոր ուտում։ Բոլորը ծիծաղում են։",
       "pic_words": [
@@ -2818,7 +2798,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "STORY TIME",
-      "lang": "en-US",
       "en": "Bubbles the pig loves mud. Today, Bubbles is very, very dirty. Ruby and Benny wash him with warm water. Now Bubbles is pink and clean. Then he runs back to the mud. Splash! Ruby and Benny are all muddy too! Everyone laughs.",
       "hy": "Բաբլզ խոզուկը ցեխ է սիրում։ Այսօր Բաբլզը շատ, շատ կեղտոտ է։ Ռուբին ու Բենին նրան լվանում են տաք ջրով։ Հիմա Բաբլզը վարդագույն է ու մաքուր։ Հետո նա նորից վազում է ցեխի մեջ։ Շլո՜փ։ Ռուբին ու Բենին էլ են ամբողջովին ցեխոտ։ Բոլորը ծիծաղում են։",
       "pic_words": [
@@ -2838,7 +2817,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "STORY TIME",
-      "lang": "en-US",
       "en": "It is early morning on the farm. Grandpa Joe calls Ruby and Benny to the barn. In the barn, there is a new baby lamb. The lamb stands up. Its legs are wobbly. It takes one step, then two. Benny gives the lamb a name: Snowflake.",
       "hy": "Ֆերմայում վաղ առավոտ է։ Պապիկ Ջոն Ռուբիին ու Բենիին կանչում է գոմ։ Գոմում մի նորածին գառնուկ կա։ Գառնուկը վեր է կենում։ Նրա ոտքերը դողում են։ Նա մի քայլ է անում, հետո՝ երկու։ Բենին գառնուկին անուն է տալիս՝ Ձյունիկ։",
       "pic_words": [
@@ -2858,7 +2836,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "STORY TIME",
-      "lang": "en-US",
       "en": "Benny wants to help Grandpa Joe. He puts on Grandpa's big boots. The boots are very, very big! Benny walks. Clomp, clomp, clomp! Oh no! He falls in the snow. Grandpa laughs and helps him up. Then Benny puts on his own little yellow boots.",
       "hy": "Բենին ուզում է օգնել պապիկ Ջոյին։ Նա հագնում է պապիկի մեծ կոշիկները։ Կոշիկները շատ, շատ մեծ են։ Բենին քայլում է։ Թը՛խկ, թը՛խկ, թը՛խկ։ Վա՜յ։ Նա ընկնում է ձյան մեջ։ Պապիկը ծիծաղում է ու օգնում նրան վեր կենալ։ Հետո Բենին հագնում է իր փոքրիկ դեղին կոշիկները։",
       "pic_words": [
@@ -2878,7 +2855,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "STORY TIME",
-      "lang": "en-US",
       "en": "One hen is not in the chicken coop. Ruby and Benny look in the yard. They look in the garden. Then Benny looks up. The hen is on top of the big red tractor! Grandpa Joe gets her down, and everyone laughs.",
       "hy": "Հավերից մեկը հավաբնում չէ։ Ռուբին ու Բենին փնտրում են բակում։ Նրանք փնտրում են այգում։ Հետո Բենին նայում է վեր։ Հավը մեծ կարմիր տրակտորի վրա է։ Պապիկ Ջոն իջեցնում է նրան, ու բոլորը ծիծաղում են։",
       "pic_words": [
@@ -2898,7 +2874,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "STORY TIME",
-      "lang": "en-US",
       "en": "Chestnut is Grandpa Joe's big brown horse. Ruby gives him a carrot. Crunch! Benny wants to give him a carrot too. But Benny is small, and Chestnut is very tall. Grandpa lifts Benny up high. Chestnut eats the carrot, and Benny gets a big horse kiss!",
       "hy": "Չեսթնաթը պապիկ Ջոյի մեծ շագանակագույն ձին է։ Ռուբին նրան գազար է տալիս։ Խըրթ։ Բենին էլ է ուզում նրան գազար տալ։ Բայց Բենին փոքր է, իսկ Չեսթնաթը շատ բարձր է։ Պապիկը Բենիին վեր է բարձրացնում։ Չեսթնաթն ուտում է գազարը, իսկ Բենին ձիուց մի մեծ համբույր է ստանում։",
       "pic_words": [
@@ -2918,7 +2893,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "STORY TIME",
-      "lang": "en-US",
       "en": "The pond is frozen. Grandpa Joe says the ice is not safe for people. Ruby and Benny stay on the snowy bank. Three ducks walk to the ice. One duck tries to slide! It slides and spins. Ruby and Benny laugh.",
       "hy": "Լճակը սառել է։ Պապիկ Ջոն ասում է, որ սառույցը մարդկանց համար վտանգավոր է։ Ռուբին ու Բենին մնում են ձյունոտ ափին։ Երեք բադ գնում են դեպի սառույցը։ Բադերից մեկը փորձում է սահել։ Նա սահում է ու պտտվում։ Ռուբին ու Բենին ծիծաղում են։",
       "pic_words": [
@@ -2938,7 +2912,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "STORY TIME",
-      "lang": "en-US",
       "en": "Grandpa Joe has a big ball of soft white yarn. Ruby knits a hat. It takes a long time. At last, the hat is ready. But the hat is too small for Ruby and Benny. It is perfect for Pickles the goat!",
       "hy": "Պապիկ Ջոն փափուկ սպիտակ թելի մի մեծ կծիկ ունի։ Ռուբին գլխարկ է գործում։ Դա երկար ժամանակ է տևում։ Վերջապես գլխարկը պատրաստ է։ Բայց գլխարկը փոքր է Ռուբիի ու Բենիի համար։ Իսկ Փիքլզ այծիկին այն հենց չափսով է։",
       "pic_words": [
@@ -2958,7 +2931,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "STORY TIME",
-      "lang": "en-US",
       "en": "It is evening on the farm. Ruby and Benny say good night to the cows. They say good night to the sheep and the hens. Pickles gets an apple. Good night, Pickles! In the house, Muffin sleeps by the fire. Ruby and Benny sleep too. Good night, farm!",
       "hy": "Ֆերմայում երեկո է։ Ռուբին ու Բենին բարի գիշեր են մաղթում կովերին։ Նրանք բարի գիշեր են մաղթում ոչխարներին ու հավերին։ Փիքլզը մի խնձոր է ստանում։ Բարի գիշեր, Փիքլզ։ Տանը Մաֆինը քնած է բուխարու մոտ։ Ռուբին ու Բենին էլ են քնում։ Բարի գիշեր, ֆերմա։",
       "pic_words": [
@@ -2978,7 +2950,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "MAPLE STREET",
-      "lang": "en-US",
       "en": "Ivy and Theo make snow angels. They get up and look. So pretty! Peanut rolls in the snow. Ivy and Theo laugh. Peanut licks Ivy's face. It tickles! They all run and play in the snow. Ivy and Theo hug Peanut. What a fun day!",
       "hy": "Այվին ու Թեոն ձյունե հրեշտակներ են սարքում։ Նրանք վեր են կենում ու նայում։ Ի՜նչ գեղեցիկ են։ Փինաթը թավալ է գալիս ձյան մեջ։ Այվին ու Թեոն ծիծաղում են։ Փինաթը լիզում է Այվիի դեմքը։ Խուտուտ է գալիս։ Նրանք բոլորը վազում ու խաղում են ձյան մեջ։ Այվին ու Թեոն գրկում են Փինաթին։ Ի՜նչ ուրախ օր է։",
       "pic_words": [
@@ -2998,7 +2969,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "STORY TIME",
-      "lang": "en-US",
       "en": "Ruby and Benny roll a big snowball. They make a snowman with a red scarf. He has a hat and a carrot nose. Hello, snowman! The sun goes down. Ruby and Benny sit and look at him. By the fire, Ruby reads a book about a snowman. Then they go to sleep. Good night, snowman!",
       "hy": "Ռուբին ու Բենին մի մեծ ձնագունդ են գլորում։ Նրանք կարմիր շարֆով ձնեմարդ են սարքում։ Նա գլխարկ ու գազարե քիթ ունի։ Բարև, ձնեմա՛րդ։ Արևը մայր է մտնում։ Ռուբին ու Բենին նստում ու նայում են նրան։ Բուխարու մոտ Ռուբին ձնեմարդու մասին գիրք է կարդում։ Հետո նրանք քնում են։ Բարի գիշեր, ձնեմա՛րդ։",
       "pic_words": [
@@ -3018,8 +2988,7 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "MAX & FROSTY",
-      "lang": "en-US",
-      "en": "Max and Rusty the fox go on a trip. Max has a lamp. They go into a dark cave. Look! A big crystal shines in the dark. Then Max meets a baby dragon. His name is Frosty. Frosty is tired. They all take a nap. In the evening, Frosty flies home to the castle.",
+      "en": "Max and Rusty the fox go on a trip. Max has a lamp. They go into a dark cave. Look! A big crystal shines in the dark. Then Max meets a baby dragon. His name is Frosty. Frosty is tired. They all have a nap. In the evening, Frosty flies home to the castle.",
       "hy": "Մաքսն ու Ռաստի աղվեսը ճամփորդության են գնում։ Մաքսը լապտեր ունի։ Նրանք մտնում են մի մութ քարանձավ։ Նայի՛ր։ Մի մեծ բյուրեղ փայլում է մթության մեջ։ Հետո Մաքսը հանդիպում է մի փոքրիկ վիշապի։ Նրա անունը Ֆրոստի է։ Ֆրոստին հոգնած է։ Նրանք բոլորը միասին մի քիչ քնում են։ Երեկոյան Ֆրոստին թռչում է իր տունը՝ դղյակը։",
       "pic_words": [
         0,
@@ -3038,7 +3007,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "MAX & FROSTY",
-      "lang": "en-US",
       "en": "Max has two good friends: Frosty the dragon and Rusty the fox. In a cave, Max finds a shiny crystal. They walk over a long bridge. Frosty flies! They find a big tree with little gold stars. Max hugs his friends. He loves them. Then they sit and look at the big castle.",
       "hy": "Մաքսը երկու լավ ընկեր ունի՝ Ֆրոստի վիշապն ու Ռաստի աղվեսը։ Քարանձավում Մաքսը մի փայլուն բյուրեղ է գտնում։ Նրանք անցնում են մի երկար կամրջով։ Ֆրոստին թռչում է։ Նրանք գտնում են մի մեծ ծառ՝ փոքրիկ ոսկե աստղերով։ Մաքսը գրկում է ընկերներին։ Նա սիրում է նրանց։ Հետո նրանք նստում ու նայում են մեծ դղյակին։",
       "pic_words": [
@@ -3058,7 +3026,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "MAX & FROSTY",
-      "lang": "en-US",
       "en": "Max has a new friend, Violet the fairy. Today, they fly on Frosty's back! They walk on a rainbow road to the castle. They open a treasure box. There is a pretty crystal inside! At night, they sleep next to Frosty. In the morning, they look at the castle again.",
       "hy": "Մաքսը նոր ընկեր ունի՝ Վայոլետ փերին։ Այսօր նրանք թռչում են՝ նստած Ֆրոստիի մեջքին։ Նրանք ծիածանե ճանապարհով քայլում են դեպի դղյակ։ Նրանք բացում են գանձերի մի սնդուկ։ Ներսում մի գեղեցիկ բյուրեղ կա։ Գիշերը նրանք քնում են Ֆրոստիի կողքին։ Առավոտյան նրանք նորից նայում են դղյակին։",
       "pic_words": [
@@ -3078,7 +3045,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "MAX & FROSTY",
-      "lang": "en-US",
       "en": "Max has a tree house. Poppy the fairy and Coco the bunny come to play. At night, they see a star fall from the sky! Max takes a lamp, and they go into the forest. They find the star next to a big brown bear. The bear is very kind. He gives them a big hug. Then they sit on a hill and look at the castle.",
       "hy": "Մաքսը ծառի վրա տնակ ունի։ Փոփի փերին ու Կոկո ճագարը գալիս են խաղալու։ Գիշերը նրանք տեսնում են, թե ինչպես է մի աստղ ընկնում երկնքից։ Մաքսը լապտեր է վերցնում, և նրանք գնում են անտառ։ Նրանք աստղը գտնում են մի մեծ գորշ արջի կողքին։ Արջը շատ բարի է։ Նա նրանց ամուր գրկում է։ Հետո նրանք նստում են բլրի վրա ու նայում դղյակին։",
       "pic_words": [
@@ -3093,13 +3059,12 @@
     {
       "id": "maple-hill",
       "number": 203,
-      "title": "A snowman and a sled",
+      "title": "A snowman and a sledge",
       "title_hy": "Ձնեմարդ ու սահնակ",
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "MAPLE STREET",
-      "lang": "en-US",
-      "en": "Ivy and Theo push a big snowball. They make a snowman. He has a red scarf and a black hat. Then they get the sled. Peanut wants to come too! They slide down the hill. So fast! At the bottom, they laugh. Peanut is happy too. Ivy and Theo hug Peanut. They love the snow!",
+      "en": "Ivy and Theo push a big snowball. They make a snowman. He has a red scarf and a black hat. Then they get the sledge. Peanut wants to come too! They slide down the hill. So fast! At the bottom, they laugh. Peanut is happy too. Ivy and Theo hug Peanut. They love the snow!",
       "hy": "Այվին ու Թեոն մի մեծ ձնագունդ են հրում։ Նրանք ձնեմարդ են սարքում։ Նա կարմիր շարֆ ու սև գլխարկ ունի։ Հետո նրանք բերում են սահնակը։ Փինաթն էլ է ուզում գալ։ Նրանք սահում են բլրից ներքև։ Ի՜նչ արագ են սահում։ Ներքևում նրանք ծիծաղում են։ Փինաթն էլ է ուրախ։ Այվին ու Թեոն գրկում են Փինաթին։ Նրանք սիրում են ձյունը։",
       "pic_words": [
         0,
@@ -3118,7 +3083,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "MAX & FROSTY",
-      "lang": "en-US",
       "en": "Max and Frosty are in the snow. Max climbs up a big rock. Frosty sits and watches him. In an ice cave, they find a blue crystal. Frosty is very happy. Max hugs him. In the evening, they look at the ice castle. Max and Frosty smile. They are best friends.",
       "hy": "Մաքսն ու Ֆրոստին ձյան մեջ են։ Մաքսը բարձրանում է մի մեծ ժայռի վրա։ Ֆրոստին նստած նայում է նրան։ Սառցե քարանձավում նրանք մի կապույտ բյուրեղ են գտնում։ Ֆրոստին շատ ուրախ է։ Մաքսը գրկում է նրան։ Երեկոյան նրանք նայում են սառցե դղյակին։ Մաքսն ու Ֆրոստին ժպտում են։ Նրանք լավագույն ընկերներ են։",
       "pic_words": [
@@ -3138,7 +3102,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "ZOE & JACK",
-      "lang": "en-US",
       "en": "Good morning! Zoe wakes up. She washes her face. Zoe and Jack drink milk. Then Zoe puts on her red coat. Now they go out. They make a little snowman.",
       "hy": "Բարի լույս։ Զոին արթնանում է։ Նա լվանում է դեմքը։ Զոին ու Ջեքը կաթ են խմում։ Հետո Զոին հագնում է իր կարմիր բաճկոնը։ Հիմա նրանք դուրս են գալիս։ Նրանք մի փոքրիկ ձնեմարդ են սարքում։",
       "pic_words": [
@@ -3158,7 +3121,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "ZOE & JACK",
-      "lang": "en-US",
       "en": "Zoe and Jack have lots of blocks. They make a tower. Up, up, up! Zoe puts a red roof on top. Yay! High five! Look at the tall tower! Zoe hugs Jack. Good job!",
       "hy": "Զոին ու Ջեքը շատ խորանարդիկներ ունեն։ Նրանք աշտարակ են սարքում։ Վե՜ր, վե՜ր, վե՜ր։ Զոին ամենավերևում կարմիր տանիք է դնում։ Ուռա՜։ Ափդ տո՛ւր։ Նայի՛ր, ի՜նչ բարձր աշտարակ է։ Զոին գրկում է Ջեքին։ Ապրե՛ս։",
       "pic_words": [
@@ -3178,7 +3140,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "ZOE & JACK",
-      "lang": "en-US",
       "en": "Zoe and Jack roll big snowballs. They put one ball on top. Zoe gives the snowman a carrot nose. They put a red scarf on him. Then Zoe puts a black hat on him. Hello, snowman! They are so happy.",
       "hy": "Զոին ու Ջեքը մեծ ձնագնդեր են գլորում։ Նրանք մի գունդը դնում են մյուսի վրա։ Զոին ձնեմարդուն գազարից քիթ է դնում։ Նրանք նրա վզին կարմիր շարֆ են կապում։ Հետո Զոին նրա գլխին սև գլխարկ է դնում։ Բարե՜վ, ձնեմարդ։ Նրանք շատ ուրախ են։",
       "pic_words": [
@@ -3198,7 +3159,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "ZOE & JACK",
-      "lang": "en-US",
       "en": "Zoe and Jack put a blanket on the floor. They each have a red apple. Then they add grapes and strawberries. Yum! They eat sandwiches. They eat strawberries and laugh. A picnic at home is so much fun!",
       "hy": "Զոին ու Ջեքը հատակին ծածկոց են փռում։ Երկուսն էլ մի-մի կարմիր խնձոր ունեն։ Հետո ավելացնում են խաղող ու ելակ։ Համո՜վ է։ Նրանք սենդվիչ են ուտում։ Նրանք ելակ են ուտում ու ծիծաղում։ Տանը պիկնիկը շա՜տ զվարճալի է։",
       "pic_words": [
@@ -3218,8 +3178,7 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "ZOE & JACK",
-      "lang": "en-US",
-      "en": "Zoe and Jack play in the snow. They take the red sled up the hill. Zoe sits on the sled. Jack watches. Zoe slides down the hill. Jack waves. Now they sit in the snow and laugh. Zoe hugs Jack. What a fun day!",
+      "en": "Zoe and Jack play in the snow. They take the red sledge up the hill. Zoe sits on the sledge. Jack watches. Zoe slides down the hill. Jack waves. Now they sit in the snow and laugh. Zoe hugs Jack. What a fun day!",
       "hy": "Զոին ու Ջեքը խաղում են ձյան մեջ։ Նրանք կարմիր սահնակը տանում են բլրի վրա։ Զոին նստում է սահնակին։ Ջեքը նայում է։ Զոին սահում է բլրից ներքև։ Ջեքը ձեռքով է անում։ Հիմա նրանք նստած են ձյան մեջ ու ծիծաղում են։ Զոին գրկում է Ջեքին։ Ի՜նչ ուրախ օր է։",
       "pic_words": [
         0,
@@ -3238,8 +3197,7 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "ZOE & JACK",
-      "lang": "en-US",
-      "en": "Zoe and Jack walk in the snow. Zoe pulls the red sled. They sit on the sled. Jack sits in front. Hold on, Jack! They go down the hill fast. They put their hands up. Zoe hugs Jack. They have snow on their hats.",
+      "en": "Zoe and Jack walk in the snow. Zoe pulls the red sledge. They sit on the sledge. Jack sits in front. Hold on, Jack! They go down the hill fast. They put their hands up. Zoe hugs Jack. They have snow on their hats.",
       "hy": "Զոին ու Ջեքը քայլում են ձյան մեջ։ Զոին քաշում է կարմիր սահնակը։ Նրանք նստում են սահնակին։ Ջեքը նստում է առջևում։ Պինդ բռնվի՛ր, Ջեք։ Նրանք արագ սահում են բլրից ներքև։ Նրանք ձեռքերը վեր են բարձրացնում։ Զոին գրկում է Ջեքին։ Նրանց գլխարկների վրա ձյուն կա։",
       "pic_words": [
         0,
@@ -3258,8 +3216,7 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "ZOE & JACK",
-      "lang": "en-US",
-      "en": "Zoe and Jack help Mom. They take the plates. Zoe carries the plates to the sink. Jack carries a cup. Mom washes the plates. Zoe dries a plate. Jack stands on a stool. He dries a cup. Zoe gives Jack a plate. Now the dishes are clean. Mom hugs them. Thank you, Zoe and Jack!",
+      "en": "Zoe and Jack help Mum. They take the plates. Zoe carries the plates to the sink. Jack carries a cup. Mum washes the plates. Zoe dries a plate. Jack stands on a stool. He dries a cup. Zoe gives Jack a plate. Now the dishes are clean. Mum hugs them. Thank you, Zoe and Jack!",
       "hy": "Զոին ու Ջեքն օգնում են մայրիկին։ Նրանք վերցնում են ափսեները։ Զոին ափսեները տանում է լվացարանի մոտ։ Ջեքը բաժակ է տանում։ Մայրիկը լվանում է ափսեները։ Զոին չորացնում է մի ափսե։ Ջեքը կանգնած է աթոռակին։ Նա չորացնում է մի բաժակ։ Զոին մի ափսե է տալիս Ջեքին։ Հիմա ամանները մաքուր են։ Մայրիկը գրկում է նրանց։ Շնորհակալ եմ, Զոի ու Ջեք։",
       "pic_words": [
         0,
@@ -3278,8 +3235,7 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "ZOE & JACK",
-      "lang": "en-US",
-      "en": "Zoe and Jack wash their hands with Mom. Zoe puts bread on a plate. Jack puts cheese on the bread. Zoe claps. Zoe puts red tomatoes on top. Mom cuts the big sandwich. Zoe and Jack eat it. Yum, yum!",
+      "en": "Zoe and Jack wash their hands with Mum. Zoe puts bread on a plate. Jack puts cheese on the bread. Zoe claps. Zoe puts red tomatoes on top. Mum cuts the big sandwich. Zoe and Jack eat it. Yum, yum!",
       "hy": "Զոին ու Ջեքը մայրիկի հետ լվանում են ձեռքերը։ Զոին հացը դնում է ափսեի վրա։ Ջեքը պանիրը դնում է հացի վրա։ Զոին ծափ է տալիս։ Զոին վրան կարմիր լոլիկ է դնում։ Մայրիկը կտրում է մեծ սենդվիչը։ Զոին ու Ջեքն ուտում են սենդվիչը։ Համո՜վ է։",
       "pic_words": [
         0,
@@ -3298,7 +3254,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "ZOE & JACK",
-      "lang": "en-US",
       "en": "Zoe and Jack draw with crayons. Zoe draws a big yellow sun. Jack draws a red house. Look at their picture! They give the picture to Dad. Dad hugs them. Now the picture is on the fridge.",
       "hy": "Զոին ու Ջեքը նկարում են մոմամատիտներով։ Զոին նկարում է մեծ դեղին արև։ Ջեքը նկարում է կարմիր տուն։ Նայի՛ր նրանց նկարին։ Նրանք նկարը տալիս են հայրիկին։ Հայրիկը գրկում է նրանց։ Հիմա նկարը սառնարանի վրա է։",
       "pic_words": [
@@ -3318,7 +3273,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "ZOE & JACK",
-      "lang": "en-US",
       "en": "Zoe and Jack go to the park. They hold hands. Zoe goes down the slide. Jack watches. Jack sits on the swing. Zoe pushes him. They play on the bars. High five! They sit on a bench and drink hot cocoa. Dad walks home with them. What a happy day!",
       "hy": "Զոին ու Ջեքը գնում են այգի։ Նրանք իրար ձեռք են բռնում։ Զոին սահում է սահարանով։ Ջեքը նայում է։ Ջեքը նստում է ճոճանակին։ Զոին ճոճում է նրան։ Նրանք խաղում են ձողերի վրա։ Ափդ տո՛ւր։ Նրանք նստում են նստարանին ու տաք կակաո են խմում։ Նրանք հայրիկի հետ տուն են գնում։ Ի՜նչ ուրախ օր է։",
       "pic_words": [
@@ -3338,8 +3292,7 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "ZOE & JACK",
-      "lang": "en-US",
-      "en": "Zoe and Jack run to the bathroom. Mom fills the tub. Look at all the bubbles! Zoe and Jack play in the bubbles. Splash! Jack has a bubble hat. Zoe washes her hair. Now they are clean and warm. Zoe hugs Jack.",
+      "en": "Zoe and Jack run to the bathroom. Mum fills the bath. Look at all the bubbles! Zoe and Jack play in the bubbles. Splash! Jack has a bubble hat. Zoe washes her hair. Now they are clean and warm. Zoe hugs Jack.",
       "hy": "Զոին ու Ջեքը վազում են լոգարան։ Մայրիկը վաննան ջրով է լցնում։ Նայի՛ր, որքա՜ն փրփուր կա։ Զոին ու Ջեքը խաղում են փրփուրի մեջ։ Ջուրը ցայտում է։ Ջեքի գլխին փրփուրից գլխարկ կա։ Զոին լվանում է մազերը։ Հիմա նրանք մաքուր են, ու նրանց տաք է։ Զոին գրկում է Ջեքին։",
       "pic_words": [
         0,
@@ -3358,8 +3311,7 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "MIA & OWEN",
-      "lang": "en-US",
-      "en": "Good morning! I am Mia. My clothes are on my bed. I put on my socks. I put on my pink T-shirt. I put on my jeans. I pull my T-shirt down. I put on my shoes. Look, Mom! I am ready!",
+      "en": "Good morning! I am Mia. My clothes are on my bed. I put on my socks. I put on my pink T-shirt. I put on my jeans. I pull my T-shirt down. I put on my shoes. Look, Mum! I am ready!",
       "hy": "Բարի լույս։ Ես Միան եմ։ Շորերս անկողնու վրա են։ Ես հագնում եմ գուլպաներս։ Ես հագնում եմ վարդագույն շապիկս։ Ես հագնում եմ ջինսս։ Ես շապիկս ներքև եմ քաշում։ Ես հագնում եմ կոշիկներս։ Նայի՛ր, մայրիկ։ Ես պատրաստ եմ։",
       "pic_words": [
         0,
@@ -3378,8 +3330,7 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "MIA & OWEN",
-      "lang": "en-US",
-      "en": "Oh no! Our toys are on the floor. I put the toys in a box. My brother Owen puts the books on the shelf. I make my bed. Owen puts his teddy bear on the bed. Now our room is clean. Mom is happy. High five!",
+      "en": "Oh no! Our toys are on the floor. I put the toys in a box. My brother Owen puts the books on the shelf. I make my bed. Owen puts his teddy bear on the bed. Now our room is clean. Mum is happy. High five!",
       "hy": "Վա՜յ։ Մեր խաղալիքները հատակին են։ Ես խաղալիքները դնում եմ տուփի մեջ։ Եղբայրս՝ Օուենը, գրքերը դնում է դարակին։ Ես հավաքում եմ անկողինս։ Օուենն իր արջուկը դնում է անկողնու վրա։ Հիմա մեր սենյակը մաքուր է։ Մայրիկն ուրախ է։ Ափդ տո՛ւր։",
       "pic_words": [
         0,
@@ -3398,8 +3349,7 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "MIA & OWEN",
-      "lang": "en-US",
-      "en": "I carry the clothes. Mom and I put them in the washing machine. My brother Owen pushes the button. Later, I hang up my pink T-shirt. Then I fold it. We put the clothes in the drawer. Good job!",
+      "en": "I carry the clothes. Mum and I put them in the washing machine. My brother Owen pushes the button. Later, I hang up my pink T-shirt. Then I fold it. We put the clothes in the drawer. Good job!",
       "hy": "Ես տանում եմ շորերը։ Մայրիկն ու ես դրանք դնում ենք լվացքի մեքենայի մեջ։ Եղբայրս՝ Օուենը, սեղմում է կոճակը։ Ավելի ուշ ես փռում եմ վարդագույն շապիկս։ Հետո ես այն ծալում եմ։ Մենք շորերը դնում ենք գզրոցի մեջ։ Ապրե՛ք։",
       "pic_words": [
         0,
@@ -3418,7 +3368,6 @@
       "level": "A1",
       "voice": "chatterbox:sonia",
       "series": "MIA & OWEN",
-      "lang": "en-US",
       "en": "This is my little brother Owen. Today he gets a haircut. He sits in a big chair. The lady cuts his hair. Owen laughs. Now his hair is short. I like his new haircut. We all hug Owen.",
       "hy": "Սա իմ փոքր եղբայրն է՝ Օուենը։ Այսօր նրա մազերը կտրում են։ Նա նստում է մեծ աթոռին։ Տիկինը կտրում է նրա մազերը։ Օուենը ծիծաղում է։ Հիմա նրա մազերը կարճ են։ Ինձ դուր է գալիս նրա նոր սանրվածքը։ Մենք բոլորս գրկում ենք Օուենին։",
       "pic_words": [

@@ -464,3 +464,12 @@ Open:
 - Pictures 9 and 10 of 17-Barer-8 (instruments-2, containers) are dropped for good: they were never in words.json, so nothing waits on them.
 - reels/data/words.json: two new sets with words, British IPA, Armenian and panel descriptions: home-things and at-the-doctors (pictures/18-Barer-9.txt). Word sets CI makes their voices now; autoplan plans them only once their sheet.png comes, so nothing is planned or alerted early.
 - publish/plan_words.py ORDER: both after more-sports; publish/autoplan.py: home-things shares the "house" look with rooms and living-room.
+
+## 2026-12-27 — Whole-system check: fixes
+- assets/words/daily-routine/08.mp3 said "Cook." (a voice made on 8 Dec from an older word list); it is now the "Read." clip, the same one the actions set uses.
+- tools/words_assets.py: each set keeps voices.json with the text every clip says; when a word changes, its clip is made again (before, an existing mp3 was never redone).
+- British English in the stories: Mom → Mum, tub → bath, sled → sledge (titles too), flashlight → torch, pajamas → pyjamas, truck → lorry, couch → sofa, yard → garden, school yard → playground, take a nap → have a nap. The `"lang": "en-US"` marks are gone, so every story is checked as British English. The changed stories get new voices and word times on merge (Make voices); their queued captions and Story cards are updated too. None of them was rendered yet (the first, zoe-dishes, posts 2 Jan).
+- Reading captions: one question for comments (English + Armenian, no emoji; it turns by day, so two posts in a row never ask the same), in publish/plan_reading.py and in the 48 queued readings. The first comment that was meant to ask it fails without the comments permission.
+- publish/watchdog.py: a publish run stopped by its time limit (cancelled after more than 20 minutes) now alerts like a failed one (25 Dec: a checkout hung for 30 minutes and nobody heard). publish.yml: time limits on checkout (6 min) and the queue pull (2 min), job limit 35 min, so a slow checkout can no longer cut the save step.
+- tools/check_code.py: two feed posts at the same date and time fail the check. qc/system_check.py: captions are also checked as they really go out (any case, more tool names, 3-5 hashtags, a question in readings).
+- .github/workflows/voice-qc.yml: the voice warning issue closes by itself when every clip passes.
