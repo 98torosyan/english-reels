@@ -10898,7 +10898,7 @@
       "content_id": "zoe-picnic",
       "title": "A picnic at home story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/zoe-picnic/1.jpg",
@@ -10911,7 +10911,13 @@
         "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-08-story-zoe-picnic/story.jpg"
       },
       "rescheduled_from": "2027-01-08 10:30",
-      "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00"
+      "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00",
+      "hashtags": [],
+      "tried_at": "2026-12-27T14:06:31+04:00",
+      "container_id": "17940068214242156",
+      "container_at": "2026-12-27T14:06:31+04:00",
+      "published_at": "2026-12-27T14:06+04:00",
+      "ig_media_id": "18064898942806801"
     },
     {
       "id": "2026-12-27-words-feelings",
