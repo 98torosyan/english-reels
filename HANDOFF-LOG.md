@@ -487,3 +487,4 @@ Open:
 - Added sheet.png for seasons-and-sky, more-bathroom, fruit-3, more-jobs and on-the-desk (Gemini, 864x1152, 3x4, saved as PNG without metadata). Every panel was checked against the word order in words.json; all 60 match.
 - The Word sets workflow cuts the panels and keeps the existing voices.
 - Still waiting: home-things and at-the-doctors (file 18) and the five story pictures of file 19 (st-boot, st-violin, st-teacher, st-scarf, st-fruitshop).
+- Cropped the dark frame that the generator drew around seasons-and-sky panel 12 (full moon), so the night scene fills the panel.
