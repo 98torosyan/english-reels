@@ -481,3 +481,10 @@ Open:
 - publish/plan_words.py ORDER: the five after at-the-doctors; publish/autoplan.py looks: seasons-and-sky with weather, more-bathroom with bathroom, more-jobs with jobs, fruit-3 with fruit, on-the-desk with school.
 - Dry run with all pictures in (file 9's two sets too): readings at 13:30 from 11 to 15 Feb, words at 20:00 to 16 Feb 2027, no gaps. Without file 9: words to 14 Feb, readings to 15 Feb.
 - The story prompts keep the scenes of docs/storytime-gpt-chat.txt with small changes after review: no oven for the child (st-fruitshop), winter or end-of-winter places (they post in February), and extra no-writing guards for the birthday, the shop, the watch and the bus stop.
+
+## 2026-12-28 — Pictures for the five file-19 word sets
+
+- Added sheet.png for seasons-and-sky, more-bathroom, fruit-3, more-jobs and on-the-desk (Gemini, 864x1152, 3x4, saved as PNG without metadata). Every panel was checked against the word order in words.json; all 60 match.
+- The Word sets workflow cuts the panels and keeps the existing voices.
+- Still waiting: home-things and at-the-doctors (file 18) and the five story pictures of file 19 (st-boot, st-violin, st-teacher, st-scarf, st-fruitshop).
+- Cropped the dark frame that the generator drew around seasons-and-sky panel 12 (full moon), so the night scene fills the panel.
