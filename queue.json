@@ -11472,7 +11472,14 @@
         "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-09-story-zoe-blocks/story.jpg"
       },
       "rescheduled_from": "2027-01-09 10:30",
-      "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00"
+      "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00",
+      "hashtags": [],
+      "tried_at": "2026-12-30T14:06:54+04:00",
+      "container_id": "17940571278242156",
+      "container_at": "2026-12-30T14:06:54+04:00",
+      "attempts": 1,
+      "last_error": "Graph API request failed (HTTP 400, code 24) subcode 2207006: Медиафайл с идентификатором 17 940 571 278 242 156 не найден.. [container 17940571278242156: FINISHED]",
+      "day_errors": 1
     },
     {
       "id": "2026-12-30-words-music",
