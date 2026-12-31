@@ -11719,7 +11719,7 @@
       "content_id": "mila-market",
       "title": "New Year at home story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/mila-market/1.jpg",
@@ -11732,7 +11732,13 @@
         "image_url": "https://98torosyan.github.io/english-reels-media/2026-12-30-story-mila-market/story.jpg"
       },
       "rescheduled_from": "2026-12-31 17:30",
-      "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00"
+      "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00",
+      "hashtags": [],
+      "tried_at": "2026-12-31T20:37:08+04:00",
+      "container_id": "17940823599242156",
+      "container_at": "2026-12-31T20:37:08+04:00",
+      "published_at": "2026-12-31T20:37+04:00",
+      "ig_media_id": "18004664319023663"
     },
     {
       "id": "2027-01-01-reading-hayk-snowboy",
