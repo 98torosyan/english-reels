@@ -1,9 +1,19 @@
 {
  "date": "2026-12-31",
- "followers": 3921,
- "media_count": 119,
+ "followers": 3928,
+ "media_count": 120,
  "insights": false,
  "posts": [
+  {
+   "id": "18480259588140588",
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "timestamp": "2026-12-31T09:37:34+0000",
+   "permalink": "https://www.instagram.com/reel/Dhm68USBFv2/",
+   "like_count": 8,
+   "comments_count": 0,
+   "title": "Read and listen in English: New Year's Eve"
+  },
   {
    "id": "18115600349190733",
    "media_product_type": "REELS",
@@ -20,7 +30,7 @@
    "media_type": "VIDEO",
    "timestamp": "2026-12-30T09:37:45+0000",
    "permalink": "https://www.instagram.com/reel/DhkWK_pqv5c/",
-   "like_count": 11,
+   "like_count": 13,
    "comments_count": 4,
    "title": "Read and listen in English: Up, up, up!"
   },
@@ -50,7 +60,7 @@
    "media_type": "VIDEO",
    "timestamp": "2026-12-28T16:08:45+0000",
    "permalink": "https://www.instagram.com/reel/Dhf5SQpM-E6/",
-   "like_count": 45,
+   "like_count": 46,
    "comments_count": 0,
    "title": "Bathroom in English 🛁 12 words with pictures"
   },
@@ -60,7 +70,7 @@
    "media_type": "VIDEO",
    "timestamp": "2026-12-28T09:38:54+0000",
    "permalink": "https://www.instagram.com/reel/DhfMoj0iELw/",
-   "like_count": 45,
+   "like_count": 46,
    "comments_count": 0,
    "title": "Read and listen in English: A gift for Mum"
   },
@@ -593,16 +603,6 @@
    "like_count": 28,
    "comments_count": 0,
    "title": "Fruit in English 🍎 12 words with pictures"
-  },
-  {
-   "id": "18140877832565358",
-   "media_product_type": "REELS",
-   "media_type": "VIDEO",
-   "timestamp": "2026-12-09T13:07:40+0000",
-   "permalink": "https://www.instagram.com/reel/DgupfVyBVtB/",
-   "like_count": 136,
-   "comments_count": 0,
-   "title": "Weather in English 🌦️ 12 words with pictures"
   }
  ]
 }
