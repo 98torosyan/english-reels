@@ -11789,7 +11789,7 @@
       "content_id": "hayk-snowboy",
       "title": "Our snowman story",
       "caption": "",
-      "review_status": "staged",
+      "review_status": "published",
       "render": {
         "story_card": {
           "picture": "assets/reading/hayk-snowboy/1.jpg",
@@ -11802,7 +11802,13 @@
         "image_url": "https://98torosyan.github.io/english-reels-media/2027-01-01-story-hayk-snowboy/story.jpg"
       },
       "rescheduled_from": "2027-01-01 10:30",
-      "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00"
+      "rescheduled_reason": "two posts a day from 24 Dec 2026: a reading at 13:30, words at 20:00",
+      "hashtags": [],
+      "tried_at": "2027-01-01T14:06:29+04:00",
+      "container_id": "17941019451242156",
+      "container_at": "2027-01-01T14:06:29+04:00",
+      "published_at": "2027-01-01T14:06+04:00",
+      "ig_media_id": "18207718372381326"
     },
     {
       "id": "2027-01-01-words-sports",
